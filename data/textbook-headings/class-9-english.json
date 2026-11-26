@@ -1,0 +1,1806 @@
+{
+ "pages": 194,
+ "bodySize": 13.0,
+ "scriptOk": true,
+ "headings": [
+  {
+   "p": 2,
+   "title": "Teach my son...",
+   "kind": "heading",
+   "size": 24.0,
+   "snippet": ""
+  },
+  {
+   "p": 2,
+   "title": "Abraham Lincoln wrote this letter to his son’s teacher.",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": ""
+  },
+  {
+   "p": 5,
+   "title": "Textbook Development Committee",
+   "kind": "heading",
+   "size": 17.6,
+   "snippet": "Sri Y.G.K. Murthy,Staff Tutor, ELTC, DIET, Khammam Dist. Sri K. Srinivasa Rao,S.A., ZPSS, Thallada, Khammam Dist. Sri J.V.L. Narasimha Rao,S.A., ZPHS, Gadilanka, East Godavari Dist. Smt K. Sudha,Officer- in-Charge, ELTC, DIET, Neredmet, Hyd"
+  },
+  {
+   "p": 5,
+   "title": "Class IX - English",
+   "kind": "heading",
+   "size": 14.7,
+   "snippet": "Sri Y.G.K. Murthy,Staff Tutor, ELTC, DIET, Khammam Dist. Sri K. Srinivasa Rao,S.A., ZPSS, Thallada, Khammam Dist. Sri J.V.L. Narasimha Rao,S.A., ZPHS, Gadilanka, East Godavari Dist. Smt K. Sudha,Officer- in-Charge, ELTC, DIET, Neredmet, Hyd"
+  },
+  {
+   "p": 5,
+   "title": "Members",
+   "kind": "heading",
+   "size": 14.7,
+   "snippet": "Sri Y.G.K. Murthy,Staff Tutor, ELTC, DIET, Khammam Dist. Sri K. Srinivasa Rao,S.A., ZPSS, Thallada, Khammam Dist. Sri J.V.L. Narasimha Rao,S.A., ZPHS, Gadilanka, East Godavari Dist. Smt K. Sudha,Officer- in-Charge, ELTC, DIET, Neredmet, Hyd"
+  },
+  {
+   "p": 5,
+   "title": "Member Coordinators",
+   "kind": "heading",
+   "size": 14.7,
+   "snippet": "Sri G. Raghava Reddy,Lecturer, DIET, Nalgonda Dist. Sri R. Manga Reddy, Staff Tutor, ELTC, DIET, Nalgonda Dist. Sri Navuluri Peraiah,S.A.,ZPHS, Ponnaluru, Prakasam Dist. Dr. P. Jani Reddy,Lecturer, DIET, Vikarabad, Ranga Reddy Dist."
+  },
+  {
+   "p": 5,
+   "title": "Chief Coordinator",
+   "kind": "heading",
+   "size": 14.7,
+   "snippet": "Dr. P. Jani Reddy,Lecturer, DIET, Vikarabad, Ranga Reddy Dist. Dr. D. Kanaka Durga,Rtd. Prof. Osmania University, Hyderabad. Dr. D. Vasundara,Principal Govt. Degree College, Shadnagar, Mahabubnagar. Miss. Saloni Jain, Vidya Bhavan Society,"
+  },
+  {
+   "p": 5,
+   "title": "Advisors",
+   "kind": "heading",
+   "size": 14.7,
+   "snippet": "Dr. D. Kanaka Durga,Rtd. Prof. Osmania University, Hyderabad. Dr. D. Vasundara,Principal Govt. Degree College, Shadnagar, Mahabubnagar. Miss. Saloni Jain, Vidya Bhavan Society, Udaipur, Rajasthan. Dr. Amrit Lal Khanna,ELT Consultant, Rtd. A"
+  },
+  {
+   "p": 5,
+   "title": "Editors",
+   "kind": "heading",
+   "size": 14.7,
+   "snippet": "Dr. Amrit Lal Khanna,ELT Consultant, Rtd. Associate Prof., University of Delhi. Dr. K.N. Anandan,Linguist and ELT Consultant, Kerala. Dr. P.K. Jayaraj,Faculty, RIESI, Bengaluru. Dr. Rama Kant Agnihotri,Rtd. Professor, University of Delhi."
+  },
+  {
+   "p": 5,
+   "title": "Chief Editor",
+   "kind": "heading",
+   "size": 14.7,
+   "snippet": "Dr. Rama Kant Agnihotri,Rtd. Professor, University of Delhi. Sri Syed Hashmatullah,DM, GHS Kazipet (Jageer), Warangal Dist. Sri J. Venkata Swamy, SA, Govt High School, Farooq Nagar, Mahabubnagar Dist. Sri K. Nookaraju,ZPHS, Katheru, Rajahmu"
+  },
+  {
+   "p": 6,
+   "title": "Preface",
+   "kind": "heading",
+   "size": 25.5,
+   "snippet": "The State Council of Educational Research and Training has developed the State Curriculum Framework - 2011 and Position Papers in tune with the National Curriculum Framework - 2005 and the Right to Education Act - 2009. Accordingly a new se"
+  },
+  {
+   "p": 8,
+   "title": "ACKNOWLEDGEMENTS",
+   "kind": "heading",
+   "size": 19.6,
+   "snippet": "The State Council of Educational Research and Training, Telangana is most grateful to the following for their valuable contributions in the development of this book - Professor R.K.Agnihotri, Dr.A.L.Khanna, Dr. K.N.Anandan and P.K.Jayaraj."
+  },
+  {
+   "p": 9,
+   "title": "OUR NATIONAL ANTHEM",
+   "kind": "heading",
+   "size": 19.6,
+   "snippet": "Jana-gana-mana-adhinayaka, jaya he Punjab-Sindh-Gujarat-Maratha Vindhya-Himachala-Yamuna-Ganga Uchchhala-Jaladhi-taranga. Tava shubha aasisha mage, Jana-gana-mangala-dayaka jaya he Jaya he, jaya he, jaya he, Pydimarri Venkata Subba Rao"
+  },
+  {
+   "p": 9,
+   "title": "PLEDGE",
+   "kind": "heading",
+   "size": 19.6,
+   "snippet": "Pydimarri Venkata Subba Rao India is my country. All Indians are my brothers and sisters. I love my country, and I am proud of its rich and varied heritage. I shall always strive to be worthy of it. I shall give my parents, teachers and all"
+  },
+  {
+   "p": 11,
+   "title": "Reading A: The Snake and the Mirror",
+   "kind": "heading",
+   "size": 17.9,
+   "snippet": ""
+  },
+  {
+   "p": 11,
+   "title": "Reading B: The Duck and the Kangaroo (Poem)",
+   "kind": "heading",
+   "size": 17.9,
+   "snippet": ""
+  },
+  {
+   "p": 11,
+   "title": "Reading C: Little Bobby",
+   "kind": "heading",
+   "size": 17.9,
+   "snippet": ""
+  },
+  {
+   "p": 12,
+   "title": "Humour",
+   "kind": "heading",
+   "size": 30.0,
+   "snippet": "What would have prompted the monkey to look at its own reflection in the mirror? What could be the monkey thinking at this point? Oral Discourse:Speech - Role of humour in our life."
+  },
+  {
+   "p": 12,
+   "title": "Look at the picture and answer the questions that follow.",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "What would have prompted the monkey to look at its own reflection in the mirror? What could be the monkey thinking at this point? Oral Discourse:Speech - Role of humour in our life."
+  },
+  {
+   "p": 12,
+   "title": "Now read the story, in which a doctor describes a snake that looks into a mirror.",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": ""
+  },
+  {
+   "p": 13,
+   "title": "The Snake and the Mirror",
+   "kind": "heading",
+   "size": 25.0,
+   "snippet": "Has a snake ever coiled itself round any part of your body? A full-blooded cobra? All of us fell silent. The question came from the homeopath. The topic came up when we were discussing snakes. We listened attentively as the doctor continued"
+  },
+  {
+   "p": 18,
+   "title": "Here is a list of sentences from the story. Tick (9) the sentences that tell you that the doctor was afraid of the snake.",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "I didnt tremble. I didnt cry out. I sat there holding my breath. I forgot my danger and smiled feebly at myself. Holding my breath I got up from the chair. I leapt into the yard and ran for all I was worth. I dont claim that it was the firs"
+  },
+  {
+   "p": 18,
+   "title": "Tick (✔) the correct meaning of the words underlined below.",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "The house was not electrified. a. There was no electricity in the house. b. The house was not away from the electricity board. c. The house was not lit up."
+  },
+  {
+   "p": 19,
+   "title": "Read the following sentence from the text and notice the underlined word.",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Suddenly there came a dull thud as if a rubber tube had fallen to the ground. Thud means a low dull sound. Here is a list of words related to sounds. Say what these words mean. Refer"
+  },
+  {
+   "p": 19,
+   "title": "Word",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": ""
+  },
+  {
+   "p": 19,
+   "title": "Meaning",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": ""
+  },
+  {
+   "p": 20,
+   "title": "Read the following sentences from the story.",
+   "kind": "heading",
+   "size": 15.0,
+   "snippet": "We found we had little to carry. Some thief had removed most of my things. In the above two sentences, the first one is in the simple past (found, had) and the second is in the past perfect tense (had removed). As you can see, the action wh"
+  },
+  {
+   "p": 21,
+   "title": "Phrasal Verbs",
+   "kind": "heading",
+   "size": 15.0,
+   "snippet": "Look at the following phrasal verbs and their meanings. to remove something from inside to arrange for something to happen / to start to take some time for something"
+  },
+  {
+   "p": 22,
+   "title": "Write a descriptive essay on any unusual or humorous incident you might have witnessed or experienced.",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Introduction / thesis statement  Providing main ideas / details  Providing supporting ideas / details  Giving appropriate conclusion Tell the names of some important events / happenings. If you want to publicise the matter, what will you d"
+  },
+  {
+   "p": 22,
+   "title": "Features",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Introduction / thesis statement  Providing main ideas / details  Providing supporting ideas / details  Giving appropriate conclusion Tell the names of some important events / happenings. If you want to publicise the matter, what will you d"
+  },
+  {
+   "p": 22,
+   "title": "Preparation of a Poster",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Tell the names of some important events / happenings. If you want to publicise the matter, what will you do?"
+  },
+  {
+   "p": 23,
+   "title": "Look at the poster given below.",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": ""
+  },
+  {
+   "p": 23,
+   "title": "ANNOUNCES",
+   "kind": "heading",
+   "size": 15.0,
+   "snippet": ""
+  },
+  {
+   "p": 23,
+   "title": "THE RAJABABU PRIZE",
+   "kind": "heading",
+   "size": 30.0,
+   "snippet": ""
+  },
+  {
+   "p": 23,
+   "title": "For the best write-up on",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": ""
+  },
+  {
+   "p": 23,
+   "title": "THE ROLE OF COMEDY IN HUMAN LIFE",
+   "kind": "heading",
+   "size": 20.0,
+   "snippet": ""
+  },
+  {
+   "p": 23,
+   "title": "The Award Annually Honours One Print Media Journalist in each of the following three categories",
+   "kind": "heading",
+   "size": 15.0,
+   "snippet": ""
+  },
+  {
+   "p": 23,
+   "title": "Best Write-up in 1. Telugu 2. Urdu 3. English",
+   "kind": "heading",
+   "size": 20.0,
+   "snippet": ""
+  },
+  {
+   "p": 23,
+   "title": "Each Award carries",
+   "kind": "heading",
+   "size": 18.0,
+   "snippet": ""
+  },
+  {
+   "p": 24,
+   "title": "Highlights",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Stories, Songs, Poems, Essays, Articles ABC Laughing Club, Dhannur, Writers, Journalists, Poets, Essayists,Cartoonists and Lyricists"
+  },
+  {
+   "p": 24,
+   "title": "Information",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Stories, Songs, Poems, Essays, Articles ABC Laughing Club, Dhannur, Writers, Journalists, Poets, Essayists,Cartoonists and Lyricists"
+  },
+  {
+   "p": 25,
+   "title": "Your teacher will tell you the story, ‘Master of the Game.’ Listen to it carefully and answer the following questions.",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "What made the old man talk to the boys? Why did the boys stop playing cricket in the night outside the old mans"
+  },
+  {
+   "p": 26,
+   "title": "The Duck and the Kangaroo",
+   "kind": "heading",
+   "size": 20.0,
+   "snippet": "Said the Duck to the Kangaroo, Good gracious! How you hop! Over the fields and the water too, As if you never would stop! My life is a bore in this nasty pond, And I long to go out in the world beyond! I wish I could hop like you!"
+  },
+  {
+   "p": 28,
+   "title": "Read the above poem once again and choreograph it as described here under.",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Do you know how to process choreography?"
+  },
+  {
+   "p": 30,
+   "title": "Little Bobby",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": "the kitchen where his mother up and he thought this was a good time to tell his mother Little Bobby was a bit of trouble at school and at home. him if he thought he deserved to get a bike for his birthday. Little Bobby, of course, thought h"
+  },
+  {
+   "p": 32,
+   "title": "Ritcha Rao",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "a person who often causes trouble qualified to have something walked in a noisy way in an upset mood Answer the following questions. Which is the most humorous action? Give reasons in support of your answer. If you wanted a bike, what would"
+  },
+  {
+   "p": 33,
+   "title": "Project Work",
+   "kind": "activity",
+   "size": 18.0,
+   "snippet": "Collect data from 30 families (including men, women and children) on the following programmes they watch on TV. Follow the process given below. Before conducting the survey: Form into three groups. During the survey: Collect the information"
+  },
+  {
+   "p": 34,
+   "title": "Self Assessment",
+   "kind": "heading",
+   "size": 18.0,
+   "snippet": "How well have I understood this unit? Read and tick (9 ) in the appropriate box. I read and understood the text A. The Snake and the Mirror B. The Duck and the Kangaroo I was able to do the exercises given under Vocabulary. I was able to us"
+  },
+  {
+   "p": 35,
+   "title": "Reading A: True Height",
+   "kind": "heading",
+   "size": 17.9,
+   "snippet": ""
+  },
+  {
+   "p": 35,
+   "title": "Reading B: What Is a Player? (Poem)",
+   "kind": "heading",
+   "size": 17.9,
+   "snippet": ""
+  },
+  {
+   "p": 35,
+   "title": "Reading C: V.V.S. Laxman, Very Very Special",
+   "kind": "heading",
+   "size": 17.9,
+   "snippet": ""
+  },
+  {
+   "p": 36,
+   "title": "Games and Sports",
+   "kind": "heading",
+   "size": 25.0,
+   "snippet": "What, according to you, does this quotation express? Is it essential to dream high? How can one make ones dream come true? Oral activity:Speech - The dream of my life and how I am going to achieve it."
+  },
+  {
+   "p": 36,
+   "title": "Read the following quotation and answer the questions that follow.",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "What, according to you, does this quotation express? Is it essential to dream high? How can one make ones dream come true? Oral activity:Speech - The dream of my life and how I am going to achieve it."
+  },
+  {
+   "p": 37,
+   "title": "True Height",
+   "kind": "heading",
+   "size": 25.0,
+   "snippet": "This story talks about the feelings of an athlete as he pursues his dream. Read about a nerve-wracking day in Michael Stones life as he prepares to take the ultimate test of his sports career. It is an awe-inspiring achievement that will le"
+  },
+  {
+   "p": 41,
+   "title": "Synonyms",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Use a thesaurus / dictionary to find out synonyms of these words from the story you have read and use them in your own sentences. A collocation is an arrangement of words or other elements, especially those that e.g.heart-felt congratulatio"
+  },
+  {
+   "p": 41,
+   "title": "Collocations",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "A collocation is an arrangement of words or other elements, especially those that e.g.heart-felt congratulation. There are certain word combinations. Adjective+ Noun e.g. bright/harsh/intense/strong light Verb+ Noun e.g. cast/ emit/give/pro"
+  },
+  {
+   "p": 42,
+   "title": "Look at the following sentences taken from the reading passage.",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "As he raced down the golden-lined wheat fields, he would always outrun the When he heard the singing of some distant robins in flight, he knew it was his time Since the other vaulter had fewer misses, Michael needed to clear this vault to w"
+  },
+  {
+   "p": 43,
+   "title": "Editing",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "(1)The fisherman has a daughter. She was seventeen years old. That was the age of marriage for girls in those days. (2)So the fisherman was looking for a good bride for his daughter. (3)He found several young men, but he does not have enoug"
+  },
+  {
+   "p": 43,
+   "title": "Read the following passage. Every numbered sentence has an error. Identify and edit it.",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "(1)The fisherman has a daughter. She was seventeen years old. That was the age of marriage for girls in those days. (2)So the fisherman was looking for a good bride for his daughter. (3)He found several young men, but he does not have enoug"
+  },
+  {
+   "p": 45,
+   "title": "Listen to the commentary on a cricket match read by your teacher and answer the questions.",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Sachin and Gambhir opened the Indian innings. Umar Gul opened the Pakistans attack. Laxman is one among the Indian squad. India is 15 without loss after the fourth ball of the first over. Which two world teams of cricket do you like? Why?"
+  },
+  {
+   "p": 45,
+   "title": "Tick ( 9 ) only the correct ones from the statements given below.",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Sachin and Gambhir opened the Indian innings. Umar Gul opened the Pakistans attack. Laxman is one among the Indian squad. India is 15 without loss after the fourth ball of the first over. Which two world teams of cricket do you like? Why?"
+  },
+  {
+   "p": 45,
+   "title": "III.",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Imagine, you were listening to the commentary, your father came there and reminded you of the ensuing examinations. He said, Listening to cricket commentary is a Now develop a conversation between you and your father and role play it."
+  },
+  {
+   "p": 45,
+   "title": "Complete the Score Board given below",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Imagine, you were listening to the commentary, your father came there and reminded you of the ensuing examinations. He said, Listening to cricket commentary is a Now develop a conversation between you and your father and role play it."
+  },
+  {
+   "p": 46,
+   "title": "What Is a Player?",
+   "kind": "heading",
+   "size": 25.0,
+   "snippet": "A player is one, who doesn't give up at the sight of defeat, But learns from their mistakes and puts them beneath. A player is one who doesn't give up at the sound of the buzzer, Always giving what they have from one side of the court to th"
+  },
+  {
+   "p": 48,
+   "title": "V.V.S. Laxman, Very Very Special",
+   "kind": "heading",
+   "size": 25.0,
+   "snippet": "Treat success and failure on the same wavelength Success and failure are parts of anybodys life. The key is self-belief and performing consistently in tough conditions, V.V.S. Laxman tells V. V. Subrahmanyam. One of the finest players in co"
+  },
+  {
+   "p": 53,
+   "title": "Project Work",
+   "kind": "activity",
+   "size": 18.0,
+   "snippet": "Collect the information from newspapers, magazines, periodicals and books about two famous Indian sports persons and prepare their profiles. Fill the details of the following information and you may use them as tips for profile writing and"
+  },
+  {
+   "p": 54,
+   "title": "Self Assessment",
+   "kind": "heading",
+   "size": 18.0,
+   "snippet": "How well have I understood this unit? Read and tick (9 ) in the appropriate box. I read and understood the text C. V.V.S. Laxman, Very Very Special. I was able to do the exercise given under Vocabulary. I was able to identify and use the ma"
+  },
+  {
+   "p": 55,
+   "title": "Reading A: Swami Is Expelled from School",
+   "kind": "heading",
+   "size": 17.9,
+   "snippet": ""
+  },
+  {
+   "p": 55,
+   "title": "Reading B: Not Just a Teacher, but a Friend (Poem)",
+   "kind": "heading",
+   "size": 17.9,
+   "snippet": ""
+  },
+  {
+   "p": 55,
+   "title": "Reading C: Homework",
+   "kind": "heading",
+   "size": 17.9,
+   "snippet": ""
+  },
+  {
+   "p": 56,
+   "title": "School Life",
+   "kind": "heading",
+   "size": 25.0,
+   "snippet": "Do you agree with the action of the teacher as depicted in the picture? Give at least one reason for your opinion. Suggest ways of maintaining discipline that do not involve physical or verbal abuse. Oral Discourse: Debate - Punishment will"
+  },
+  {
+   "p": 56,
+   "title": "Look at the picture and answer the questions that follow.",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Do you agree with the action of the teacher as depicted in the picture? Give at least one reason for your opinion. Suggest ways of maintaining discipline that do not involve physical or verbal abuse. Oral Discourse: Debate - Punishment will"
+  },
+  {
+   "p": 57,
+   "title": "Swami Is Expelled from School",
+   "kind": "heading",
+   "size": 25.0,
+   "snippet": "The headmaster entered the class with a slightly flushed face and a hard ominous look in his eyes. Swaminathan wished that he had been anywhere but there at that moment. The headmaster surveyed the class for a few minutes and asked, Are you"
+  },
+  {
+   "p": 61,
+   "title": "Here are some utterances from the story. Complete the table.",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Who said to whom? What it shows about 1. Are you not ashamed of coming and sitting there after what you did 2. Now say what you know about 3. Didnt I see you break the 4. Dont beat me, sir. It pains. 5. Keep standing here on this"
+  },
+  {
+   "p": 62,
+   "title": "III.",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Give reasons for Swamis decision to leave the school. _______________________________________________________ ________________________________________________________ ________________________________________________________"
+  },
+  {
+   "p": 62,
+   "title": "Work in Groups",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Give reasons for Swamis decision to leave the school. _______________________________________________________ ________________________________________________________ ________________________________________________________"
+  },
+  {
+   "p": 62,
+   "title": "Pick out words from the story which are synonyms of the following words and use them in your own sentences.",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "These phrases are verbs followed by prepositions or adverbial particles. You may understand that they are phrasal verbs. You will notice that the following phrasal verbs keep away, bring down and cut off can be split as shown below."
+  },
+  {
+   "p": 62,
+   "title": "Look at the following phrasal verbs taken from the text.",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "These phrases are verbs followed by prepositions or adverbial particles. You may understand that they are phrasal verbs. You will notice that the following phrasal verbs keep away, bring down and cut off can be split as shown below."
+  },
+  {
+   "p": 63,
+   "title": "III.",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Phrasal verbs beginning with the verb Why didnt you come to school yesterday? Sir, my mother was suffering from fever. I dont believe your words. You always say something or the other to escape from school. Im speaking the truth, sir."
+  },
+  {
+   "p": 63,
+   "title": "Refer to a dictionary and pick out the phrasal verbs that begin with the following verbs and write down sentences using them.",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Phrasal verbs beginning with the verb Why didnt you come to school yesterday? Sir, my mother was suffering from fever. I dont believe your words. You always say something or the other to escape from school. Im speaking the truth, sir."
+  },
+  {
+   "p": 63,
+   "title": "Read the following imaginary conversation between Swami and the headmaster.",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Why didnt you come to school yesterday? Sir, my mother was suffering from fever. I dont believe your words. You always say something or the other to escape from school. Im speaking the truth, sir. Well, Ill come to your house tomorrow and t"
+  },
+  {
+   "p": 64,
+   "title": "Noun Clause",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Look at the sentences taken from the story. One student said that he had an attack of a headache. This sentence has two clauses. One student said (Principal clause) that he had an attack of a headache. (Subordinate clause) The Subordinate c"
+  },
+  {
+   "p": 65,
+   "title": "III.",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Swami went home and says that the headmaster beats him severely. The parents asked that why the headmaster had beaten him. Swami said that the headmaster beats him yesterday. Swamis father said why the headmaster has beaten him without"
+  },
+  {
+   "p": 65,
+   "title": "Editing",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Swami went home and says that the headmaster beats him severely. The parents asked that why the headmaster had beaten him. Swami said that the headmaster beats him yesterday. Swamis father said why the headmaster has beaten him without"
+  },
+  {
+   "p": 65,
+   "title": "Read the following passage and edit (correct) the underlined parts.",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Swami went home and says that the headmaster beats him severely. The parents asked that why the headmaster had beaten him. Swami said that the headmaster beats him yesterday. Swamis father said why the headmaster has beaten him without"
+  },
+  {
+   "p": 65,
+   "title": "What do you think Swami might have thought after he had left his school? Write down his reflections in the form of a diary.",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": ""
+  },
+  {
+   "p": 65,
+   "title": "Construction of a narrative",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": ""
+  },
+  {
+   "p": 66,
+   "title": "III.",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Reasons for Dropouts among Children Aged 5-14 Years - 1997-98 Rural (per cent) Urban (per cent) 1. Child not being interested in studies 2. Parents not being interested in studies15.5 4. To work for wage/salary 5. Participation in other"
+  },
+  {
+   "p": 66,
+   "title": "Imagine that your Headmaster wanted to serve a notice to check the irregularity of the students. Now, on behalf of your Headmaster prepare a notice for display.",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Reasons for Dropouts among Children Aged 5-14 Years - 1997-98 Rural (per cent) Urban (per cent) 1. Child not being interested in studies 2. Parents not being interested in studies15.5 4. To work for wage/salary 5. Participation in other"
+  },
+  {
+   "p": 66,
+   "title": "Read the data given in the table and answer the questions that follow.",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Reasons for Dropouts among Children Aged 5-14 Years - 1997-98 Rural (per cent) Urban (per cent) 1. Child not being interested in studies 2. Parents not being interested in studies15.5 4. To work for wage/salary 5. Participation in other"
+  },
+  {
+   "p": 67,
+   "title": "Write a report on dropouts using the information given in the above",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Who is the speaker of speech 1? What is the occasion mentioned in the first speech?"
+  },
+  {
+   "p": 67,
+   "title": "You may begin the report like this.",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Who is the speaker of speech 1? What is the occasion mentioned in the first speech?"
+  },
+  {
+   "p": 67,
+   "title": "Include the following",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Who is the speaker of speech 1? What is the occasion mentioned in the first speech?"
+  },
+  {
+   "p": 67,
+   "title": "Listen to the 2 speeches and answer the questions that follow.",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Who is the speaker of speech 1? What is the occasion mentioned in the first speech?"
+  },
+  {
+   "p": 68,
+   "title": "Not Just a Teacher, but a Friend",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": "I had nowhere to turn, had nowhere to go This is just something I think you need to know I don't know what made me trust you I still remember the day when I told you what I've been through I thought I should run away, go hide in a hole"
+  },
+  {
+   "p": 73,
+   "title": "Project Work: Conduct a survey to find out the kind of reading material the children like to be included in the textbook which makes the book more interesting.",
+   "kind": "activity",
+   "size": 18.0,
+   "snippet": "Work in groups and consolidate the data you have collected. Collect the data in the given format. Prepare a pie chart with the collected data. Analyse the pie chart and name the materials they enjoyed reading."
+  },
+  {
+   "p": 73,
+   "title": "Sl. No.Name of the child",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Prepare a pie chart with the collected data. Analyse the pie chart and name the materials they enjoyed reading."
+  },
+  {
+   "p": 73,
+   "title": "Material liked",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Prepare a pie chart with the collected data. Analyse the pie chart and name the materials they enjoyed reading."
+  },
+  {
+   "p": 73,
+   "title": "Title",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Prepare a pie chart with the collected data. Analyse the pie chart and name the materials they enjoyed reading."
+  },
+  {
+   "p": 74,
+   "title": "Self Assessment",
+   "kind": "heading",
+   "size": 18.0,
+   "snippet": "How well have I understood this unit? Read and tick (9 ) in the appropriate box. I read and understood the text A. Swami Is Expelled from School B. Not Just a Teacher, but a Friend I was able to pick out the synonyms for the words given"
+  },
+  {
+   "p": 74,
+   "title": "Point of View",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Pertains to who tells the story and how it is told. The point of view of a story can sometimes indirectly establish the author's intentions. Narrator - The person telling the story who may or may not be a character in the story."
+  },
+  {
+   "p": 75,
+   "title": "Reading A: What Is Man Without the Beasts?",
+   "kind": "heading",
+   "size": 17.9,
+   "snippet": ""
+  },
+  {
+   "p": 75,
+   "title": "Reading B: The River (Poem)",
+   "kind": "heading",
+   "size": 17.9,
+   "snippet": ""
+  },
+  {
+   "p": 75,
+   "title": "Reading C: Can’t Climb Trees Any More",
+   "kind": "heading",
+   "size": 17.9,
+   "snippet": ""
+  },
+  {
+   "p": 76,
+   "title": "Environment",
+   "kind": "heading",
+   "size": 25.0,
+   "snippet": "What do you think the picture is about? What can you do to save nature? Oral Activity: Speech - The selfishness of human beings destroy the environment. Give suitable examples to substantiate your opinion."
+  },
+  {
+   "p": 76,
+   "title": "Look at the picture and answer the questions that follow.",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "What do you think the picture is about? What can you do to save nature? Oral Activity: Speech - The selfishness of human beings destroy the environment. Give suitable examples to substantiate your opinion."
+  },
+  {
+   "p": 77,
+   "title": "What Is Man Without the Beasts?",
+   "kind": "heading",
+   "size": 25.0,
+   "snippet": "People choose different ways to protect the environment. Here is a speech delivered by a Red Indian Chief Seattle more than a century ago to save his land. Chief Seattle became world famous for a moving speech he made in 1854, just before h"
+  },
+  {
+   "p": 81,
+   "title": "Read the following expression.",
+   "kind": "heading",
+   "size": 15.0,
+   "snippet": "The word warmth here suggests love, care, affection, intimacy, etc. Which of the following words can be used to work out new combinations with the word warmth? Use them in your own sentences. e.g. the warmth of friendship Why do you think c"
+  },
+  {
+   "p": 82,
+   "title": "Pick out from the speech other words that denote movement. If necessary, refer to a dictionary and use them in your own sentences.",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Read the following sentences taken from the text. We are a part of the Earth. You must teach your children that the ground beneath their feet is the ashes What is the relationship of the above underlined parts with the first"
+  },
+  {
+   "p": 82,
+   "title": "The Verb Phrase",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Read the following sentences taken from the text. We are a part of the Earth. You must teach your children that the ground beneath their feet is the ashes What is the relationship of the above underlined parts with the first"
+  },
+  {
+   "p": 82,
+   "title": "List all the verb phrases in the following passage. Identify the main verbs.",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Look at the river. It has very little water in it. Once it was flowing well. Now it is dying. Cant you hear the cries of the dying river? The water in it is polluted. Do you get its stink? You cannot drink it. You cannot give this water eve"
+  },
+  {
+   "p": 82,
+   "title": "Analyse the verb phrases you have already identified and list the main verbs and the auxiliary verbs in each of them.",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": ""
+  },
+  {
+   "p": 83,
+   "title": "Read the last part of the speech of Chief Seattle once again.",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Are all the sentences of the same length? Obviously, not. The speech contains long sentences (But in your ... over the red man), short ones ( Where is the thicket?) and even fragments (Gone). Why do writers vary the length of the sentences?"
+  },
+  {
+   "p": 83,
+   "title": "Read the following text.",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Dogs are our great companions, arent they? Any idea when the friendship between man and dogs began? Maybe, thousands of years back. Who knows! What is important is that they are mans best friends for obvious reasons. Dogs, as such,"
+  },
+  {
+   "p": 84,
+   "title": "Read the following write-up.",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "You must have heard about the Hussain Sagar Lake. It is in Hyderabad. It is one of the largest man- made lakes. Hyderabad and Secunderabad are the twin cities of the State. The lake connects these cities. It was originally constructed to"
+  },
+  {
+   "p": 85,
+   "title": "Study the following table, which shows the ranking of districts in",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "(Source: The Indian Economic review, Dated 9th Nov 2012)"
+  },
+  {
+   "p": 86,
+   "title": "I. Answer the following questions.",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Which district tops the list in pollution intensity? Which region of Telangana State has the least pollution intensity? What percentage of land is affected by industrial pollution in Hyderabad? What percentage of land is not affected by ind"
+  },
+  {
+   "p": 86,
+   "title": "Listen to the ‘Earth Song’ and answer the following questions.",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "How does Michael Jackson respond to mans attack on Nature? What is the mood of the song? Indicate by putting a tick (9). a. sadness b. anger c. anguish Why do writers often write about these things (things like the earth)? In what ways does"
+  },
+  {
+   "p": 86,
+   "title": "Discuss the following in groups.",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Why do writers often write about these things (things like the earth)? In what ways does nature influence man? Can it shape ones personality? Literary elements: The essential techniques used in literature (e.g., characterization, setting,"
+  },
+  {
+   "p": 86,
+   "title": "Literary Terms",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Literary elements: The essential techniques used in literature (e.g., characterization, setting, Literary devices: Tools used by the author to enliven and provide voice to the writing (e.g., Metaphor: The comparison of two unlike things in"
+  },
+  {
+   "p": 87,
+   "title": "The River",
+   "kind": "heading",
+   "size": 25.0,
+   "snippet": "River, river, little river! Bright you sparkle on your way; Oer the yellow pebbles dancing, Through the flowers and foliage glancing, River, river! swelling river! On you rush through rough and smooth; Louder, faster, brawling, leaping,"
+  },
+  {
+   "p": 89,
+   "title": "Read the poem once again and list the words in the poem which show the movement of the river at various stages.",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Her face shines as the moon in the sky. Pick out similar expressions from the poem The River. Say why the poet has made these comparisons. What would you compare them to? Both the river and the child Now, read the last line of each stanza."
+  },
+  {
+   "p": 89,
+   "title": "What are the images referred to in the poem? How do they add to the beauty of the poem?",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Her face shines as the moon in the sky. Pick out similar expressions from the poem The River. Say why the poet has made these comparisons. What would you compare them to? Both the river and the child Now, read the last line of each stanza."
+  },
+  {
+   "p": 89,
+   "title": "Read the following comparisons.",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Her face shines as the moon in the sky. Pick out similar expressions from the poem The River. Say why the poet has made these comparisons. What would you compare them to? Both the river and the child Now, read the last line of each stanza."
+  },
+  {
+   "p": 90,
+   "title": "Can’t Climb Trees Any More",
+   "kind": "heading",
+   "size": 25.0,
+   "snippet": "He stood on the grass verge by the side of the road and looked over the garden wall at the old house. It hadnt changed much. The old house built with solid blocks of granite wasnt altered at all. But there was a new outhouse, and there were"
+  },
+  {
+   "p": 95,
+   "title": "Project Work",
+   "kind": "activity",
+   "size": 18.0,
+   "snippet": "Look at the picture. Our water resources are getting polluted every day. If we do not care enough to prevent pollution and save water there is going to be an acute scarcity of drinking water. Number of members in the family. The average qua"
+  },
+  {
+   "p": 95,
+   "title": "I. Visit five houses in your locality and collect the following information.",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Number of members in the family. The average quantity of water used in the household (in litres). for drinking and cooking food for washing clothes and cleaning the house The average quantity of water wasted in the household (in litres)."
+  },
+  {
+   "p": 96,
+   "title": "Work in three groups and make reports as suggested below. Present all the reports before the whole class.",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "The quantity of water used by the households in the locality from various water sources and how the usage can be minimised for conserving drinking water. The water sources in the locality, how the water gets polluted and how it can be"
+  },
+  {
+   "p": 96,
+   "title": "Self Assessment",
+   "kind": "heading",
+   "size": 18.0,
+   "snippet": "How well have I understood this unit? Read and tick (9 ) in the appropriate box. I read and understood the text A. What Is Man Without the Beasts? C. Can't Climb Trees Any More I was able to work out the combinations with the words given"
+  },
+  {
+   "p": 97,
+   "title": "Reading A",
+   "kind": "heading",
+   "size": 17.1,
+   "snippet": ""
+  },
+  {
+   "p": 97,
+   "title": "A Havoc of Flood",
+   "kind": "heading",
+   "size": 17.1,
+   "snippet": ""
+  },
+  {
+   "p": 97,
+   "title": "Reading B",
+   "kind": "heading",
+   "size": 17.1,
+   "snippet": ""
+  },
+  {
+   "p": 97,
+   "title": "Grabbing Everything on the Land (Poem)",
+   "kind": "heading",
+   "size": 17.1,
+   "snippet": ""
+  },
+  {
+   "p": 97,
+   "title": "Reading C",
+   "kind": "heading",
+   "size": 17.1,
+   "snippet": ""
+  },
+  {
+   "p": 97,
+   "title": "The Ham Radio",
+   "kind": "heading",
+   "size": 17.1,
+   "snippet": ""
+  },
+  {
+   "p": 98,
+   "title": "Disasters",
+   "kind": "heading",
+   "size": 25.0,
+   "snippet": "What made the people stand on the roof-tops? What are the people in the helicopter trying to do? Have you ever seen a situation like this in your life? If yes,when and where Oral Activity:Talk on - Natural calamities and their effect on hum"
+  },
+  {
+   "p": 98,
+   "title": "Look at the picture and answer the questions that follow.",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "What made the people stand on the roof-tops? What are the people in the helicopter trying to do? Have you ever seen a situation like this in your life? If yes,when and where Oral Activity:Talk on - Natural calamities and their effect on hum"
+  },
+  {
+   "p": 99,
+   "title": "A Havoc of Flood",
+   "kind": "heading",
+   "size": 25.0,
+   "snippet": "Kurnool, a district with rock soil in Andhra Pradesh in the Krishna river basin, is known as the land of rocky temples in Rayalaseema region. The headquarters of the district with the namesake is a city with a population of 5 lakhs. Thousan"
+  },
+  {
+   "p": 104,
+   "title": "Read the following sentence and notice the meaning of the underlined word.",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "They reached their dwelling places hoping a bright morning the next day. In this sentence bright means full of light or shining strongly or happy. Tejaswini gave me a bright smile. Sindu is a bright student. This young player has a bright f"
+  },
+  {
+   "p": 104,
+   "title": "Identify the meaning of ‘bright’ in each of the following sentences and write your own sentences using ‘bright’ in different meanings.",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Tejaswini gave me a bright smile. Sindu is a bright student. This young player has a bright future. We took rest in a bright room. No sooner had the relief team arrived there than their joy knew no bounds. They had scarcely arrived at their"
+  },
+  {
+   "p": 104,
+   "title": "Several people and things are involved in rescue operations. There is a description of a flood rescue operation. Complete the concept map given below with the suitable information from the text",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "No sooner had the relief team arrived there than their joy knew no bounds. They had scarcely arrived at their destinations when the rain poured down. In the above sentences the expressions No sooner . . . than and scarcely . . ."
+  },
+  {
+   "p": 104,
+   "title": "Read the following sentences from the text and notice the underlined words / expressions.",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "No sooner had the relief team arrived there than their joy knew no bounds. They had scarcely arrived at their destinations when the rain poured down. In the above sentences the expressions No sooner . . . than and scarcely . . ."
+  },
+  {
+   "p": 105,
+   "title": "Combine the following sentences using the expressions “No sooner... than, scarcely... when, hardly... when.”",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "One has been done for you. I put the phone down. It rang again. No sooner had I put the phone down than it rang again. I had scarcely put the phone down when it rang again. I had hardly put the phone down when it rang again. I arrived at th"
+  },
+  {
+   "p": 105,
+   "title": "Editing",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "(1)Prevention is better than cure is the principle we followed today. (2)But on ancient times people bothered about their health only when they fell ill. (3)But now the"
+  },
+  {
+   "p": 105,
+   "title": "Read the following passage. Every numbered sentence has an error. Identify and edit it.",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "(1)Prevention is better than cure is the principle we followed today. (2)But on ancient times people bothered about their health only when they fell ill. (3)But now the"
+  },
+  {
+   "p": 106,
+   "title": "In the reading passage, one of the victims of the flood, a woman shared her sufferings with the flood relief team. On the basis of this, develop an interview by a news reporter.",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Could you tell me what had happened? ____________________________________________ ____________________________________________ ____________________________________________ ____________________________________________ _______________________"
+  },
+  {
+   "p": 106,
+   "title": "Prepare a speech / a talk that you would like to make to convince the donors about the need for raising funds for the cause.",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "You may use the ideas given below. Human suffering and deaths Shortage of basic needs like food, clothing and shelter. Importance of relief operations"
+  },
+  {
+   "p": 108,
+   "title": "Here is a model answer for paragraphs 2 – 5 from your Reading Passage- A",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "damp, cold and cloudy climate river waters entered the streets 20 lakh cusecs inflow to the Srisailam Dam threat of flood on the banks of the Krishna people seeking help to rescue them Now make notes from the following passage and then summ"
+  },
+  {
+   "p": 108,
+   "title": "Heading: Floods in Kurnool",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "damp, cold and cloudy climate river waters entered the streets 20 lakh cusecs inflow to the Srisailam Dam threat of flood on the banks of the Krishna people seeking help to rescue them Now make notes from the following passage and then summ"
+  },
+  {
+   "p": 110,
+   "title": "Grabbing Everything on the Land",
+   "kind": "heading",
+   "size": 25.0,
+   "snippet": "There came a wave like a great hand, Grabbing everything on the land, Its fingers of foam, circling round, Uprooting trees, smashing homes to the ground. It aimed its fist at everything in sight, Nothing could survive this dreadful might,"
+  },
+  {
+   "p": 112,
+   "title": "The Ham Radio",
+   "kind": "heading",
+   "size": 25.0,
+   "snippet": "The world is not a very safe place to live in these days as disaster and terrorism can strike at any moment. Communication is the only relief in times of disaster and hence the need for an efficient disaster management system becomes impera"
+  },
+  {
+   "p": 113,
+   "title": "How to Become a Radio Amateur?",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Amateur Radio Operators have to qualify in an examination conducted by Ministry Radio Station. Any individual above the age of 12 is permitted to appear for Amateur Station Operator License Examination and no educational qualification is pr"
+  },
+  {
+   "p": 115,
+   "title": "Project Work: Get into groups and collect information relating to various disasters from newspapers, magazines, books, etc.",
+   "kind": "activity",
+   "size": 18.0,
+   "snippet": "Each group should work on one disaster. Fill in the boxes in the table given below with necessary information. One is done for you. Present your version before the class."
+  },
+  {
+   "p": 116,
+   "title": "Self Assessment",
+   "kind": "heading",
+   "size": 18.0,
+   "snippet": "How well have I understood this unit? Read and tick (9 ) in the appropriate box. I read and understood the text B. Grabbing Everything on the Land I was able to identify the meaning of the word 'bright' with different shades of meaning give"
+  },
+  {
+   "p": 117,
+   "title": "Reading A",
+   "kind": "heading",
+   "size": 17.9,
+   "snippet": ""
+  },
+  {
+   "p": 117,
+   "title": "A Long Walk to Freedom",
+   "kind": "heading",
+   "size": 17.9,
+   "snippet": ""
+  },
+  {
+   "p": 117,
+   "title": "Reading B",
+   "kind": "heading",
+   "size": 17.9,
+   "snippet": ""
+  },
+  {
+   "p": 117,
+   "title": "Freedom (Poem)",
+   "kind": "heading",
+   "size": 17.9,
+   "snippet": ""
+  },
+  {
+   "p": 117,
+   "title": "Reading C",
+   "kind": "heading",
+   "size": 17.9,
+   "snippet": ""
+  },
+  {
+   "p": 117,
+   "title": "An Icon of Civil Rights",
+   "kind": "heading",
+   "size": 17.9,
+   "snippet": ""
+  },
+  {
+   "p": 118,
+   "title": "Freedom",
+   "kind": "heading",
+   "size": 25.0,
+   "snippet": "What do you know about the great persons in these pictures? What similarities do you find in their lives? Oral activity:Debate - Non-violence is the only solution for the present day crisis in"
+  },
+  {
+   "p": 118,
+   "title": "Look at the following pictures and discuss the questions that follow.",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "What do you know about the great persons in these pictures? What similarities do you find in their lives? Oral activity:Debate - Non-violence is the only solution for the present day crisis in"
+  },
+  {
+   "p": 119,
+   "title": "A Long Walk to Freedom",
+   "kind": "heading",
+   "size": 25.0,
+   "snippet": "In life, every man has twin obligations  obligations to his family, to his parents, to his wife and children; and he has an obligation to his people, his community and his country. In a civil and humane society, each man is able to fulfil t"
+  },
+  {
+   "p": 121,
+   "title": "Tick (✓) the most appropriate meaning for each of the following underlined words.",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "not subjected to constraints"
+  },
+  {
+   "p": 122,
+   "title": "Read the following paragraph carefully. Fill in the blanks with the most appropriate forms of the words in brackets.",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Nelson Mandela was an outstanding black ___________ (lead) of South Africa, who spent his life time ___________ (fight) against racial ___________ (segregate). He had to spend 30 years of imprisonment to achieve ___________"
+  },
+  {
+   "p": 122,
+   "title": "Defining Relative Clause",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Read the following sentences and notice the underlined parts. The man who takes away another mans freedom is a prisoner."
+  },
+  {
+   "p": 124,
+   "title": "Read the story once again and analyze the text in the light of the following questions.",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "What incidents do you find in the first paragraph? How does the writer reflect on (feel about) these incidents? What is the writers point of view on the incidents? You might have witnessed several instances of discrimination in the world"
+  },
+  {
+   "p": 124,
+   "title": "Read the following biographical account of a great patriot of India, which describes events in his life. After reading the text, complete the chronological",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Subhash Chandra Bose was born on 23rd January in Cuttack in 1897. He was born in a rich family. When he was five he was admitted into a big European school. At the age of twelve, he was shifted to another school, where his headmaster, Beni"
+  },
+  {
+   "p": 125,
+   "title": "Listen to your teacher ‘The Speech of Subhash Chandra Bose’ and answer the following question orally.",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "What is the thrust of Subhash Chandra Bose's speech? Subhash Chandra Bose asked the soldiers to sacrifice everything for their Subhash Chandra Bose dreamt that every soldier of INA would have a"
+  },
+  {
+   "p": 125,
+   "title": "Say whether the following statements are True or False.",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Subhash Chandra Bose asked the soldiers to sacrifice everything for their Subhash Chandra Bose dreamt that every soldier of INA would have a"
+  },
+  {
+   "p": 126,
+   "title": "Debating",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Work in pairs. Organize a debate in class on the following proposition. Women should work in kitchens and men in offices. One member of the pair speaks in favour of the proposition, while the other speaks Organize your ideas as main points"
+  },
+  {
+   "p": 127,
+   "title": "Where the Mind is Without Fear",
+   "kind": "heading",
+   "size": 25.0,
+   "snippet": "WHERE the mind is without fear and the Where the world has not been broken up into fragments by narrow domestic walls; Where words come out from the depth of truth, Where tireless striving stretches its arms towards perfection;"
+  },
+  {
+   "p": 129,
+   "title": "An Icon of Civil Rights",
+   "kind": "heading",
+   "size": 25.0,
+   "snippet": "Martin Luther King's Acceptance Speech, on the occasion of the award of the Nobel Peace Prize in Oslo, December 10, 1964. Your Majesty, Your Royal Highness, Mr. President, Excellencies, Ladies and I accept the Nobel Prize for Peace at a"
+  },
+  {
+   "p": 132,
+   "title": "Martin Luther King Jr. was born on January 15,",
+   "kind": "heading",
+   "size": 15.0,
+   "snippet": "1929 in Atlanta, Georgia. King, both a Baptist minister and civil rights activist, had a seismic impact on race relations in the United States, beginning in the mid 1950s. Among many efforts, King headed the SCLC (Southern Christian Leaders"
+  },
+  {
+   "p": 133,
+   "title": "Given below are the words taken from the reading passage listed as key words. Match the word with the meaning as used in the text.",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "affect, touch, cause pain experienced criticism, shattered, humiliated violation ,reformation, revenge complicated, unclear, straight lie flat, roll on, unmoved certainty, great confusion, trouble representative, person in charge, physician"
+  },
+  {
+   "p": 133,
+   "title": "Read the following expressions taken from the reading passage.",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Do they have any specific meaning? Why does the speaker use such expressions? The above phrases are figurative expressions. They mean a word or a phrase used in a different way from its usual meaning in order to create a particular mental i"
+  },
+  {
+   "p": 134,
+   "title": "You have listened to the speech delivered by Subhash Chandra Bose and read the speech by Martin Luther King Jr.",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Lets analyze their speeches. Discuss the following questions in groups. How do they begin their speeches? Do you find any logical sequence of ideas in their speeches? What sort of language do they use? (Persuasive, argumentative, emotive)"
+  },
+  {
+   "p": 134,
+   "title": "Prepare a speech on the following occasion in your school.",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "You can use some of the quotations given in the box."
+  },
+  {
+   "p": 135,
+   "title": "Project Work",
+   "kind": "activity",
+   "size": 18.0,
+   "snippet": "Collect information about the great leaders who fought for the freedom of our country. Arrange the information in the table given below Discuss in groups and write down the questions you will need to get the information. On the basis of the"
+  },
+  {
+   "p": 136,
+   "title": "Self Assessment",
+   "kind": "heading",
+   "size": 18.0,
+   "snippet": "How well have I understood this unit? Read and tick (9 ) in the appropriate box. I read and understood the text A. A Long Walk to Freedom C. An Icon of Civil Rights I was able to identify the most appropriate meanings given under"
+  },
+  {
+   "p": 137,
+   "title": "Reading A: The Trial",
+   "kind": "heading",
+   "size": 17.9,
+   "snippet": ""
+  },
+  {
+   "p": 137,
+   "title": "Reading B:Antony’s Speech (Poem)",
+   "kind": "heading",
+   "size": 17.9,
+   "snippet": ""
+  },
+  {
+   "p": 137,
+   "title": "Reading C:Mahatma Gandhi",
+   "kind": "heading",
+   "size": 17.9,
+   "snippet": ""
+  },
+  {
+   "p": 137,
+   "title": "Pushed out of Train",
+   "kind": "heading",
+   "size": 17.9,
+   "snippet": ""
+  },
+  {
+   "p": 138,
+   "title": "Theatre",
+   "kind": "heading",
+   "size": 25.0,
+   "snippet": "What are the pictures about? What are the children doing in the pictures? Can you guess the themes of each skit/play? Have you ever taken part in any skit/play. If so, share your experience. Oral Discourse:Skit - Perform a skit/play on any"
+  },
+  {
+   "p": 138,
+   "title": "Look at the pictures and answer the questions that follow.",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "What are the pictures about? What are the children doing in the pictures? Can you guess the themes of each skit/play? Have you ever taken part in any skit/play. If so, share your experience. Oral Discourse:Skit - Perform a skit/play on any"
+  },
+  {
+   "p": 139,
+   "title": "The Trial",
+   "kind": "heading",
+   "size": 25.0,
+   "snippet": "Joan of Arc, born in 1412, was a French peasant girl who claimed that the voices of saints had told her she was called on by God to aid her country. This French national heroine took to the field of battle during the Hundred Years War (1337"
+  },
+  {
+   "p": 145,
+   "title": "Tick (9 ) the statements that are true.",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Joan tried to escape from prison only once. Joan said that she would not hesitate to lie if she was tortured. ( ) Joan liked to be in the hands of the English rather than the Church. ( Cauchon tried to have Joan executed. Joan became ill be"
+  },
+  {
+   "p": 145,
+   "title": "III.",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "1. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 2. .. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .. . . . . . . . . . . . 3. .. . . . . . . . . . . . ."
+  },
+  {
+   "p": 145,
+   "title": "Some characters in the play are in favour of Joan and some are against. Identify the characters who are in favour of or against Joan and then complete the following table.",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "1. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 2. .. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .. . . . . . . . . . . . 3. .. . . . . . . . . . . . ."
+  },
+  {
+   "p": 145,
+   "title": "There is a word, ‘confession’ in the story which means ‘declaration of guilt’. The word is related to ‘church’. Find any three words related to church from the story and write their meanings.",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "1. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 2. .. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .. . . . . . . . . . . . 3. .. . . . . . . . . . . . ."
+  },
+  {
+   "p": 146,
+   "title": "The Inquisitor in the story says, ‘ Let’s not be moved by the rough side of a shepherd lass’s tongue.’",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Here a shepherd lasss tongue means that Joan speaks whatever comes to her mind without any etiquette. There are some idioms with tongue in column-A. Match them with their meanings given in Column-B. Use these idioms in your own sentences."
+  },
+  {
+   "p": 146,
+   "title": "Read the following sentences.",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "If you leave the door of the cage open, the bird will fly out. If Joan were alive today, how would people receive her? If I had not worn my cloth of gold surcoat in battle like a fool, that Burgundian soldier would never have pulled me back"
+  },
+  {
+   "p": 147,
+   "title": "Complete the following sentences using possible main clauses.",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "If I were asked to stay at home and do only household chores, ... If I had attended the function,  . If Raju comes to school every day, .... If Lalit had helped him do his homework,"
+  },
+  {
+   "p": 147,
+   "title": "III.",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "(1)It was eleven oclock on the night. (2)The servants went to the bedroom and look in. Ramalinga and his wife were not asleep. Ramalinga knew that the servants were near. (3)He said loud to his wife, There are many thieves in the town. You"
+  },
+  {
+   "p": 147,
+   "title": "Editing",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "(1)It was eleven oclock on the night. (2)The servants went to the bedroom and look in. Ramalinga and his wife were not asleep. Ramalinga knew that the servants were near. (3)He said loud to his wife, There are many thieves in the town. You"
+  },
+  {
+   "p": 147,
+   "title": "Read the following passage. Every numbered sentence has an error. Identify and edit it.",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "(1)It was eleven oclock on the night. (2)The servants went to the bedroom and look in. Ramalinga and his wife were not asleep. Ramalinga knew that the servants were near. (3)He said loud to his wife, There are many thieves in the town. You"
+  },
+  {
+   "p": 148,
+   "title": "Read the following statements.",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Joan challenged the place of women. Her actions attacked the power structure of medieval society. By making the king in charge of everything, she took power away from the feudal By saying she got information directly from God, she challenge"
+  },
+  {
+   "p": 149,
+   "title": "Speak for Safety",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Joan fought for her rights. Here is how children can secure their right to safety and dignity. Here is a conversation that Fatima had with her friends mother. Khala, I want to tell you something. It is about this uncle. He is my mamus frien"
+  },
+  {
+   "p": 149,
+   "title": "Listen to a compering and answer the questions.",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "What is the compering about? What did the Sultan give Baghmathi as a token of his love? How did Hyderabad get its name?"
+  },
+  {
+   "p": 150,
+   "title": "Antony’s Speech",
+   "kind": "heading",
+   "size": 25.0,
+   "snippet": "This speech is an extract from the play, Julius Caesar written by William Shakespeare. Julius Caesar was a Roman emperor with great political power. He was killed in a conspiracy led by Brutus. Antony, a great friend of Julius Caesar gave a"
+  },
+  {
+   "p": 152,
+   "title": "Answer the following questions",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "What elements in Antonys speech do you think make him succeed? What is Mark Antonys message?"
+  },
+  {
+   "p": 153,
+   "title": "Mahatma Gandhi – Pushed out of Train",
+   "kind": "heading",
+   "size": 25.0,
+   "snippet": "[ FIRST CLASS COACH. SOUTH AFRICAN RAILWAYS. INTERIOR.NIGHT. ] Featuring the young Indian; it is the young Gandhi  a full head of hair, a somewhat sensuous face, only the eyes help us to identify him.... He is lost in his book and there is"
+  },
+  {
+   "p": 156,
+   "title": "Project Work",
+   "kind": "activity",
+   "size": 18.0,
+   "snippet": "Collect one drama / play and list out the characters, their costumes, stage design, positioning of the characters and the props used for reinforcement. Then get into groups and create stage setting for the screen-play, which you may like to"
+  },
+  {
+   "p": 156,
+   "title": "Self Assessment",
+   "kind": "heading",
+   "size": 18.0,
+   "snippet": "How well have I understood this unit? Read and tick (9 ) in the appropriate box. I read and understood the text C. Mahatma Gandhi - Pushed out of Train I was able to answer the tasks given under 'Vocabulary'. I was able to understand and id"
+  },
+  {
+   "p": 157,
+   "title": "Reading A: The Accidental Tourist",
+   "kind": "heading",
+   "size": 17.9,
+   "snippet": ""
+  },
+  {
+   "p": 157,
+   "title": "Reading B: Father Returning Home (Poem)",
+   "kind": "heading",
+   "size": 17.9,
+   "snippet": ""
+  },
+  {
+   "p": 157,
+   "title": "Reading C:Kathmandu",
+   "kind": "heading",
+   "size": 17.9,
+   "snippet": ""
+  },
+  {
+   "p": 158,
+   "title": "Travel and Tourism",
+   "kind": "heading",
+   "size": 25.0,
+   "snippet": "What are these pictures about? Have you ever visited such places? In what way are these places worth visiting? Oral Discourse :Description - Describe a place that you have visited recently."
+  },
+  {
+   "p": 158,
+   "title": "Look at the pictures and answer the questions that follow.",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "What are these pictures about? Have you ever visited such places? In what way are these places worth visiting? Oral Discourse :Description - Describe a place that you have visited recently."
+  },
+  {
+   "p": 159,
+   "title": "The Accidental Tourist",
+   "kind": "heading",
+   "size": 25.0,
+   "snippet": "They say that the world today is a small place because travel has become easy, but not everybody finds it easy to travel. Here, the author reflects humorously his experience Of all the things I am not very good at, living in the real world"
+  },
+  {
+   "p": 162,
+   "title": "William Mc Guire “Bill” Bryson,(born on December 8,",
+   "kind": "heading",
+   "size": 15.0,
+   "snippet": "1951) is a best-selling American author of humorous books on travel, as well as books on the English language and on science. Born an American, he was a resident of Britain for most of his adult life before returning to the US in 1995. In 2"
+  },
+  {
+   "p": 163,
+   "title": "Here is a list of actions in the story. Put a tick (9) against the actions performed by the narrator.",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Clawed the leg of a woman Sucked the end of a pencil Living in the real world is perhaps most outstanding."
+  },
+  {
+   "p": 163,
+   "title": "Read the following sentence and observe the underlined word.",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Living in the real world is perhaps most outstanding."
+  },
+  {
+   "p": 164,
+   "title": "Prepare a list of five such words and find their meanings with the help of a dictionary/ your teacher.",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "I dont eat , drink or lean over to tie my shoe laces. I just remember reaching out for the new drink. In the first sentence drink means take in or consume. In the second sentence drink means beverage. The word drink is a homonym. A homonym"
+  },
+  {
+   "p": 164,
+   "title": "Read the following sentences and observe the underlined words.",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "I dont eat , drink or lean over to tie my shoe laces. I just remember reaching out for the new drink. In the first sentence drink means take in or consume. In the second sentence drink means beverage. The word drink is a homonym. A homonym"
+  },
+  {
+   "p": 164,
+   "title": "III.",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "The zip on the bag was jammed. So I pulled on it and yanked at it, with grunts and Here the underlined word grunt is a short low sound in the throat to show annoyance, pain and disinterest. It is a sound-word. Here are a few other sound wor"
+  },
+  {
+   "p": 164,
+   "title": "Read the following sentences.",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "The zip on the bag was jammed. So I pulled on it and yanked at it, with grunts and Here the underlined word grunt is a short low sound in the throat to show annoyance, pain and disinterest. It is a sound-word. Here are a few other sound wor"
+  },
+  {
+   "p": 165,
+   "title": "Passive Voice",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Here are two sentences taken from the text Kathmandu. A corpse is being cremated on its banks. Tibetan prints and silver jewellery can be bought here. In both the sentences the agent of the action is not mentioned. In these two sentences"
+  },
+  {
+   "p": 166,
+   "title": "Read this letter.",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Hope you are doing well by the grace of God. I always remember the days we spent at different tourist places last summer. Here is an important matter I would like to bring to your notice. Very recently when I was on my journey, the airport"
+  },
+  {
+   "p": 167,
+   "title": "On the following map, mark the route, which the author thought of but did not take, to Delhi. (C. Reading)",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": ""
+  },
+  {
+   "p": 168,
+   "title": "Find out the possible routes (by rail, road or air) from Kathmandu to New Delhi / Mumbai / Kolkata / Chennai/ Hyderabad.",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Who is the speaker of this speech? What is the occasion mentioned in this speech? Which thing holds the key to the growth of tourism according to the speaker? What , according to the speaker, would ensure provision of a better quality of li"
+  },
+  {
+   "p": 168,
+   "title": "Listen to the speech on“Tourism in India” by your teacher and answer the following questions.",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Who is the speaker of this speech? What is the occasion mentioned in this speech? Which thing holds the key to the growth of tourism according to the speaker? What , according to the speaker, would ensure provision of a better quality of li"
+  },
+  {
+   "p": 169,
+   "title": "Father Returning Home",
+   "kind": "heading",
+   "size": 25.0,
+   "snippet": "My father travels on the late evening train Standing among silent commuters in the yellow light suburbs slid past his unseeing eyes His shirt and pants are soggy and his black raincoat Stained with mud and his bag stuffed with books"
+  },
+  {
+   "p": 170,
+   "title": "Dilip Purushottam Chitre (17 September 1938 – 10",
+   "kind": "heading",
+   "size": 15.0,
+   "snippet": "December 2009) was one of the foremost Indian writers and critics to emerge in the post Independence India. Apart from being a very important bilingual writer, writing in Marathi and English, he was also a painter and filmmaker. His Ekun Ka"
+  },
+  {
+   "p": 171,
+   "title": "Kathmandu",
+   "kind": "heading",
+   "size": 25.0,
+   "snippet": "I get a cheap room in the centre of town and sleep for hours. The next morning, with Mr. Shahs son and nephew. I visit the two temples in Kathmandu that are most sacred to the Hindus and the At Pashupathinath (outside which a sign proclaims"
+  },
+  {
+   "p": 174,
+   "title": "I. Answer the following questions.",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "What is the belief at Pashupathinath temple about the end of Kaliyuga? Why couldnt the narrator tear himself away from the square? Compare and contrast the atmosphere in and around Baudhnath shrine with Do you want to visit the places like"
+  },
+  {
+   "p": 174,
+   "title": "Project Work",
+   "kind": "activity",
+   "size": 18.0,
+   "snippet": "Imagine that you are the School Pupils Leader of your school. Your school authorities asked you to plan a tour to an interesting and enchanting tourist place. Collect information about various places for better planning by interacting with"
+  },
+  {
+   "p": 174,
+   "title": "Prepare questions to get the information required to complete the",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "_______________________________________________________ _______________________________________________________ _______________________________________________________ _______________________________________________________ ________________"
+  },
+  {
+   "p": 175,
+   "title": "Analyse the data furnished in the table and present it before the class.",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Write about the best place you propose to visit and also speak to your team about the merits of the place."
+  },
+  {
+   "p": 176,
+   "title": "Self Assessment",
+   "kind": "heading",
+   "size": 18.0,
+   "snippet": "How well have I understood this unit? Read and tick (9 ) in the appropriate box. I read and understood the text A. The Accidental Tourist I was able to prepare compound words and find out their meanings given under 'Vocabulary'."
+  },
+  {
+   "p": 177,
+   "title": "Appendix I",
+   "kind": "heading",
+   "size": 20.0,
+   "snippet": "An old man who lived in a small street in the city of Mumbai had to put up with the nuisance of having boys play cricket outside his house, at night. One evening when the boys were particularly noisy, he went out to talk to them."
+  },
+  {
+   "p": 177,
+   "title": "Texts for Listening",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": "An old man who lived in a small street in the city of Mumbai had to put up with the nuisance of having boys play cricket outside his house, at night. One evening when the boys were particularly noisy, he went out to talk to them."
+  },
+  {
+   "p": 177,
+   "title": "Unit 1",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "An old man who lived in a small street in the city of Mumbai had to put up with the nuisance of having boys play cricket outside his house, at night. One evening when the boys were particularly noisy, he went out to talk to them."
+  },
+  {
+   "p": 177,
+   "title": "Master of the Game",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "An old man who lived in a small street in the city of Mumbai had to put up with the nuisance of having boys play cricket outside his house, at night. One evening when the boys were particularly noisy, he went out to talk to them."
+  },
+  {
+   "p": 178,
+   "title": "Unit 2",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Hello, good morning, viewers. This is Sunil Gavaskar with Ravi Sastry. Welcome to Uppal Cricket Stadium, Hyderabad. It is a sunny morning. Electrifying atmosphere in this jampacked stadium. The crowd is expecting an exciting match-a war of"
+  },
+  {
+   "p": 178,
+   "title": "Cricket Commentary",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "Hello, good morning, viewers. This is Sunil Gavaskar with Ravi Sastry. Welcome to Uppal Cricket Stadium, Hyderabad. It is a sunny morning. Electrifying atmosphere in this jampacked stadium. The crowd is expecting an exciting match-a war of"
+  },
+  {
+   "p": 179,
+   "title": "Unit 3",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Good evening to all the people present here today. Its a pleasure to start this occasion by welcoming everybody. I welcome our headmaster to preside over the function. Now I would like to invite the honourable chief guest, our M.L.A to come"
+  },
+  {
+   "p": 179,
+   "title": "Speeches",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "Good evening to all the people present here today. Its a pleasure to start this occasion by welcoming everybody. I welcome our headmaster to preside over the function. Now I would like to invite the honourable chief guest, our M.L.A to come"
+  },
+  {
+   "p": 179,
+   "title": "Unit 4",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "What about all the things That you said we were to gain .. . What about killing fields What about all the things That you said was yours and mine..."
+  },
+  {
+   "p": 179,
+   "title": "Earth Song",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "What about all the things That you said we were to gain .. . What about killing fields What about all the things That you said was yours and mine..."
+  },
+  {
+   "p": 180,
+   "title": "Unit 5",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "This is All India Radio. The news.... read by Latika Ratnam. An unprecedented flood caused a havoc in Krishna, Guntur, Kurnool and Mahabubnagar districts of Andhra Pradesh. The Prime Minister visits the flood affected areas tomorrow."
+  },
+  {
+   "p": 180,
+   "title": "News Bulletin",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "This is All India Radio. The news.... read by Latika Ratnam. An unprecedented flood caused a havoc in Krishna, Guntur, Kurnool and Mahabubnagar districts of Andhra Pradesh. The Prime Minister visits the flood affected areas tomorrow."
+  },
+  {
+   "p": 181,
+   "title": "Unit 6",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Brave soldiers! Today you have taken an oath that you will give fight to the enemy till the last breath of your life, under the national tricolour. From today you are the soldiers of the Indian National Army of free India. You have voluntee"
+  },
+  {
+   "p": 181,
+   "title": "Speech of Subhash Chandra Bose",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "Brave soldiers! Today you have taken an oath that you will give fight to the enemy till the last breath of your life, under the national tricolour. From today you are the soldiers of the Indian National Army of free India. You have voluntee"
+  },
+  {
+   "p": 182,
+   "title": "Unit 7",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Good evening, ladies and gentlemen. Welcome to the  T.S. Cultural Mela Week. Well, there are melodious music, colourful decoration of the dais and the lighting of ceremonial flame, but it has nothing to do with the Hollywood Film Festival."
+  },
+  {
+   "p": 182,
+   "title": "Compering",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "Good evening, ladies and gentlemen. Welcome to the  T.S. Cultural Mela Week. Well, there are melodious music, colourful decoration of the dais and the lighting of ceremonial flame, but it has nothing to do with the Hollywood Film Festival."
+  },
+  {
+   "p": 182,
+   "title": "Unit 8",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "It gives me great pleasure to be present here today amongst all of you, the stalwarts of the Indian Travel and Tourism Industry, to celebrate the coming of a new"
+  },
+  {
+   "p": 182,
+   "title": "A Speech on 'Tourism in India'",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "It gives me great pleasure to be present here today amongst all of you, the stalwarts of the Indian Travel and Tourism Industry, to celebrate the coming of a new"
+  },
+  {
+   "p": 184,
+   "title": "Appendix II",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "Our World through English Class IX has been prepared in accordance with the syllabus for a ten-year course in English as a second language. Teachers should act as facilitators and encourage children to do individual and group"
+  },
+  {
+   "p": 184,
+   "title": "About the Textbook and Assessment Procedures",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "Our World through English Class IX has been prepared in accordance with the syllabus for a ten-year course in English as a second language. Teachers should act as facilitators and encourage children to do individual and group"
+  },
+  {
+   "p": 186,
+   "title": "The Assessment",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Language learning is a continuous process. Assessment is not an activity distinct from learning. Since learning is facilitated through group discussions, pair discussions and individually, assessment also operates at the individual level, i"
+  },
+  {
+   "p": 188,
+   "title": "Summative Assessment",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "There will be a Summative Assessment after every term. The test is for 100 marks. Out of these, 20 marks are allotted for Formative assessment and 80 marks are allotted for The average marks of Formative 1 and 2 should be added to first Sum"
+  },
+  {
+   "p": 189,
+   "title": "Targeted discourses with indicators/ features",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Conversations:contains dialogues with ten to twelve exchanges - proper sequence of exchanges - sustaining the conversation with social norms - discourse markers (well, precisely, etc.) - dialogues apt to the context - appropriate cohesive d"
+  },
+  {
+   "p": 191,
+   "title": "General Service List - Common Words of English 1251 to 1500 Words",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": ""
+  },
+  {
+   "p": 193,
+   "title": "Words which are often mis-spelt",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": ""
+  },
+  {
+   "p": 194,
+   "title": "CHILDREN'S BILL OF RIGHTS",
+   "kind": "heading",
+   "size": 20.0,
+   "snippet": "A child is every person under the age of 18 years. Parents have the primary responsi bility for the upbringing and development of the child. The State shall respect and ensure the rights of the child. I have the Right to express my views fr"
+  }
+ ]
+}

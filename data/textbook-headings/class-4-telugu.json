@@ -1,0 +1,777 @@
+{
+ "pages": 122,
+ "bodySize": 18.0,
+ "scriptOk": true,
+ "headings": [
+  {
+   "p": 2,
+   "title": "ãTT‘·Te⁄\\T",
+   "kind": "heading",
+   "size": 40.0,
+   "snippet": "b&$T qT+ |P]eT 15 sE\\T. |P]eT eTsTd{ sEq e# b&$T qT+ neyd |P]eT sy yH\\ >TZ +T+~. neyd |P]> N{ neT+~. |P]eT, yH\\ | sp  +&<Ts! |P]eT es +T+~."
+  },
+  {
+   "p": 2,
+   "title": "‘Ó\\T>∑T ‹<∏äT\\T",
+   "kind": "heading",
+   "size": 24.0,
+   "snippet": ""
+  },
+  {
+   "p": 3,
+   "title": "‘Ó\\T>∑T yê#·ø£+",
+   "kind": "heading",
+   "size": 27.0,
+   "snippet": "`]HsY, mdt.d..sY.{., |dsY H dw &{, ndd+{ b|dsY, \\T>TXK, $X+ |<H#sT&T, Hwq T dT, +&j, b<jT $< X\\ es+>. $X+ #sT&T, d\\V<sT, $< d+dsD\\T, bsX\\ $<XK,"
+  },
+  {
+   "p": 3,
+   "title": "Hê\\T>√ ‘·s¡>∑‹",
+   "kind": "heading",
+   "size": 36.0,
+   "snippet": "`]HsY, mdt.d..sY.{., |dsY H dw &{, ndd+{ b|dsY, \\T>TXK, $X+ |<H#sT&T, Hwq T dT, +&j, b<jT $< X\\ es+>. $X+ #sT&T, d\\V<sT, $< d+dsD\\T, bsX\\ $<XK,"
+  },
+  {
+   "p": 3,
+   "title": "bÕsƒ¡´|ü⁄düÔø£ Á|ü#·Ts¡D dü$T‹",
+   "kind": "heading",
+   "size": 24.0,
+   "snippet": "b|dsY, $<|D[, sh $<|]X<q, Dd+d, |uT bs|d eTT<D\\jT+ sh $<|]X<q, Dd+d,"
+  },
+  {
+   "p": 3,
+   "title": "ªªHê ‘Ó\\+>±D ø√{Ï s¡‘êï\\ MDμμ",
+   "kind": "heading",
+   "size": 24.0,
+   "snippet": ""
+  },
+  {
+   "p": 3,
+   "title": "‘Ó\\+>±D Á|üuÛÑT‘·« Á|ü#·Ts¡D, ôV’≤<äsêu≤<é",
+   "kind": "heading",
+   "size": 23.0,
+   "snippet": ""
+  },
+  {
+   "p": 9,
+   "title": "C≤rj·T ^‘·+ e+<˚e÷‘·s¡+",
+   "kind": "heading",
+   "size": 30.0,
+   "snippet": "q>DeTq n~HjT jTV ! |+C d+< >Ts eTss, $+< Ve#\\ jTeH >+>, dT+ dT|+ eT\\jT o+ ddXeT+ es+ e+<es+ XuC |\\ j$T+ |\\dT$T <TeT< X_+"
+  },
+  {
+   "p": 9,
+   "title": "s¡M+Á<äHê<∏é sƒê>∑÷sY ã+øÏ+#·+Á<ä #Û·≥Ø®",
+   "kind": "heading",
+   "size": 20.0,
+   "snippet": "|+C d+< >Ts eTss, $+< Ve#\\ jTeH >+>, dT+ dT|+ eT\\jT o+ ddXeT+ es+ e+<es+ XuC |\\ j$T+ |\\dT$T <TeT< X_+ dTVd+ dTeT<Ts uwD+"
+  },
+  {
+   "p": 9,
+   "title": "Á|ü‹»„",
+   "kind": "heading",
+   "size": 24.0,
+   "snippet": "us<X+ H eu$T. usrj\\+<s H dV<sT\\T. HqT H <X |$TdTHqT. dTd+|qyTq, VQ$<yTq H <X ysd d+|< H >ssD+. B ns b+<& ds< HqT w #kqT. H *<+&T*, b<jTT*, |<\\+<] >s$kqT."
+  },
+  {
+   "p": 9,
+   "title": "ô|’&çeTÁ] y˚+ø£≥ düTu≤“sêe⁄",
+   "kind": "heading",
+   "size": 20.0,
+   "snippet": "us<X+ H eu$T. usrj\\+<s H dV<sT\\T. HqT H <X |$TdTHqT. dTd+|qyTq, VQ$<yTq H <X ysd d+|< H >ssD+. B ns b+<& ds< HqT w #kqT. H *<+&T*, b<jTT*, |<\\+<] >s$kqT."
+  },
+  {
+   "p": 13,
+   "title": "4e ‘·s¡>∑‹ ` $wüj·Tdü÷∫ø£",
+   "kind": "heading",
+   "size": 30.0,
+   "snippet": ""
+  },
+  {
+   "p": 14,
+   "title": "dü+dæ<äΔ‘· bÕsƒ¡+",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": "I.+~ ese\\qT #&+&. ns\\qT #<Te+&."
+  },
+  {
+   "p": 14,
+   "title": "˙\\+ s¡+>∑T˝À ñqï nø£åsê\\qT |ü\\Tø£+&ç. Ä≈£î|ü#·Ã s¡+>∑T˝À ñqï nø£åsê\\qT |ü\\Tø£+&ç. >∑T˝≤_ s¡+>∑T˝À ñqï nø£åsê\\qT |ü\\Tø£+&ç.",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": ""
+  },
+  {
+   "p": 15,
+   "title": "dü+dæ<äΔ‘· bÕsƒ¡+",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": "+~ ueT\\qT #&+&. y{ |sT #<Te+&. M{ ns\\qT ese\\ >T]+#+&. II.| |<\\ @ ns+ meksT e+~? @ ns+ eksT e+~?"
+  },
+  {
+   "p": 15,
+   "title": "Ä\\j·T+",
+   "kind": "heading",
+   "size": 30.0,
+   "snippet": "II.| |<\\ @ ns+ meksT e+~? @ ns+ eksT e+~?"
+  },
+  {
+   "p": 15,
+   "title": "ñ+>∑s¡+",
+   "kind": "heading",
+   "size": 30.0,
+   "snippet": "II.| |<\\ @ ns+ meksT e+~? @ ns+ eksT e+~?"
+  },
+  {
+   "p": 15,
+   "title": "}j·T\\",
+   "kind": "heading",
+   "size": 30.0,
+   "snippet": "II.| |<\\ @ ns+ meksT e+~? @ ns+ eksT e+~?"
+  },
+  {
+   "p": 15,
+   "title": "X¯+K+",
+   "kind": "heading",
+   "size": 30.0,
+   "snippet": "II.| |<\\ @ ns+ meksT e+~? @ ns+ eksT e+~?"
+  },
+  {
+   "p": 15,
+   "title": "\\e+>∑+",
+   "kind": "heading",
+   "size": 30.0,
+   "snippet": "II.| |<\\ @ ns+ meksT e+~? @ ns+ eksT e+~?"
+  },
+  {
+   "p": 15,
+   "title": "s¡<∏ä+",
+   "kind": "heading",
+   "size": 30.0,
+   "snippet": "II.| |<\\ @ ns+ meksT e+~? @ ns+ eksT e+~?"
+  },
+  {
+   "p": 15,
+   "title": "ø£+sƒ¡+",
+   "kind": "heading",
+   "size": 30.0,
+   "snippet": "II.| |<\\ @ ns+ meksT e+~? @ ns+ eksT e+~?"
+  },
+  {
+   "p": 15,
+   "title": "uÛÑeq+",
+   "kind": "heading",
+   "size": 30.0,
+   "snippet": "II.| |<\\ @ ns+ meksT e+~? @ ns+ eksT e+~?"
+  },
+  {
+   "p": 15,
+   "title": "|òü\\+",
+   "kind": "heading",
+   "size": 30.0,
+   "snippet": "II.| |<\\ @ ns+ meksT e+~? @ ns+ eksT e+~?"
+  },
+  {
+   "p": 15,
+   "title": "ø£+ø£D+",
+   "kind": "heading",
+   "size": 30.0,
+   "snippet": "II.| |<\\ @ ns+ meksT e+~? @ ns+ eksT e+~?"
+  },
+  {
+   "p": 15,
+   "title": "<Ûäq+",
+   "kind": "heading",
+   "size": 30.0,
+   "snippet": "II.| |<\\ @ ns+ meksT e+~? @ ns+ eksT e+~?"
+  },
+  {
+   "p": 15,
+   "title": "ø£\\X¯+",
+   "kind": "heading",
+   "size": 30.0,
+   "snippet": "II.| |<\\ @ ns+ meksT e+~? @ ns+ eksT e+~?"
+  },
+  {
+   "p": 15,
+   "title": "|üqdü",
+   "kind": "heading",
+   "size": 30.0,
+   "snippet": "II.| |<\\ @ ns+ meksT e+~? @ ns+ eksT e+~?"
+  },
+  {
+   "p": 15,
+   "title": "<äﬁ¯+",
+   "kind": "heading",
+   "size": 30.0,
+   "snippet": "II.| |<\\ @ ns+ meksT e+~? @ ns+ eksT e+~?"
+  },
+  {
+   "p": 15,
+   "title": "&ÛÉ+ø£",
+   "kind": "heading",
+   "size": 30.0,
+   "snippet": "II.| |<\\ @ ns+ meksT e+~? @ ns+ eksT e+~?"
+  },
+  {
+   "p": 15,
+   "title": "ø£eT\\+",
+   "kind": "heading",
+   "size": 30.0,
+   "snippet": "II.| |<\\ @ ns+ meksT e+~? @ ns+ eksT e+~?"
+  },
+  {
+   "p": 15,
+   "title": "|ü+»s¡+",
+   "kind": "heading",
+   "size": 30.0,
+   "snippet": "II.| |<\\ @ ns+ meksT e+~? @ ns+ eksT e+~?"
+  },
+  {
+   "p": 19,
+   "title": "dü+dæ<äΔ‘· bÕsƒ¡+",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": "+~ |{ | > n#T\\qT #<Te+&. +~ > y{ >TsT\\qT m |\\T II.+~ ueT\\qT #&+&. y{ |sT #<Te+&. M{ >TD+s\\"
+  },
+  {
+   "p": 19,
+   "title": "ø±ø£s¡",
+   "kind": "heading",
+   "size": 30.0,
+   "snippet": ""
+  },
+  {
+   "p": 19,
+   "title": "õ+ø£",
+   "kind": "heading",
+   "size": 30.0,
+   "snippet": ""
+  },
+  {
+   "p": 19,
+   "title": "≈£î+&É",
+   "kind": "heading",
+   "size": 30.0,
+   "snippet": ""
+  },
+  {
+   "p": 19,
+   "title": "|üP»",
+   "kind": "heading",
+   "size": 30.0,
+   "snippet": ""
+  },
+  {
+   "p": 19,
+   "title": "u…+&É",
+   "kind": "heading",
+   "size": 30.0,
+   "snippet": ""
+  },
+  {
+   "p": 19,
+   "title": "#˚|ü",
+   "kind": "heading",
+   "size": 30.0,
+   "snippet": ""
+  },
+  {
+   "p": 19,
+   "title": "ô|’ø£+",
+   "kind": "heading",
+   "size": 30.0,
+   "snippet": ""
+  },
+  {
+   "p": 19,
+   "title": "ø=+>∑",
+   "kind": "heading",
+   "size": 30.0,
+   "snippet": ""
+  },
+  {
+   "p": 19,
+   "title": "<√X¯",
+   "kind": "heading",
+   "size": 30.0,
+   "snippet": ""
+  },
+  {
+   "p": 19,
+   "title": "HÍø£",
+   "kind": "heading",
+   "size": 30.0,
+   "snippet": ""
+  },
+  {
+   "p": 19,
+   "title": "|ü+»s¡+",
+   "kind": "heading",
+   "size": 30.0,
+   "snippet": ""
+  },
+  {
+   "p": 20,
+   "title": "III.øÏ+~ |ü{Ïºø£˝Àì >∑TDÏ+‘· |ü<ë\\qT #·<äTe+&ç. @j˚T >∑TDÏ+‘êø£åsê\\≈£î |ü<ë\\T ˝Òy√ #Ó|üŒ+&ç.",
+   "kind": "heading",
+   "size": 20.0,
+   "snippet": "Te&TTsTeTT<Ts<qT<TsT LC>&T#sTp\\TsT>&sTeTT<s+qsT >+|#+<q+ +Te++&+++>&T<+#Tq+~"
+  },
+  {
+   "p": 20,
+   "title": ">∑TDÏ+‘·+",
+   "kind": "heading",
+   "size": 20.0,
+   "snippet": "Te&TTsTeTT<Ts<qT<TsT LC>&T#sTp\\TsT>&sTeTT<s+qsT >+|#+<q+ +Te++&+++>&T<+#Tq+~"
+  },
+  {
+   "p": 20,
+   "title": "|ü<ë\\T",
+   "kind": "heading",
+   "size": 20.0,
+   "snippet": "Te&TTsTeTT<Ts<qT<TsT LC>&T#sTp\\TsT>&sTeTT<s+qsT >+|#+<q+ +Te++&+++>&T<+#Tq+~"
+  },
+  {
+   "p": 23,
+   "title": "dü+dæ<äΔ‘· bÕsƒ¡+",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": "+~ |{ >TD+s\\qT sjT+&."
+  },
+  {
+   "p": 26,
+   "title": "qø£ÿ",
+   "kind": "heading",
+   "size": 28.0,
+   "snippet": ""
+  },
+  {
+   "p": 26,
+   "title": "`ø£ÿ`ª ø£ μ ˇ‘·TÔ",
+   "kind": "heading",
+   "size": 28.0,
+   "snippet": ""
+  },
+  {
+   "p": 26,
+   "title": "yÓTT>∑Z",
+   "kind": "heading",
+   "size": 28.0,
+   "snippet": ""
+  },
+  {
+   "p": 26,
+   "title": "`>∑Z`ª >∑ μ ˇ‘·TÔ",
+   "kind": "heading",
+   "size": 28.0,
+   "snippet": ""
+  },
+  {
+   "p": 26,
+   "title": "` |ü⁄#·Ãø±j·T",
+   "kind": "heading",
+   "size": 28.0,
+   "snippet": ""
+  },
+  {
+   "p": 26,
+   "title": "`#·Ã`ª #· μ ˇ‘·TÔ",
+   "kind": "heading",
+   "size": 28.0,
+   "snippet": ""
+  },
+  {
+   "p": 26,
+   "title": "` >∑C…®\\T",
+   "kind": "heading",
+   "size": 28.0,
+   "snippet": ""
+  },
+  {
+   "p": 26,
+   "title": "`C…®`ª » μ ˇ‘·TÔ",
+   "kind": "heading",
+   "size": 28.0,
+   "snippet": ""
+  },
+  {
+   "p": 26,
+   "title": "|æ≥º",
+   "kind": "heading",
+   "size": 28.0,
+   "snippet": ""
+  },
+  {
+   "p": 26,
+   "title": "`≥º`ª ≥ μ ˇ‘·TÔ",
+   "kind": "heading",
+   "size": 28.0,
+   "snippet": ""
+  },
+  {
+   "p": 26,
+   "title": ">=&É¶*",
+   "kind": "heading",
+   "size": 28.0,
+   "snippet": ""
+  },
+  {
+   "p": 26,
+   "title": "`&É¶`ª &É£ μ ˇ‘·TÔ",
+   "kind": "heading",
+   "size": 28.0,
+   "snippet": ""
+  },
+  {
+   "p": 26,
+   "title": "q‘·Ô",
+   "kind": "heading",
+   "size": 28.0,
+   "snippet": ""
+  },
+  {
+   "p": 26,
+   "title": "`‘·Ô`ª ‘· μ ˇ‘·TÔ",
+   "kind": "heading",
+   "size": 28.0,
+   "snippet": ""
+  },
+  {
+   "p": 26,
+   "title": "n<ä›+",
+   "kind": "heading",
+   "size": 28.0,
+   "snippet": ""
+  },
+  {
+   "p": 26,
+   "title": "`<ä›`ª <ä μ ˇ‘·TÔ",
+   "kind": "heading",
+   "size": 28.0,
+   "snippet": ""
+  },
+  {
+   "p": 27,
+   "title": "C§qï",
+   "kind": "heading",
+   "size": 28.0,
+   "snippet": ""
+  },
+  {
+   "p": 27,
+   "title": "`qï`ª q μ ˇ‘·TÔ",
+   "kind": "heading",
+   "size": 28.0,
+   "snippet": ""
+  },
+  {
+   "p": 27,
+   "title": "ø£|üŒ",
+   "kind": "heading",
+   "size": 28.0,
+   "snippet": ""
+  },
+  {
+   "p": 27,
+   "title": "`|üŒ`ª |ü μ ˇ‘·TÔ",
+   "kind": "heading",
+   "size": 28.0,
+   "snippet": ""
+  },
+  {
+   "p": 27,
+   "title": "ø=ã“]",
+   "kind": "heading",
+   "size": 28.0,
+   "snippet": ""
+  },
+  {
+   "p": 27,
+   "title": "`ã“`ª ã μ ˇ‘·TÔ",
+   "kind": "heading",
+   "size": 28.0,
+   "snippet": ""
+  },
+  {
+   "p": 27,
+   "title": "` >∑TeTà&ç",
+   "kind": "heading",
+   "size": 28.0,
+   "snippet": ""
+  },
+  {
+   "p": 27,
+   "title": "`eTà`ª eT μ ˇ‘·TÔ",
+   "kind": "heading",
+   "size": 28.0,
+   "snippet": ""
+  },
+  {
+   "p": 27,
+   "title": "` bısTT´",
+   "kind": "heading",
+   "size": 28.0,
+   "snippet": ""
+  },
+  {
+   "p": 27,
+   "title": "`sTT´`ª j·T μ ˇ‘·TÔ",
+   "kind": "heading",
+   "size": 28.0,
+   "snippet": ""
+  },
+  {
+   "p": 27,
+   "title": "‘=Ás¡",
+   "kind": "heading",
+   "size": 28.0,
+   "snippet": ""
+  },
+  {
+   "p": 27,
+   "title": "`Ás¡`ª s¡ μ ˇ‘·TÔ",
+   "kind": "heading",
+   "size": 28.0,
+   "snippet": ""
+  },
+  {
+   "p": 27,
+   "title": "n\\¢+",
+   "kind": "heading",
+   "size": 28.0,
+   "snippet": ""
+  },
+  {
+   "p": 27,
+   "title": "`\\¢`ª \\ μ ˇ‘·TÔ",
+   "kind": "heading",
+   "size": 28.0,
+   "snippet": ""
+  },
+  {
+   "p": 27,
+   "title": ">∑e«",
+   "kind": "heading",
+   "size": 28.0,
+   "snippet": ""
+  },
+  {
+   "p": 27,
+   "title": "`e«`ª e μ ˇ‘·TÔ",
+   "kind": "heading",
+   "size": 28.0,
+   "snippet": ""
+  },
+  {
+   "p": 27,
+   "title": "ãdüT‡",
+   "kind": "heading",
+   "size": 28.0,
+   "snippet": ""
+  },
+  {
+   "p": 27,
+   "title": "`düT‡`ª dü μ ˇ‘·TÔ",
+   "kind": "heading",
+   "size": 28.0,
+   "snippet": ""
+  },
+  {
+   "p": 27,
+   "title": "ø£ﬁ¯óﬂ",
+   "kind": "heading",
+   "size": 28.0,
+   "snippet": ""
+  },
+  {
+   "p": 27,
+   "title": "`ﬁ¯óﬂ`ª ﬁ¯ μ ˇ‘·TÔ",
+   "kind": "heading",
+   "size": 28.0,
+   "snippet": ""
+  },
+  {
+   "p": 29,
+   "title": "nø£ÿ ` ‘·s¡ÿ+",
+   "kind": "heading",
+   "size": 28.0,
+   "snippet": "d+jTTs |<\\qT #<Te+&. d+jTTs\\ +< ^ ^jT+&. y{ dw+> |\\T+&."
+  },
+  {
+   "p": 30,
+   "title": "dü+dæ<äΔ‘· bÕsƒ¡+",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": "+~ ueT\\qT #&+&. y{ |sT sjT+&. II.+~ |{ d++~ T |<\\T sjT+&."
+  },
+  {
+   "p": 38,
+   "title": "<Ûësêﬁ¯+>± #·<äTe&É+, ns¡ú+ #˚düTø=ì #Ó|üŒ&É+, sêj·T&É+",
+   "kind": "heading",
+   "size": 20.0,
+   "snippet": "(n)>jT+ bd|<\\T >T]+ sjT+&. ()>jT+ <s+> +~ |{ $es\\T sjT+&. (n)d+>sD >qT\\qT $ q\\ +>s| dsT\\ m+<T b&T?"
+  },
+  {
+   "p": 42,
+   "title": "|æ\\¢˝≤¢sê sês¡+&ç...",
+   "kind": "heading",
+   "size": 40.0,
+   "snippet": "ss+&jYT ss+&... |\\s ss+& d+w+> >+T\\T yd eTT\\H edTH ` |&e\\T #jT> ss+&!! +<T\\T yjT> ss+&jYT!! msT|, |dT|, \\+, |# u u> |&e\\T #d d+<& #jT> ss+&jYT!!"
+  },
+  {
+   "p": 47,
+   "title": "<Ûësêﬁ¯+>± #·<äTe&É+, ns¡ú+ #˚düTø=ì #Ó|üŒ&É+, sêj·T&É+",
+   "kind": "heading",
+   "size": 20.0,
+   "snippet": "(n)bs+ <s+> +~ y\\T b, b >T]+#+&. (1)w\\+<] y>TqT #&>H d+wyT+~. (2)|seq+<jT |<=+&T eT+~ w\\T. (3)w\\T #dq |qT >TsTe >T]+#&T. (4)y>T |>{ w\\ ] $T++~."
+  },
+  {
+   "p": 50,
+   "title": "∫ìïø£èwüßí&ÉT",
+   "kind": "heading",
+   "size": 40.0,
+   "snippet": "+dT&T eTVLsT&q sdT&T. +dT #\\T <e. yT edT<e $yV+ ]+~. <e edT<e\\ m$T<e d+q+> |f _& qqT T<eTT{k& *d, +dT&T y] s>s+ +~+#&T. y] |{q"
+  },
+  {
+   "p": 54,
+   "title": "<Ûësêﬁ¯+>± #·<äTe&É+, ns¡ú+ #˚düTø=ì #Ó|üŒ&É+, sêj·T&É+",
+   "kind": "heading",
+   "size": 20.0,
+   "snippet": "(n)bs+ #<Te+&. +~ $wj\\T @ @ |s Hj >T]+#+&.  |s d+KqT |{ sjT+&. 1. $HjT |PC seT+ 2. V+<eTTd+\\ eTkeTsd+"
+  },
+  {
+   "p": 58,
+   "title": "s¡+C≤Hé",
+   "kind": "heading",
+   "size": 40.0,
+   "snippet": "eTTdeTT\\T sT|=H |+&T> s+CH {.  |+&T>qT < n <``|sY  |+&T> |d \\eq+ |s+ s+CH H\\ yTT<{ sE qT+& bs+u+ neT+~.  sE s #+<T& <sq+ #dT=q|{ qT+& eTT| sE\\T  |+&T> sT|=+{sT."
+  },
+  {
+   "p": 60,
+   "title": "<˚X¯eTTqT Áù|$T+#·TeTHêï eT+∫ nqï~ ô|+#·TeTHêï e{Ïº e÷≥\\T ø£{Ïºô|{ÀºsTT >∑{Ïºy˚T˝Ÿ ‘·\\ô|≥ºy√sTT",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": ""
+  },
+  {
+   "p": 60,
+   "title": "bÕ&ç|ü+≥\\T bı+– bıπs¢ <ë]˝À qTe⁄ bÕ≥T |ü&Éy√sTT ‹+&ç ø£*–‘Ó ø£+&É ø£\\<√sTT ø£+&É ø£\\yê&˚qT eTìc˛sTT",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": ""
+  },
+  {
+   "p": 60,
+   "title": "ádüTs√eTì eTqTwüß\\T+fÒ <˚X¯y˚T>∑‹ u≤>∑T|ü&ÉTH√sTT »\\T›ø=ì ø£ﬁ¯˝…\\¢ H˚s¡TÃ≈£î <˚• düs¡T≈£î\\T ì+|üy√sTT",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": ""
+  },
+  {
+   "p": 61,
+   "title": "<˚XÊ_Ûe÷qeTT Hê≈£î ø£<ä›ì e{Ïº >=|üŒ\\T #Ó|üø√ø√sTT |üPìj˚T<Ó’HêqT, y=ø£y˚T\\T ≈£L]Ã »qT\\≈£î #·÷|üy√sTT",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": ""
+  },
+  {
+   "p": 61,
+   "title": "kı+‘·˝≤uÛÑ+ ø=+‘· e÷qT≈£î bıs¡T>∑T yê&çøÏ ‘√&ÉT |ü&Éy√sTT <˚X¯eT+fÒ eT{Ïº ø±<√sTT <˚X¯eT+fÒ eTqTwüß˝ÀsTT",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": ""
+  },
+  {
+   "p": 61,
+   "title": "#Ó≥º|ü{≤º˝Ÿ |ü≥Tºø=ì <˚X¯düTú\\+‘ê q&Éee˝…H√sTT nqï<äeTTà\\ e˝…qT C≤‘·T\\T eT‘·eTT\\˙ï yÓT\\>∑e˝…H√sTT ` >∑Ts¡C≤&É nbÕŒsêe⁄",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": ""
+  },
+  {
+   "p": 62,
+   "title": "<Ûësêﬁ¯+>± #·<äTe&É+, ns¡ú+#˚düTø=ì #Ó|üŒ&É+, sêj·T&É+",
+   "kind": "heading",
+   "size": 20.0,
+   "snippet": "(n)>jT+ #~$ {|{sTT, \\|ysTT e+{ |<\\T y sjT+&. ()+< q uy d]|& b< >jT+ >T]+ sjT+&. (1)b& |+\\T \\_+#T qTe w|&*. (2)|s e\\T |qy{ |~eT+~ |e# | #j*."
+  },
+  {
+   "p": 66,
+   "title": "ø£ﬁ≤s¡‘êï\\T",
+   "kind": "heading",
+   "size": 40.0,
+   "snippet": "CC\\T \\+>D +eTsT\\ CC\\T ndeq |usT\\ seT| \\ s\\T qeTTqT +< HeTT> L]H&T <HeeTT\\ rjTT\\ [ |]D HeTT> #|H&T. n&T eTq qs seTw $rs < Hw."
+  },
+  {
+   "p": 71,
+   "title": "<Ûësêﬁ¯+>± #·<äTe&É+, ns¡ú+ #˚düTø=ì #Ó|üŒ&É+, sêj·T&É+",
+   "kind": "heading",
+   "size": 20.0,
+   "snippet": "(n)bs #<Te+&. +~ |{ +|+&. | nsqT Xu+ #d+~. #T | d+#T\\T | rd+~.   oqT y|yTT H{&T. ()+~ |sqT #<Te+&. B <s+> |X\\ yT\\T sjT+&.  eqe\\ m+e+ <j<D\\T e. eTq+ M"
+  },
+  {
+   "p": 80,
+   "title": "<Ûësêﬁ¯+>± #·<äTe&É+, ns¡ú+#˚düTø=ì #Ó|üŒ&É+, sêj·T&É+",
+   "kind": "heading",
+   "size": 20.0,
+   "snippet": "(n)|<\\T #<Te+&. +~ ns\\T e# |<\\T @ |<\\ qy >T]+#+&. ()+~ |< |P]+#+&. (n)n|] |s+ #jT&+ >=| B deT]d sjT+&."
+  },
+  {
+   "p": 90,
+   "title": "<Ûësêﬁ¯+>± #·<äTe&É+, ns¡ú+ #˚düTø=ì #Ó|üŒ&É+, sêj·T&É+",
+   "kind": "heading",
+   "size": 20.0,
+   "snippet": "(n)bs+ #<Te+&. bs+ <s+> +~ |{ |P]+#+&. (n)><e] q~ >T]+ sjT+&."
+  },
+  {
+   "p": 100,
+   "title": "|ü+≥dæ]",
+   "kind": "heading",
+   "size": 40.0,
+   "snippet": "` sy y+ sese"
+  },
+  {
+   "p": 105,
+   "title": "<Ûësêﬁ¯+>± #·<äTe&É+, ns¡ú+#˚düTø=ì #Ó|üŒ&É+, sêj·T&É+",
+   "kind": "heading",
+   "size": 20.0,
+   "snippet": "(n)bs+ #<Te+&, +~ y\\T m&THj bs+ >T]+#+&.  y\\T mesT me] nHs #|+&. (1)n$ qTe &TH+<T <T. (2)ne! H  q >Ts+ ueT y*. (3)n~ nyT+<T <e! (4)< \\ e+s> +<e!"
+  },
+  {
+   "p": 109,
+   "title": "mes¡T H˚qT?",
+   "kind": "heading",
+   "size": 40.0,
+   "snippet": ""
+  },
+  {
+   "p": 115,
+   "title": "<Ûësêﬁ¯+>± #·<äTe&É+, ns¡ú+ #˚düTø=ì #Ó|üŒ&É+, sêj·T&É+",
+   "kind": "heading",
+   "size": 20.0,
+   "snippet": "(n)+~ KqT #<Te+&. |X\\ yT\\T sjT+&. e u>THy? HqT & eT+>H HqT. qTe }] m|&=ky n m<TsT#dTq. +L  s+ m+<T sdTHH \\Tk? eTq }] n+<] $|+> Cs\\T e#sTT. &s+<sT eTq }] +| |{sT. q, |<"
+  },
+  {
+   "p": 117,
+   "title": "ÁbÕ‘·÷",
+   "kind": "heading",
+   "size": 20.0,
+   "snippet": "()+~ |<\\ k+y\\T sjT+&. ()eTq #T m+<s @<  $<+> eTq de\\qT n+~dTqys? MT $TT\\ #]+ mesesT m+{ de\\+~dTHs sjT+&. s&T Xu+ #dysT"
+  },
+  {
+   "p": 117,
+   "title": "{≤«&Ü Hêe÷sê",
+   "kind": "heading",
+   "size": 20.0,
+   "snippet": "()+~ |<\\ k+y\\T sjT+&. ()eTq #T m+<s @<  $<+> eTq de\\qT n+~dTqys? MT $TT\\ #]+ mesesT m+{ de\\+~dTHs sjT+&. s&T Xu+ #dysT"
+  },
+  {
+   "p": 120,
+   "title": "|ü<ë\\T ` nsêú\\T",
+   "kind": "heading",
+   "size": 30.0,
+   "snippet": "qyT, |{u\\+, $T <e\\ Vs+ (eTsD+ +& sT&T + ^jT& >V+#T, ne>Vq #dTe&+ y+~es +& q \\+> bs$T / neyd sTy H\\T>"
+  }
+ ]
+}

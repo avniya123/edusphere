@@ -1,0 +1,2093 @@
+{
+ "pages": 194,
+ "bodySize": 14.0,
+ "scriptOk": true,
+ "headings": [
+  {
+   "p": 2,
+   "title": "Prayer of Nature",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": "I salute the chirping birds for their wake up song, crores of trees for giving life saving oxygen and making the nature green. I recognize myself as only a part of nature. I bow and surrender myself to the Goddess of nature for guiding the"
+  },
+  {
+   "p": 2,
+   "title": "Children! use this book in the following way",
+   "kind": "heading",
+   "size": 20.0,
+   "snippet": "bow and surrender myself to the Goddess of nature for guiding the beautiful way of life is the hard work of ants and on preaching the message of unity in the flock birds. Whether it is a squirrel or a cheetah, every creature has a right to"
+  },
+  {
+   "p": 2,
+   "title": "This Book is written for you. Read all the lessons on your own. Do the things as told by your teacher. You have to work together with your friends to understand the concepts of the lessons. For this, discuss and work in groups. The lessons contain pictures. Observe them carefully. Read the questions given below the pictures. Discuss with your friends, teachers and know the answers. 'Discuss in Groups' is an item that is present in all the lessons. Wherever you find this, form groups of four or five students, discuss and find out the answers. When you find 'Collect', visit the persons and places and collect the required information. Take the help of your teacher if required. You find 'Do This' in some lessons. They are experiments. You should do these. Note down the results. Discuss in the class. Ask your teacher and clarify your doubts.",
+   "kind": "heading",
+   "size": 18.0,
+   "snippet": ""
+  },
+  {
+   "p": 2,
+   "title": "Mandals. Collect these from your teacher. Use the bigger maps available at your school. Answer the questions given under the title 'What have we learnt' on your own. Do not refer the guides. Show the answers to your teachers. Do not purchase or use guides. You can never think on your own when you use the guides. Read all the sentences under the title 'I Can do this' If you can do, put a '3' mark. If you cannot do ask your teacher and get it taught again. During the class while you are working in groups or participating in any activity, if you feel you have not understood, ask your teachers and clarify your doubts.",
+   "kind": "heading",
+   "size": 18.0,
+   "snippet": ""
+  },
+  {
+   "p": 3,
+   "title": "ENVIRONMENTAL STUDIES",
+   "kind": "heading",
+   "size": 28.0,
+   "snippet": "Dr. Nannuru Upender Reddy,Prof. & Head, Curriculum & Textbook Department, S.C.E.R.T., Hyderabad. Sri S.Vijaya Kumar,Prof. & Head, Science Department, S.C.E.R.T., Hyderabad. Sri B.R.Jagadiswar Goud,Principal, D.I.E.T., Adilabad."
+  },
+  {
+   "p": 3,
+   "title": "CLASS - V",
+   "kind": "heading",
+   "size": 26.0,
+   "snippet": "Dr. Nannuru Upender Reddy,Prof. & Head, Curriculum & Textbook Department, S.C.E.R.T., Hyderabad. Sri S.Vijaya Kumar,Prof. & Head, Science Department, S.C.E.R.T., Hyderabad. Sri B.R.Jagadiswar Goud,Principal, D.I.E.T., Adilabad."
+  },
+  {
+   "p": 3,
+   "title": "EDITORS",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Dr. Nannuru Upender Reddy,Prof. & Head, Curriculum & Textbook Department, S.C.E.R.T., Hyderabad. Sri S.Vijaya Kumar,Prof. & Head, Science Department, S.C.E.R.T., Hyderabad. Sri B.R.Jagadiswar Goud,Principal, D.I.E.T., Adilabad."
+  },
+  {
+   "p": 3,
+   "title": "SUBJECT EXPERTS",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Smt. Jyotsna Vijaya Purkar Co-ordinator, Curriculum & Text Books Homi Bhabha Science Centre, Dept., S.C.E.R.T., Hyderabad. School Assistant, Z.P.H.S., Polkampalli, Addakal Mdl., (Advisor, Gender Sensitivity) Director, ACB Telangana, Hyderab"
+  },
+  {
+   "p": 3,
+   "title": "CO-ORDINATORS",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "School Assistant, Z.P.H.S., Polkampalli, Addakal Mdl., (Advisor, Gender Sensitivity) Director, ACB Telangana, Hyderabad. Sri A.Satya Narayana Reddy Dr. Nannuru Upender Reddy Prof.&Head, C&T Department,"
+  },
+  {
+   "p": 3,
+   "title": "TEXT BOOK DEVELOPMENT & PUBLISHING COMMITTEE",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "(Advisor, Gender Sensitivity) Director, ACB Telangana, Hyderabad. Sri A.Satya Narayana Reddy Dr. Nannuru Upender Reddy Prof.&Head, C&T Department,"
+  },
+  {
+   "p": 6,
+   "title": "OUR NATIONAL ANTHEM",
+   "kind": "heading",
+   "size": 18.0,
+   "snippet": "Jana gana mana adhinayaka Jaya he Punjab Sindh Gujaratha Maratha Vindhya Himachala Jamuna Ganga Uchchala Jaladhi taranga, Jana gana mangala-dayaka jaya he, Bharatha bhagya vidhatha, Jaya he, jaya he, jaya he, Pydimarri Venkata Subba Rao"
+  },
+  {
+   "p": 6,
+   "title": "PLEDGE",
+   "kind": "heading",
+   "size": 18.0,
+   "snippet": "Pydimarri Venkata Subba Rao India is my country; all Indians are my brothers and sisters. I love my country, and I am proud of its rich and varied heritage. I shall always strive to be worthy of it. I shall give my parents, teachers and all"
+  },
+  {
+   "p": 8,
+   "title": "AUTHORS",
+   "kind": "heading",
+   "size": 20.0,
+   "snippet": "Sri P. Rathangapani Reddy,S.A., Addakal Mandal, Mahaboobnagar District. Sri E.D.Madhusudan Reddy,S.A., Z.P.H.S., Co-ordinator, S.C.E.R.T., Hyderabad Kosgi, Mahaboobnagar District. Sri B.Rama Krishna,S.A., G.G.H.S., Sri K.V.Satya narayana,S."
+  },
+  {
+   "p": 8,
+   "title": "TRANSLATORS",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Sri N.C.Jagannath, S.G..T., G.H.S., Kulsumpura, Hyderabad. Smt. K.Asha, S.G.T., GPS, Shankeswar Bazar, Saidabad-II, Hyderabad. Smt. V.Neeraja, S.G.T., GPS, CPL, Amberpet, Hyderabad. Smt. K.Sandhya Devi, S.G.T., GPS, CPL, Amberpet, Hyderabad"
+  },
+  {
+   "p": 8,
+   "title": "ARTIST",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "H.M., U.P.S., Utkoor, Nidmanur Mandal, Nalgonda District. Smt. Prathima Paturi,Hyderabad. Sri Md. Ayyub Ahmed,S.A., Z.P.H.S. U/M, Atmakur, Mahbubnagar."
+  },
+  {
+   "p": 9,
+   "title": "INDEX",
+   "kind": "heading",
+   "size": 24.0,
+   "snippet": ""
+  },
+  {
+   "p": 11,
+   "title": "ANIMALS - THE BASE OF OUR LIFE",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": "What do you see in the picture? Guess... Why was the animal with them? How are they different from us? Where did they live? What might have Our ancestors lived in forests. In the beginning, their primary food was animals and tubers. Later t"
+  },
+  {
+   "p": 11,
+   "title": "1.1. Observe the picture and discuss",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "What do you see in the picture? Guess... Why was the animal with them? How are they different from us? Where did they live? What might have Our ancestors lived in forests. In the beginning, their primary food was animals and tubers. Later t"
+  },
+  {
+   "p": 11,
+   "title": "1.2. Our needs - Taming Animals",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Our ancestors lived in forests. In the beginning, their primary food was animals and tubers. Later they learnt growing crops and doing different kinds of work. During the course of time, they started taming animals to fulfill their needs of"
+  },
+  {
+   "p": 11,
+   "title": "Think and say...",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Name the different animals that might have been tamed by our ancestors. Why didn't they tame animals like tiger and lion? Guess... What animals are tamed by people now ? Why?"
+  },
+  {
+   "p": 13,
+   "title": "1.3. Sheep is my wealth",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "We depend on different animals for our various needs. Let's see, what Lingaiah This is Lingaiah. He rears sheep, in the uplands and hills of Palamuru. He has a flock of 40 sheep. He walks 30 kms everyday to graze his flock. Both his childre"
+  },
+  {
+   "p": 15,
+   "title": "1.4. Problems of sheep rearing",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "You have read about Lingaiah, the shepherd. Many people live by rearing sheep like Lingaiah. They face many problems in their lives. Venkataiah and Kishan of Mahaboobnagar also have taken up sheep rearing as a means of livelihood. They"
+  },
+  {
+   "p": 15,
+   "title": "Drought……demands…to leave..",
+   "kind": "heading",
+   "size": 26.0,
+   "snippet": "I came here due to drought! reached the hills for cattle We belong to Palamuru. We are suf sheep during the day time and make them take rest in five or six groups at a place during nights. When the sunrises they wake up, cook food and take"
+  },
+  {
+   "p": 16,
+   "title": "1.5. Friends of Farmers",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Do you know that some small creatures also help farmers a lot? I eat the plant debris along with soil from fields. Soil becomes fertile with my excreta. I loosen the soil so that the roots of the plants get enough air. With this the plants"
+  },
+  {
+   "p": 16,
+   "title": "I am an earthworm...",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "I eat the plant debris along with soil from fields. Soil becomes fertile with my excreta. I loosen the soil so that the roots of the plants get enough air. With this the plants grow well and the yield of the crop increases. But we are dying"
+  },
+  {
+   "p": 16,
+   "title": "I am a spider...",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "I make a thread through a secretion from my abdominal gland. I knit a web with this thread. Have you ever seen my web? The insects and mosquitoes which harm the crops get stuck in my web. I eat them. Thus, I protect the crops from harmful i"
+  },
+  {
+   "p": 16,
+   "title": "I am an ant...",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "I wander on the plants of the fields. I eat the smaller insects and their eggs lying on the plants. In this way, I help farmers avoid the I help farmers by feeding on the rats that eat the grains and destroy the fields. Most of you are afra"
+  },
+  {
+   "p": 16,
+   "title": "I am a snake...",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "I help farmers by feeding on the rats that eat the grains and destroy the fields. Most of you are afraid of me and kill me wherever you see me. In fact, snakes like Cobra (Nagu Pamu) Viper, Sea snake, Russels Viper are poisonous, the other"
+  },
+  {
+   "p": 16,
+   "title": "I am trichogramma...",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "The scientists from the Institution of Crops & Agricultural Research (I.C.A.R.) created me. My life span is only one week. I destroy the eggs of the enemy insects that infect the crops. Thus, I Visit an agricultural field. Observe the crops"
+  },
+  {
+   "p": 16,
+   "title": "Collect & discuss...",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Visit an agricultural field. Observe the crops and the creatures living there. Learn how those creatures are useful to the Discuss with the farmer and list out the names of the creatures which are helping him."
+  },
+  {
+   "p": 17,
+   "title": "1.6. The Other Uses of Animals",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "As you know we get milk, eggs, meat etc., from animals. We use animals for transport also. Think of the animals which are useful to us and how they are useful. Look at this fan. Do you know how is it made? The tribal people make the fans wi"
+  },
+  {
+   "p": 17,
+   "title": "1.7. Needs and Difficulties of Animals",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "What is the difference between a stone and a living creature? Can a stone move and grow like us? Just like a stone, many things do not have life. We have life. Many things are required by living creatures like us. What are they?"
+  },
+  {
+   "p": 17,
+   "title": "Think and say...",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Many things are required by living creatures like us. What are they? Which other living creatures are similar us? Do they have the same requirements? What are they? We need air, water, food and shelter to live. Besides these, living togethe"
+  },
+  {
+   "p": 18,
+   "title": "Shall we listen to the pain of Lakshmi and a few others?",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Lakshmi is a monkey in a circus. The circus people caught her when she was young. She has been trained to jump through fire, walk on a rope, dance and ride the bicycle. The owner controls her with a pointed stick. Many people give her money"
+  },
+  {
+   "p": 19,
+   "title": "Snake in a basket",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "I was captured and kept into a basket, I can't enjoy my freedom. I am suffering without food. I don't drink milk, but, my owner forcibly opens my mouth and pours milk. All this milk enters my lungs and I fall sick. Please make me free."
+  },
+  {
+   "p": 19,
+   "title": "A Parrot in a cage",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "I was a free bird flying in the sky. But I was imprisoned in a cage to tell your horoscope. I want to come out of it. I want to fly freely in the sky. When will I People are killing elephants for tusks. Tigers and deer are killed for their"
+  },
+  {
+   "p": 19,
+   "title": "Collect and discuss...",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Collect information about how the rights of animals 1 of the Wild life Protection are being exploited in your Act, 1971, hunting and selling area. Write the details in a wild animals is a crime. One tabular form and exhibit it Details to be"
+  },
+  {
+   "p": 20,
+   "title": "1.8. Decreasing animal population",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "The time, when there was no human on the earth, only one animal species per year used to become extinct. This is quite natural. But... nowadays, one species is disappearing every 20 minutes. Tiger is our national animal. The Royal"
+  },
+  {
+   "p": 20,
+   "title": "Can you look for it?",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "The bird in the picture is a vulture. It is 2 feet tall. It is not being seen in our state for some years. If you see this in your area, biodirversity Society of Telangana immediately. It is interesting to know that the informers will be"
+  },
+  {
+   "p": 21,
+   "title": "Think and say...",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Which other animals like tigers and vultures are disappearing? What are the reasons for their disappearance? What should we do to protect them from becoming extinct? Whose earth is this? Is it the property of only humans? No, the earth also"
+  },
+  {
+   "p": 21,
+   "title": "1.9Bio-diversity",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Whose earth is this? Is it the property of only humans? No, the earth also belongs to the different species of trees, animals, birds, insects, fish etc. Nature provides sufficient food and water to all living things. Animals take food accor"
+  },
+  {
+   "p": 22,
+   "title": "Bio-diversity - Things to do",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Trees should be grown in the backyards of houses, in the school Trees should not be cut down. Animals and birds in our surroundings should be looked after with care, affection and love. We should feed them. Lakes, ponds, rivers which give s"
+  },
+  {
+   "p": 22,
+   "title": "Keywords",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": ""
+  },
+  {
+   "p": 25,
+   "title": "AGRICULTURE - CROPS",
+   "kind": "heading",
+   "size": 24.0,
+   "snippet": "What are people in the picture doing? Which crop did they grow? State the different stages in the cultivation of the crop shown? Whose services are needed in the cultivation of this crop? What are the Where are the seedlings brought from? H"
+  },
+  {
+   "p": 25,
+   "title": "2.1. Observe the pictures and discuss",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "What are people in the picture doing? Which crop did they grow? State the different stages in the cultivation of the crop shown? Whose services are needed in the cultivation of this crop? What are the Where are the seedlings brought from? H"
+  },
+  {
+   "p": 26,
+   "title": "Collect and discuss...",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Visit nearby farm and get the following details. 2.Name of the crop he/she is cultivating at present 3.What is the source of water? 4.What are the different equipments/ tools they use? 5.Where do they get the seedlings or seeds from?"
+  },
+  {
+   "p": 27,
+   "title": "2.2. Agricultural equipment/ tools",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Equipment plays an important role in cultivation. Look at the pictures of some tools and machinery given below. Plough was used to till the field in the past. Now, tractors are used in land tilling. Now-a-days farm machinery is available fo"
+  },
+  {
+   "p": 28,
+   "title": "2.3. Seeds",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Ramulu went to the market to buy cotton seeds. He saw people standing in queues infront of the shops to buy seeds. He also joined the one of the queues and purchased the seeds. He sowed them in his field. The crop was good but the yield was"
+  },
+  {
+   "p": 28,
+   "title": "Think and say...",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "What can the farmers do to avoid dependence preserves genes of different Name some varieties of rice you know Name the famous varieties of mango?"
+  },
+  {
+   "p": 29,
+   "title": "2.4. Sustainable Farming",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Mallesh is cultivating 10 acres of land. He is than one crop in the same doing sustained farming without depending on others place and at the same time for seeds and fertilizers. He is cultivating mulberry in 5 acres, maize in half an acre"
+  },
+  {
+   "p": 30,
+   "title": "2.5. The Success Story of a Woman Farmer",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "agriculturist. Now, read what she says about her farming. Gangawar village in Nyalkal district. We have 3 acres of land. It is red soil and we left it barren for many years. No crop grew in that land. When it rained we could grow"
+  },
+  {
+   "p": 31,
+   "title": "2.6. Pesticides",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Ramulu's daughter, Vasantha is in class-V. She went to the market along with her grandmother to buy fruits. Grandmother bought grapes for Vasantha. Vasantha started eating the grapes as soon as grandmother gave her. Grandma warned Vasantha"
+  },
+  {
+   "p": 31,
+   "title": "Think and answer",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Why should we wash fruits? What are the other items we should wash Farmers spray pesticides to protect crops from insects and to get a good yield. Due to the over use of pesticides, the insects are becoming resistant. This also leads to foo"
+  },
+  {
+   "p": 32,
+   "title": "Think and say...",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "What are the other disadvantages of using chemical pesticides? What are bio-pesticides? Why should we use them? Different kinds of crops are grown in our state. Rice, wheat, jowar, maize, pulses, oilseeds, vegetables and fruits are some of"
+  },
+  {
+   "p": 32,
+   "title": "2.7. Kinds of Crops",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Different kinds of crops are grown in our state. Rice, wheat, jowar, maize, pulses, oilseeds, vegetables and fruits are some of the crops grown. They are called 'food crops'. Cotton, jute and mirchi are also grown. They are called"
+  },
+  {
+   "p": 34,
+   "title": "Keywords",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "1.Conceptual Understanding What are the modern equipments that are used in cultivation? Give examples for crops that need less water. It's not good to use chemical fertilisers. Why? What are bio-fertilisers? Why should we use only them?"
+  },
+  {
+   "p": 36,
+   "title": "LET'S GROW TREES",
+   "kind": "heading",
+   "size": 24.0,
+   "snippet": "What differences do you notice in the above two pictures? Which picture do you like? Why? Where do you find more greenery? Why? Can you guess why the second picture has changed ? Where do you find more animals? Why? Are there any places in"
+  },
+  {
+   "p": 36,
+   "title": "3.1. Observe the picture and discuss",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "What differences do you notice in the above two pictures? Which picture do you like? Why? Where do you find more greenery? Why? Can you guess why the second picture has changed ? Where do you find more animals? Why? Are there any places in"
+  },
+  {
+   "p": 37,
+   "title": "3.2. Is light essential for the growth of a plant? Do like this",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Take two potted plants. Keep one potted plant in a dark room and the other potted plant in the sunlight, (open place). Water these plants every day. Observe them for a week. Record your observations in the table given Change observed in day"
+  },
+  {
+   "p": 37,
+   "title": "3.3. Is fertile soil essential for the growth of a plant?",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Take two pots. Fill one of them with ordinary soil and the other with soil mixed with organic manure. Plant two similar healthy plants in them. Keep them in sun light. Water them everyday. Ob serve them for a week and tabulate your"
+  },
+  {
+   "p": 38,
+   "title": "3.4. Is water essential for the growth of a plant?",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Select two plants growing in a fertile soil. Pour water to one of the plants every day and ignore (do not pour water) the other. Observe them for a week and write down your results in the table given below. Changes observed in daysPlant wit"
+  },
+  {
+   "p": 38,
+   "title": "3.5. Growing plants",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Plants prepare (produce) food not only for themselves, but also for all the living beings (creatures). Therefore, the plants are called the 'Producers'. Which places are suitable for growing different types of plants? What are"
+  },
+  {
+   "p": 38,
+   "title": "Think and say...",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Which places are suitable for growing different types of plants? What are the precautions to be taken while planting trees? Why?"
+  },
+  {
+   "p": 39,
+   "title": "3.5.1. Which plants are to be planted and where?",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "We should select a suitable place for planting a tree. Plant trees which are always green and give shade, like neem and Indian beech (Kanuga) in the school premises. Grow fruit bearing trees like lemon, mango, guava, cheeku, banana;"
+  },
+  {
+   "p": 39,
+   "title": "Think and say...",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Which type of plants can be grown in parks? Which plants can be grown in the little place available in your house? We can grow fresh vegetables and leafy vegetables with less expenditure. The vegetables grown in our house are tasty and of g"
+  },
+  {
+   "p": 40,
+   "title": "3.5.2. Precautions to be taken while planting a tree",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Dig a pit, and divide the soil taken out from the pit into two parts. Upper soil is fertile. Mix organic manure or neem powder to this soil. Fill the pit with this soil first when you plant a tree. b)The soil deep inside the pit is not so f"
+  },
+  {
+   "p": 40,
+   "title": "Think and Answer",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "We have learnt about the precautions to be taken while planting trees. What protective measures are to be taken to grow plants well? 3.5.3. Plant Protection - Measures to Use a locally available fence to provide Termites do not infect a sti"
+  },
+  {
+   "p": 40,
+   "title": "3.5.3. Plant Protection - Measures to",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Use a locally available fence to provide Termites do not infect a stick dipped in tar. Fix sticks dipped in tar on three sides of the plant. Now, wrap a net around"
+  },
+  {
+   "p": 41,
+   "title": "3.6. Council for Green Revolution",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "We have learnt about planting trees and the protective measures to be taken. Where do we get these plants? Who will provide us? These issues bother us. Some people plant the locally available plants. Some people bring them from"
+  },
+  {
+   "p": 43,
+   "title": "Think...",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Is there any voluntary organisation in villagers etc. are its other goals. At your locality working for the present it is functioning in high environment and greenery? What are schools of our state with various Many people migrate from the"
+  },
+  {
+   "p": 43,
+   "title": "Group work",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "What will you do to protect the plants you planted? Whose help would you take to plant the trees? When chemical fertilisers and insecticides are used in order to increase the yield, it results in poisoning the vegetables. Poisonous chemical"
+  },
+  {
+   "p": 43,
+   "title": "3.7. Vegetables in the backyard.",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "When chemical fertilisers and insecticides are used in order to increase the yield, it results in poisoning the vegetables. Poisonous chemicals are found in the tests conducted on vegetables growing in the sewage water in cities. Consuming"
+  },
+  {
+   "p": 44,
+   "title": "Think and say...",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Where do you bring vegetables from? What do you do to grow vegetables in your house? Forest Motivating Movement vegetables in the backyard 1.Conceptual Understanding Why should we all take the Environmental Pledge? b)What are the conditions"
+  },
+  {
+   "p": 47,
+   "title": "NUTRITIOUS FOOD",
+   "kind": "heading",
+   "size": 24.0,
+   "snippet": "We get energy from the food we eat everyday. Food helps us to grow and maintain good health. Let us see what Navid, Aruna and Sagar eat daily. Navid eats (takes) rice with pickle, chilli powder and oil. He rarely drinks milk, eats fruits, v"
+  },
+  {
+   "p": 47,
+   "title": "4.1. Varieties of food items",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "We get energy from the food we eat everyday. Food helps us to grow and maintain good health. Let us see what Navid, Aruna and Sagar eat daily. Navid eats (takes) rice with pickle, chilli powder and oil. He rarely drinks milk, eats fruits, v"
+  },
+  {
+   "p": 48,
+   "title": "4.2. Energy giving Foods - Cereals, Millets",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Paddy, wheat, jowar, maize, ragi, bajra, little millet (samalu), foxtail millet (Korralu) are called millets (chirudhanyalu). These food items give the necessary energy to our body. We need energy to grow, to work and also for our organs to"
+  },
+  {
+   "p": 49,
+   "title": "4.3. Food Substances Useful for Growth - Pulses, Milk, Eggs",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Bengal gram, green gram, black gram, chick pea, peas, etc. are called pulses. Along with them, milk, eggs and meat help in our physical growth. We grow well if"
+  },
+  {
+   "p": 50,
+   "title": "4.4. Food that keeps us healthy - fruits, vegetables",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Vitamins are necessary to make use of the carbohydrates and proteins taken by us. Mineral salts like iodine, phosphorus, calcium, iron combined with proteins form a part of our organs. Iron is found in the blood. Calcium and phosphorus are"
+  },
+  {
+   "p": 51,
+   "title": "Think and say...",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Which fruits and leafy vegetables did you eat during last week? What raw vegetables do you eat? Write the names of the fruits which you never ate? Write and discuss the reasons why you do not eat fruits, everyday ? Write the names of the fr"
+  },
+  {
+   "p": 51,
+   "title": "4.5. Importance of food",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "falls ill very often. She of his time watching tele have enough energy even to play. It is very difficult for her to get like rice, vegetables, dals and chapati. He eats chips, burger, pizza and likes Why are Rashmi and Kailash unhealthy? W"
+  },
+  {
+   "p": 51,
+   "title": "4.5.1. Food - Health",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "falls ill very often. She of his time watching tele have enough energy even to play. It is very difficult for her to get like rice, vegetables, dals and chapati. He eats chips, burger, pizza and likes Why are Rashmi and Kailash unhealthy? W"
+  },
+  {
+   "p": 51,
+   "title": "Think and say...",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Why are Rashmi and Kailash unhealthy? What kind of food should they eat if they have to become healthy?"
+  },
+  {
+   "p": 52,
+   "title": "4.5.2. Nutritious Food",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "We have seen Rashmi and Kailash. Kailash does not like the food cooked at home. On the other hand, it is difficult for Rashmi to get food. More than half of the children across India do not get required nutritious food, necessary for their"
+  },
+  {
+   "p": 52,
+   "title": "Think and say...",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "What food items are served for lunch in your school? Are you getting all types of food, with nutrients in your school? What is your opinion about the Mid-day-meals programme? Write about the food items you had last week at your home"
+  },
+  {
+   "p": 52,
+   "title": "Help in",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Which food items are served very often? Which food items have nutrients that give us energy, help in growth, make Do you think that the food you have taken is nutritious? Why?"
+  },
+  {
+   "p": 52,
+   "title": "Food items taken",
+   "kind": "heading",
+   "size": 15.0,
+   "snippet": "Which food items are served very often? Which food items have nutrients that give us energy, help in growth, make Do you think that the food you have taken is nutritious? Why?"
+  },
+  {
+   "p": 52,
+   "title": "Energy",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Which food items are served very often? Which food items have nutrients that give us energy, help in growth, make Do you think that the food you have taken is nutritious? Why?"
+  },
+  {
+   "p": 52,
+   "title": "Healthy",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Which food items are served very often? Which food items have nutrients that give us energy, help in growth, make Do you think that the food you have taken is nutritious? Why?"
+  },
+  {
+   "p": 52,
+   "title": "growth",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Which food items are served very often? Which food items have nutrients that give us energy, help in growth, make Do you think that the food you have taken is nutritious? Why?"
+  },
+  {
+   "p": 52,
+   "title": "in your house",
+   "kind": "heading",
+   "size": 15.0,
+   "snippet": "Which food items are served very often? Which food items have nutrients that give us energy, help in growth, make Do you think that the food you have taken is nutritious? Why?"
+  },
+  {
+   "p": 52,
+   "title": "giving",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Which food items are served very often? Which food items have nutrients that give us energy, help in growth, make Do you think that the food you have taken is nutritious? Why?"
+  },
+  {
+   "p": 52,
+   "title": "food Monday Tuesday Wednesday Thursday Friday Saturday Sunday",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Which food items are served very often? Which food items have nutrients that give us energy, help in growth, make Do you think that the food you have taken is nutritious? Why?"
+  },
+  {
+   "p": 53,
+   "title": "Think and say...",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "What happens if we do not eat all types of food? Our body and face, swell, if the nutrients required for the growth of the body are not taken. Children can not A medium sized tomato contains remain active in studies and also while"
+  },
+  {
+   "p": 54,
+   "title": "4.5.2. What should we eat?",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "The food habits followed in our houses for years are good and helpful in maintaining our health. Now-a-days people are getting used to eat instant food. This leads to less intake of nutrition. Jowar corns (popcorns), boiled or fried"
+  },
+  {
+   "p": 54,
+   "title": "Think and say...",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "What type of food do you take very often ? Why ? What type of food do you take meagrely ? Why ? While going home from school, children purchased some eatables from a shop. They purchased some other eatables from another shop and went home"
+  },
+  {
+   "p": 54,
+   "title": "4.6. Junk food",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "While going home from school, children purchased some eatables from a shop. They purchased some other eatables from another shop and went home eating. Discuss about the eatables purchased and eaten by the children."
+  },
+  {
+   "p": 55,
+   "title": "Think and say...",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "List out the items which you do not know from the above picture ? Do you know the method of preparation of any of the above? How long can they be stored? Junk food, cool drinks are harmful to our body. Then why are they Cool drinks are harm"
+  },
+  {
+   "p": 58,
+   "title": "OUR BODY PARTS SENSE ORGANS",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": "Navya is good at drawing pictures. She has drawn a picture of her friend Naveen. After observing the picture her friends said that she missed some of the parts. Observe the picture and draw the parts which Navya missed. Name the parts of th"
+  },
+  {
+   "p": 58,
+   "title": "5.1. Our body - Parts",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Navya is good at drawing pictures. She has drawn a picture of her friend Naveen. After observing the picture her friends said that she missed some of the parts. Observe the picture and draw the parts which Navya missed. Name the parts of th"
+  },
+  {
+   "p": 59,
+   "title": "Activity",
+   "kind": "activity",
+   "size": 14.0,
+   "snippet": "Eyes know the colour of the Ears know the melody of the Nose knows the fragrance of Tongue knows the taste of Skin feels the warmth and What does above song tell us ? Eyes, ears, nose, tongue and skin help us to know about our surroundings."
+  },
+  {
+   "p": 59,
+   "title": "5.2. Sense organs",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Eyes know the colour of the Ears know the melody of the Nose knows the fragrance of Tongue knows the taste of Skin feels the warmth and What does above song tell us ? Eyes, ears, nose, tongue and skin help us to know about our surroundings."
+  },
+  {
+   "p": 59,
+   "title": "Sl.No.",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "to sense feelings. Hence, they are called as the sense organs. Children! You all like riddles very much, Don't you? and Now, let us solve this riddle. They are two which lay side by side but never see each other. what are Say some more such"
+  },
+  {
+   "p": 59,
+   "title": "Sense Organs",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "to sense feelings. Hence, they are called as the sense organs. Children! You all like riddles very much, Don't you? and Now, let us solve this riddle. They are two which lay side by side but never see each other. what are Say some more such"
+  },
+  {
+   "p": 59,
+   "title": "Their function",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "to sense feelings. Hence, they are called as the sense organs. Children! You all like riddles very much, Don't you? and Now, let us solve this riddle. They are two which lay side by side but never see each other. what are Say some more such"
+  },
+  {
+   "p": 60,
+   "title": "5.3. Eyes",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Can you reach school with closed eyes. Imagine Can you do your work without seeing? Why can't Precautions to be taken to protect our Always read in sufficient light (neither very brighten nor dim). See that while reading, the distance betwe"
+  },
+  {
+   "p": 61,
+   "title": "5.4. Ears",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "with the help of our ears. Observe the shape of your friend's ears If some one whispers, we listen carefully keeping our hands at the back Get blind folded. Ask your friend to make some sounds with different things. Identify those different"
+  },
+  {
+   "p": 61,
+   "title": "Activity - 1",
+   "kind": "activity",
+   "size": 14.0,
+   "snippet": "Get blind folded. Ask your friend to make some sounds with different things. Identify those different sounds and also the direction of the sound, from where it Close one of your ears and make some sound with your mouth and observe"
+  },
+  {
+   "p": 61,
+   "title": "Activity - 2",
+   "kind": "activity",
+   "size": 14.0,
+   "snippet": "Close one of your ears and make some sound with your mouth and observe how it is heard? Now, close both the ears make a same sound. Listen to the same sound without closing your ears. Did you notice any difference? Ask one of your friends t"
+  },
+  {
+   "p": 61,
+   "title": "Activity - 3",
+   "kind": "activity",
+   "size": 14.0,
+   "snippet": "Ask one of your friends to make a sound by scratching the pencil at one corner of the bench and listen to the sound from the other corner. Let the sound be made again. Now listen to the same sound standing at the edge of the bench."
+  },
+  {
+   "p": 61,
+   "title": "Activity - 4",
+   "kind": "activity",
+   "size": 14.0,
+   "snippet": "Prepare a phone using empty match boxes and thread and try to talk to your"
+  },
+  {
+   "p": 62,
+   "title": "Distance the",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "What is your range of audibility? Make some sounds with pencil from a distance of 25 cms. Ask your friend to listen. Increase the distance step by step. Make a note in the given table. The distance at which the sound is audible is the audib"
+  },
+  {
+   "p": 62,
+   "title": "Name of",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "What is your range of audibility? Make some sounds with pencil from a distance of 25 cms. Ask your friend to listen. Increase the distance step by step. Make a note in the given table. The distance at which the sound is audible is the audib"
+  },
+  {
+   "p": 62,
+   "title": "S.No.",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "What is your range of audibility? Make some sounds with pencil from a distance of 25 cms. Ask your friend to listen. Increase the distance step by step. Make a note in the given table. The distance at which the sound is audible is the audib"
+  },
+  {
+   "p": 62,
+   "title": "sound is audible",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Make some sounds with pencil from a distance of 25 cms. Ask your friend to listen. Increase the distance step by step. Make a note in the given table. The distance at which the sound is audible is the audible range of the person. In this wa"
+  },
+  {
+   "p": 62,
+   "title": "the student",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Make some sounds with pencil from a distance of 25 cms. Ask your friend to listen. Increase the distance step by step. Make a note in the given table. The distance at which the sound is audible is the audible range of the person. In this wa"
+  },
+  {
+   "p": 63,
+   "title": "Do you know",
+   "kind": "activity",
+   "size": 14.0,
+   "snippet": "A bat is a nocturnal mammal (active during the night). It detects the obstacles on its way by its own sounds. It identifies objects/obstacles on its way, when sound waves produced by it reflect back and reach it. It changes its path based o"
+  },
+  {
+   "p": 64,
+   "title": "5.5. Nose",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "As you all know, the eyes help us to see and the ears help us to hear, in the same way, the nose helps us to smell. We can identify many things through Blind fold your friend with a hand kerchief and ask him/her to identify the different it"
+  },
+  {
+   "p": 65,
+   "title": "5.6. Tongue",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Can you hold your tongue and speak? Try doing it. As you all know tongue helps us to speak, swallow food and identify the taste of food! There are taste buds on our tongue and they help us identify the tastes of the food. When we eat food t"
+  },
+  {
+   "p": 66,
+   "title": "5.7. Teeth",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "We identify the different tastes with our tongue. Do we take the help of tongue alone while taking in the food? Teeth are also used along with the tongue. We chew food with the help of our teeth. What happens when we chew the food! Think. W"
+  },
+  {
+   "p": 67,
+   "title": "Cleanliness of teeth",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Why do teeth turn yellow? Observe your friend's teeth. Does anybody have yellow or Whose teeth have cavities? Whose teeth have food particles stuck in between? Whose teeth have plaque deposits? Whose teeth are healthy and shiny?"
+  },
+  {
+   "p": 68,
+   "title": "How should we take care of our teeth?",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Rinse your mouth with water after eating. This helps in washing away the bits of food particles stuck on and between the teeth. Rinse twice or thrice After brushing the teeth, rub the teeth and the gums with your finger and"
+  },
+  {
+   "p": 69,
+   "title": "5.8. Skin",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "All the parts of our body are covered by the skin. Do you know what is the use of skin? Skin protects all parts of our body. It is the sense organ for touch. We can feel heat, cold, hardness, softness etc., through skin. Ask your friend to"
+  },
+  {
+   "p": 69,
+   "title": "Think",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Even after having bath in the morning, the skin becomes oily and sticky by evening. Why? Hence having a bath after coming from school or after Have a bath twice a day, every morning and evening with soap and water. While taking bath, rub th"
+  },
+  {
+   "p": 69,
+   "title": "Precautions to be taken to protect our skin",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Have a bath twice a day, every morning and evening with soap and water. While taking bath, rub the skin thoroughly. This helps in removing the dead cells and makes the skin shine. Apply vaseline or moisturiser on your body during winter. Co"
+  },
+  {
+   "p": 70,
+   "title": "Keywords",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": ""
+  },
+  {
+   "p": 73,
+   "title": "OUR BODY - ITS INTERNAL ORGAN SYSTEM",
+   "kind": "heading",
+   "size": 20.0,
+   "snippet": "We have learnt about the external organs of the body in the earlier lesson. Many organs are present inside our body. Let us name the different organ systems and learn about their functions. Why should we breathe? Why is oxygen required?"
+  },
+  {
+   "p": 73,
+   "title": "6.1. The Respiratory System - Lungs",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Close your nose for few seconds and see what happens. We need air to live. As you know, we breathe in and breathe out air through our nose. Do you know, where this inhaled air goes? Lungs absorb oxygen from the air we breathe in. Nose, wind"
+  },
+  {
+   "p": 74,
+   "title": "6.2. The Circulatory System - Heart",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "While we walk, while we stand While we are asleep, while we run Place one of your ears on carefully. Where does this Discuss with your friends. Which instrument does the doctor use to listen to the heart beat? Prepare a model of the stethes"
+  },
+  {
+   "p": 76,
+   "title": "6.3. The Skeletal System",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Press your body with your hand at different places. Which places feel hard? There are many types of bones in our sketelal system. There are 206 bones in our body. Some bones are small, some are big, some are wide, some are sharp, some are"
+  },
+  {
+   "p": 77,
+   "title": "6.4. The Digestive System",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Where does the chewed and swallowed food go? You might have observed that our stomach seems to be bulged when we drink water or eat food. In the picture given below, the path of the chewed food and the The food we eat changes its"
+  },
+  {
+   "p": 77,
+   "title": "Window of the stomach",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "In 1822, Dr.Beamont had to treat a soldier named Martin who was injured by a bullet in the stomach. Martin was 18 years old at that time. Martin was healthy before the injury Dr.Beamont dressed the wound and treated him. The wound healed af"
+  },
+  {
+   "p": 77,
+   "title": "(Dr.Beamont's Experiment)",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "In 1822, Dr.Beamont had to treat a soldier named Martin who was injured by a bullet in the stomach. Martin was 18 years old at that time. Martin was healthy before the injury Dr.Beamont dressed the wound and treated him. The wound healed af"
+  },
+  {
+   "p": 80,
+   "title": "6.5.The Excretory System",
+   "kind": "heading",
+   "size": 15.0,
+   "snippet": "carried out continuously in our body. During these processes different processes are sent out. If the food we eat is digested we get energy. The food left after digestion is sent out in the situated at the back in the waist region. One on e"
+  },
+  {
+   "p": 81,
+   "title": "6.6. The Nervous System",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "How do you know that a thorn pricked your foot? How can you recall things that happend long ago What do you do when you get hurt on foot? Who orders the parts of the body to do so? How do we know when we get a pain ? Think. Each and every p"
+  },
+  {
+   "p": 82,
+   "title": "Keywords",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": ""
+  },
+  {
+   "p": 85,
+   "title": "FORESTS TRIBALS",
+   "kind": "heading",
+   "size": 24.0,
+   "snippet": "Every forest is a beautiful place on this earth. It is the habitat for different animals and plants. To know more about forests, let us talk to the people living in Who are the people in this picture? What are they doing? Where do you think"
+  },
+  {
+   "p": 85,
+   "title": "7.1. Observe the picture and discuss",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Who are the people in this picture? What are they doing? Where do you think they live ? How is their dressing? Name this dance form? What is their life style? Differentiate between tribals and others. Do you know about them?"
+  },
+  {
+   "p": 86,
+   "title": "7.2. Life style of the Tribals",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "How beautiful the photo is! The girl standing at the left corner is none other than me. That photo was taken last month when I went to Bhadrachalam in Bhadradri district to participate in the State Level Science Fair. The people dancing in"
+  },
+  {
+   "p": 87,
+   "title": "7.3. The Nagoba fair",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "\"Oh! I remember one thing\", said Chomcharu. She said that she had heard about the Nagoba fair which is celebrated in a grand way by the Gonds. \"Yes\", replied Barjutayi. A Nagoba fair is very a important fair of the Gondus. Nagoba temple is"
+  },
+  {
+   "p": 88,
+   "title": "7.4. Life style of the Chenchus",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "I enquired Chomcharu, whether they have the same customs as of the Gonds. She said \"No, our traditions, customs, clothing and language are different\". We belong to the tribe called \"Chenchu\". The Chenchu people live in Nallamala forests of"
+  },
+  {
+   "p": 90,
+   "title": "7.5. Life Style of the Bond Tribe",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "During my conversation with the girls, I said that most of the tribes belonging to Gonds and Chenchus live in forests. An old man who was sitting a little distance from us heard our conversation and said that not only these, but many other"
+  },
+  {
+   "p": 92,
+   "title": "7.6. Depletion of forests",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Forests are useful to us in many ways. Many bamboo, Eucalyptus, Subabul plants, animals and tribals depend on them. Forests are the natural habitats for thousands thousands of trees are cut every of plant and animal species. Trees in the fo"
+  },
+  {
+   "p": 94,
+   "title": "Key words",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "(Write what more I give you)"
+  },
+  {
+   "p": 97,
+   "title": "RIVERS - MEANS OF LIVELIHOOD",
+   "kind": "heading",
+   "size": 18.0,
+   "snippet": "What do you see in the picture? What are the people in the picture doing? Have you ever seen any such river? What are the uses of rivers? Why are boats there in the river ? What do the men in the boats do? Is river a means of livelihood? Ho"
+  },
+  {
+   "p": 97,
+   "title": "8.1. Observe the picture and discuss",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "What do you see in the picture? What are the people in the picture doing? Have you ever seen any such river? What are the uses of rivers? Why are boats there in the river ? What do the men in the boats do? Is river a means of livelihood? Ho"
+  },
+  {
+   "p": 98,
+   "title": "8.2. The River Godavari",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "You might have seen many rivers and enjoyed taking bath in them. Moreover, if it is summer, one never wants to come out of the water. Is there any river near your place? Which river? Have you ever thought of it ? Where does the river begin"
+  },
+  {
+   "p": 99,
+   "title": "8.3. Fishermen",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Many people make a living by catching fish in Godavari. They use boats and catch a variety of fishes, crabs, lobsters. Fishing needs skill and hard work. They use different kinds of boats for fishing. The river is a source of livelihood for"
+  },
+  {
+   "p": 100,
+   "title": "8.4. Water transport",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "The river Godavari not only provides livelihood to fishermen but also to boatmen. They provide transport to the passengers and tourists and also show the beauty of river and its banks to the tourists. Many people take pleasure riding on"
+  },
+  {
+   "p": 101,
+   "title": "8.5. Dams - Crops",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "The first dam built across river Godavari is at Gangapur. It supplies drinking water to the cities of Nasik and Triambakeshwar. The other projects on it are Dhavaleshwaram. These provide water for irrigation to lacs of acres of land."
+  },
+  {
+   "p": 102,
+   "title": "8.6. Rivers - Civilisation",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "It is observed that from ancient times humans have been living at the banks of the rivers. Rivers facilitated people to grow crops and settle in the banks. Due to availability of water for drinking and irrigation, development of civilizatio"
+  },
+  {
+   "p": 103,
+   "title": "Basara Gnana Saraswati Temple",
+   "kind": "heading",
+   "size": 15.0,
+   "snippet": "Out of the two renowned Saraswati Temples in India,one is in Kashmir and the Saraswati temple. It was built on the banks of river Godavari in the bank of Godavari River Nirmal district of Telangana State during the period of Chalukyas."
+  },
+  {
+   "p": 104,
+   "title": "8.7. Industries - Pollution",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Many industries depend on the waters of the Godavari. We are able to produce 2,600 megawatts of electricity through the Thermal Power station at Ramagundam. Paper mills are located at Bhadrachalam, Thermal power station is located at Kothag"
+  },
+  {
+   "p": 104,
+   "title": "8.8. Drought, Floods",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "During scanty rains in the river basin, there is very little flow in the river Godavari. With this the water level in the reservoirs comes down. Such type of drought condition put the farmers and their families to adverse situations and hea"
+  },
+  {
+   "p": 105,
+   "title": "Keywords",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "livelihood surrounding river 1.Conceptual Understanding What are the uses of rivers? How are the fishermen affected by floods? Why did civilisations flourish along the river banks? How is the river Godavari useful to farmers? How do people"
+  },
+  {
+   "p": 107,
+   "title": "ATMOSPHERE WIND",
+   "kind": "heading",
+   "size": 24.0,
+   "snippet": "We have air all around us. It blows in our houses, open grounds, fields and every where. But we cannot see air. Moving air is called wind. Wind does many wonders. It brings rain, cold weather and warmth too. Observe the figures given below"
+  },
+  {
+   "p": 107,
+   "title": "9.1. Wind",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "We have air all around us. It blows in our houses, open grounds, fields and every where. But we cannot see air. Moving air is called wind. Wind does many wonders. It brings rain, cold weather and warmth too. Observe the figures given below"
+  },
+  {
+   "p": 108,
+   "title": "9.2. Atmosphere",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Earth is covered with a blanket of air. This is called atmosphere. With the help of information on temperature, clouds and humidity, atmospheric conditions can be determined. Watch news on T.V. to know more about the weather. Is"
+  },
+  {
+   "p": 110,
+   "title": "9.3. Seasons",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "According to the climate you have experienced, a year is divided into three seasons. They are winter, summer and rainy seasons. Let us know about each of the seasons. Seasons occur due to the earth's rotation round the sun when the axis"
+  },
+  {
+   "p": 110,
+   "title": "9.3.1. Observe the",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "How is weather during winter season? What do you do to protect yourself from the cold weather? What type of clothes do you wear during winter? Do animals feel cold? What do they do to protect them selves from cold? What can we do for them?"
+  },
+  {
+   "p": 111,
+   "title": "9.3.2. Observe the picture and discuss",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "What are the people doing in During which months does the How is the weather during What type of clothes are worn Birds may not find water in summer, what do they do to quench their thirst? What can Hot breeze blows during summer. Gradually"
+  },
+  {
+   "p": 112,
+   "title": "9.3.3. Observe the picture and discuss",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "that it is going to rain? How do you feel when it rains? What do you do? How is the weather during the rainy season? During which month does the Dense clouds, rains, thunder, lightening, rain water, paper boats, umbrellas, earthworms and ra"
+  },
+  {
+   "p": 113,
+   "title": "9.4. Layers of the Atmosphere",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "The air around us is called atmosphere. Air consists of many gases, dust particles, water vapour etc. Weather is predicted with information based on clouds, humidity, dryness, cold,heat,rainfall, The layers of air around the earth"
+  },
+  {
+   "p": 113,
+   "title": "Exosphere",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "The layers of air around the earth is called atmosphere. Earth's atmo sphere is classified into 5 layers based on the differences in temperature. They are (1) Troposphere, (2) Stratosphere (3) Mesophere, (4) Thermosphere and The layer neare"
+  },
+  {
+   "p": 113,
+   "title": "Thermosphere Mesosphere Stratosphere Troposphere",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "The layer nearest to the earth's sur face is Troposphere. We live in tropo sphere and we breathe in the air of that layer. All aspects of atmosphere are present in this layer. As you go upwards the temperature in the layer decreases."
+  },
+  {
+   "p": 114,
+   "title": "9.5. Wind game",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Satish came into the room making funny sounds. All the students surrounded him on hearing the sounds. Satish told them that he was making the sound with the help of a paper and they can also do so. 9.5.1. Can air produce sound?"
+  },
+  {
+   "p": 114,
+   "title": "9.5.1. Can air produce sound?",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Take a thick paper. Fold it into half and again into another half. Now you get three layers. This is paper whistle. Put this between your lips and blow air into it. Do you hear any sound? Think, from where does this sound come?"
+  },
+  {
+   "p": 114,
+   "title": "Tup... Tup!?",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Take an empty milk or water cover or any plastic cover. Check whether it is empty or not? Flatten it by pressing it against Now, blow air fully into the cover and tie its mouth tightly with a thread. Hold it in your hand and ask your friend"
+  },
+  {
+   "p": 115,
+   "title": "9.6. Musical instruments that work with the help of wind",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Observe the following pictures and identify them How do you play these instruments? How are they related / connected to air? Name some more musical instruments. Take an empty glass and a coconut shell. Cover the open ends of both with a pol"
+  },
+  {
+   "p": 116,
+   "title": "9.7. Air pressure",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Take a 12 cm long and 1 cm wide paper. On both the edges leave a centimetre distance and cut the paper partially. Join both the cut ends as shown in the figure like a fish. Drop the fish from a certain height and observe. What has happened?"
+  },
+  {
+   "p": 117,
+   "title": "9.8. Parachute",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Take a polythene cover. Cut it into a square. On four corners tie rope individually. And then tie the four threads collectively to a small stone as shown in the figure. Throw the cover high into the air. Observe the stone falling along with"
+  },
+  {
+   "p": 117,
+   "title": "Think and answer",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "What happens when the threads are not of the same size? When does the cover open - while being thrown up or while falling down? What is the reason for the cover to open up? Observe the picture given. This is called a parachute."
+  },
+  {
+   "p": 117,
+   "title": "9.9. Power of air - Wind mill",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Take a square shaped paper. Fold the paper into half and fold it further to make it square again. Now fold it vertically and horizontally. Now it looks like a flower. Place this on the tip of the pencil lead and blow air through your"
+  },
+  {
+   "p": 118,
+   "title": "9.10. Why do we need air?",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Close your mouth and nose for some time, and see what happens? How long can you stay like this? Why not for very long time? Take a balloon and blow air into it? Where does that air come from? Air is necessary for the life of plants and anim"
+  },
+  {
+   "p": 119,
+   "title": "9.11. Air pollution",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Observe the picture and say What do you observe in the above picture? What happens due to that? What all mix with the air? What is air pollution? What should we do to stop air pollution? How do dust particles enter air? Let the sunlight fal"
+  },
+  {
+   "p": 120,
+   "title": "Keywords",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "1.Conceptual Understanding How can you say that wind is blowing? How is weather in different seasons? What measures are to be taken during summer season? What type of clothes should be worn during the different seasons? Which season does th"
+  },
+  {
+   "p": 122,
+   "title": "THE SUN AND THE PLANETS",
+   "kind": "heading",
+   "size": 21.0,
+   "snippet": "As the weather was sultry in the night, Nithya and Radhika went to the terrace to sleep. Talking to each other, they looked at the magnificient night sky. ''Oh! Look, how beautiful the sky is!'' said Nithya. Why did Nithya say that the sky"
+  },
+  {
+   "p": 122,
+   "title": "10.1. The Solar system",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Besides clouds, the sun, the moon, and the stars, we have planets and the comets in the sky. Some of these can be seen easily but some cannot be seen. The stars which twinkle in the sky at night appear small because they are crores of"
+  },
+  {
+   "p": 123,
+   "title": "10.2. The Sun and the Eight Planets",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Observe the following picture Which is the biggest object in the picture? When compared to the sun, what is the size of the earth? Which is the biggest planet? Which is the nearest planet to the sun? What is the position of the earth from t"
+  },
+  {
+   "p": 124,
+   "title": "Do like this",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Write the word the 'sun' on one card and write the names of the eight planets on eight other cards. Place the cards on the table with their names facing down, and ask your friends to pick up one card each. Observe the pictures and arrange t"
+  },
+  {
+   "p": 124,
+   "title": "10.3. Day, Night",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "While looking at the sky, Nithya got some doubts. How are days and nights formed? Look at the pictures given. Observe the parts of the picture marked with 'x'. What difference do you observe in the part"
+  },
+  {
+   "p": 125,
+   "title": "Think and discuss",
+   "kind": "activity",
+   "size": 16.0,
+   "snippet": "What is the position of the sun in the afternoon? It is very hot in the afternoon and comparatively in the morning and evening The globe in your school is also in the shape of a sphere like the earth. With the help of your teacher, experime"
+  },
+  {
+   "p": 125,
+   "title": "Do like this",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "With the help of your teacher, experiment in the dark room how days and nights are caused using a globe and a lighting candle. The side of the globe on which the light of the candle falls is day and its otherside is night. A torch can also"
+  },
+  {
+   "p": 125,
+   "title": "10.4. The Earth - The Moon",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "The moon is the earth's natural satellite. A cosmic body which revolves round a planet is called a satellite. The moon revolves in a fixed circular orbit round the earth. It takes 28 days to complete one revolution around the earth. The moo"
+  },
+  {
+   "p": 126,
+   "title": "Do like this",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Observe the moon for one month and record your observations Was the moon round on all days? Which day does the moon appear as a full sphere? Why is the moon not visible on some days? Which day was the moon not seen at all? Name the festival"
+  },
+  {
+   "p": 126,
+   "title": "10.5. Shapes of the moon",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "When the moon is revolving round the earth it appears that the moon is changing its shape. It appears from the earth that moon takes its shape according to the changes in the absorption of sunlight by its surface."
+  },
+  {
+   "p": 127,
+   "title": "Keywords",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "1.Conceptual Understanding Collect information about the solar system and write a note about it. Compare and contrast the objects that you observe in the sky during the day and during the night? Compare and contrast the sun and the moon?"
+  },
+  {
+   "p": 129,
+   "title": "SAFETY",
+   "kind": "heading",
+   "size": 24.0,
+   "snippet": "What do we see in the picture? What are they doing ? Where are the children sitting in the first picture? What can happen if they sit Where are the children sitting in the second picture? What accident is likely to Where are the children pl"
+  },
+  {
+   "p": 129,
+   "title": "AND FIRST AID",
+   "kind": "heading",
+   "size": 20.0,
+   "snippet": "What do we see in the picture? What are they doing ? Where are the children sitting in the first picture? What can happen if they sit Where are the children sitting in the second picture? What accident is likely to Where are the children pl"
+  },
+  {
+   "p": 129,
+   "title": "11.1. Observe the following pictures and discuss",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "What do we see in the picture? What are they doing ? Where are the children sitting in the first picture? What can happen if they sit Where are the children sitting in the second picture? What accident is likely to Where are the children pl"
+  },
+  {
+   "p": 130,
+   "title": "11.2. When is safety needed?",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Rishi and his father Murali got ready to go to the Jatara. They planned to go to the Jatara 50 km away on a two wheeler. They prepared food items for lunch and filled water in bottles. They switched off the electrical appliances, the gas cy"
+  },
+  {
+   "p": 132,
+   "title": "11.3. Prevention of Accidents",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Observe the pictures and discuss Manhole kept open on a road Talking on cellphone while Fire accidents in an apartment You have seen the pictures. What kind of accidents might occur in the first five pictures? Why? What type of safety measu"
+  },
+  {
+   "p": 133,
+   "title": "11.4. What type of safety measures are needed in a crowded place?",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Crowded places need more safety measures. There is a possibility of accidents in the places where thousands of people gather for jataras, pushkaras, meetings and celebrations. Hence, precautionary measures are to be taken up."
+  },
+  {
+   "p": 133,
+   "title": "Group wrok",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "What type of accidents can occur in crowded places? What precautionary measures should be taken up? Usually fire accidents occur in villages during summer. Why? Safety measures in Jataras Safe drinking water, parking place, hygienic food ma"
+  },
+  {
+   "p": 134,
+   "title": "11.5. Water Accidents",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Some students went on a picnic to a sea shore. They played in the sand for a long time. Then they wanted to bathe in the water. They got into the water. Four students drowned. Many students and youngsters met with accidents due to their"
+  },
+  {
+   "p": 135,
+   "title": "11.6. Earthquake",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Observe the picture and discuss What do you see in the picture? Why did the buildings collapse? Why has the earth cracked? Why did this happen? Do you know about such things? What loss do the people incur due to When the earth shakes violen"
+  },
+  {
+   "p": 135,
+   "title": "Things to be done during earth quakes.",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Do not move here and there, sit under the objects that do not move easily keeping your hands on your head and bending towards the floor. Be away from breakable things like mirrors, windows etc. People who live in multistoreyed buildings sho"
+  },
+  {
+   "p": 136,
+   "title": "11.7. Floods",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Observe the picture, think and say. What do you see in the picture? When do such things happen? Do you know about such happenings? What sort of problems do people face? What safety measures should be taken during such events? How can we hel"
+  },
+  {
+   "p": 137,
+   "title": "11.8. First Aid",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Some time accidents may occur even after taking several precautionary measures. First aid must be provided in such a situtaiton. Only those who know how to villagers. They provide the required give first aid, must do it. The aid / help give"
+  },
+  {
+   "p": 138,
+   "title": "Think and answer",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "1.Flash flood of half a feet depth What should be done in the case of sprains? What should be done in the case of fractures? also can make a person fall. What should be done in the case of burns? 2.One feet deepth flood can"
+  },
+  {
+   "p": 139,
+   "title": "In case of sprains",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Do not rub the ointment on the sprain. Let the sprained part rest. Apply ice wrapped in a thick cloth or polythene cover instead of applying directly on the sprained part. Bandage the wound with a crape cloth which is available in medical"
+  },
+  {
+   "p": 139,
+   "title": "In case of burns",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Keep the burnt part under the running cold water for 15-20 minutes. If the burns are too severe, ointment must be applied. Remember, never pinch the blisters. Never bandage it. Never rub. Never apply ice. Do not run when you"
+  },
+  {
+   "p": 139,
+   "title": "In case of consumption of poison",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Give plenty of water to the person to decrease the intensity / severity of the poison while taking him to the hospital. The essential thing is, the person should neither vomit nor fall unconscious. The unconscious person should be made to l"
+  },
+  {
+   "p": 139,
+   "title": "In case of unconsciousness",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "The unconscious person should be made to lie on one side keeping the chin up while taking to the hospital. You should not take him / her lying down on his / her back as there is a the risk of the tongue blocking the respiration."
+  },
+  {
+   "p": 139,
+   "title": "In case of heart attack",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "A pain in the chest is thought to be a heart attack. If a person feels pinpricking sensation in the chest and pain in any other part of the body, then we can consider it as heart attack. Intense sweating, nausea and chest pain indicate hear"
+  },
+  {
+   "p": 139,
+   "title": "In case of a fracture",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "See that the fractured part is not moved while taking the patient to the hospital."
+  },
+  {
+   "p": 140,
+   "title": "Group work",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "are the symptoms of paralysis ? What should be done in case of a dog bite? What first - aid should be given to the victim of a snake bite? What do you do in case of a sun stroke? What should be done when a chemical falls in eyes?"
+  },
+  {
+   "p": 140,
+   "title": "How to recognise paralysis?",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "If anyone is suffering with B.P. in your house and they complain of nausea or senselessness, ask that person to laugh. If the shape of the mouth appears odd and if is crooked and he is unable to speak properly and is unable to raise his"
+  },
+  {
+   "p": 140,
+   "title": "In case of dog bite",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Wash the bitten area (monkey's bite, dog's bite, cat's bite, etc) with soap. But do not cover the wound with cloth or bandage. Most of the snakes are not poisonous. A person bitten by snake can collapse due to fear. We should take steps to"
+  },
+  {
+   "p": 140,
+   "title": "In case of snake bite",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Most of the snakes are not poisonous. A person bitten by snake can collapse due to fear. We should take steps to reduce the person's fear. We should not move the bitten parts. We should see that the person does not become unconsious."
+  },
+  {
+   "p": 140,
+   "title": "In case of sun stroke",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Not everyone who moves in the sun will suffer from sun stroke. The symptoms of sunstroke are high temperature, nausea, vomitings and severe headache. A person with these symptoms should not be allowed to drink water. Wipe the"
+  },
+  {
+   "p": 140,
+   "title": "In case of chemical falling in eyes",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "If any chemical falls into our eyes while experimenting in the lab or in the house, we should keep the eyes under the running cool water for 15-20 minutes. But we should not rub the eyes even if there is severe burning sensation. We"
+  },
+  {
+   "p": 141,
+   "title": "In case of nausea (vomiting)",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "When we stand in assembly for a long time without having food sufficiently there are chances of us becoming unconscious due to exhaustion. In such a case, instead of slapping him, if you lift the legs up and bend the head sideways"
+  },
+  {
+   "p": 141,
+   "title": "In case of heart failure",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "the most important aspect There is a possibility of heart failure when a person suffers a severe heart attack, electric shock or any other reason. The first aid given in such case is called CPR. pulmonary R- Resuscitation pressing (neither"
+  },
+  {
+   "p": 142,
+   "title": "In case of a block in the throat",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Do not try to remove the thing blocking the throat with your hand. Ask the person to bend forward and hit 4-5 times on his back. Ask him to cough while hitting. If the thing doesn't come out then try to press the stomach and ask the"
+  },
+  {
+   "p": 142,
+   "title": "How to stop bleeding",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "If the bleeding is light, press the part hard and keep it in a position above the heart'. In case of heavy bleeding though we follow the same procedure the bleed ing may not stop. Hence the person should be taken to the hospital in the gold"
+  },
+  {
+   "p": 142,
+   "title": "In case of bleeding nose",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Never bend the head backwards in case of a bleeding nose. Bend the head forward and press the soft part of the nose for 10 minutes. Do not use cotton to stop the bleeding. Do not try to stop bleeding if the person is suffering from B.P."
+  },
+  {
+   "p": 142,
+   "title": "In case of electric shock",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "In case of electric shock at home, switch off the connection and remove the plug. Then go to the person and lift his chin up so that the respiration begins. If this doesn't work give him artificial respiration. Sometimes there may be heart"
+  },
+  {
+   "p": 142,
+   "title": "Do you Know",
+   "kind": "activity",
+   "size": 14.0,
+   "snippet": "As per the guidelines of the WHO we should not tie, cut or suck the blood in case of a snake or a scorpion bite. There is a possibility of blood circulation being blocked if you tie we should not cut the bitten part with a blade or a knife"
+  },
+  {
+   "p": 143,
+   "title": "11.9. Who helps?",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "We should dial 108 in case of fire accident, road accident and natural calamities. This is a free service. If you dail 108, they will inforn fire engines, the ambulance or the police as per the need or you can contact St. Johnson's"
+  },
+  {
+   "p": 143,
+   "title": "Key words",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": ""
+  },
+  {
+   "p": 146,
+   "title": "HISTORICAL SITES WANAPARTI FORT",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": "Domakonda Fort, Kamareddy District Do you know any of the above forts and where they are located? Do you have any such forts in your district? How do you feel, when you see the above pictures? Did you ever visit any What information do we g"
+  },
+  {
+   "p": 146,
+   "title": "12.1. Observe the picture and discuss",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Domakonda Fort, Kamareddy District Do you know any of the above forts and where they are located? Do you have any such forts in your district? How do you feel, when you see the above pictures? Did you ever visit any What information do we g"
+  },
+  {
+   "p": 147,
+   "title": "12.2. Wanaparti Fort",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "The house we live in, the clothes we wear, the food we eat, the traditions we follow, etc., reflect our culture. The facilities we are enjoying now were not there in the past. Similarly there will be many changes occurring in the time to co"
+  },
+  {
+   "p": 147,
+   "title": "Collect...",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Find out from your elders the story behind the name of Write the names of the historical monuments in and around"
+  },
+  {
+   "p": 148,
+   "title": "12.3. Wanaparti Fort - History",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "The fort seen in the picture is the Wanaparti Fort. It is in Wanaparti district of our State. Wanaparti is 140 Kms away from Hyderabad. There used to be many forests. Hence, the name Wanaparti (vanam  forest). Where are the other forts? Who"
+  },
+  {
+   "p": 150,
+   "title": "Seven Seas (Sapta Samudras)",
+   "kind": "heading",
+   "size": 15.0,
+   "snippet": ""
+  },
+  {
+   "p": 151,
+   "title": "12.4. Arts",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "The Reddy Kings had a good taste in arts. Many colourful designs are found on the walls and the roofs of the buildings constructed by them. Even today, those designs are intact. They brought men and material from Germany to make"
+  },
+  {
+   "p": 152,
+   "title": "12.5. Temples",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "The Vanaparti Kings built many temples. King Bahiri Gopala Rao visited the temples in Tirupati, Kanchi and Srirangapatnam and built Sri Ranganayaka Swamy temple in Sri Rangapuram. It stands as a proof to the wonderful sculpture during"
+  },
+  {
+   "p": 153,
+   "title": "12.6Literary Service",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Among the Reddy Kings Bahiri Gopala Rao was a scholar in eight languages. Hence he was called Ashta Bhasha Kovidulu (expert in eight languages). Among the kings of the estate, many were not only patrons of literature but were poets"
+  },
+  {
+   "p": 153,
+   "title": "12.7Administration",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "The kings of the estate used to measure the lands and then impose tax accordingly. They divided the estate into three parts. They are: 1) Sugur region 2) Vanaparti region 3) Keshampeta region. They possessed powerful army. Southern"
+  },
+  {
+   "p": 154,
+   "title": "Keywords",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "1.Conceptual Understanding How did the Wanaparti Fort get its name? What are the seven seas? Why are they called so? Classify the lands in the range of the Wanaparti Estate? Describe the services rendered by the Wanaparti kings to literatur"
+  },
+  {
+   "p": 156,
+   "title": "ENERGY",
+   "kind": "heading",
+   "size": 24.0,
+   "snippet": "Name the vehicles in the picture. How do they run ? What is needed to pull cycles, rikshaws, bullock carts, etc. What is needed for operating cars, motorcycles, vans and autos? There are two trains in the picture. Which fuel does the first"
+  },
+  {
+   "p": 156,
+   "title": "13.1. Observe the pictures, think and say",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Name the vehicles in the picture. How do they run ? What is needed to pull cycles, rikshaws, bullock carts, etc. What is needed for operating cars, motorcycles, vans and autos? There are two trains in the picture. Which fuel does the first"
+  },
+  {
+   "p": 157,
+   "title": "13.2. What do these need?",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "What are the things in the picture above? What does a fan need to rotate? What does a torch need to light? What are the different stoves seen in the picture above? What is needed How does an iron box get heated? Some gadgets need electricit"
+  },
+  {
+   "p": 158,
+   "title": "13.3. Energy Resources",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Energy is obtained from different sources like the sun, wind, water, petrol, diesel, kerosene, gas and coal etc. Among these petrol, diesel, kerosene, gas, coal, water etc., deplete when used repeatedly. Resources like sun, wind will never"
+  },
+  {
+   "p": 158,
+   "title": "13.3.1. Non - Renewable Resources",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Energy that comes from burning fuels is called fuel energy. Coal, kerosene, gas, petrol, diesel etc are fuels. The energy obtained by burning these fuels is used to generate electricity, in transportation, in operating the various machines"
+  },
+  {
+   "p": 159,
+   "title": "13.3.2. Renewable Resources",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Fuels like coal, diesel, petrol, kerosene, gas etc., that are extracted from earth get exhausted as we use them. Sunlight, water and wind never get exhausted. These are called renewable resources. Let us know more about them."
+  },
+  {
+   "p": 159,
+   "title": "13.4. Solar Energy",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "We use solar energy to dry clothes, grains and fish. Do you know that electricity can also be (current) electricity. We save the electricity in the battery Electricity produced during day time is stored in the batteries. This is used to lig"
+  },
+  {
+   "p": 160,
+   "title": "13.5. Wind Energy",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Wind means air. Does wind have energy? How can you say? How is the energy generated by wind used in our daily life? Look at the adjacent picture. It is a dynamo. When the cycle moves the bulb glows. This implies that the fast moving cycle t"
+  },
+  {
+   "p": 161,
+   "title": "13.6. Water Energy",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Does water have energy? How can you say? How do we use water energy in our daily life? Give examples. Similar to sunlight and wind, water also has energy. Water is used in producing electricity (hydro electricity). Electricity is generated"
+  },
+  {
+   "p": 162,
+   "title": "13.7. Energy Resources in future",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Petrol and coal reserves are diminishing continuously, so we should learn to depend upon the energy resources that do not diminish even after repeated use. Effective methods to use solar energy, hydro energy, wind energy must be found"
+  },
+  {
+   "p": 162,
+   "title": "S.No.",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Petrol, diesel, kerosene, coal are the Solar energy, wind energy, hydro Will not be available for a long timeAvailable forever Alternatives to these must be Instead of preparing other alternatives, it is best to use these From those given i"
+  },
+  {
+   "p": 162,
+   "title": "Non- renewable reserves",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Petrol, diesel, kerosene, coal are the Solar energy, wind energy, hydro Will not be available for a long timeAvailable forever Alternatives to these must be Instead of preparing other alternatives, it is best to use these From those given i"
+  },
+  {
+   "p": 162,
+   "title": "Renewable reserves",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Petrol, diesel, kerosene, coal are the Solar energy, wind energy, hydro Will not be available for a long timeAvailable forever Alternatives to these must be Instead of preparing other alternatives, it is best to use these From those given i"
+  },
+  {
+   "p": 162,
+   "title": "Think and answer",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "From those given in the table above which resources should be used more? Suggest some resources / energies in place of non Renewable resources. Energy is needed for all activities. We should think of proper ways of utilising"
+  },
+  {
+   "p": 162,
+   "title": "13.8. Conservation of Energy Resources",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Energy is needed for all activities. We should think of proper ways of utilising different energy resources in nature. We should try to conserve the energy resources and to reduce pollution. We should not waste fuels but save them for futur"
+  },
+  {
+   "p": 162,
+   "title": "Think and answer",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "What shoud we do to save fuels? What do you do to save electricity?"
+  },
+  {
+   "p": 163,
+   "title": "Keywords",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": ""
+  },
+  {
+   "p": 164,
+   "title": "Name of",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": ""
+  },
+  {
+   "p": 164,
+   "title": "Units of Electricity",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": ""
+  },
+  {
+   "p": 164,
+   "title": "Bill Amount",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": ""
+  },
+  {
+   "p": 164,
+   "title": "Reasons",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": ""
+  },
+  {
+   "p": 164,
+   "title": "consumed",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": ""
+  },
+  {
+   "p": 164,
+   "title": "the friend",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": ""
+  },
+  {
+   "p": 166,
+   "title": "OUR COUNTRY - WORLD",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": "Visala Bharatha desam manadi Elanti Desamlo Prajalantha Visala Hrudayamto melagali Children! Have you heard the above song? What does the song tell you about? Yes, this tells us about our country, that is, India. We all are Indians. You hav"
+  },
+  {
+   "p": 166,
+   "title": "14.1. India",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Elanti Desamlo Prajalantha Visala Hrudayamto melagali Children! Have you heard the above song? What does the song tell you about? Yes, this tells us about our country, that is, India. We all are Indians. You have read about our state in the"
+  },
+  {
+   "p": 167,
+   "title": "14.2. India and its regions",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "There are six regions in India. They are Bihar, Jarkhand, Odissa and West Bengal Gujarat, Goa, Maharashtra and Rajasthan Jammu & Kashmir, Himachal Pradesh, Uttaranchal, Uttar Pradesh, Punjab, Haryana and New Delhi (India's Capital and a Uni"
+  },
+  {
+   "p": 168,
+   "title": "India Map",
+   "kind": "heading",
+   "size": 26.0,
+   "snippet": ""
+  },
+  {
+   "p": 169,
+   "title": "14.3. Continents - and Oceans",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "There are many countries in the world. The surface of earth is made up of extended land and water. For our convenience, we have divided the whole world into continents and oceans. Look at the world map given below"
+  },
+  {
+   "p": 169,
+   "title": "World Map",
+   "kind": "heading",
+   "size": 26.0,
+   "snippet": ""
+  },
+  {
+   "p": 170,
+   "title": "Think and answer",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Observe the 'World' map in your school ? Look at the map and name the continents. Name a few countries in Asia? Which country is located on the western side of India? Which latitude passes through India? Name a few countries in the continen"
+  },
+  {
+   "p": 171,
+   "title": "14.4. Water region",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Large, salty water regions on the earth are called oceans and the smaller ones are called seas. These are in different shapes and sizes. Ocean surround all the continents and are connected to one another. There are five oceans. They are"
+  },
+  {
+   "p": 172,
+   "title": "Keywords",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": ""
+  },
+  {
+   "p": 174,
+   "title": "OUR CONSTITUTION",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": "We have Sarpanch at village level, Chairman at mandal, Zilla Parishad Chairman at district, Chief Minister at state and Prime Minister at national level. They serve to meet the needs and necessities of the people. All these people discharge"
+  },
+  {
+   "p": 174,
+   "title": "15.1. Our Constitution",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "We have Sarpanch at village level, Chairman at mandal, Zilla Parishad Chairman at district, Chief Minister at state and Prime Minister at national level. They serve to meet the needs and necessities of the people. All these people discharge"
+  },
+  {
+   "p": 174,
+   "title": "Think and answer",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "What is independence? When did our country get independence? How was our country before independence? How were the people? When we achieved independence in the year 1947, our leaders decided to write down all the rules and regulations to go"
+  },
+  {
+   "p": 175,
+   "title": "15.2. Preamble to the Indian Constitution",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Our constitution starts with a preamble. This is an introduction or a foreword to the constitution and gives information about the objectives of our nation. Preamble is the heart of the constitution. PREAMBLE OF INDIAN CONSTITUTION"
+  },
+  {
+   "p": 176,
+   "title": "15.3. Terms of the preamble and their concepts",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Let us read the preamble of the Indian constitution to know why it is great, what message it gives, its key terms and their meanings. 15.3.1. We the people of India means... 'We the people of India' means all the citizens of the country."
+  },
+  {
+   "p": 176,
+   "title": "15.3.1. We the people of India means...",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "'We the people of India' means all the citizens of the country. 15.3.2. Sovereign, Socialist, Secular, Democratic, Republic state means... We have taken a collective decision to make our country a sovereign, socialist, secular, democratic r"
+  },
+  {
+   "p": 176,
+   "title": "15.3.2. Sovereign, Socialist, Secular, Democratic, Republic state means...",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "We have taken a collective decision to make our country a sovereign, socialist, secular, democratic republic state and included these words in our preamble."
+  },
+  {
+   "p": 178,
+   "title": "Group work",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "get opportunity to enjoy the wealth equally? What is your opinion? 'All religions are treated equal in our country. Everyone should respect the others'. What should we do to promote this idea? What is a law? Who makes the laws?"
+  },
+  {
+   "p": 179,
+   "title": "15.3.3. Equal justice to all - Social, Economical and Political Justice",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "All citizens are treated equal in terms of receiving education, implementation of laws, honour, dignity, opportunities, enjoying rights, receiving benefits, health There should be no discrimination on the basis of gender, religions, castes,"
+  },
+  {
+   "p": 179,
+   "title": "15.3.4. Equality",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Every one should be treated equally Why should we not discriminate irrespective of their race, caste, language, between boys and girls or male and religion etc. Every one should be given equal respect. Both men and women What is meant by 't"
+  },
+  {
+   "p": 180,
+   "title": "15.3.5. Freedom of Thoughts, Expression, Faith, Practice and Worship",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "The constitution provides many freedoms to us. They are: Freedom of speech, freedom of writing, freedom of visiting places any where in India without fear, freedom of residing at a place without fear, freedom of choosing friends, freedom of"
+  },
+  {
+   "p": 181,
+   "title": "15.3.6. Developing Self Respect, National Integration and Universal Brotherhood",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "According to our Constitution, everyone should receive equal respect. Many people live in our society. Do we respect all in the same way or do we respect some people more than others? Some people are never respected at all, think..."
+  },
+  {
+   "p": 181,
+   "title": "Respect and honour they receive",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "You have marked for different people. Your friends might also have marked. Who is respected the most? Who is respected the least? What did you understand We all should live as members of a single family with affection, like brothers"
+  },
+  {
+   "p": 181,
+   "title": "People of the",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "You have marked for different people. Your friends might also have marked. Who is respected the most? Who is respected the least? What did you understand We all should live as members of a single family with affection, like brothers"
+  },
+  {
+   "p": 181,
+   "title": "Sl.No.",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "You have marked for different people. Your friends might also have marked. Who is respected the most? Who is respected the least? What did you understand We all should live as members of a single family with affection, like brothers"
+  },
+  {
+   "p": 181,
+   "title": "High",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "You have marked for different people. Your friends might also have marked. Who is respected the most? Who is respected the least? What did you understand We all should live as members of a single family with affection, like brothers"
+  },
+  {
+   "p": 181,
+   "title": "More",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "You have marked for different people. Your friends might also have marked. Who is respected the most? Who is respected the least? What did you understand We all should live as members of a single family with affection, like brothers"
+  },
+  {
+   "p": 181,
+   "title": "Less",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "You have marked for different people. Your friends might also have marked. Who is respected the most? Who is respected the least? What did you understand We all should live as members of a single family with affection, like brothers"
+  },
+  {
+   "p": 181,
+   "title": "Very Less",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "You have marked for different people. Your friends might also have marked. Who is respected the most? Who is respected the least? What did you understand We all should live as members of a single family with affection, like brothers"
+  },
+  {
+   "p": 181,
+   "title": "society",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "You have marked for different people. Your friends might also have marked. Who is respected the most? Who is respected the least? What did you understand We all should live as members of a single family with affection, like brothers"
+  },
+  {
+   "p": 183,
+   "title": "15.4. Rights and Duties",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "The Indian Constitution has given us some rights and duties. The various rights given are : right to work, right to freedom of speech, right to freedom of religion, right against exploitation, right to vote, right to education, right to est"
+  },
+  {
+   "p": 183,
+   "title": "Keywords",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": ""
+  },
+  {
+   "p": 185,
+   "title": "CHILD RIGHTS",
+   "kind": "heading",
+   "size": 26.0,
+   "snippet": "Today's children are tomorrow's citizens. Today's youngsters are tomorrow's elders. The future of our society depends on the children. Their thoughts are bound less. The Indian Constitution has given a few rights to all its citizens. Simila"
+  },
+  {
+   "p": 186,
+   "title": "16.1. Child Rights",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Children have four main Rights. As part of the above, children have many rights."
+  },
+  {
+   "p": 187,
+   "title": "Look at the pictures on Child Rights",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Right to have complete health Right to have pure drinking water Right to have parental protection Right to conduct associations Right to have the name wanted Right to get nutritious food Right to be protected from sexual, mental and physica"
+  },
+  {
+   "p": 191,
+   "title": "16.2. What should be done at home?",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "No one should consider the children as workers or sources for earning money. Some children are made to work and are forced to do whatever is told to them. Sometimes, they don't even get proper food to eat and they have to fulfil all the"
+  },
+  {
+   "p": 191,
+   "title": "16.3. What should be done at the school?",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "As per the child rights, the children should not be subjected to violence either physically or mentally. They should not be punished for not doing homework, nor for not being able to read and write or not getting the 1st rank etc. They shou"
+  },
+  {
+   "p": 191,
+   "title": "16.4. What should be done in the society?",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Society should respect the future citizens. As elders our rights are recognised, children's rights also should be recognized and respected. They should be given preference in every thing. They should be identified as growing people. Equal"
+  },
+  {
+   "p": 192,
+   "title": "16.5. Parliament of children",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "A child parliament is formed with 30 children in the age group of 6 years to 19 years. The children of that area become members. They can discuss the issues of education, health, problems of children, denial of child rights etc., Every week"
+  },
+  {
+   "p": 192,
+   "title": "16.6. Who cooperates for the protection of child rights?",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "16.6.1. Centre for the Protection of Child Rights Centre for the Protection of Child Rights takes action against the persons who violate child rights and torture the children physically or mentally. They take measures according to Right to"
+  },
+  {
+   "p": 192,
+   "title": "16.6.1. Centre for the Protection of Child Rights",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Centre for the Protection of Child Rights takes action against the persons who violate child rights and torture the children physically or mentally. They take measures according to Right to Compulsory and Free Education Act 2009 (R.T.E.). P"
+  },
+  {
+   "p": 193,
+   "title": "16.6.2. Child Rights Protection Club",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Child Rights Protection Clubs should be started in each and every school. Children should become the members of this club. They should help in the protection of child rights. They should meet every month and review the proceedings. The"
+  },
+  {
+   "p": 193,
+   "title": "16.6.3. Special help centre for children - Child Line",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "It is centre for child labourers, street children, children subjected to discrimination, children habituated to drugs, victims of child marriages, H.I.V. / AIDS infected children. The children or the persons who want to help such children c"
+  },
+  {
+   "p": 193,
+   "title": "Think and Answer",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "What should we do for the implementation of child rights in school? Why should we establish Child Rights Protection Club? What are its programmes? When can the services of child line be used and how? Centre for Protection of Child"
+  },
+  {
+   "p": 193,
+   "title": "Keywords",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Centre for Protection of Child Child Rights Protection Club"
+  }
+ ]
+}

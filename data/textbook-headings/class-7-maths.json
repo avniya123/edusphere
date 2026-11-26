@@ -1,0 +1,637 @@
+{
+ "pages": 326,
+ "bodySize": 12.0,
+ "scriptOk": true,
+ "headings": [
+  {
+   "p": 2,
+   "title": "CHILDREN! THESE DIINSTRUCTIONS FOR YOU...",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": ""
+  },
+  {
+   "p": 3,
+   "title": "Mathematics VII class",
+   "kind": "heading",
+   "size": 19.0,
+   "snippet": "Executive Chief Organiser Director, Govt. Text Book Press, Hyderabad. Dr. Nannuru Upender Reddy Prof. Curriculum & Text Book Department, Asst. Organising Incharge"
+  },
+  {
+   "p": 3,
+   "title": "TEXTBOOK DEVELOPMENT & PUBLISHING COMMITTEE",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Executive Chief Organiser Director, Govt. Text Book Press, Hyderabad. Dr. Nannuru Upender Reddy Prof. Curriculum & Text Book Department, Asst. Organising Incharge"
+  },
+  {
+   "p": 5,
+   "title": "Textbook Development Committee",
+   "kind": "heading",
+   "size": 20.0,
+   "snippet": "Dr. P. Ramesh, Lecturer, Govt. IASE, Nellore Sri. M. Ramanjaneyulu, Lecturer, DIET, Vikarabad, Ranga Reddy Sri. T.V. Rama Kumar, HM, ZPPHS, Mulumudi, Nellore Sri. P. Ashok, HM, ZPHS, Kumari, Adilabad Sri. P. Anthony Reddy, HM, St. Peters Hi"
+  },
+  {
+   "p": 5,
+   "title": "Members",
+   "kind": "heading",
+   "size": 13.0,
+   "snippet": "Dr. P. Ramesh, Lecturer, Govt. IASE, Nellore Sri. M. Ramanjaneyulu, Lecturer, DIET, Vikarabad, Ranga Reddy Sri. T.V. Rama Kumar, HM, ZPPHS, Mulumudi, Nellore Sri. P. Ashok, HM, ZPHS, Kumari, Adilabad Sri. P. Anthony Reddy, HM, St. Peters Hi"
+  },
+  {
+   "p": 5,
+   "title": "Co-ordinators",
+   "kind": "heading",
+   "size": 13.0,
+   "snippet": "Sri. Kakulavaram Rajender Reddy, SA, UPS Thimmapur, Chandampet, Nalgonda Sri. P. Adinarayana, Retd., Lecturer, New Science College, Ameerpet, Hyderabad Professor V. Kannan, Dept. of Mathematics and Statistics, University of Hyderabad"
+  },
+  {
+   "p": 5,
+   "title": "Editors",
+   "kind": "heading",
+   "size": 13.0,
+   "snippet": "Sri. P. Adinarayana, Retd., Lecturer, New Science College, Ameerpet, Hyderabad Professor V. Kannan, Dept. of Mathematics and Statistics, University of Hyderabad Dr. H. K. Dewan , Education Advisor, Vidya Bhavan Society, Udaipur, Rajasthan."
+  },
+  {
+   "p": 5,
+   "title": "Chairperson for Position Paper and Mathematics Curriculum and Textbook Development",
+   "kind": "heading",
+   "size": 13.0,
+   "snippet": "Professor V. Kannan, Dept. of Mathematics and Statistics, University of Hyderabad Dr. H. K. Dewan , Education Advisor, Vidya Bhavan Society, Udaipur, Rajasthan. Smt. Namrita Batra, Vidyabhavan Society Resource Centre, Udaipur, Rajasthan"
+  },
+  {
+   "p": 5,
+   "title": "Chief Advisor",
+   "kind": "heading",
+   "size": 13.0,
+   "snippet": "Dr. H. K. Dewan , Education Advisor, Vidya Bhavan Society, Udaipur, Rajasthan. Smt. Namrita Batra, Vidyabhavan Society Resource Centre, Udaipur, Rajasthan Sri. Inder Mohan Singh, Vidyabhavan Society Resource Centre, Udaipur, Rajasthan"
+  },
+  {
+   "p": 5,
+   "title": "Academic Support Group Members",
+   "kind": "heading",
+   "size": 13.0,
+   "snippet": "Smt. Namrita Batra, Vidyabhavan Society Resource Centre, Udaipur, Rajasthan Sri. Inder Mohan Singh, Vidyabhavan Society Resource Centre, Udaipur, Rajasthan Sri. Yashwanth Kumar Dave, Vidyabhavan Society Resource Centre, Udaipur, Rajasthan"
+  },
+  {
+   "p": 5,
+   "title": "Illustration & Design Team",
+   "kind": "heading",
+   "size": 13.0,
+   "snippet": "Sri. Prashanth Soni, Artist, Vidyabhavan Society Resource Centre, Udaipur, Rajasthan Sri. Shakir Ahammed, Operator, Vidyabhavan Society Resource Centre, Udaipur, Rajasthan Sri. K. Sudhakara Chary,HM, UPS Neelikurthy, Mdl.Maripeda, Dist. War"
+  },
+  {
+   "p": 7,
+   "title": "Mathematics VII class",
+   "kind": "heading",
+   "size": 19.0,
+   "snippet": ""
+  },
+  {
+   "p": 7,
+   "title": "Syllabus to be",
+   "kind": "heading",
+   "size": 13.0,
+   "snippet": ""
+  },
+  {
+   "p": 7,
+   "title": "S. No.",
+   "kind": "heading",
+   "size": 13.0,
+   "snippet": ""
+  },
+  {
+   "p": 7,
+   "title": "Contents",
+   "kind": "heading",
+   "size": 13.0,
+   "snippet": ""
+  },
+  {
+   "p": 7,
+   "title": "Page No",
+   "kind": "heading",
+   "size": 13.0,
+   "snippet": ""
+  },
+  {
+   "p": 7,
+   "title": "covered during",
+   "kind": "heading",
+   "size": 13.0,
+   "snippet": ""
+  },
+  {
+   "p": 8,
+   "title": "OUR NATIONAL ANTHEM",
+   "kind": "heading",
+   "size": 20.0,
+   "snippet": "India is my country. All Indians are my brothers and sisters. I love my country, and I am proud of its rich and varied heritage. I shall always strive to be worthy of it. I shall give my parents, teachers and all elders respect,"
+  },
+  {
+   "p": 8,
+   "title": "Rabindranath Tagore",
+   "kind": "heading",
+   "size": 13.0,
+   "snippet": "India is my country. All Indians are my brothers and sisters. I love my country, and I am proud of its rich and varied heritage. I shall always strive to be worthy of it. I shall give my parents, teachers and all elders respect,"
+  },
+  {
+   "p": 8,
+   "title": "PLEDGE",
+   "kind": "heading",
+   "size": 20.0,
+   "snippet": "India is my country. All Indians are my brothers and sisters. I love my country, and I am proud of its rich and varied heritage. I shall always strive to be worthy of it. I shall give my parents, teachers and all elders respect,"
+  },
+  {
+   "p": 8,
+   "title": "Pydimarri Venkata Subba Rao",
+   "kind": "heading",
+   "size": 13.0,
+   "snippet": "India is my country. All Indians are my brothers and sisters. I love my country, and I am proud of its rich and varied heritage. I shall always strive to be worthy of it. I shall give my parents, teachers and all elders respect,"
+  },
+  {
+   "p": 9,
+   "title": "INTEGERS",
+   "kind": "heading",
+   "size": 20.0,
+   "snippet": "We start learning numbers like 1,2,3,4.... for counting objects around us. These numbers are called counting numbers or natu ral numbers. Let us think about these. Which is the smallest natural number? Write five natural numbers between 100"
+  },
+  {
+   "p": 17,
+   "title": "Activity 1",
+   "kind": "activity",
+   "size": 12.0,
+   "snippet": "Fill the grid by multiplying each number in the first column with each number in the first row. Is the product of two positive integers always a positive integer? Is the product of two negative integers always a positive integer?"
+  },
+  {
+   "p": 24,
+   "title": "1.2.2 Properties of integers under multiplication",
+   "kind": "heading",
+   "size": 12.0,
+   "snippet": "Study the following and complete the table The product is an integer Is it possible to find a pair of integers whose product is not an integer? You will not find this to be Therefore, integers follow the closure property of multiplication."
+  },
+  {
+   "p": 34,
+   "title": "FRACTIONS, DECIMALS AND RATIONAL NUMBERS",
+   "kind": "heading",
+   "size": 20.0,
+   "snippet": "We come across many examples in our day-to-day life where we use fractions. Just try to recall them. We have learnt how to represent proper and improper fractions and their addition and subtraction in the previous class. Let us review what"
+  },
+  {
+   "p": 53,
+   "title": "2.3.1 Comparison of decimal numbers",
+   "kind": "heading",
+   "size": 12.0,
+   "snippet": "Abhishek and Neha have ` 375.50 and `375.75 respectively in their kiddy bank. To find who has more money, we first compare the digits on the left of the decimal point. Since both the children have ` 375 we compare the digits to the right of"
+  },
+  {
+   "p": 56,
+   "title": "2.4.1 Multiplication of decimal number by 10, 100, 1000 etc.,",
+   "kind": "heading",
+   "size": 12.0,
+   "snippet": "Reshma observed that 3.2 = 32 100. Thus, she found that depending on the position of the decimal point, the decimal number can be converted to a fraction with denominator 10 or 100etc., She wondered what would happen if a decimal number is"
+  },
+  {
+   "p": 66,
+   "title": "Think And Discuss",
+   "kind": "activity",
+   "size": 12.0,
+   "snippet": "Is the sum of two natural numbers always more than the individual numbers. If your answer is yes then is this statement true for integers also. Is this true for rational numbers? Subtracting Rational Numbers Let us take the same rational nu"
+  },
+  {
+   "p": 69,
+   "title": "SIMPLE EQUATIONS",
+   "kind": "heading",
+   "size": 20.0,
+   "snippet": "You have already come across simple equations like 4x = 44, 2m = 10 and their solutions in Class VI. You have seen how these equations help us in solving puzzles and daily life problems. Let us review what we have already learnt"
+  },
+  {
+   "p": 79,
+   "title": "LINES AND ANGLES",
+   "kind": "heading",
+   "size": 20.0,
+   "snippet": "You have learnt some geometrical ideas in previous classes. Let us have fun trying some thing we Name the figures drawn below. Draw the figures for the following. Name all the possible line segments in the figure. Write any five examples of"
+  },
+  {
+   "p": 98,
+   "title": "TRIANGLE AND ITS PROPERTIES",
+   "kind": "heading",
+   "size": 20.0,
+   "snippet": "You have been introduced to triangles in your previous class. Look at the figures given below. Which of these are triangles? Discuss with your friends why you consider only some of these as triangles. A triangle is a closed figure made up o"
+  },
+  {
+   "p": 105,
+   "title": "Activity 1",
+   "kind": "activity",
+   "size": 12.0,
+   "snippet": "1.On a white sheet of paper, draw a triangle ABC. Using colour pencils mark its angles as 2.Using a scissors, cut out the three angular regions. 3.Draw a line XY and mark a point 'O' on it. 4.Paste the three angular cut outs adjacent to eac"
+  },
+  {
+   "p": 105,
+   "title": "Activity 2",
+   "kind": "activity",
+   "size": 12.0,
+   "snippet": "Take a piece of paper and cut out a triangle, say ABC. Make the altitude AM by folding ABC. Now, fold the three corners such that all the vertices A,B and C touch at M as shown in the You will see that all the three angles A, B and C form a"
+  },
+  {
+   "p": 106,
+   "title": "Activity 3",
+   "kind": "activity",
+   "size": 12.0,
+   "snippet": "Take three copies of any triangle, say ABC. Mark its angles as 1,2 and 3 as shown below Arrange the triangular cut-outs as shown in the above and in the following figures. What do you observe about 1+ 2 + 3 at the point O?"
+  },
+  {
+   "p": 106,
+   "title": "Activity 4",
+   "kind": "activity",
+   "size": 12.0,
+   "snippet": "Draw any three triangles, say ABC, PQR and XYZ in your note book. Use your protractor and measure each of the angles of these triangles. Sum of the measures of the three angles A =....., B =....., C =....., P =....., Q =....., R =.....,"
+  },
+  {
+   "p": 119,
+   "title": "Fun with Card board shapes",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Take square card board sheet. Mark the mid points of sides and draw lines as shown in the figure. Cut the square into four parts and rearrange them to get a triangle Triangle and Its Properties TRIANGLEANDITS PROPERTIES"
+  },
+  {
+   "p": 120,
+   "title": "RATIO - APPLICATIONS",
+   "kind": "heading",
+   "size": 20.0,
+   "snippet": "In your previous class, you have learnt how to use ratio and proportion to compare quantities. In this class, we will first review our understanding of the same and then learn about ratios expressed in the form of percentages."
+  },
+  {
+   "p": 136,
+   "title": "Project Work",
+   "kind": "activity",
+   "size": 12.0,
+   "snippet": "Fill up the following table showing the amount of time you spend on various activities in a day and calculate the percentage of time on each activity. For brushing bathing and getting ready for school For reading and doing home work"
+  },
+  {
+   "p": 152,
+   "title": "DATA HANDLING",
+   "kind": "heading",
+   "size": 20.0,
+   "snippet": "Ravi is reading the sports section of a newspaper. There are two tables on the sports page of the Top 5 Batsmen in World Cup 2011 Top 5 Bowlers in World Cup 2011 Shahid Affridi (Pakistan) K. Sangakkara (Sri Lanka) Robin Peterson ( South Afr"
+  },
+  {
+   "p": 154,
+   "title": "7.2 Representative Values",
+   "kind": "heading",
+   "size": 12.0,
+   "snippet": "Average consumption of rice per child per day is 150 g. Average age of children is 13 years. Average height of children is 135 cm. On studying this data, can we say that every child consumes exactly 150 gms of rice per day? Can we say that"
+  },
+  {
+   "p": 154,
+   "title": "7.3.1 Arithmetic Mean",
+   "kind": "heading",
+   "size": 12.0,
+   "snippet": "The physical education teacher in a school instructed his students to practice regularly Rajender had his practice sessions for a week as follows. Can we compute the time spent by Rajender for practice in terms of time spent per day? Let us"
+  },
+  {
+   "p": 155,
+   "title": "7.3.2 Where does the mean lie?",
+   "kind": "heading",
+   "size": 12.0,
+   "snippet": "The marks obtained by Anil, Amar, Anthony and Inder in Telugu, Hindi and English are given"
+  },
+  {
+   "p": 158,
+   "title": "Project Work",
+   "kind": "activity",
+   "size": 12.0,
+   "snippet": "Find out the number of family members in the houses on your street. Calculate the average family size of your street."
+  },
+  {
+   "p": 159,
+   "title": "7.4 Mode",
+   "kind": "heading",
+   "size": 12.0,
+   "snippet": "The second type of representative value that we will learn about is mode. Let us read the example given below A shop keeper wants to find out which cooking oil he should stock in more number. For this, he maintains a record of cooking oil s"
+  },
+  {
+   "p": 172,
+   "title": "Project Work",
+   "kind": "activity",
+   "size": 12.0,
+   "snippet": "1.Gather information of the number of different kinds of houses in your locality (ward / colony / village). Then find mode. 2.Collect the item-wise expenditure of your family in a month and represent it as a 3.Collect different data present"
+  },
+  {
+   "p": 173,
+   "title": "CONGRUENCY OF TRIANGLES",
+   "kind": "heading",
+   "size": 20.0,
+   "snippet": "If we take a pile of one rupee coins and place them one on top of the other, they would match perfectly. Do you know why this happens? This is because all the coins have the same size and shape. In the same way papers of a blank note book h"
+  },
+  {
+   "p": 173,
+   "title": "Activity",
+   "kind": "activity",
+   "size": 12.0,
+   "snippet": "Are all ten rupee notes congruent? How will you check? Similarly, check if the five rupee note you find are congruent. We see many examples of congruent objects all around us. Now, think of some shapes that are"
+  },
+  {
+   "p": 175,
+   "title": "8.2 Congruency of triangles",
+   "kind": "heading",
+   "size": 12.0,
+   "snippet": "We learnt that two line segments are congruent when their lengths are equal. We extend this idea to triangles. Two triangles are congruent if they are copies of one another and when superimposed, they cover each other exactly."
+  },
+  {
+   "p": 192,
+   "title": "CONSTRUCTION OF TRIANGLES",
+   "kind": "heading",
+   "size": 20.0,
+   "snippet": "You will learn how to construct triangles in this chapter. You do not need all the six elements i.e. the three angles and three sides of a triangle to construct a triangle. A triangle can be drawn if you know the elements that are required"
+  },
+  {
+   "p": 202,
+   "title": "ALGEBRAIC EXPRESSIONS",
+   "kind": "heading",
+   "size": 20.0,
+   "snippet": "In class VI you had already learnt that variables can take on different values and the value of constants is fixed. You had also learnt how to represent variables and constants using letters like x, y, z, a, b , p, m etc. You also came acro"
+  },
+  {
+   "p": 206,
+   "title": "Aryabhata (India)",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "He wrote an astronomical treatise, Aryabhatiyam (499AD). He was the first Indian mathematician who used algebraic expressions. Indias first satellite was named Aryabhata."
+  },
+  {
+   "p": 221,
+   "title": "POWERS AND EXPONENTS",
+   "kind": "heading",
+   "size": 20.0,
+   "snippet": "The population of India according to 2011 census is about 120,00,00,000 The approximate distance between the sun and the earth is 15,00,00,000 km. The speed of the light in vacuum is about 30,00,00,000 m/sec. Light travell a distance"
+  },
+  {
+   "p": 225,
+   "title": "11.3.1 Multiplying terms with the same base",
+   "kind": "heading",
+   "size": 12.0,
+   "snippet": "24  23 = (2  2  2  2)  (2 2  2) = 2  2  2  2  2  2  2 = 27 and this is same as 24+3 (as 4 + 3 = 7) Therefore, 24  23 = 24+3 = 55 and this is same as 52+3 Find the values of 24, 23 and 27 verify whether 24  23 = 27"
+  },
+  {
+   "p": 237,
+   "title": "QUADRILATERALS",
+   "kind": "heading",
+   "size": 20.0,
+   "snippet": "In Class VI, we have been introduced to quadrilaterals. In this unit you will learn about the different types of quadrilaterals and their properties in detail. What is common among all these pictures? (Hints: Number of sides, angles, vertic"
+  },
+  {
+   "p": 239,
+   "title": "Activity 1",
+   "kind": "activity",
+   "size": 12.0,
+   "snippet": "Take a piece of cardboard. Draw a quadrilateral ABCD on it. Make a cut of it. Then cut quadrilateral into four pieces (Figure 1) and arrange them as shown in the Figure 2, so that all angles 1, 2, 3, 4 meet at a point."
+  },
+  {
+   "p": 242,
+   "title": "12.4 Types of quadrilaterals",
+   "kind": "heading",
+   "size": 12.0,
+   "snippet": "Based on the nature of the sides and angles, quadrilaterals have different names. Trapezium is a quadrilateral with one pair of parallel sides. (Note: The arrow marks indicate parallel lines). Why the second set of figures not trapeziums?"
+  },
+  {
+   "p": 243,
+   "title": "Activity 2",
+   "kind": "activity",
+   "size": 12.0,
+   "snippet": "Take a thick sheet of paper. Fold the paper at the centre. Draw two line segments of different lengths as shown in Figure 1. Cut along the line segments and open up the piece of paper as shown in Figure 2. You have the shape of a kite."
+  },
+  {
+   "p": 244,
+   "title": "Activity 3",
+   "kind": "activity",
+   "size": 12.0,
+   "snippet": "Take two identical cut-outs of a triangle of sides 3 cm, 4 cm, 5 cm. Arrange them as shown in the figure given below You get a parallelogram. Which are the parallel sides here? Are the parallel sides equal? You can get two more parallelogra"
+  },
+  {
+   "p": 244,
+   "title": "Activity 4",
+   "kind": "activity",
+   "size": 12.0,
+   "snippet": "Take a ruler. Place it on a paper and draw two lines along its two sides as shown in Figure1. Then place the ruler over the lines as shown in Figure2 and draw two more lines along its edges again. These four lines enclose a quadrilateral wh"
+  },
+  {
+   "p": 244,
+   "title": "Activity 5",
+   "kind": "activity",
+   "size": 12.0,
+   "snippet": "Take cut-outs of two identical parallelograms, say ABCD and A1B1C1D1."
+  },
+  {
+   "p": 245,
+   "title": "Activity 6",
+   "kind": "activity",
+   "size": 12.0,
+   "snippet": "Let ABCD be a parallelogram. Copy it on a tracing sheet. Name this copy as A, B, C, D. Place A, B, C, D on ABCD as shown in Figure 1. Pin them together at the point where the diagonals meet. Rotate the transparent sheet by 90o as shown in F"
+  },
+  {
+   "p": 247,
+   "title": "Activity 7",
+   "kind": "activity",
+   "size": 12.0,
+   "snippet": "Take a cut-out of a parallelogram, say, ABCD. Let its diagonals AC and DB meet at O. Find the mid-point of AC by folding and placing C on A. Is the mid-point same as O? Find the mid-point of DB by folding and placing D on B. Is the mid-poin"
+  },
+  {
+   "p": 248,
+   "title": "Activity 8",
+   "kind": "activity",
+   "size": 12.0,
+   "snippet": "Take a copy of a rhombus. By paper-folding verify if the point of intersection is the mid-point of each diagonal. You may also check if they intersect at right angles, using the corner of a set-square. Now let us justify this property using"
+  },
+  {
+   "p": 255,
+   "title": "AREA AND PERIMETER",
+   "kind": "heading",
+   "size": 20.0,
+   "snippet": "Ira wants to find the area of her agricultural land, which is irregular in shape (Figure 1). So she divided her land into some regular shapes- triangles, rectangle, parallelogram, rhombus and square (Figure 2). She thought, if I know the ar"
+  },
+  {
+   "p": 256,
+   "title": "Activity 1",
+   "kind": "activity",
+   "size": 12.0,
+   "snippet": "Draw a parallelogram on a sheet of paper. Cut out the parallelogram. Now cut the parallelogram along the dotted line as shown in Keep the triangle on the other side as shown in Figure 3 and see if both the pieces together form a rectangle."
+  },
+  {
+   "p": 268,
+   "title": "Activity 2",
+   "kind": "activity",
+   "size": 12.0,
+   "snippet": "Jaya cut a circular shape from a cardboard. She wants to stick lace around the card to decorate it. Thus, the length of the lace required by her is equal to the circumference of the card. Can she measure the circumference of the card"
+  },
+  {
+   "p": 274,
+   "title": "Archimedes (Greece)",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "He calculated the value of  first time. He also evolved the mathematical formulae for finding out the circumference and area of a circle."
+  },
+  {
+   "p": 275,
+   "title": "UNDERSTANDING 3D AND 2D SHAPES",
+   "kind": "heading",
+   "size": 20.0,
+   "snippet": "We have been introduced to various three-dimensional shapes in class VI. We have also identified their faces, edges and vertices. Let us first review what we have learnt in class VI. Given below are the pictures of some objects. Categorise"
+  },
+  {
+   "p": 287,
+   "title": "SYMMETRY",
+   "kind": "heading",
+   "size": 20.0,
+   "snippet": "Look around you. You will find that many objects around you are symmetrical. So are the objects All these objects are symmetrical as they can be divided in such a way that their two parts coincide Let us take some more examples and understa"
+  },
+  {
+   "p": 297,
+   "title": "Activity 3",
+   "kind": "activity",
+   "size": 12.0,
+   "snippet": "Take a square shaped paper. Fold it vertically first, then horizontally. Then fold along a diagnal such that the paper takes a triangular shape (Figure 4). Cut the folded edges as shown in the figure or as you wish (Figure 5)."
+  },
+  {
+   "p": 299,
+   "title": "Looking Back",
+   "kind": "heading",
+   "size": 13.0,
+   "snippet": "The line which divides a figure into two identical parts is called the line of symmetry or axis of symmetry. An object can have one or more than one lines of symmetry or axes of If we rotate a figure, about a fixed point by a certain angle"
+  },
+  {
+   "p": 300,
+   "title": "ANSWERS",
+   "kind": "heading",
+   "size": 20.0,
+   "snippet": "(1)Biggest number =2, smallest number = -3 biggest number = 6 ; smallest number = 9 biggest number = +2 ; smallest number = 1 (iii)7, 6, 5, 4, 3, 2, 1, 0, 1, 2, 3, 4 biggest number = +4 ; smallest number = 7 6 5 4 3 2 1 0+1 +2 +3 +4 +5 +6"
+  },
+  {
+   "p": 300,
+   "title": "01- Integers",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "(1)Biggest number =2, smallest number = -3 biggest number = 6 ; smallest number = 9 biggest number = +2 ; smallest number = 1 (iii)7, 6, 5, 4, 3, 2, 1, 0, 1, 2, 3, 4 biggest number = +4 ; smallest number = 7 6 5 4 3 2 1 0+1 +2 +3 +4 +5 +6"
+  },
+  {
+   "p": 301,
+   "title": "02- Fractions, Decimals and Rational Numbers",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "13 All the sums are equal."
+  },
+  {
+   "p": 303,
+   "title": "03 - Simple Equations",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Exercise - 1 (page - 59 ) (i) L.H.S = 2x(ii) L.H.S = 2x3 (v) L.H.S = 14(vi) L.H.S = 2a3 (vii) L.H.S = 7m Exercise - 2 (page - 63 ) Exercise - 3 (page - 67 )"
+  },
+  {
+   "p": 304,
+   "title": "04 - Lines and Angles",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Exercise - 1 (page - 69 ) FOA, EOF, DOE, COD, BOC, DOF, EOF, BOD - Acute angles. AOE, BOE, COF - Right angles ; DOA, COA, BOF - Obtuse angles. BOA - Straight angle(7) (i) and (iv) are parallel ; (ii) and (iii) non parallel"
+  },
+  {
+   "p": 305,
+   "title": "05 - Triangle and its Properties",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Exercise - 1 (page - 93 ) (iii) Not possible (iv) Possible Exercise - 2 (page - 94 ) (4)No, in some cases it lies in the exterior of the triangel (5) (i) XZ Exercise - 3 (page - 100) (2) (i) x = 70 ; y = 60 (iv) x = 60 ; y = 90(v) x = 45 ;"
+  },
+  {
+   "p": 306,
+   "title": "06 - Ratio - Applications",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Exercise - 1 (page - 111) (i) 15 : 5 or 3 : 1 (Radha : Sudha) (ii) 5 : 15 or 1 : 3 (Sudha : Radha) (6) AX = 18 cm ; XB = 20 cm. (5) Rajus share = 40 ; Ravis share = 56 Count no. of boys and girls in your class and write inthe form of ratio."
+  },
+  {
+   "p": 307,
+   "title": "07 - Data Handling",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "(3)(i)Ground nuts `:7500 ; Jawar `:4000 ; Millets `:5250 (ii) Ground nuts (5) (i) 23 (ii) 21, by 3 (iii) 16.5, by 4 (iv) Lekhya (6) (i) ` 18 (ii) ` 54 (iii) ` 9 (iv) Proportional (7) 5.5 (8) 5.6 (9) 107 (2) (i) Mean = 28, Mode = 27 (ii) 2 p"
+  },
+  {
+   "p": 308,
+   "title": "08 - Congurencey of Triangles",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "(4) Yes (S.S.S. Congruency) (2) AP = 4 km ( AP = BQ c.p.c.t.) (1) It is to be given that GH = TR and HJ = TS (iii) DRO  OWD,DR = OW also DO = OD (iv)ABC and CDA not congruent (i)In ABC and RQP we need to know that AB = RQ."
+  },
+  {
+   "p": 309,
+   "title": "10- Algebraic Expressions",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Exercise - 1 (page - 192) (i) In fig. 4 number of coloured tiles will be 4 on each side.  In fig. 5 number of coloured tiles will be 5 on each side. (ii)Algebraic expression for the pattern = 4n ; 4, 8, 12, 16, 20 . . . . . expression = 4n"
+  },
+  {
+   "p": 310,
+   "title": "11 - Exponents",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Exercise - 1 (page - 214) (i) Base = 3, exponent = 4, 3  3  3  3 (ii) Base = 7x, exponent=2, 7  x  7  x (iii) Base = 5ab, exponent = 3, 5 5  5  a  a  a  b  b  b (iv) Base = 4y, exponent = 5, 4  4  4  4  4 y  y  y  y  y"
+  },
+  {
+   "p": 311,
+   "title": "12 - Quadrilaterlals",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Exercise - 1 (page - 232 ) Sides: PQ, QR , RS, SPAngles: SPQ, PQR, QRS, RSP Pairs of adjacent sidesPQ,QR;QR,RS;RS,SPandSP,PQ Pairs of adjacent angles: SPR, RSP; RSP, QRS; QRS, PQR Pairs of opposite sides : PS,QR and QP,RS"
+  },
+  {
+   "p": 312,
+   "title": "13 - Area and Perimeter",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Exercise - 1 (page - 245) (1) 2(l+b); a2 (2) 60 cm; 22cm; 484 cm2 (3) 280cm2; 68cm; 18cm; 216cm2; 10cm; 50cm (ii) 15cm2 (iii) 38.76cm2 (3)42cm ; 30cm (4) 8cm ; 24cm ;Yes ; BEC, BAE and CDE are three triangles drawn between the two parallel"
+  },
+  {
+   "p": 312,
+   "title": "14 - Understanding 3D and 2D Shapes",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Exercise - 1 (Page - 265) Sphere: Foot ball, Cricket ball, Cylinder: Drum, Biscuit pack, Log, Candle Cuboid: Match box, Brick, Biscuit pack Cone : Ice-cream, Joker Cap ;Cube:Dice, Carton (i)Cone: Ice-cream, upper part of a funnel"
+  },
+  {
+   "p": 313,
+   "title": "15 - Symmetry",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": ""
+  },
+  {
+   "p": 315,
+   "title": "INSTRUCTIONS TO TEACHERS",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": ""
+  },
+  {
+   "p": 315,
+   "title": "Dear Teachers!!",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": ""
+  },
+  {
+   "p": 317,
+   "title": "Syllabus",
+   "kind": "heading",
+   "size": 23.0,
+   "snippet": "Multiplication and division of integers (through patterns). Properties of integers (including identities for addition & multiplication, (closure, commutative, associative, inverse, distributive) (through patterns). (examples from whole numb"
+  },
+  {
+   "p": 320,
+   "title": "Academic Standards",
+   "kind": "heading",
+   "size": 23.0,
+   "snippet": "Solves the problems involving four fundamental operations Solves the word problems involving the integers. Used brackets for solving problems to simplify numerical Explains why the division by zero is meaning less. Differentiates and compar"
+  }
+ ]
+}

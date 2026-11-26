@@ -1,0 +1,10 @@
+# Extra Python packages for the explanation-video renderer (backend/lesson_video/, `npm run videos:generate`).
+# Needs the CUDA build of torch from requirements-ai.txt (it also runs on CPU, only slower), and Chrome or Edge
+# installed (they draw the frames). Everything else is local: the voices are Meta MMS-TTS, downloaded once from
+# Hugging Face into the normal cache and then used offline; ffmpeg comes bundled in imageio-ffmpeg.
+transformers>=4.40
+scipy>=1.11
+opencv-python-headless>=4.9
+websockets>=12
+imageio-ffmpeg>=0.5
+num2words>=0.5.13

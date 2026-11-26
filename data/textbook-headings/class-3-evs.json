@@ -1,0 +1,644 @@
+{
+ "pages": 154,
+ "bodySize": 13.0,
+ "scriptOk": true,
+ "headings": [
+  {
+   "p": 2,
+   "title": "THE EXPECTED CHANGE COMES FROM ME",
+   "kind": "heading",
+   "size": 18.0,
+   "snippet": "I always keep a cloth bag with me. I say no to polythene covers. I dont waste water. I store water in containers and use when needed. I save energy. I control pollution. I grow plants and use things made of wood. I separate the dry and wet"
+  },
+  {
+   "p": 2,
+   "title": "Save trees - Grow trees Save water - Conserve water Wash your hands before and after meals Keep the surroundings clean and tidy Protect your health",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": ""
+  },
+  {
+   "p": 3,
+   "title": "WE - OUR ENVIRONMENT",
+   "kind": "heading",
+   "size": 28.5,
+   "snippet": "English, Foreign Languages University (EFLU), Hyderabad Dr. Nannuru Upender Reddy Professor & Head of the Department of Curriculum and Sri B.R. Jagadishwer Goud Principal, DIET, Adilabad Vidya Bhavan Society, Udaypur Dr. Nannuru Upender Red"
+  },
+  {
+   "p": 3,
+   "title": "CLASS - III",
+   "kind": "heading",
+   "size": 20.0,
+   "snippet": "English, Foreign Languages University (EFLU), Hyderabad Dr. Nannuru Upender Reddy Professor & Head of the Department of Curriculum and Sri B.R. Jagadishwer Goud Principal, DIET, Adilabad Vidya Bhavan Society, Udaypur Dr. Nannuru Upender Red"
+  },
+  {
+   "p": 3,
+   "title": "ENVIRONMENTAL STUDIES",
+   "kind": "heading",
+   "size": 23.0,
+   "snippet": "English, Foreign Languages University (EFLU), Hyderabad Dr. Nannuru Upender Reddy Professor & Head of the Department of Curriculum and Sri B.R. Jagadishwer Goud Principal, DIET, Adilabad Vidya Bhavan Society, Udaypur Dr. Nannuru Upender Red"
+  },
+  {
+   "p": 3,
+   "title": "Editors",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "English, Foreign Languages University (EFLU), Hyderabad Dr. Nannuru Upender Reddy Professor & Head of the Department of Curriculum and Sri B.R. Jagadishwer Goud Principal, DIET, Adilabad Vidya Bhavan Society, Udaypur Dr. Nannuru Upender Red"
+  },
+  {
+   "p": 3,
+   "title": "Subject Experts",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Vidya Bhavan Society, Udaypur Dr. Nannuru Upender Reddy Department of Curriculum and Published by Govt. of Telangana, Hyderabad Free Distrubtion by Govt. of T.S. 2020-21"
+  },
+  {
+   "p": 5,
+   "title": "FOREWORD",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Man lives in a society. He follows the traditions, rules and life styles and leads his life. Hence, children should have an understanding of their environment and different societies. They learn about their surroundings through 'Environment"
+  },
+  {
+   "p": 6,
+   "title": "NATIONAL ANTHEM",
+   "kind": "heading",
+   "size": 25.0,
+   "snippet": "Jana-gana-mana-adhinayaka, jaya he Punjab-Sindh-Gujarat-Maratha Vindhya-Himachala-Yamuna-Ganga Uchchhala-jaladhi-taranga. Jana-gana-mangala-dayaka jaya he Jaya he! jaya he! jaya he! Jaya jaya jaya, jaya he!! Pydimarri Venkata Subba Rao"
+  },
+  {
+   "p": 6,
+   "title": "PLEDGE",
+   "kind": "heading",
+   "size": 25.0,
+   "snippet": "Pydimarri Venkata Subba Rao India is my country and all Indians are my brothers and sisters. I love my country and I am proud of its rich and varied heritage. I shall always strive to be worthy of it. I shall give my parents, teachers and e"
+  },
+  {
+   "p": 7,
+   "title": "TEXT BOOK WRITERS",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "SA, ZPHS, Akumalla Sanjamala Mandal Sri Gaddameedi Rathangapani Reddy Moosapet Mandal, Mahabubnagar Dist. SGT, MPUPS, Thakkallapally, SA, GGHS, Nallagutta (New), Chinthapally Mandal, Nalgonda Dist. Smt. Vangipuram Swarna Latha Sri Nallan Ch"
+  },
+  {
+   "p": 7,
+   "title": "CO-ORDINATORS",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Sri Gaddameedi Rathangapani Reddy Moosapet Mandal, Mahabubnagar Dist. Sri Kurella Srinivas, SA, Telugu, ZPHS, Pochampally, Nalgonda Dist. Sri B. KishoreKumar, SGT, UPS, Alawala, Anumala Mandal, Nalgonda Dist. Sri Sayyed Asmadullah, Drawing"
+  },
+  {
+   "p": 7,
+   "title": "ARTISTS",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Sri Kurella Srinivas, SA, Telugu, ZPHS, Pochampally, Nalgonda Dist. Sri B. KishoreKumar, SGT, UPS, Alawala, Anumala Mandal, Nalgonda Dist. Sri Sayyed Asmadullah, Drawing Teacher, GHS, Khazipet, Warangal Dist. Free Distrubtion by Govt. of T."
+  },
+  {
+   "p": 8,
+   "title": "INSTRUCTIONS TO THE TEACHERS",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "Children should understand and adjust to their environment. For this, they have to observe and explore their environment. Hence, the text book on environmental studies at primary level is given the title 'We - Our Environment.'"
+  },
+  {
+   "p": 9,
+   "title": "CLASS - III ENVIRONMENTAL STUDIES - SYLLABUS",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Family, members of the family, Members of the family, Similar Features, Family History, Types of Families. friends and the relations Work done by members in a family Cooperating with each other, Artisans of the Village / City and their need"
+  },
+  {
+   "p": 10,
+   "title": "Competencies that have to be achieved by the children from this Text book",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "The Educational standards to be achieved through the Class - III Text book 'We - Our surroundings' have been given below. These should be achieved by the end of the academic year. The Teaching-Learning process should be carried out with the"
+  },
+  {
+   "p": 11,
+   "title": "INDEX",
+   "kind": "heading",
+   "size": 24.0,
+   "snippet": "10.DIFFERENT TYPES OF HOUSESNovember 14. WHERE ARE THESE PLACED? 16. LET'S GO TO COUNTRYSIDE Free Distrubtion by Govt. of T.S. 2020-21"
+  },
+  {
+   "p": 13,
+   "title": "Observe the picture given below",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "How are the following related ? Free Distrubtion by Govt. of T.S. 2020-21"
+  },
+  {
+   "p": 18,
+   "title": "Do You Know?",
+   "kind": "activity",
+   "size": 13.0,
+   "snippet": "touch and identify the person caught. Untie the hand kerchief if the student identifies In the same way, all students should take turns and cover their eyes and continue playing. Did the students identify everyone when they (blind) use Brai"
+  },
+  {
+   "p": 34,
+   "title": "Different types of games",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "You play different games. Of those some are played by a single person and some are played in groups. Some games require more number of players. Discuss in groups and write down the details of these games in Nikhil, Swetha, Salma, Mary, Sank"
+  },
+  {
+   "p": 34,
+   "title": "Sports equipment / Games material",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Nikhil, Swetha, Salma, Mary, Sankalp and Ajit went to play cricket in the evening. They took bat, ball and wickets along with them. We need material to play certain games. Some games do not require any material. For example \"hide and seek\""
+  },
+  {
+   "p": 35,
+   "title": "Do You Know?",
+   "kind": "activity",
+   "size": 13.0,
+   "snippet": "Ramu, Johny, Gopi, Sreenu, Murali, Sridhar, Mumtaz, Peter, Jabbar and Mastan were playing kabaddi. Disputes arose during the play. They argued over the faults committed. Murali, Johny, Mastan left the game and went home saying they won't pl"
+  },
+  {
+   "p": 35,
+   "title": "Now think ! and say",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Why did the children stop playing the game? What should be done to avoid disputes during Certain games are played with the help of animals. Polo is a All games have rules. We should play games game where the player riding according to the r"
+  },
+  {
+   "p": 41,
+   "title": "Shelter ....................",
+   "kind": "heading",
+   "size": 18.0,
+   "snippet": "Ask your elders where do different kinds of birds live. Free Distrubtion by Govt. of T.S. 2020-21"
+  },
+  {
+   "p": 41,
+   "title": "Shelter .................. Shelter ...............",
+   "kind": "heading",
+   "size": 18.0,
+   "snippet": "Ask your elders where do different kinds of birds live. Free Distrubtion by Govt. of T.S. 2020-21"
+  },
+  {
+   "p": 42,
+   "title": "Migrating birds",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "While playing in the evening Ranga and Vasu saw a flock of cranes flying in the sky. The sky looked beautiful with the birds flying in a row. Vasu said, these cranes are not frequently seen, where do these birds live?. They are seen"
+  },
+  {
+   "p": 42,
+   "title": "How do they move?",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Some animals walk, some crawl, some jump and some swim. The others fly to move from one place to another. For this, they use their legs, wings and sometimes even their tails. Observe the picture given below and identify the animals"
+  },
+  {
+   "p": 43,
+   "title": "Let us do.",
+   "kind": "activity",
+   "size": 14.0,
+   "snippet": "Draw the picture of an animal you like the most in your note book. Divide yourselves into groups of 3. Each group should take a paper and make it One from each group should draw the head and neck of an animal they like. Fold the drawn"
+  },
+  {
+   "p": 44,
+   "title": "Be kind to Animals",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "One day while going to school Kittu saw a puppy groaning with pain. Its leg was wounded. Kittu took the puppy home and showed it to his father. He tied a bandage the wound. Kittu fed the puppy with milk. Puppy felt happy and licked Kittu,"
+  },
+  {
+   "p": 45,
+   "title": "Colour the Butterfly.",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "butterfly ! It looks beautiful when it flies around the flowers. Our surroundings become nice when we see dragonflies fly in the air. We should protect these insects. But, some naughty children break bird's eggs, disturb the nests,"
+  },
+  {
+   "p": 45,
+   "title": "Insects",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Observe the pictures of different insects given below. Say, where you have Free Distrubtion by Govt. of T.S. 2020-21"
+  },
+  {
+   "p": 46,
+   "title": "What happens when insects bite?",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Raju's grandfather got cold and fever. He was taken to the doctor. It was malaria. \"How is malaria caused?\" Raju asked the doctor. Doctor replied that, Malaria was caused by mosquito bite. What precautions should be taken to avoid mosquito"
+  },
+  {
+   "p": 52,
+   "title": "Do all trees look alike?",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Akhila and Salima observed the leaves, branches and stems of various plants in the garden. Some were big in size and some were small. Some plants have smaller leaves while others have longer and broader leaves. Which trees among them have s"
+  },
+  {
+   "p": 53,
+   "title": "Why should we grow trees?",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "There is a mango tree in Akhila's garden. Do you know the uses of a mango tree? Pickles are prepared with mangoes. We eat mangoes. People decorate their houses with the leaves You have learnt the uses of the mango tree. What are the uses of"
+  },
+  {
+   "p": 54,
+   "title": "The trees that do not grow around us",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "We eat different fruits. Some of these trees grow in our area, whereas the other fruit bearing trees may not grow in our area. Akhila likes to eat apples. But she has never seen apple tree. Write down the names of the fruit bearing trees"
+  },
+  {
+   "p": 55,
+   "title": "Water plants, desert plants",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Salima and Akhila went along with their friends to the farm. They saw lotus in the nearby pond . Fisherman, Somaiah told them about lotus. On the way home, Akhila stopped at a plant. She said,\"Look at this plant, how funny it looks! It has"
+  },
+  {
+   "p": 59,
+   "title": "6. BONDING WITH LEAVES",
+   "kind": "heading",
+   "size": 24.0,
+   "snippet": "different and have different kinds of leaves. Have you seen the leaf of a banana tree? How big it is! People eat on it. Have you seen leaves of tamarind tree? How small they are! Have you seen leaves of coconut tree? Think. How do they look"
+  },
+  {
+   "p": 60,
+   "title": "Colourful Leaves",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "There are different crotons in Yousuf's house. They are in different came to Yousuf's house saw the different coloured leaves and was surprised. Ramu observed the leaves of a mango tree. He found that the new leaves were light red in colour"
+  },
+  {
+   "p": 61,
+   "title": "Do you know?",
+   "kind": "activity",
+   "size": 14.0,
+   "snippet": "Leaves of the trees such as almond, mango etc. young leaves are maroon in colour and they become green when they mature. There is a big tree in Robert's school. All children play under the shade of the tree during holidays. Robert observed"
+  },
+  {
+   "p": 61,
+   "title": "Shedding of leaves",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "There is a big tree in Robert's school. All children play under the shade of the tree during holidays. Robert observed that the tree was losing its leaves. Robert was worried on seeing the tree without leaves one day. He began to think,"
+  },
+  {
+   "p": 62,
+   "title": "What should be done with the fallen",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Generally, trees shed the leaves. all the dry leaves and paper etc. every day and throw them into the pit. In the same way the left over food collected after mid day meals is also thrown into the pit later they cover the pit with soil. Do y"
+  },
+  {
+   "p": 62,
+   "title": "Do you know?: leaves?",
+   "kind": "activity",
+   "size": 12.0,
+   "snippet": "Generally, trees shed the leaves. all the dry leaves and paper etc. every day and throw them into the pit. In the same way the left over food collected after mid day meals is also thrown into the pit later they cover the pit with soil. Do y"
+  },
+  {
+   "p": 62,
+   "title": "Compost pit",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "all the dry leaves and paper etc. every day and throw them into the pit. In the same way the left over food collected after mid day meals is also thrown into the pit later they cover the pit with soil. Do you know, why they do this? After a"
+  },
+  {
+   "p": 62,
+   "title": "Leaves as Food",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "When Robert returned home after school, he smelt curry being cooked in the kitchen. When curry leaves and coriander leaves are added to food, it gives good taste and smell. Tell and write the names of the leaves that have good smell."
+  },
+  {
+   "p": 63,
+   "title": "Tell and write the names of some other leafy vegetables you know.",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": ".......................... .......................... .......................... .......................... .......................... .......................... .......................... .......................... ........................"
+  },
+  {
+   "p": 63,
+   "title": "Let's play and identify the leaves",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Collect the leaves of Coriander(dhania), Mint (pudina), eucalyptus (neelagiri), tamarind (chintha), Lemon (Nimma), neem (vepa) and tulasi. Cover the eyes of one student with hand kerchief. Give any leaf to him/her. Ask him/her to identify t"
+  },
+  {
+   "p": 64,
+   "title": "Decorating with leaves",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "You have learnt about different shapes, colours, tastes and smells of Do you know on what occasions houses are decorated with leaves? Have you ever decorated your house with leaves? The picture given below shows how Kamala has decorated her"
+  },
+  {
+   "p": 64,
+   "title": "Colours with leaves",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "It was Harika's birthday. She wore a new dress. She applied henna (gorintaku) on her hands and fingers. She showed the beautiful designs of henna on her hands to all the children in the school. Everyone appreciated it. Free Distrubtion by G"
+  },
+  {
+   "p": 65,
+   "title": "Shapes with leaves",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "You know that leaves are used for decoration! We can also make different shapes with leaves. Robert collected all the fallen leaves from the school ground. He pasted them on a white paper and made a picture. All children saw the diffrent sh"
+  },
+  {
+   "p": 66,
+   "title": "Playing with leaves",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Harika saw Robert playing with wind mill. \"Where did you buy it?\" She asked. \"No, I made it myself,\" replied Robert. \"Teach me too,\" requested Harika. How did Robert make the wind mill? Lets see. Take a dried palm leaf and cut it to the len"
+  },
+  {
+   "p": 71,
+   "title": "Why should we eat food?",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Ravi woke up late. He took a bath hurriedly and rushed to school. As he was getting late, he went to school without having breakfast. How Ravi would have felt in Have you ever attended school without eating food? Do you know why we eat food"
+  },
+  {
+   "p": 71,
+   "title": "Where does our food come from?",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Do you know where does the food we eat come from? We get vegetables and fruits from plants. Similarly, we get milk, eggs and meat from animals. Look at the pictures in the next page. Say what they are. Circle the things that"
+  },
+  {
+   "p": 72,
+   "title": "What are the things that come from plants? What are the things that come from animals?",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Free Distrubtion by Govt. of T.S. 2020-21"
+  },
+  {
+   "p": 74,
+   "title": "Why do we eat cooked food?",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "You have learnt from where the food comes. Now let's learn about cooked and uncooked food. school in the evening. Her friends Roja, Ravi and Ramu also came with her. She asked her mother to give something to eat. Her Mother told"
+  },
+  {
+   "p": 75,
+   "title": "Which utensils are used to cook?",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "We need cooking utensils to cook food in. What cooking utensils are used in Observe the picture given below. Different cooking utensils are hidden in the picture. Fill the dotted vessel with the colour you like. Name the utensils seen."
+  },
+  {
+   "p": 77,
+   "title": "Are all the food items cooked in the same way?",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Nikhil went into the kitchen. His father was cutting brinjal and putting the cut pieces into a bowl of water. \"What are you going to make with brinjal, dad?\" asked Nikhil. Father replied that he was cooking brinjal curry. Nikhil gave tomato"
+  },
+  {
+   "p": 78,
+   "title": "Do you know?",
+   "kind": "activity",
+   "size": 14.0,
+   "snippet": "All vegetables should be cooked only after washing thoroughly. Nutrients are lost if vegetables are washed after chopping. Rice should not be washed a lot before cooking. Water should not be thrown after the rice is cooked. If we do this al"
+  },
+  {
+   "p": 85,
+   "title": "Can everybody eat everything?",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Mahesh brought roasted corncob (mokkajonna kanki)while returning home from school. He tried to feed it to his brother in the cradle. His mother refused this as his brother was an infant and he could not eat it. Then he rushed to his grandfa"
+  },
+  {
+   "p": 90,
+   "title": "Gram panchayat office or Village Secretariat",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "This is Rangapuram's gram panchayat office. The members of gram panchayat do many works like supplying water, cleaning the drains and streets, maintaining street What kind of work does your gram panchayat do? Free Distrubtion by Govt. of T."
+  },
+  {
+   "p": 91,
+   "title": "Post and Telegraph Office (Post Office)",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "This is post and telegraph office. We post the letters,save money, do life insurance etc. through this Have you seen the post box of your village? What do you think would be posted in it? What does the post man do? What is his name?"
+  },
+  {
+   "p": 91,
+   "title": "Primary Health Centre",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "There is a Primary Health Centre in the village with a doctor and few health workers. The health workers create awareness on health and hygiene among the villagers, conduct pulse polio programmes and give medicines to treat minor illnesses"
+  },
+  {
+   "p": 91,
+   "title": "Veterinary Hospital",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "We go to hospital when we suffer from illness. In the same way the cattle is taken to the veterinary Ask and write when the cattle is taken to hospital? What happens if there is no veterinary hospital in your village / locality?"
+  },
+  {
+   "p": 91,
+   "title": "Bank",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "There is a grameena bank in Rangapuram as the population of the village is high. People save their money in the bank. The bank gives loans to the villagers for their needs. They return the money to the bank in instalments. Ask your elders a"
+  },
+  {
+   "p": 92,
+   "title": "School",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "There is an upper primary school in Rangapuram. The students who complete their studies here, go to other village schools to continue their higher studies. What happens if there is no school? Where do your villagers go The water is pumped f"
+  },
+  {
+   "p": 92,
+   "title": "Water tank",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "The water is pumped from the water tank to taps. The water tank is cleaned once a week.Chlorine is mixed with water to purify it. The purified water is released to the taps. We should see that water is not wasted through the taps. The villa"
+  },
+  {
+   "p": 92,
+   "title": "Places of worship",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Observe the pictures given below. What can you see? Who go to these places? What are the places of worship in your village? Who goes to these places? Free Distrubtion by Govt. of T.S. 2020-21"
+  },
+  {
+   "p": 93,
+   "title": "Transport in Rangapuram Village",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "How do we travel to a village? Let us know the transport facilities of What kind of vehicles are there in Rangapuram as in the picture below A bus comes to Rangapuram in the morning and evening. The villagers go to the nearby villages by an"
+  },
+  {
+   "p": 98,
+   "title": "Temporary Residences",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Santosh came to school. He was looking very dull. Joseph asked him the reason for his dullness. Our huts fell down because of strong winds and heavy rains last night, replied Santosh. Where are you staying now? Asked Joseph. They provided t"
+  },
+  {
+   "p": 100,
+   "title": "Do you know?",
+   "kind": "activity",
+   "size": 14.0,
+   "snippet": "This is a boat house. We can find it in cold regions. This find it in Kerala and Kashmir. Free Distrubtion by Govt. of T.S. 2020-21"
+  },
+  {
+   "p": 101,
+   "title": "Roofs of houses",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Do you know about the roofs of the houses? The top portion of a house is called roof. Observe the pictures of various types of roofs given below. Do all the roofs look alike? Some are slanting. The others are flat. How are the"
+  },
+  {
+   "p": 102,
+   "title": "Give reason",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "If the roofs are slanting the water slides and flows down quickly. Hence, the roofs are built slanting. Due to this the water does not stagnate but comes down quickly during rainy season. The roofs of some of the cemented buildings are not"
+  },
+  {
+   "p": 113,
+   "title": "Do you know?",
+   "kind": "activity",
+   "size": 16.0,
+   "snippet": "Free Distrubtion by Govt. of T.S. 2020-21"
+  },
+  {
+   "p": 117,
+   "title": "How nice they are!",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Goutami saw different vegetables and fruits in her relatives house. She thought that they were very nice. She took them and observed with surprise. Do you know, why? They were all made of clay and painted with colours. You can also see"
+  },
+  {
+   "p": 122,
+   "title": "Do you know?",
+   "kind": "activity",
+   "size": 14.0,
+   "snippet": "of dresses. Wearing clothes is important but Cotton clothes are made with wearing clean clothes is more important. We cotton thread. Silk clothes are should wear clean clothes every day after taking made with the thread that comes"
+  },
+  {
+   "p": 123,
+   "title": "Let’s draw the designs",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Any dress looks beautiful due to the designs and colour. We select them by seeing the design and colour. Observe the pictures given below. How are they? Which of them do you like? Why? Do you know, we also can draw the designs."
+  },
+  {
+   "p": 132,
+   "title": "Right side .................................. Left side..................................",
+   "kind": "heading",
+   "size": 18.0,
+   "snippet": "Whose houses are there around your house? Say and Write. Free Distrubtion by Govt. of T.S. 2020-21"
+  },
+  {
+   "p": 133,
+   "title": "Mapping Skills",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "With the help of symbols, say what are there in Ramus village. Draw the route map from Ramus Show the different route maps Information Skills - Project work Collect the particulars of different places present in your street/ village."
+  },
+  {
+   "p": 135,
+   "title": "Why do we need water?",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "We use water for various purposes right from morning to night. Observe the pictures given below. What are the people doing? Free Distrubtion by Govt. of T.S. 2020-21"
+  },
+  {
+   "p": 136,
+   "title": "Is water essential for plants?",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "You have learnt that water is essential for us. Do you know who else needs water? Is water essential for plants? Think.. to know about it , do the following. Take two plants and water only one plant daily. Continue this for one week."
+  },
+  {
+   "p": 136,
+   "title": "Do this and observe what happens.",
+   "kind": "activity",
+   "size": 14.0,
+   "snippet": "Take two plants and water only one plant daily. Continue this for one week. Observe the two plants after one week. Write down the observations and your experiences in the table below. Plants would dry, if there is no water. Hence, we should"
+  },
+  {
+   "p": 137,
+   "title": "Animals also need water",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "One day Madhu came to Kishans house. He found small water containers here and there. When Kishan poured water into them hens came and started drinking. Madhu felt happy on seeing the way hens were drinking water. What do you understand by t"
+  },
+  {
+   "p": 137,
+   "title": "Do you know?",
+   "kind": "activity",
+   "size": 13.0,
+   "snippet": "One day Madhu came to Kishans house. He found small water containers here and there. When Kishan poured water into them hens came and started drinking. Madhu felt happy on seeing the way hens were drinking water. What do you understand by t"
+  },
+  {
+   "p": 137,
+   "title": "What type of water should we drink?",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Madhu and Kishan were playing in the school. Madhu became thirsty. He immediately ran and tried to dip the glass in to the water pot. On seeing this, Kishan advised him not to dip the glass into the water with hands. Why did Kishan ask Madh"
+  },
+  {
+   "p": 137,
+   "title": "Do the experiment and tell what happened.",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Kishan brought two big glass tumblers. He filled both with water. He asked Madhu to dip his hand into the water of one glass. Madhu did the same. What would have happened? You also do the same. Observe how the colour of the water changes wh"
+  },
+  {
+   "p": 139,
+   "title": "Good Habits",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "We get most of the diseases by drinking polluted water. Hence, we should take some precautions. We should have good and clean habits. What are We should take water from the pot with a ladel (Garite) and pour While drinking water the glass s"
+  },
+  {
+   "p": 139,
+   "title": "Is pure water available to all?",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "There is a tap in Rajanis house. They use only the tap water. There is no tap in Venkannas house. They bring water from the road side public tap. See the surroundings of the public tap in the picture. What happens if we bring and drink the"
+  },
+  {
+   "p": 140,
+   "title": "Water Scarcity",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "There is a well in Rajanis her mother tried to get water from the well and dropped the bucket with rope. But the bucket did not touch the water. Though the rope is long it could not reach the water level. Why the water is not reachable? ask"
+  },
+  {
+   "p": 141,
+   "title": "Conservation of water",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Rahim came to Hyderabad during summer holidays. He saw a large pit with water in the back yard of his uncles house. Why is this pit built? he asked his uncle. This is water harvesting pit. During rainy season, to avoid the wastage of rain"
+  },
+  {
+   "p": 151,
+   "title": "Is this the right way to travel?",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Observe the pictures given below. How are the people travelling? What happens when we travel in this manner? Think ... What did you learn from the above pictures? It is dangerous to travel in this manner. We should not travel as shown above"
+  },
+  {
+   "p": 152,
+   "title": "Were the vehicles in the past similar to the ones in the present?",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Nowadays autos, scooters, bicycles, buses, trains, aeroplanes, boats etc. are used for travelling. Were these vehicles present in the past? How did the people in the olden days travel? Ask your elders and grandparents and know about the veh"
+  },
+  {
+   "p": 152,
+   "title": "Can you do this?",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "boxes. Join all the boxes shown in the picture. Fix rubber lids of injection bottles to all the boxes as tyres. Tie a string in front of the boxes. Your toy train is ready to play. Pull the string and play. What other things can"
+  }
+ ]
+}

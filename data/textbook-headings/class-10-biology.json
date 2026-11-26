@@ -1,0 +1,1806 @@
+{
+ "pages": 242,
+ "bodySize": 13.0,
+ "scriptOk": true,
+ "headings": [
+  {
+   "p": 3,
+   "title": "CLASS - 10",
+   "kind": "heading",
+   "size": 21.0,
+   "snippet": "Dr. Kamal Mahendroo,Professor, Dr. Yashodhara Kaneria,Professor, Vidya Bhawan Educational Resource Centre, Vidya Bhawan Educational Resource Centre, Dr. Snigdha Das, Professor, Dr. A. Nagamani,Professor, Vidya Bhawan Educational Resource Ce"
+  },
+  {
+   "p": 6,
+   "title": "Intro ...",
+   "kind": "heading",
+   "size": 25.0,
+   "snippet": "We believe that class-10 education is a key aspect of school education and a turning point in students life. The present tenth class Science textbook in your hands is developed in accordance with the National and State Curriculum Framework"
+  },
+  {
+   "p": 8,
+   "title": "Dear teachers...",
+   "kind": "heading",
+   "size": 15.0,
+   "snippet": "New Science Text Books are prepared in such a way that they develop childrens observation power and research enthusiasm. The official documents of National and State Curriculum Frame works and the Right to Education Act are aspiring to brin"
+  },
+  {
+   "p": 9,
+   "title": "Dear Students...",
+   "kind": "heading",
+   "size": 15.0,
+   "snippet": "Learning science does not mean scoring good marks in the subject. Competencies like thinking logically and working systematically, learned through it,have to be practiced in daily life. To achieve this, instead of memorizing the scientific"
+  },
+  {
+   "p": 11,
+   "title": "INDEX",
+   "kind": "heading",
+   "size": 40.0,
+   "snippet": ""
+  },
+  {
+   "p": 11,
+   "title": "Nutrition",
+   "kind": "heading",
+   "size": 18.0,
+   "snippet": ""
+  },
+  {
+   "p": 11,
+   "title": "Respiration",
+   "kind": "heading",
+   "size": 18.0,
+   "snippet": ""
+  },
+  {
+   "p": 11,
+   "title": "Transportation",
+   "kind": "heading",
+   "size": 18.0,
+   "snippet": ""
+  },
+  {
+   "p": 11,
+   "title": "Excretion",
+   "kind": "heading",
+   "size": 18.0,
+   "snippet": ""
+  },
+  {
+   "p": 11,
+   "title": "Coordination",
+   "kind": "heading",
+   "size": 18.0,
+   "snippet": ""
+  },
+  {
+   "p": 11,
+   "title": "Reproduction",
+   "kind": "heading",
+   "size": 18.0,
+   "snippet": ""
+  },
+  {
+   "p": 11,
+   "title": "Coordination in life processes",
+   "kind": "heading",
+   "size": 18.0,
+   "snippet": ""
+  },
+  {
+   "p": 11,
+   "title": "Heredity and Evolution",
+   "kind": "heading",
+   "size": 18.0,
+   "snippet": ""
+  },
+  {
+   "p": 11,
+   "title": "Our environment",
+   "kind": "heading",
+   "size": 18.0,
+   "snippet": ""
+  },
+  {
+   "p": 11,
+   "title": "Natural Resources",
+   "kind": "heading",
+   "size": 18.0,
+   "snippet": ""
+  },
+  {
+   "p": 12,
+   "title": "OUR NATIONAL ANTHEM",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Pydimarri Venkata Subba Rao"
+  },
+  {
+   "p": 12,
+   "title": "Jana-gana-mana-adhinayaka, jaya he Bharata-bhagya-vidhata. Punjab-Sindh-Gujarat-Maratha Dravida-Utkala-Banga Vindhya-Himachala-Yamuna-Ganga Uchchhala-jaladhi-taranga. Tava shubha name jage, Tava shubha asisa mage, Gahe tava jaya gatha, Jana-gana-mangala-dayaka jaya he Bharata-bhagya-vidhata. Jaya he! jaya he! jaya he! Jaya jaya jaya, jaya he!!",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Pydimarri Venkata Subba Rao"
+  },
+  {
+   "p": 12,
+   "title": "PLEDGE",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Pydimarri Venkata Subba Rao"
+  },
+  {
+   "p": 13,
+   "title": "Autotrophic Nutrition",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "We know that autotrophs are the organisms capable of using light energy to synthesize chemical compounds. They acquire nutrients like mineral salts and water from the soil as well as some gases from the air. They are capable of producing co"
+  },
+  {
+   "p": 14,
+   "title": "Photosynthesis",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Photosynthesis is the process by which plants containing the green pigment chlorophyll build up complex organic molecules from simple inorganic ones, using sun light as an energy source. The process of photosynthesis is very complex."
+  },
+  {
+   "p": 15,
+   "title": "Activity-1: Presence of starch (a type of carbohydrate) in leaves",
+   "kind": "activity",
+   "size": 16.0,
+   "snippet": "Let us take a leaf from a plant (soft and thin leaves and well exposed Arrange apparatus as shown in Fig-2(a). Take methylated spirit in a test tube and put the leaf in it."
+  },
+  {
+   "p": 16,
+   "title": "Water and Photosynthesis",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "In class VII we have already studied how Von Helmont found that the water is essential for the increase of plant mass. He did not know about photosynthesis then. Later, it was found that increase in plant body mass or material occurred due"
+  },
+  {
+   "p": 16,
+   "title": "Air and Photosynthesis",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Let us discuss an experiment on photosynthesis. This one helps us to find out about the role of air in the process of photosynthesis. It is interesting to learn about the experiment which is one of the several milestones in the gradual deve"
+  },
+  {
+   "p": 17,
+   "title": "Activity-2: Carbondioxide is necessary for Photosynthesis (Mohl’s half leaf experiment)",
+   "kind": "activity",
+   "size": 16.0,
+   "snippet": "We need a destarched plant to start with. We need to keep the plant in the dark for nearly three days to remove the starch (destarch). By placing the plant in dark the starch is removed from the leaves. Arrange the apparatus as shown in the"
+  },
+  {
+   "p": 18,
+   "title": "Light and Photosynthesis",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "In Priestleys time, scientists didnt understand about energy, but later on much was discovered about it. If energy is released when carbon dioxide and water is formed by combining oxygen with carbon and hydrogen, then what about the reverse"
+  },
+  {
+   "p": 19,
+   "title": "Lab Activity",
+   "kind": "activity",
+   "size": 16.0,
+   "snippet": "Materials required : Beaker (2), funnel (2), test tubes (2), Hydrilla (any other acquatic submerged plant), black paper, bucket-full of water, incense stick, match box. Arrange the apparatus as shown in the Fig-5 and make two identical"
+  },
+  {
+   "p": 19,
+   "title": "Experiment to observe oxygen is evolved during photosynthesis: in the presence of light",
+   "kind": "activity",
+   "size": 14.0,
+   "snippet": "Materials required : Beaker (2), funnel (2), test tubes (2), Hydrilla (any other acquatic submerged plant), black paper, bucket-full of water, incense stick, match box. Arrange the apparatus as shown in the Fig-5 and make two identical"
+  },
+  {
+   "p": 20,
+   "title": "Activity-3: Sunlight is necessary to form starch in green plants",
+   "kind": "activity",
+   "size": 16.0,
+   "snippet": "Take a potted plant with destarched leaves. Remember the process of destarching leaves mentioned in activity-1. Cover one of its leaves with black paper on which a design is cut. Fix the paper on the leaf in such a manner that light does no"
+  },
+  {
+   "p": 20,
+   "title": "Chlorophyll and Photosynthesis",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Ingenhousz wanted to find out more about photosynthesis and carried out several other experiments. He proposed that only green plant parts could carry out the process of photosynthesis. What about plants having coloured leaves? How is it th"
+  },
+  {
+   "p": 21,
+   "title": "Where does Photosynthesis take place?",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Try to name some parts where you think photosynthesis occurs. Where is chlorophyll and other pigments present in the plant? Do you think the new reddish leaves of plants also carry out The exact location of the photosynthetic part or a part"
+  },
+  {
+   "p": 23,
+   "title": "Mechanism of Photosynthesis",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "In this reaction light plays a key role. A series of chemical reactions occur in a very quick succession initiated by light and therefore the phase is technically called the photochemical phase or light dependent reaction. The light reactio"
+  },
+  {
+   "p": 23,
+   "title": "1. Light dependent reaction",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "In this reaction light plays a key role. A series of chemical reactions occur in a very quick succession initiated by light and therefore the phase is technically called the photochemical phase or light dependent reaction. The light reactio"
+  },
+  {
+   "p": 23,
+   "title": "2. Light independent reaction",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "This reaction does not require the presence of light and extension of the phases after day time may occur in some plants. This is also called dark reaction. But the term dark reaction does not mean that it occurs when it is dark at night. I"
+  },
+  {
+   "p": 23,
+   "title": "Heterotrophic Nutrition",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "In the living world all organisms are capable of surviving under different conditions and acquring their food in different ways. We have studied about organisms that can capture light to produce their food. These are autotrophic in nature."
+  },
+  {
+   "p": 24,
+   "title": "How do organisms obtain their nutrition",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Depending on the type and availability of food organisms can adapt to a range of strategies of food intake and use. Some organisms break down the food materials outside the body and then absorb it. For example, mold, yeast, mushrooms etc. w"
+  },
+  {
+   "p": 24,
+   "title": "Parasitic nutrition in Cuscuta",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Dodder (genus : Cuscuta) is a leafless, twining, parasitic plant belongs to morning glory family (Convolvulaceae). The genus contains about 170 twining species that are widely distributed throughout the temperate and tropical regions of the"
+  },
+  {
+   "p": 25,
+   "title": "Nutrition in Human Beings",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Human digestive system is very complex in nature. Different parts are involved and perform different functions by using various digestive juices and Let us observe the figure of digestive The alimentary canal is basically a long"
+  },
+  {
+   "p": 25,
+   "title": "Passage of food through alimentary canal or gut",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Food is cut and crushed by our teeth in the mouth and mixed with saliva to make it wet and slippery lump called bolus (This process is called as mastication). This bolus is suitable to pass through oesophagus. Saliva is secreted by three"
+  },
+  {
+   "p": 27,
+   "title": "Activity-4: Studying the enzymes chart",
+   "kind": "activity",
+   "size": 16.0,
+   "snippet": "Let us study the chart showing different enzymes and digestive juices Name the enzymes which act on carbohydrates? Which juice contains no enzymes? What are the end products of fats? What are the enzymes that act on proteins?"
+  },
+  {
+   "p": 28,
+   "title": "Flow chart of human digestive system",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "What do you think about the necessity of the process of digestion? What are its major steps? The human alimentary canal usually functions remarkably well considering how badly we treat it on occasions! Sometimes it rebels, and"
+  },
+  {
+   "p": 28,
+   "title": "Health aspects of the alimentary canal",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "The human alimentary canal usually functions remarkably well considering how badly we treat it on occasions! Sometimes it rebels, and we either feel sick or have indigestion. Vomiting is the bodys method of ridding itself of unwanted or har"
+  },
+  {
+   "p": 29,
+   "title": "Diseases due to malnutrition",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Food helps to maintain life processes. Our diet should be a balanced one which contains proper amount of carbohydrates, proteins, vitamins, mineral salts and fats. Two third of world population is affected by food related diseases. Most of"
+  },
+  {
+   "p": 30,
+   "title": "Vitamin deficiency diseases",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Vitamins are organic substances. They are micro nutrients required in small quantities. Actually vitamins are not synthesised in the body, we do not generally suffer from vitamin deficiency. The other is bacteria present in the intestine th"
+  },
+  {
+   "p": 36,
+   "title": "Discovery of gases and respiration",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "The term respiration came into use, a century after the word breathing was used, way back in the 14th century. It was used much before people knew that air is a mixture of gases. They hardly knew anything about all the life processes that t"
+  },
+  {
+   "p": 38,
+   "title": "Steps in Respiration",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "There are no strict demarcations of steps involved in the process of respiration. It is a very complex process of several physical and biochemical processes. But for a general understanding on what goes on, we shall study under the followin"
+  },
+  {
+   "p": 38,
+   "title": "Breathing",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "In the previous classes we did experiments to find out what was there in the air we breathe out. We had seen that in a set up with lime water, it turned milky white fast as we breathe out into it as compared to a similar set up in which nor"
+  },
+  {
+   "p": 39,
+   "title": "Pathway of air",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Let us observe the pathway of air from nostril to alveolus."
+  },
+  {
+   "p": 41,
+   "title": "Think and discuss",
+   "kind": "activity",
+   "size": 13.0,
+   "snippet": "What will happen if the respiratory tract is not moist? Are both lungs similar in size? Why are alveoli so small and uncountable in number? Epiglottis diverts air to Epiglottis diverts food mass From the nasal cavity, the air goes"
+  },
+  {
+   "p": 41,
+   "title": "Epiglottis and passage of air",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Epiglottis diverts air to Epiglottis diverts food mass From the nasal cavity, the air goes away from opening of larynx into the pharynx. There is a tricky problem here. From the pharynx there are two passages, beginning with nearly"
+  },
+  {
+   "p": 41,
+   "title": "Activity-1",
+   "kind": "activity",
+   "size": 16.0,
+   "snippet": "Keep your palm around an inch away from your nose, feel you are breathing out, do not remove it until you have finished the activity. Breathe steadily for 1-2 minutes. Now take a piece of any fruit, chew and before swallowing it keep the fi"
+  },
+  {
+   "p": 42,
+   "title": "Mechanism of respiration in human beings",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "We know that breathing is the process of inhaling and exhaling. The organs involved are mainly the lungs. You cant see your lungs, but its easy to feel them in action. Put your hands on your chest and breathe in very deeply. You will feel y"
+  },
+  {
+   "p": 43,
+   "title": "Gaseous Exchange (alveoli to capillaries)",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Gaseous exchange takes place within the lungs by diffusion from the alveoli to blood capillaries and vice versa. The carbondioxide in the blood is exchanged for oxygen in the alveoli. These tiny air sacs in the lungs are numerous and only o"
+  },
+  {
+   "p": 44,
+   "title": "Transportation of gases",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "We know that air is a mixture of gases, that fills the lungs and the alveoli when that enters our body. The relative amount of different gases in air and their combining capacity with haemoglobin and other substances in blood determine thei"
+  },
+  {
+   "p": 45,
+   "title": "Gaseous exchange (capillaries to cells and back)",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "In the capillaries over the tissues, haemoglobin meets a very different environment. The tissue cells are continuously using oxygen, hence, the concentration of oxygen is quite low in them. It might be only one third of that in the lungs. A"
+  },
+  {
+   "p": 45,
+   "title": "Cellular respiration",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "The term cellular respiration refers to the pathway by which cells release energy by breaking the chemical bonds of glucose molecules. Thus cellular respiration is the essential processes of life. So living cells must carry out cellular res"
+  },
+  {
+   "p": 46,
+   "title": "Can energy be released without oxygen?",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "After undergoing strenous exercise, we feel pain in muscles. Does adequate oxygen reach the muscles? What is being formed in the muscles?"
+  },
+  {
+   "p": 48,
+   "title": "Anaerobic respiration",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "We have found that living things produce carbon dioxide and give out energy. If these processes are caused by an oxidation process, what happens if the oxygen supply is cut off? If human muscles can go on releasing energy when they are shor"
+  },
+  {
+   "p": 49,
+   "title": "Lab Activity: Experiments with yeast",
+   "kind": "activity",
+   "size": 16.0,
+   "snippet": "To test this idea we can see whether it is possible to detect any rise in temperature and the production of carbon dioxide, when living organisms are kept away from a supply of oxygen. Yeast grows rapidly if it is supplied with"
+  },
+  {
+   "p": 49,
+   "title": "Fermentation",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Let us recall maida dough and yeast powder activity that you performed in class VIII in the chapter The story of microorganisms. Why volume of the dough has increased? Which gas released in that reaction? If yeast and sugar solution are lef"
+  },
+  {
+   "p": 50,
+   "title": "Respiration versus combustion",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Lavoisier around the late 18thcentury, through a series of carefully performed experiments, came to the opinion that respiration was a process like combustion. He wrote in a compilation in 1783, respiration is a combustion process. It is a"
+  },
+  {
+   "p": 50,
+   "title": "Activity-2: Observing changes during combustion of glucose",
+   "kind": "activity",
+   "size": 16.0,
+   "snippet": "Arrange apparatus as shown in the Fig-13 and heat the test tube over a flame. Does the glucose in the test tube melt? What happens if you heat When glucose burns, carbon dioxide and water are produced and energy is released as heat."
+  },
+  {
+   "p": 51,
+   "title": "Heat production by living organisms",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Heat production was a feature of burning glucose or sugar as you observed earlier. Living animals and plants usually produce energy in the We feel warm when we wear sweater in winter season. We know that sweater prevents loss of heat energy"
+  },
+  {
+   "p": 51,
+   "title": "Evolution in gases exchanging system",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Exchange of gases is a common life process in all living organisms, but it is not same in all. Single celled organisms Amoeba or multicellular organisms like Hydra, Planaria, roundworms and earthworms obtain oxygen and expel carbon dioxide"
+  },
+  {
+   "p": 52,
+   "title": "Respiration in Plants",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "You already know about stomata in leaf where gaseous exchange takes place in plants. There are other areas on the plant body as well through which gaseous exchange take place like surface of roots, lenticels on stem etc. (Fig showing stomat"
+  },
+  {
+   "p": 52,
+   "title": "Conduction within the plant",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "The stomatal openings lead to a series of spaces between the cells inside the plant. Which form a continuous network all over the plant. The spaces are very large in the leaves, much smaller in other parts of the plant. The air spaces are l"
+  },
+  {
+   "p": 53,
+   "title": "Aeration of roots",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Most plants can aerate their roots by taking in the oxygen through the lenticels or through the surface of their root hairs (as their walls are very thin). They obtain oxygen from the air spaces existing between the soil particles. But, pla"
+  },
+  {
+   "p": 53,
+   "title": "Activity-3",
+   "kind": "activity",
+   "size": 16.0,
+   "snippet": "Take a handful of moong or Bengal gram seeds. Soak the seeds in water a day before. Keep these soaked seeds in a cloth pouch and tie with a string tightly. Keep the cloth pouch in a corner of your class room. Next day collect the sprouts/ g"
+  },
+  {
+   "p": 54,
+   "title": "Activity-4",
+   "kind": "activity",
+   "size": 16.0,
+   "snippet": "Take sprouts which were prepared for above activity in a thermosflask. Remove the lid and prepare a cork (with thermocol, or rubber or any other material) through which you can bore a hole to insert a thermometer. Take care that the bulb of"
+  },
+  {
+   "p": 54,
+   "title": "Photosynthesis versus Respiration",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Plants carry out photosynthesis, which means that they produce their own food from atmospheric CO2 using light energy from the sun. This process is a complex series of steps involving the conversion of light energy into chemical energy, whi"
+  },
+  {
+   "p": 59,
+   "title": "Pranayama - The art of breathing",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "It is wonder to know that only human beings have to learn how to breath. Our lungs are divided into lobes. At each breath we will inhale or exhale only 500ml of air. Where as our lung capacity is approximately 5800ml. So most of the time"
+  },
+  {
+   "p": 61,
+   "title": "Activity-1",
+   "kind": "activity",
+   "size": 16.0,
+   "snippet": "Keep your index and middle fingers on your wrist below the thumb as shown in the Fig-1. You feel something pushing your fingers rhythmically up and down. Now let us count the rhythm which is called the pulse, for a minute. Now stand up and"
+  },
+  {
+   "p": 61,
+   "title": "Activity-2",
+   "kind": "activity",
+   "size": 16.0,
+   "snippet": "We see that pulse rate varies from person to person and situation to situation. When you are afraid or excited the pulse rate goes up. Observe your pulse rate while climbing stairs, running, etc. There is a relationship between the pulse ra"
+  },
+  {
+   "p": 62,
+   "title": "Activity-3",
+   "kind": "activity",
+   "size": 16.0,
+   "snippet": "Let us make our own Stethoscope. Make a paper tube 10 inch long and one inch in diameter. Keep one end of it at your ear and the other end on the chest of your friend, so that your friends heartbeat is audible to you. Listen carefully and c"
+  },
+  {
+   "p": 63,
+   "title": "Lab Activity",
+   "kind": "activity",
+   "size": 16.0,
+   "snippet": "Aim: Observation of the internal structure of the mammalian heart. Material required: Freshly collected specimen of heart of sheep or goat from the butcher. Soda straws, used pen refils, sharp and long blade or scalpel, tray, a jug of water"
+  },
+  {
+   "p": 63,
+   "title": "Internal structure of the heart",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Keep the heart in the tray in such a way that a large arch like tube faces upwards. This is the ventral side."
+  },
+  {
+   "p": 65,
+   "title": "Blood vessels and circulation",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Let us study how we came to know about the structure and functions"
+  },
+  {
+   "p": 68,
+   "title": "Arteries and Veins",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Arteries carry blood from the heart to body parts. Veins carry blood from body organs to heart. Let us observe the structural and functional differences between arteries and veins [see Fig-9(a) and 9(b)]. Blood capillaries are the microscop"
+  },
+  {
+   "p": 68,
+   "title": "Blood capillaries",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Blood capillaries are the microscopic vessels made of single layer of cells. They allow diffusion of various substances. The leucocytes (WBC) can squeeze out of the capillary wall. They establish continuity between Now fill in the following"
+  },
+  {
+   "p": 69,
+   "title": "Activity-4",
+   "kind": "activity",
+   "size": 16.0,
+   "snippet": "Let us perform the following activities to observe arteries and veins Sit on a table with one leg dangling and the other resting on it so that the back of one knee rests on the knee of the other. After a time you will see and"
+  },
+  {
+   "p": 69,
+   "title": "Think and discuss",
+   "kind": "activity",
+   "size": 13.0,
+   "snippet": "Artery walls are very strong and elastic. why? Why we compare arteries like tree which divides into smaller and smaller The lumen size is bigger in vein when compared with artery. Why? The human heart starts beating around 21st day during t"
+  },
+  {
+   "p": 69,
+   "title": "The cardiac cycle",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "The human heart starts beating around 21st day during the embryonic development (refer reproduction chapter). If it stops beating, it results in the death of a person. One contraction and one relaxation of atria and ventricles is"
+  },
+  {
+   "p": 71,
+   "title": "Single and double circulation",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "We know that blood flows in the blood vessels. To keep the blood moving the heart pumps it continuously. The blood that is pumped by the heart reaches the body parts and comes back to the heart. But course taken by the blood is not the same"
+  },
+  {
+   "p": 71,
+   "title": "Lymphatic system",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Have you ever observed what happened to your feet after overnight journey, in sitting position without moving? We feel that our foot wear is little tight. In elders it will be clear that the lower part of the legs will be swollen. This stag"
+  },
+  {
+   "p": 72,
+   "title": "Evolution of the transport (circulatory) system",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "When the unicellular organisms separated themselves from the sea with the formation of the limiting membrane, the problem of transportation arose. The nature has found the solution, by creating a microscopic ocean which has its own currents"
+  },
+  {
+   "p": 73,
+   "title": "Blood pressure (B.P.)",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Movement of blood through the network of vessels requires a great deal of pressure. The pressure provided by the heart is at its highest when the ventricles contract, forcing the blood out of the heart into the arteries. Then there is a dro"
+  },
+  {
+   "p": 74,
+   "title": "Coagulation of blood",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "You know that when you get an injury, the blood flows out of the wound for only a short time. Then the cut is filled with a reddish solid material. This solid is called a blood clot. If blood did not clot, anyone with even a"
+  },
+  {
+   "p": 75,
+   "title": "How is water absorbed?",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "We know that roots absorb water with minerals from soil. What is the mechanism behind this? Are roots directly in contact with water? To perform this activity, you need to germinate bajra or mustard seeds."
+  },
+  {
+   "p": 75,
+   "title": "Activity-5: Absorbing root hairs",
+   "kind": "activity",
+   "size": 16.0,
+   "snippet": "To perform this activity, you need to germinate bajra or mustard seeds."
+  },
+  {
+   "p": 77,
+   "title": "Activity-6: What is root pressure",
+   "kind": "activity",
+   "size": 16.0,
+   "snippet": "Take a regularly watered potted plant and cut the stem portion 1 cm above the ground level. Then connect a glass tube by means of strong rubber tubing as shown in the figure. The size of glass tube should be equal to the size of the stem. T"
+  },
+  {
+   "p": 77,
+   "title": "The mechanism of water movement in plants",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "We have seen that there is a push from below due to root pressure on the columns of water in the xylem vessels, but this is seldom high and in some seasons it is nil. How does the water reach 180 metres high to the top of a tree like a euca"
+  },
+  {
+   "p": 78,
+   "title": "Transport of mineral salts",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "You know that mineral salts are necessary for plant nutrition (micro and macro nutrients) and that they are obtained from the soil solution through the root hairs. The salts are in the form of electrically charged ions. Sodium chloride (NaC"
+  },
+  {
+   "p": 79,
+   "title": "Transport of materials in plants",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Food such as sugar is synthesised in the green parts of plants, mainly the leaves, but this food has to be transported to all the living cells, especially to actively growing cells and the cells which stores food. The veins of a leaf consis"
+  },
+  {
+   "p": 83,
+   "title": "The rhesus factor",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "There is another antigen of red blood cells which is present in 85% of the people of Britain, this is known as the Rhesus factor, as it was first discovered in Rhesus monkeys. People who have this are said to be Rhesus positive (Rh+). Those"
+  },
+  {
+   "p": 84,
+   "title": "Thalassemia",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Thalassemia is a group of inherited blood disorders characterized by mild to severe anaemia caused by haemoglobin deficiency in the red blood cells. In individuals with thalassemia, the production of the oxygen carrying blood pigment haemog"
+  },
+  {
+   "p": 84,
+   "title": "Facts about Thalassemia",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Thalassemia is a serious Inherited Blood Disorder. 4.5% of world population (250 million) suffering with thalassemia minor. About 35 million Indians are carriers of the abnormal Gene for Thalassemia. It is estimated that about 1,00,000 infa"
+  },
+  {
+   "p": 85,
+   "title": "Treatment",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Thalassemia major should be diagnosed as early as possible in order to prevent growth restriction, fragile bones and infections in the first year of life. The infants haemoglobin levels and development should therefore be monitored closely."
+  },
+  {
+   "p": 87,
+   "title": "Excretion in Human Beings",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "A number of reactions take place during various metabolic activities. Many useful substances and energy are produced. At the same time many other things happen such as, toxic wastes may be produced, water content may increase, ionic balance"
+  },
+  {
+   "p": 89,
+   "title": "Excretory System in Human being",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "In human beings excretion mainly occurs through a urinary or excretory system it consists of a pair of kidneys, a pair of ureters, urinary bladder and urethra, as shown in the fig-4. Now let us observe external and internal features of a ki"
+  },
+  {
+   "p": 89,
+   "title": "Lab Activity",
+   "kind": "activity",
+   "size": 16.0,
+   "snippet": "Materials required: Freshly collected specimen of sheep/goats kidney from the butcher or 3D Model of a kidney, sharp blade/scalpel, tray and a Procedure for observation: Before bringing the kidney to the lab wash it thoroughly so that, bloo"
+  },
+  {
+   "p": 90,
+   "title": "1. Kidneys",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "In Human beings there is a pair of bean shaped, reddish brown structures in the abdominal cavity attached to dorsal body wall (Fig-3) one on either side of the back bone. These are kidneys. The right kidney is placed slightly"
+  },
+  {
+   "p": 92,
+   "title": "Mechanism of urine formation",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Formation of urine involves different stages. They are 4. Formation of concentrated urine. 1. Glomerular filtration : The which blood flows into glomerulus, it is filtered under high pressure. As a result waste materials along with some"
+  },
+  {
+   "p": 92,
+   "title": "2. Ureters",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "There are a pair of whitish, narrow distensible and muscular tubes of 30cm length. Each ureter arises from hilus of the kidney. It moves"
+  },
+  {
+   "p": 93,
+   "title": "3. Urinary bladder",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "It is a median, pear shaped and distensible sac. It is situated in the pelvic region on the ventral side of the rectum in the abdomen. It stores urine brought by two ureters. The storage capacity of urinary bladder is It is a tube that take"
+  },
+  {
+   "p": 93,
+   "title": "4. Urethra",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "It is a tube that takes urine from urinary bladder to outside. The opening of urinary bladder into urethra is guarded by a ring of muscles or sphincter. Urethra is 4 cm long in females open to vestibule and in males it is about"
+  },
+  {
+   "p": 93,
+   "title": "Micturition",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "The urine is temporarily stored in the bladder. There are two sets of circular sphincter muscles in the bladder. When the bladder is filling up both these sets of muscles are constricted, so the exit is closed. However as the pressure of th"
+  },
+  {
+   "p": 93,
+   "title": "Think and discuss",
+   "kind": "activity",
+   "size": 13.0,
+   "snippet": "Do cells need excretion? Why are we advised to take sufficient water? Why do some children pass urine during sleep at night until 15 or 16 years of age?"
+  },
+  {
+   "p": 94,
+   "title": "Composition of urine",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "It is a transparent fluid produced by urinary system. Composition of normal urine varies considerably depending on several factors for instance taking a protein rich diet will result in more formation of urea in the urine. This is because t"
+  },
+  {
+   "p": 94,
+   "title": "Dialysis Machine (Artificial kidney)",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Kidneys are vital organs for survival. Several factors like infections, injury, very high blood pressure, very high blood sugar or restricted blood flow to kidneys. This leads to accumulation of poisonous wastes in the body and leads to dea"
+  },
+  {
+   "p": 95,
+   "title": "Kidney transplantation",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "The best long term solution for kidney failure (acute renal failure) is Kidney transplantation. A functioning kidney is used in transplantation from a donor preferably a close relative. The kidney that is received by a recipient"
+  },
+  {
+   "p": 95,
+   "title": "Other pathways of excretion (accessory excretory organs)",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "You have learnt about kidney, chief excretory organ of our body. What are the other excretory organs of human Lungs, skin, liver and large intestine have their own specific functions but carry out excretion as a Lungs: In respiratory proces"
+  },
+  {
+   "p": 96,
+   "title": "Excretion in other organisms",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Different organisms use varied strategies in excretion. Specific excretory organs are absent in unicellular organisms. These organisms remove waste products by simple diffusion from the body surface into the surrounding water. Fresh water o"
+  },
+  {
+   "p": 97,
+   "title": "Excretion and release of substances in plants",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Do plants excrete like animals? We are amazed to answer such type of questions. You are aware that a variety of end products are formed during metabolism and these nitrogenous wastes are important. Plants does not have specific organs to"
+  },
+  {
+   "p": 97,
+   "title": "Think and discuss",
+   "kind": "activity",
+   "size": 13.0,
+   "snippet": "Why are weeds and wild plants not affected by insects and pests? Some of the plants secrete chemicals when injured. These chemicals seal the wound and help the plant to recover from an injury. Some of the plants release attractants for oth"
+  },
+  {
+   "p": 100,
+   "title": "Excretion Vs Secretion",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Excretion and secretion are the same in nature. Since both are involved in passage or movement of materials. Both processes move and eliminate unwanted components from the body. Excretion is the removal of materials from a living being, whi"
+  },
+  {
+   "p": 105,
+   "title": "Organ donation - A gift for life",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "DC correspondent, Hyderabad, So many patients are waiting for suitable organ due to failure of vital organs. In Hyderabad where there are kidney transplantation facilities minimum 25 Five organs of 18 year old patients per hospital are wait"
+  },
+  {
+   "p": 107,
+   "title": "Responding to stimuli",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "What helps us to respond to such signals of change? Why does the living body respond to such signals? All living organisms respond to stimuli. The cat may be running because it saw a mouse. Plants grow towards the sunlight. We start sweatin"
+  },
+  {
+   "p": 107,
+   "title": "Activity-1: Holding a falling stick",
+   "kind": "activity",
+   "size": 16.0,
+   "snippet": "Take a long scale or stick at least around  meter. Keep your fingers in holding position as shown in fig-1 . Ask your friend to hold the stick / scale near the end and let the other end be suspended between your fingers. Let there be a very"
+  },
+  {
+   "p": 108,
+   "title": "Integrating pathways - Nervous coordination",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "The Greeks believed that all functions of the body were controlled by the brain since damage to that organ produced remarkable changes in behaviour. They had very little idea on how such control could be exercised Though Galen, a Greek phys"
+  },
+  {
+   "p": 108,
+   "title": "Structure of nerve cell",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Observe the permanent slide of nerve cell or neuron under microscope draw and label its parts, compare with the following diagram. Each nerve cell consists of a cell body with a prominent nucleus. There are fine projections mainly of two ty"
+  },
+  {
+   "p": 108,
+   "title": "Activity-2",
+   "kind": "activity",
+   "size": 16.0,
+   "snippet": "Observe the permanent slide of nerve cell or neuron under microscope draw and label its parts, compare with the following diagram. Each nerve cell consists of a cell body with a prominent nucleus. There are fine projections mainly of two ty"
+  },
+  {
+   "p": 109,
+   "title": "Pathways: From stimulus to response",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "In the holding stick activity you observed that there is coordination between eye, ear and fingers. Different pathways are taken by nerves to bring about this coordinated activity. On the basis of pathways followed, nerves are classified ma"
+  },
+  {
+   "p": 110,
+   "title": "Activity-3: Knee jerk reflex",
+   "kind": "activity",
+   "size": 16.0,
+   "snippet": "Cross the legs, in a seated position, so that the lower half of the uppermost leg hangs freely over the other. Strike the area below the knee cap sharply, while firmly grasping the front part of the thigh with the other hand. Note the"
+  },
+  {
+   "p": 111,
+   "title": "Do you know ?",
+   "kind": "activity",
+   "size": 16.0,
+   "snippet": "The existence of the knee jerk was first noted in 1875. At first it was doubted whether a nervous reflex was involved at all. But it was discovered that if, in an anaesthetized monkey where spinal nerves supplying the limb were cut, the kne"
+  },
+  {
+   "p": 111,
+   "title": "The reflex arc",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "nineteenth century the reflex was understood in terms of pathways. Picking up information of a stimulus to generate a response involves a pathway from detectors to brain or spinal cord or a set of nerve cell heads near spinal cord"
+  },
+  {
+   "p": 112,
+   "title": "Do you know ?",
+   "kind": "activity",
+   "size": 16.0,
+   "snippet": "Nerve transmission from stimulus to a response can occur at a maximum speed of about 100 meters per second. Think of any action and try to make a sketch of the reflex arc. The voluntary and involuntary actions in our body are controlled by"
+  },
+  {
+   "p": 112,
+   "title": "Central Nervous System (CNS)",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Central nervous system includes brain and spinal cord. It coordinates all neural functions. When compare to body weight human brain quite large as compared to several other animals. The brain is present in the hard bony box like structure c"
+  },
+  {
+   "p": 112,
+   "title": "Brain",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "When compare to body weight human brain quite large as compared to several other animals. The brain is present in the hard bony box like structure called cranium. It is covered by three layers called the meninges. The meninges are continuou"
+  },
+  {
+   "p": 114,
+   "title": "Do you know ?",
+   "kind": "activity",
+   "size": 16.0,
+   "snippet": "An adult brain weighs approximately 1400g. Though the brain comprises little more than 2% the bodys weight, it uses 20% of the whole body energy. An average adult male brain weighs about 1375g and female 1275g. Spinal cord extends from the"
+  },
+  {
+   "p": 114,
+   "title": "Spinal Cord",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Spinal cord extends from the back of the hind brain(Medulla oblongata) to the back of the stomach or lumbar region, through the neural canal of the vertebral column. It is almost cylindrical in shape. Unlike the brain, the white matter is t"
+  },
+  {
+   "p": 114,
+   "title": "Do you know ?",
+   "kind": "activity",
+   "size": 16.0,
+   "snippet": "Scientists have been able to trace out the nerves that originate from brain called cranial nerves and those that originate from spinal cord called spinal nerves. There are 12 pairs of cranial nerves which arise from the brain. There are 31"
+  },
+  {
+   "p": 114,
+   "title": "Peripheral nervous system",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "types of connections or roots  One to the back or dorsal side and other to front or the ventral side of cord. The experimental work of two men, Charles"
+  },
+  {
+   "p": 115,
+   "title": "Autonomous Nervous System",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "The PNS can involuntarily control several functions of regions like our internal organs, blood vessels, smooth and cardiac muscles.So it is called autonomous nervous system. It has voluntary control as well of muscles of some areas of skin"
+  },
+  {
+   "p": 116,
+   "title": "Do you know ?",
+   "kind": "activity",
+   "size": 16.0,
+   "snippet": "Research in the past two decades has brought out an interesting fact. Other than central nervous system and peripheral nervous system, there is a system of neurons present in our digestive tract that can function even independently of"
+  },
+  {
+   "p": 117,
+   "title": "Coordination without nerves",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "We shall now study about coordination that may not require nervous In 1868 Paul Langerhans, Professor of Pathology at the University of Freiburg in Germany, working on the structure of the pancreas, noted certain patches of cells quite diff"
+  },
+  {
+   "p": 117,
+   "title": "The Story of insulin",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "In 1868 Paul Langerhans, Professor of Pathology at the University of Freiburg in Germany, working on the structure of the pancreas, noted certain patches of cells quite different in appearance from the normal tissue cells of the organ and r"
+  },
+  {
+   "p": 118,
+   "title": "Other chemical co-ordinators",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "The evidence that events occurring in one part of the body could be controlled by substances circulating in the blood was now overwhelming. In 1905 the English physiologist Starling had coined the term hormone (Greek, hormao  to impel) for"
+  },
+  {
+   "p": 119,
+   "title": "Feedback mechanism",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "A feedback mechanism is a loop in which a product controls its own production. The produciton of several hormones is controlled in this manner. Let us take example of some hormones to understand this. A pituitary hormone, prolactin stimulat"
+  },
+  {
+   "p": 119,
+   "title": "Control mechanisms in plants",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "So far we have studied how control mechanisms work in our body. Do plants also have control systems? Let us find out by doing a small activity."
+  },
+  {
+   "p": 119,
+   "title": "How do plants respond to stimuli?",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "So far we have studied how control mechanisms work in our body. Do plants also have control systems? Let us find out by doing a small activity."
+  },
+  {
+   "p": 121,
+   "title": "Activity-4",
+   "kind": "activity",
+   "size": 16.0,
+   "snippet": "Touch the leaves of Mimosa pudica (athipathi, touch me not) plant and observe the response of leaves. Are they folding? If so in which direction? Try to give examples of situations where you may see plants responding Mimosa pudica leaves ha"
+  },
+  {
+   "p": 121,
+   "title": "Do you know ?",
+   "kind": "activity",
+   "size": 16.0,
+   "snippet": "Mimosa pudica leaves have pad like swellings at the base. They are called pulvini. Here cells contain lot of water and large intercellular spaces. Due to water pressure pulvini hold the leaf erect. Touch me not plant shows nastic movement b"
+  },
+  {
+   "p": 122,
+   "title": "Activity-5",
+   "kind": "activity",
+   "size": 16.0,
+   "snippet": "Take a glass jar and fill with soil. Sow a bean seed near the wall of the jar. This helps you to observe how root and shoot are growing. After 4 - 5 days you will notice seed germination. Keep the jar under the sun. Observe"
+  },
+  {
+   "p": 123,
+   "title": "Tropic and nastic movements in plants",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "The above experiments show that movement of individual parts of plants is possible when they are subjected to external stimuli. This type of response is called tropism or tropic movement. Sometimes the direction of stimuli determines direct"
+  },
+  {
+   "p": 128,
+   "title": "Formation of bacterial colony in milk",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "We are aware that, Lactobacillus (bacteria) is responsible for formation of curd. Take a tea spoonful of curd and mix it thoroughly with around 60 tea spoonsful of (half of the glass) luke warm milk in a bowl. Take another tea spoonful of c"
+  },
+  {
+   "p": 129,
+   "title": "Asexual mode of reproduction",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Let us study the different modes of reproduction involving a single parent, without involving gametes. This type of reproduction is known as Organisms can reproduce asexually in many ways. Some of them are Single celled organisms, such as P"
+  },
+  {
+   "p": 129,
+   "title": "Fission",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Single celled organisms, such as Paramoecium and bacteria, reproduce by splitting into two or more offsprings. This usually occurs in a symmetrical manner. They split into two by binary fission. When more cells are formed it is called"
+  },
+  {
+   "p": 129,
+   "title": "Budding",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "A growth on the body as a bud that grows to form nearly identical copy of parent. When the bud totally grows then it separates from the parent and survives independently. Eg Some of the organisms can grow from a single piece of"
+  },
+  {
+   "p": 129,
+   "title": "Fragmentation",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Some of the organisms can grow from a single piece of the parent organism. This can be from any part of the body. Fragmentation occurs only in the simplest, such as some flatworms, molds, lichens, Spirogyra etc. These may also"
+  },
+  {
+   "p": 130,
+   "title": "Parthenogenesis",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "In general sexual reproduction takes place by the fusion of haploid gametes forming a diploid zygote. Do you know, in certain cases the organisms develop directly from unfertilized gametes. This process occurs commonly in lower organisms su"
+  },
+  {
+   "p": 130,
+   "title": "Regeneration",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Many organisms have the ability to give rise to new individual organisms from their body parts. That is, if the individual is somehow cut or broken up into many pieces, these pieces grow into separate individuals. This is similar to"
+  },
+  {
+   "p": 130,
+   "title": "Vegetative propagation",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Reproduction may occur in plants from their vegetative parts (leaves, stems, roots). This is called as vegetative propagation. This may be natural Leaves: In Bryophyllum small plants grow at the edge of leaves. Stems: Aerial weak stems like"
+  },
+  {
+   "p": 130,
+   "title": "Natural propagation",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Leaves: In Bryophyllum small plants grow at the edge of leaves. Stems: Aerial weak stems like runners and stolons, when they touch the ground, give off adventitious roots. When the connection with the parent plant is broken, the stem portio"
+  },
+  {
+   "p": 131,
+   "title": "Artificial propagation",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Some plants can grow individually when a piece of the parent plant having bud is cut off from the existing plant. The lower part of this cutting is buried in moist soil. After few days, the cut parts having buds grow as an individual"
+  },
+  {
+   "p": 133,
+   "title": "Lab Activity",
+   "kind": "activity",
+   "size": 16.0,
+   "snippet": "To examine Rhizopus or common mold under the microscope, it is best to grow on your own in a controlled environment. Use a soft bread that is preservative free or a roti, fruits or vegetables such as potatoes or oranges. A good sample of mo"
+  },
+  {
+   "p": 134,
+   "title": "Sexual reproduction",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "As you have studied earlier, sexual reproduction is a method of reproduction where fusion of gametes takes place, by a process called fertilization. Fertilization may occur either outside the body of the female organism (external fertilizat"
+  },
+  {
+   "p": 135,
+   "title": "Reproduction in placental mammals - Human beings",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "While talking about placental mammals especially human beings special reproductive organs have developed in males and females to carry out reproduction. Let us study them in detail. Observe the Fig-13(a) of male reproductive"
+  },
+  {
+   "p": 135,
+   "title": "Male reproductive system",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Observe the Fig-13(a) of male reproductive system and findout the parts. (1) a pair of testes, (2) vasa efferentia, (3) a pair of epididymis, (4) a pair of vasa deferentia, (5) a pair of seminal vesicles, (6) ejaculatory duct, (7) prostate"
+  },
+  {
+   "p": 136,
+   "title": "Female reproductive system",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Observe the Fig-14. The important parts of the female reproductive system are (1) a pair of ovaries, (2) a pair of fallopian tubes, (3) uterus, (4) vagina. (The functional mammary glands also integrate with female Ovaries : The ovaries are"
+  },
+  {
+   "p": 138,
+   "title": "Child birth",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "As pregnancy progresses, the foetus (of an embryo) with additional characters grow and the uterus increases in diameter. Usually at about the ninth month the head of the foetus is turned down towards the opening of the uterus. During birth,"
+  },
+  {
+   "p": 139,
+   "title": "Need for sexual reproduction",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Asexual reproduction as we have studied produce organisms which are normally copies of the single parent. Sexual reproduction would require two parents and organism thus produced would have a combination of characters of both parents. Asexu"
+  },
+  {
+   "p": 139,
+   "title": "Sexual reproduction in flowering plants",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "So far we know about nearly 275,000 species of flowering plants. With a few exceptions, several of them give rise to seeds enclosed in fruits. Most of the plants you are familiar with are flowering plants. Their characters are quite remarka"
+  },
+  {
+   "p": 139,
+   "title": "Flower - The reproductive part",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "The reproductive parts of a flowering plants are located in the flower. You have already studied the different parts of the flower- sepals, petals, stamens and carpels. The reproductive parts of the flower which possess the sex cells called"
+  },
+  {
+   "p": 141,
+   "title": "Activity-2: Observation of pollen grain",
+   "kind": "activity",
+   "size": 16.0,
+   "snippet": "Take a slide and put a few drops of water on it. Now take any flower like Hibiscus, Tridax, Marigold, etc. Tap the anther over the drop of water. You will see small dot like structures floating on water. These are pollen grains. Observe the"
+  },
+  {
+   "p": 141,
+   "title": "Structure of the ovule",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "An ovule is an egg-shaped structure attached by a stalk to the inner side of the ovary. Depending upon the species of plant an ovary may have one, two, several, or even hundreds of ovules. At the center of each ovule there is a microscopic"
+  },
+  {
+   "p": 143,
+   "title": "Activity-3: Seed germination",
+   "kind": "activity",
+   "size": 16.0,
+   "snippet": "Soak few groundnut or bengal gram (chana) seeds Drain the excess water and cover the seeds with wet cloth. Leave them for a day. Keep sprinkling water at regular intervals so that they do not dry up. Open the seeds carefully and"
+  },
+  {
+   "p": 143,
+   "title": "Cell division and continuation of life",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Continuation of life starts from cells either those of the general body or the sex cells (gametes). Virchow (18211902) a proponent of cell theory is given the credit for the phrase Omnis cellula e cellula, or cells arise from pre-existing"
+  },
+  {
+   "p": 145,
+   "title": "mitosis",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "division predicted by Weismann. We know that cell as the structural and functional units of life of any organism. In all organisms the cell divide and form new cells. The process of cell division is same in unicellular organisms and highly"
+  },
+  {
+   "p": 145,
+   "title": "meiosis",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "We know that cell as the structural and functional units of life of any organism. In all organisms the cell divide and form new cells. The process of cell division is same in unicellular organisms and highly evolved multicellular organisms"
+  },
+  {
+   "p": 145,
+   "title": "Cell division in Human beings",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "We know that cell as the structural and functional units of life of any organism. In all organisms the cell divide and form new cells. The process of cell division is same in unicellular organisms and highly evolved multicellular organisms"
+  },
+  {
+   "p": 146,
+   "title": "Cell cycle",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "The process of cell division is a very small part of the cell cycle. The period between two cell divisions is called Interphase. This is actually the period when the genetic material makes its copy so that it is equally distributed to the"
+  },
+  {
+   "p": 147,
+   "title": "Activity-4: Observe different stages of mitotic cell division",
+   "kind": "activity",
+   "size": 16.0,
+   "snippet": "Take permanent slides which shows different stages of mitotic cell division from your lab kit. Observe carefully under microscope. Draw diagrams what you observe, and compare your observations with the following figures. (Fig-29)"
+  },
+  {
+   "p": 148,
+   "title": "Process of meiosis",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Unlike mitosis which is a continuous process for division in most cells. Meiosis occurs only during the formation of gametes in sexual reproduction. Meiosis has two phases. During the first phase of meiosis the parent cell containing two se"
+  },
+  {
+   "p": 148,
+   "title": "Reproductive health",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "boys (21 years) and girls (18 years)? Do you feel that it is a social responsibility to control birth after having one or two children? What do you understand by the term Healthy Society? Will you encourage child marriage? Why?"
+  },
+  {
+   "p": 149,
+   "title": "Birth control methods",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "The sexual act always has potential to lead to pregnancy. Pregnancy will make major demands on the body and the mind of the woman, and if"
+  },
+  {
+   "p": 150,
+   "title": "Fighting against social ills",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "We have studied how complicated the process of reproduction is. Child birth is even more complicated. Understanding it and getting prepared for it needs maturity of the mind and body. Illiteracy, Poverty, Supersitions are the main reasons f"
+  },
+  {
+   "p": 150,
+   "title": "Teenage motherhood",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "We have studied how complicated the process of reproduction is. Child birth is even more complicated. Understanding it and getting prepared for it needs maturity of the mind and body. Illiteracy, Poverty, Supersitions are the main reasons f"
+  },
+  {
+   "p": 151,
+   "title": "Stop female foeticide",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Who knows todays girl child may become a great scientist, a famous doctor, a top class engineer, a dedicated administrative officer, a world renowned economist, a wonderful teacher of an unmatched world leader of tomorrow. Stop female foeti"
+  },
+  {
+   "p": 157,
+   "title": "Feeling Hungry",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "How do we know that we need food? Let us observe the following table. Identify and tick those options that you think make you feel hungry. Discuss with your friends. What would be the result of stimulation of hunger? Which system do you thi"
+  },
+  {
+   "p": 157,
+   "title": "Activity-1",
+   "kind": "activity",
+   "size": 16.0,
+   "snippet": "Let us observe the following table. Identify and tick those options that you think make you feel hungry. Discuss with your friends. What would be the result of stimulation of hunger? Which system do you think would send the signals to make"
+  },
+  {
+   "p": 158,
+   "title": "Outcome of sensation of hunger",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "We find that different organ systems are involved in the digestive Let us find more about how the organ systems are involved. Feeling hungry leads us to consume food. Sometimes you may have often experienced that stale food is outrightly re"
+  },
+  {
+   "p": 158,
+   "title": "Taste and smell are closely related",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Taste and smell are intimately entwined. This close relationship is most apparent in how we perceive the flavours of food. Anyone with severe cough and cold can not make out the difference in tastes of certain food items. Actually, what is"
+  },
+  {
+   "p": 158,
+   "title": "Activity-2: Chewing, cumin (Jeera), sounf (fennel seeds), potato and apple",
+   "kind": "activity",
+   "size": 16.0,
+   "snippet": "First close your nose with your fingers. Pop in some Jeera in your mouth and chew it for some time. After that, chew some sounf. Could you recognize the taste? How long has it taken to know the taste? After some time wash your mouth and rep"
+  },
+  {
+   "p": 159,
+   "title": "Activity-3",
+   "kind": "activity",
+   "size": 16.0,
+   "snippet": "Take a pinch of asafoetida powder or garlic and rub it on hand kerchief Close your eyes and smell it. Then try to identify taste of different types of food materials with the help of your friend. Does garlic have a stronger scent than apple"
+  },
+  {
+   "p": 160,
+   "title": "Taste is something connected to the tongue and the palate",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Let us do a simple activity to see the role of different parts of the mouth in helping us to taste. Place some sugar crystals on your tongue keep your mouth opened and see that your tongue doesnt touch the palate. Record the time from"
+  },
+  {
+   "p": 160,
+   "title": "Activity-4: Sugar crystals over the tongue",
+   "kind": "activity",
+   "size": 16.0,
+   "snippet": "Place some sugar crystals on your tongue keep your mouth opened and see that your tongue doesnt touch the palate. Record the time from the moment you placed the crystals on your tongue till you got the taste Now repeat the test by placing t"
+  },
+  {
+   "p": 161,
+   "title": "Mouth - the munching machine",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Would you be able to comfortably munch your food if you had lost Break a piece of chalk into two halves. Crush one half to tiny pieces leaving the other as it is. Take two small mineral water bottles (1/2 ltr bottle) cut them into two equal"
+  },
+  {
+   "p": 161,
+   "title": "Activity-5: To show break down of food by using the model of chalkpiece kept in vinegar",
+   "kind": "activity",
+   "size": 16.0,
+   "snippet": "Break a piece of chalk into two halves. Crush one half to tiny pieces leaving the other as it is. Take two small mineral water bottles (1/2 ltr bottle) cut them into two equal halves and discard the upper portion. Now we have"
+  },
+  {
+   "p": 162,
+   "title": "Activity-6",
+   "kind": "activity",
+   "size": 16.0,
+   "snippet": "Observe the model or chart of jaw, how are the teeth arranged? Are all the teeth similar in shape and size? Is there any relation between shape and function of the teeth? Dental formula explains the arrangement of teeth. On the basis"
+  },
+  {
+   "p": 163,
+   "title": "Activity-7: Action of saliva on flour (ata)",
+   "kind": "activity",
+   "size": 16.0,
+   "snippet": "Take a test tube half filled with water and add a pinch of flour to it. Shake the test tube well till the flour gets mixed. Take a few drops of this in a watch glass and test for the presence of starch by putting a drop of diluted tincture"
+  },
+  {
+   "p": 164,
+   "title": "Activity-8: Testing pH of mouth at intervals of one hour.",
+   "kind": "activity",
+   "size": 16.0,
+   "snippet": "Ask your chemistry teacher to give you a strip of pH paper with a colour chart. (see the fig.4) You can do this in your school by taking a small piece of the pH paper and touching it to your tongue. Match the colour with the colour chart an"
+  },
+  {
+   "p": 165,
+   "title": "Travel of food through oesophagus",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "The oesophagus receives the food pushed by the swallowing action of What are the systems that come into play for swallowing food? The following schematic representation shows some functional and stuctural attributes of oesophagus. Observe i"
+  },
+  {
+   "p": 165,
+   "title": "Oesophagus",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "lower end connects to the What does the schematic diagram tell us about the oesophagus? What kind of the tube is oesophagus? How does mucus help in passage of food? Take a piece of waste cycle tube. Lubricate the inner side of the tube"
+  },
+  {
+   "p": 165,
+   "title": "Activity-9: Making a model of oesophagus to observe how bolus moves forward",
+   "kind": "activity",
+   "size": 16.0,
+   "snippet": "Take a piece of waste cycle tube. Lubricate the inner side of the tube with oil. Insert one or two oil coated potatoes in the tube. Now try to push the potatos by squeezing the tube. How do you squeeze the tube to make the potatoes pass thr"
+  },
+  {
+   "p": 165,
+   "title": "Peristaltic movement in oesophagus",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Look at the fig-6, which shows wave like movement of wall of oesophagus and observe the position of the food bolus."
+  },
+  {
+   "p": 166,
+   "title": "Stomach the mixer and digester",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Why do you think the stomach is structured like a bag rather than What sets such processes into action? When the food is in the oral cavity, the nerves in the cheek and tongue are stimulated. These carry messages in the form of nerve impuls"
+  },
+  {
+   "p": 168,
+   "title": "Lab Activity",
+   "kind": "activity",
+   "size": 16.0,
+   "snippet": "Take two similar green leaves. Apply vaseline or petroleum jelly or grease on one leaf leave the other free. Add 1 or 2 drops of some weak acid on both the leaves .Observe them after half an hour or so and write your observation in your not"
+  },
+  {
+   "p": 169,
+   "title": "Travel of food from the stomach to the intestine",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Now food is a soup like mixture when it leaves the stomach and enters the small intestine. When the food enters the intestine the acidic nature of the chyme initiates the production of hormones like secretin and cholecystokinin which stimul"
+  },
+  {
+   "p": 169,
+   "title": "Activity-10: Paper tube and folded papers",
+   "kind": "activity",
+   "size": 16.0,
+   "snippet": "Take 1020cm size chart paper fold the chart paper and join both ends with gum to make a tube. Now take 2020cm chart paper and make a tube as mentioned the same above try to insert the big tube in small one. Can you? It is not possible. Now"
+  },
+  {
+   "p": 176,
+   "title": "Historical evidence of human digestion that led to discovery of other truths",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "The man with a window in his stomach. One fine morning at Fort Mackinac on the upper Michigan peninsula a 19 year Voyageur Alex St.Martin had a gun wound in his stomach that was fired accidentally. The wound perforated the abdominal wall an"
+  },
+  {
+   "p": 177,
+   "title": "Vomiting - Belching",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "When we eat food substances -spoiled or not fit for our body-our digestive mechanism recognises it and reject to digest. Consequently some disturbance is caused in the walls of the stomach that works under control of involuntary nervous"
+  },
+  {
+   "p": 178,
+   "title": "New characters and variations",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Think of your own family, what similarities do you share with your father and your mother? Draw a table to represent the similarities of some characters like colour of eye(cornea), colour of hair, type of hair, shape of nose, shape of face,"
+  },
+  {
+   "p": 179,
+   "title": "Activity-1",
+   "kind": "activity",
+   "size": 16.0,
+   "snippet": "Compare your traits with the traits of your parents, brother, sister and grand parents by drawing a table as given below in your notebook. In my MotherIn my FatherIn my brotherIn my sister Is there any character in you similar to that of yo"
+  },
+  {
+   "p": 179,
+   "title": "Activity-2",
+   "kind": "activity",
+   "size": 16.0,
+   "snippet": "Observe some of your friends and note their characters in the following"
+  },
+  {
+   "p": 180,
+   "title": "Activity-3",
+   "kind": "activity",
+   "size": 16.0,
+   "snippet": "Observe seeds in a pea or bean pod. You may observe several parts to arrive at a generalisation. Can you find two similar seeds there? What makes them vary? (Hint: You know that seeds are formed from Why variations are important? How are va"
+  },
+  {
+   "p": 185,
+   "title": "YyYy",
+   "kind": "heading",
+   "size": 19.0,
+   "snippet": "From assumption-2, the breed after cross pollination will have one factor from pure breed yellow (Y) and one from the pure breed green (y). That is, all the peas will have the paired factor Yy and by assumption-3 all the peas will be Yellow"
+  },
+  {
+   "p": 185,
+   "title": "Self pollination in F1-Generation",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "On self pollinating these peas (ones with Yy factor), the new breed have any combinations of Y and y. It can be YY, Yy, yY or yy. All of them are in equal ratio. So in this heap we will get approximately equal number of YY, Yy, yY"
+  },
+  {
+   "p": 185,
+   "title": "F2-Generation",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "So in this heap we will get approximately equal number of YY, Yy, yY and yy peas. But any pea that has a Y factor will be yellow. Any pea that has both yy will be green. Since all combinations are equally likely 1.YY will be approximately 2"
+  },
+  {
+   "p": 186,
+   "title": "Phenotype",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Thus in F2 generation we can clearly observe that 75 percent are yellow seed producing pea plants and 25 percent are green ones. This is known as Phenotype(externally visible characters)and this ratio is called phenotypic ratio or monohybri"
+  },
+  {
+   "p": 186,
+   "title": "Genotype",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Genetically, in 75 percent yellow seed producing pea plants only 25 percent pea plants produce yellow seeds that are pure breeds (YY) and are homozygous that is to have the same factors for representing a character. Remaining 50 percent yel"
+  },
+  {
+   "p": 188,
+   "title": "Activity-4",
+   "kind": "activity",
+   "size": 16.0,
+   "snippet": "Let us do the following activity to understand the Mendelian principles a) 3 cm length and 1cm breadth of chart strips- 4 b) 2 cm length and 1cm breadth of chart strips- 4 e) Chart, scale, sketch pen, pencil, 2 bags. Method: Prepare a chart"
+  },
+  {
+   "p": 189,
+   "title": "Parent to progeny",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "A person resembles his grandfather, a girl seems to be a photocopy of her aunt, generally we hear such comments. These similarities are the result of inherited traits transmitted from parent to progeny. According to Mendel traits like the c"
+  },
+  {
+   "p": 189,
+   "title": "How do traits get expressed?",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Mendel hypothesized that each character or trait is expressed due to a pair of factors or alleles (contrasting expressions of the same trait), as he named them. Now we know that these are known as genes. Gene is a segment of a nucleic acid"
+  },
+  {
+   "p": 190,
+   "title": "Sex determination in human beings",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "We inherited our traits from our parents. Let us see how sex is determined in human beings. Each human cell contains 23 pairs (46) of chromosomes. Out of 23 pairs 22 pairs of chromosomes are autosomes. Chromosomes whose number and"
+  },
+  {
+   "p": 191,
+   "title": "Evolution",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Variations develop during reproduction in organisms. Sexual reproduction and errors in DNA copying leads to variations in offsprings in a population. Let us try to study the consequences of variations in the population of an insect in an en"
+  },
+  {
+   "p": 191,
+   "title": "Activity-5: Variations in beetle population",
+   "kind": "activity",
+   "size": 16.0,
+   "snippet": "Observe the below diagram showing variation in beetle population and its impact. This is only an assumption. Let us consider a group of twelve beetles. They live in bushes on green leaves. Their population will grow by sexual reproduction."
+  },
+  {
+   "p": 193,
+   "title": "Lamarckism",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "In the olden days people believed that all the organisms on the earth had not undergone any change. Jean Baptist Lamarck was the first person to propose the theory of evolution. He thought that at some point of time in the history the size"
+  },
+  {
+   "p": 194,
+   "title": "Darwinism",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Charles Darwin proposed Natural selection the famous theory Charles Darwin (1809-1882) was born in England. He voyaged for five years, just when he was 22 years old, in the world survey ship HMS Beagle. He visited a number of places includi"
+  },
+  {
+   "p": 195,
+   "title": "Think and discuss",
+   "kind": "activity",
+   "size": 13.0,
+   "snippet": "In a forest there are two types of deers, in which one type of deer can run very fast. Where as second type of deer can not run as fast as the first one. Lions, Tigers hunt deers for their food. Imagine which type of deers are going to surv"
+  },
+  {
+   "p": 195,
+   "title": "Darwin’s theory of evolution in a nutshell",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "1.Any group of population of an organism develops variations and all members of group are not identical. 2.Variations are passed from parent to offspring through heredity. 3.Over abundance of offspring leads to a constant struggle for their"
+  },
+  {
+   "p": 196,
+   "title": "Speciation",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "We have seen variations in a population of species, where the organism contain the traits that helped to adapt to the environment. These organisms are going to survive more efficiently. But in the same population the organism which contains"
+  },
+  {
+   "p": 196,
+   "title": "How new species are evolved?",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "We have seen variations in a population of species, where the organism contain the traits that helped to adapt to the environment. These organisms are going to survive more efficiently. But in the same population the organism which contains"
+  },
+  {
+   "p": 197,
+   "title": "Evidences of evolution",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "How does the evolution of organisms taken place? Whatever scientists propose they require evidences or proofs. In the same way evolution of organisms requires evidences. Let us examine some of them. When we try to understand evolutionary re"
+  },
+  {
+   "p": 197,
+   "title": "Homologous and analogous organs",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "When we try to understand evolutionary relationships, we identify that some traits have common ancestors. These traits in different organisms would be similar because they are inherited from a common ancestor. You may be surprised to know t"
+  },
+  {
+   "p": 198,
+   "title": "Evidences from embryology",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Let us observe different stages of development of vertebrate embryos. Try to find out similarities and differences and discuss with your friends. Embryology is the study of embryos and their development. Tadpole of a frog resembles fish"
+  },
+  {
+   "p": 198,
+   "title": "Activity-6",
+   "kind": "activity",
+   "size": 16.0,
+   "snippet": "Let us observe different stages of development of vertebrate embryos. Try to find out similarities and differences and discuss with your friends. Embryology is the study of embryos and their development. Tadpole of a frog resembles fish"
+  },
+  {
+   "p": 198,
+   "title": "Evidences from fossils",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "We know some species which existed million years ago, but we may not find them now. They might have extinct and some of them may be found in the form of fossils. For example we know Dinosaurs the biggest animal on land which were present lo"
+  },
+  {
+   "p": 199,
+   "title": "What are fossils?",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Fossils are evidences of ancient life forms or ancient habitats which have been preserved by natural processes. Fossil evidence is typically preserved within the sediments deposited beneath water and land. They can be actual remains of once"
+  },
+  {
+   "p": 201,
+   "title": "Human being - a moving museum",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "During the course of evolution some organs remain in the organisms. You have studied about appendix in the digestive system. In human beings it has no role to play in the process of digestion. But in herbivores like rabbit appendix plays an"
+  },
+  {
+   "p": 204,
+   "title": "Mendel’s laws of independent assortment",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Till now we have discussed about the Mendels hypothesis with monohybrid cross. Mendels also tried to understand the inheritance of two pairs of characters together. In this dihybrid cross, parents produce offsprings containing the factors f"
+  },
+  {
+   "p": 207,
+   "title": "Food Web",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "In nature food chains are usually not simple and linear. They are often interlinked, because at every stage or trophic level consumers have several alternative forms of food to choose from. For example, in the fig.-3 snakes"
+  },
+  {
+   "p": 208,
+   "title": "Ecological pyramids",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Apart from the food chains pyramids are another type of representations which show flow of energy from one organism to another. You may have heard about pyramids of Egypt. The ecologists also used this idea of pyramid to show relationship a"
+  },
+  {
+   "p": 208,
+   "title": "Pyramid of numbers",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Biologists are not only interested in studying the food relationships which exists between living things, but also in comparing the numbers of organisms at each link in the chain. Here is an example of food web to make estimates of the"
+  },
+  {
+   "p": 209,
+   "title": "Pyramid of Biomass",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Biomass is organic material of biological origin that is ultimately derived from the fixation of carbon dioxide by trapping solar energy during photosynthesis. This includes trees, shrubs, crops, grasses, algae, aquatic"
+  },
+  {
+   "p": 211,
+   "title": "Pyramid of Energy",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Food is the source of energy for organisms that are used in the growth and rebuilding the parts of the body; that are constantly wearing out. The food by its nature is the chemical energy and as in stored form, it is potential energy. There"
+  },
+  {
+   "p": 213,
+   "title": "The effects of human activities on ecosystems",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "In the earlier classes we have studied about different types of pollution as a result of human interventions in ecosystem. In this section we will try to understand that when we cut forest to grow food crops, how this activity"
+  },
+  {
+   "p": 213,
+   "title": "Story of Kolleru Lake",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Fresh water lakes provide the nutritional requirements of the worlds poorest people. One such lake is Kolleru which is not an ordinary wetland. It is one of the largest fresh water lakes in India, existing between West Godavari and Krishna"
+  },
+  {
+   "p": 216,
+   "title": "Activity-1",
+   "kind": "activity",
+   "size": 16.0,
+   "snippet": "Observe any (water) ecosystem in your surroundings and identify the different food chains and food web operating in this ecosystem. Write the following details in your notebook, as under. 1. Names of the students in a group: _______________"
+  },
+  {
+   "p": 220,
+   "title": "Sparrow campaign",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Any living organism cant avoid crises since they are a normal part of life. However, none have ever encountered a disaster on the level of that which fell upon the Chinese Sparrows in 1958. The environmental crisis in question was not a nat"
+  },
+  {
+   "p": 221,
+   "title": "Steps towards prevention",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "If we think about the ways through which we can prevent ourselves and other living beings from the harmful effects of the use of toxic material as pesticides, then the instant reaction may be to Ban the pesticides. It is easy to say Ban all"
+  },
+  {
+   "p": 224,
+   "title": "Case I: Situation of water resources Wanaparthy and Vaddicherla of Jangaon District",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Wanaparthy did not have any scarcity of ground water while Vaddicherla had. Wells were observed in both the villages and counted to find out the availability of water. Basic information on irrigation under wells was collected from all the w"
+  },
+  {
+   "p": 225,
+   "title": "Do you know",
+   "kind": "activity",
+   "size": 16.0,
+   "snippet": "Percolation tanks are normally earthen dams with masonry structures where water may overflow. Construction materials consist of a mixture of soil, silt, loam, clay, sand, gravel suitably mixed and laid in layers at the base and sides. It is"
+  },
+  {
+   "p": 228,
+   "title": "Water for all",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "97% of the water on Earth, salt water in oceans, seas and saline groundwater is present as. Only 2.52.75% is fresh water, including 1.75 2% frozen in glaciers, ice and snow(nearly two thirds of the available freshwater), 0.70.8% as fresh gr"
+  },
+  {
+   "p": 229,
+   "title": "Case II: A Study of Kothapally Village, an example of water management effort",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "This tells us how people in the village through proper guidance could make optimum use of available water in the village. A survey of Kothapally village indicated that initially: (i) dry land areas were more extensive than irrigated land; ("
+  },
+  {
+   "p": 229,
+   "title": "Community-based interventions",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Fourteen water storage structures (one earthen and 13 masonry dams) with water storage capacity of 300 to 2 000 m3were constructed. 60 mini percolation pits and field bunding on 38 hectares were completed."
+  },
+  {
+   "p": 230,
+   "title": "Farmer-based interventions",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Farmer-based soil and water conservation measures implemented in individual fields were mainly carried out by constructing canals around fields and constricting landforms useful for water conservation. Farmers were also encouraged to use wa"
+  },
+  {
+   "p": 231,
+   "title": "Wasteland development and tree plantation",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Saplings of useful species were planted along the roads, field bunds and canals. Trenches at 10 m intervals with a 0.3 m height of bund were laid out. Custard apple plantation along with other useful species in trenches and Gliricidia (madr"
+  },
+  {
+   "p": 233,
+   "title": "Activity-1",
+   "kind": "activity",
+   "size": 16.0,
+   "snippet": "Study the different ways in which water is used, misused and recycled in the area where you stay. Prepare a questionnaire with the help of your friends and teacher and study water used by at least five households in your locality. Also expl"
+  },
+  {
+   "p": 233,
+   "title": "Natural resources around us",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "The Earths natural resources include air, water, soil, minerals, fuels, plants, and animals. Conservation is the practice of caring for these resources so all living things can benefit from them now and in the future. All the things we need"
+  },
+  {
+   "p": 234,
+   "title": "Forest: an important renewable resource",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Why do you think forests are important? Every continent except Antarctica has forests. Forests serve as a lung for the world and a bed of nutrients for new life to prosper. They provide us innumerable products and in an urge to extract them"
+  },
+  {
+   "p": 235,
+   "title": "Soil",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Soil is vital to food production. We need high-quality soil to grow the crops that we need. Soil is also important to plants that grow in the wild. Many other types of conservation efforts, such as plant conservation and animal conservation"
+  },
+  {
+   "p": 235,
+   "title": "Biodiversity",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Biodiversity is the variety of living things that populate the Earth. The products and benefits we get from nature rely on biodiversity. We need a rich mixture of living things to provide foods, building materials, and medicines, as well as"
+  },
+  {
+   "p": 236,
+   "title": "Activity-2",
+   "kind": "activity",
+   "size": 16.0,
+   "snippet": "Find out how many types of insects are present in and around your house. Do you find the same type of insects in all seasons? Make a chart of insect types(in case you dont know their names or take the help of your elders) and note their occ"
+  },
+  {
+   "p": 236,
+   "title": "Fossil Fuels",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Fossil fuels were produced from the remains of ancient plants and animals. They include coal, petroleum (oil), and natural gas. What do fossil fuels provide us? Why do we need to conserve them? Apart from its use in vehicles,"
+  },
+  {
+   "p": 237,
+   "title": "Minerals",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Earths supply of raw mineral resources is in danger. Many mineral deposits that have been located and mapped have been depleted. As the ores for minerals like aluminum and iron become harder to find and extract, their prices go up. This mak"
+  },
+  {
+   "p": 237,
+   "title": "Activity-3",
+   "kind": "activity",
+   "size": 16.0,
+   "snippet": "Now a days people are revolting against mining. Collect any such incident of our state or neighbouring states from your school library or news papers and conduct a seminar on its impact. Less wasteful mining methods and the recycling of mat"
+  },
+  {
+   "p": 238,
+   "title": "Conservation- A vital concern",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "The interest in conservation is not a sentimental one but the discovery of a truth well known to our ancient sages. The Indian tradition teaches us that all forms of life - human, animal and plant are so closelyinter-linked"
+  },
+  {
+   "p": 239,
+   "title": "Conservation Groups",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "also enforce laws designed to protect the environment from pollution, such as requiring factories to install pollution-control devices. Finally, Many international organizations are also dedicated to conservation. Members support causes suc"
+  }
+ ]
+}

@@ -1,0 +1,12 @@
+# Build context for backend/Dockerfile is ./server.
+# Everything backend/Dockerfile COPYs (requirements-ai.txt, *.py, edusphere_ai/) must stay included.
+__pycache__/
+**/__pycache__/
+**/*.pyc
+**/*.pyo
+.pytest_cache/
+.venv/
+venv/
+*.log
+Dockerfile
+.dockerignore

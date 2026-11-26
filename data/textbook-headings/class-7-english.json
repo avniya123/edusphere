@@ -1,0 +1,791 @@
+{
+ "pages": 162,
+ "bodySize": 12.7,
+ "scriptOk": true,
+ "headings": [
+  {
+   "p": 2,
+   "title": "I may have changed the world.",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": ""
+  },
+  {
+   "p": 2,
+   "title": "have bettered my country, and who knows",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": ""
+  },
+  {
+   "p": 2,
+   "title": "I’d changed myself first, then by example I may",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": ""
+  },
+  {
+   "p": 2,
+   "title": "realize (perhaps for the first time) that if only",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": ""
+  },
+  {
+   "p": 2,
+   "title": "would have none of it.",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": ""
+  },
+  {
+   "p": 2,
+   "title": "family, those closest to me, but alas! They",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": ""
+  },
+  {
+   "p": 2,
+   "title": "desperate attempt, I sought to change only my",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": ""
+  },
+  {
+   "p": 2,
+   "title": "immovable.",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": ""
+  },
+  {
+   "p": 2,
+   "title": "change only my country. But it too seemed",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": ""
+  },
+  {
+   "p": 2,
+   "title": "I decided to shorten my sights somewhat and",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": ""
+  },
+  {
+   "p": 2,
+   "title": "I realized the world would not change and",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": ""
+  },
+  {
+   "p": 2,
+   "title": "changing the world. As I grew older and wiser",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": ""
+  },
+  {
+   "p": 2,
+   "title": "imagination had no limits, I dreamed of",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": ""
+  },
+  {
+   "p": 2,
+   "title": "Can you change the world?",
+   "kind": "heading",
+   "size": 24.0,
+   "snippet": ""
+  },
+  {
+   "p": 2,
+   "title": "And now here I lie on my death bed and",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": ""
+  },
+  {
+   "p": 2,
+   "title": "As I entered my twilight years, in one last",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": ""
+  },
+  {
+   "p": 2,
+   "title": "When I was young and free and my",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": ""
+  },
+  {
+   "p": 5,
+   "title": "Textbook Development Committee",
+   "kind": "heading",
+   "size": 19.6,
+   "snippet": "Sri Navuluri Peraiah, SA, ZPHS,Ponnaluru, Prakasam District. Smt K. Arogyam, SA, ZPSS, Nagineniprolu, Khammam Dist. Sri V. Johnson, Chief Tutor, DCE, Krishna Dist. Sri V. Krishna, SA, ZPHS, Settipeta, Nidadavole, W.G.Dist. Dr. T.T.P. Mohan"
+  },
+  {
+   "p": 5,
+   "title": "English Class - VII Members",
+   "kind": "heading",
+   "size": 15.7,
+   "snippet": "Sri Navuluri Peraiah, SA, ZPHS,Ponnaluru, Prakasam District. Smt K. Arogyam, SA, ZPSS, Nagineniprolu, Khammam Dist. Sri V. Johnson, Chief Tutor, DCE, Krishna Dist. Sri V. Krishna, SA, ZPHS, Settipeta, Nidadavole, W.G.Dist. Dr. T.T.P. Mohan"
+  },
+  {
+   "p": 5,
+   "title": "Academic Coordinator",
+   "kind": "heading",
+   "size": 15.7,
+   "snippet": "Sri K.Venkata Rama Rayudu, HM, ZPHS,Patha Tungapadu, E.G.Dist. Dr. P. Jani Reddy, Lecturer, DIET, Vikarabad, Ranga Reddy Dist. Dr. Jayasheelan, Rtd. Professor, E.F.L.U., Hyderabad Dr. D. Kanakadurga, Rtd. Professor, Osmania University, Hyde"
+  },
+  {
+   "p": 5,
+   "title": "Chief Coordinator",
+   "kind": "heading",
+   "size": 15.7,
+   "snippet": "Dr. P. Jani Reddy, Lecturer, DIET, Vikarabad, Ranga Reddy Dist. Dr. Jayasheelan, Rtd. Professor, E.F.L.U., Hyderabad Dr. D. Kanakadurga, Rtd. Professor, Osmania University, Hyderabad. Smt Adithi Majumder, Faculty Assistant, Vidya Bhawan Edu"
+  },
+  {
+   "p": 5,
+   "title": "Academic Advisors",
+   "kind": "heading",
+   "size": 15.7,
+   "snippet": "Dr. Jayasheelan, Rtd. Professor, E.F.L.U., Hyderabad Dr. D. Kanakadurga, Rtd. Professor, Osmania University, Hyderabad. Smt Adithi Majumder, Faculty Assistant, Vidya Bhawan Education Resource Centre, Udaipur. Dr. A.L.Khanna, ELT Consultant,"
+  },
+  {
+   "p": 5,
+   "title": "Editors",
+   "kind": "heading",
+   "size": 15.7,
+   "snippet": "Dr. A.L.Khanna, ELT Consultant, Formerly Assoc. Professor, University of Delhi. Dr. K. N. Anandan, Linguist & ELT Expert, Kerala. Dr. Rama Kant Agnihotri, Rtd. Professor, University of Delhi. Sri Syed Hashmathullah, DM, GHS, Kazipet, Warang"
+  },
+  {
+   "p": 5,
+   "title": "Chief Editor",
+   "kind": "heading",
+   "size": 15.7,
+   "snippet": "Dr. Rama Kant Agnihotri, Rtd. Professor, University of Delhi. Sri Syed Hashmathullah, DM, GHS, Kazipet, Warangal Dist. Sri J. Venkataswamy, SA, CTE, Mahaboobnagar Dist."
+  },
+  {
+   "p": 5,
+   "title": "Illustrators",
+   "kind": "heading",
+   "size": 15.7,
+   "snippet": "Sri Syed Hashmathullah, DM, GHS, Kazipet, Warangal Dist. Sri J. Venkataswamy, SA, CTE, Mahaboobnagar Dist."
+  },
+  {
+   "p": 6,
+   "title": "Preface",
+   "kind": "heading",
+   "size": 25.5,
+   "snippet": "The State Council of Educational Research and Training has developed the State Curriculum Framework - 2011 and Position Papers in tune with the National Curriculum Framework - 2005 and the Right to Education Act - 2009. Accordingly a new se"
+  },
+  {
+   "p": 8,
+   "title": "ACKNOWLEDGEMENTS",
+   "kind": "heading",
+   "size": 19.6,
+   "snippet": "The State Council of Educational Research and Training, Telangana is most grateful to the following for their valuable contributions in the development of this book - Professor R.K.Agnihotri, Dr.A.L.Khanna, and Dr. K.N.Anandan."
+  },
+  {
+   "p": 9,
+   "title": "OUR NATIONAL ANTHEM",
+   "kind": "heading",
+   "size": 19.6,
+   "snippet": "Jana-gana-mana-adhinayaka, jaya he Punjab-Sindh-Gujarat-Maratha Vindhya-Himachala-Yamuna-Ganga Uchchala-Jaladhi-taranga. Tava shubha aasisha mage, Jana-gana-mangala-dayaka jaya he Jaya he, jaya he, jaya he, Pydimarri Venkata Subba Rao"
+  },
+  {
+   "p": 9,
+   "title": "PLEDGE",
+   "kind": "heading",
+   "size": 19.6,
+   "snippet": "Pydimarri Venkata Subba Rao India is my country. All Indians are my brothers and sisters. I love my country, and I am proud of its rich and varied heritage. I shall always strive to be worthy of it. I shall give my parents, teachers and all"
+  },
+  {
+   "p": 11,
+   "title": "The Town Mouse and the Country Mouse",
+   "kind": "heading",
+   "size": 21.6,
+   "snippet": "Look at these two pictures and answer the questions that follow Write the differences you notice between the things you see in the two pictures. Where do you think life is peaceful? Why? Do animals feel the same like you? Oral Discourse:Tal"
+  },
+  {
+   "p": 26,
+   "title": "The Town Child",
+   "kind": "heading",
+   "size": 21.6,
+   "snippet": "It is crowded with traffic There are buses and motors I wish there were meadows There is smoke everywhere"
+  },
+  {
+   "p": 27,
+   "title": "The Country Child",
+   "kind": "heading",
+   "size": 21.6,
+   "snippet": "There is no one to play with Were it not for the birds"
+  },
+  {
+   "p": 29,
+   "title": "Project",
+   "kind": "activity",
+   "size": 15.7,
+   "snippet": "Study the following questionnaire and discuss the points in small groups. you keep clean and healthy? you respect and take care of? you use to express your feelings? you feel secure and happy about? you know how to keep safe? you give and r"
+  },
+  {
+   "p": 29,
+   "title": "The New Blue Dress",
+   "kind": "heading",
+   "size": 21.6,
+   "snippet": "When spring came to the city of Cleveland in 1909, it did not change Gates Avenue. People who lived on the pretty streets near Gates Avenue were making gardens and painting their houses. But Gates Avenue continued to look dirty and ugly."
+  },
+  {
+   "p": 32,
+   "title": "Self Assessment",
+   "kind": "heading",
+   "size": 15.7,
+   "snippet": "How well have I understood this unit? Read and tick (9 ) in the appropriate box. I was able to talk about the place I like to live (Face sheet) I read and understood the text A. The Town Mouse and the Country Mouse B. The Town Child and the"
+  },
+  {
+   "p": 33,
+   "title": "C.V. Raman, the Pride of India",
+   "kind": "heading",
+   "size": 21.6,
+   "snippet": "Look at the pictures and answer the questions that follow 2.Tell your class what you know about them. 3.Do you want to be a scientist? Why? Oral Discourse:Talk on - Impact of scientific inventions on human life."
+  },
+  {
+   "p": 45,
+   "title": "It’s Change…….",
+   "kind": "heading",
+   "size": 21.6,
+   "snippet": "Mum, I dont want to go to school today, Cause I fear our world is in decay. I feel my teachers are part of the plot, Im the only one who sees through the rot. Scientists are cloning pigs and sheep, Saying, its change - a quantum leap."
+  },
+  {
+   "p": 45,
+   "title": "Scientists",
+   "kind": "heading",
+   "size": 15.7,
+   "snippet": "Mum, I dont want to go to school today, Cause I fear our world is in decay. I feel my teachers are part of the plot, Im the only one who sees through the rot. Scientists are cloning pigs and sheep, Saying, its change - a quantum leap."
+  },
+  {
+   "p": 45,
+   "title": "Biologists",
+   "kind": "heading",
+   "size": 15.7,
+   "snippet": "Mum, I dont want to go to school today, Cause I fear our world is in decay. I feel my teachers are part of the plot, Im the only one who sees through the rot. Scientists are cloning pigs and sheep, Saying, its change - a quantum leap."
+  },
+  {
+   "p": 45,
+   "title": "Geologists",
+   "kind": "heading",
+   "size": 15.7,
+   "snippet": "Mum, I dont want to go to school today, Cause I fear our world is in decay. I feel my teachers are part of the plot, Im the only one who sees through the rot. Scientists are cloning pigs and sheep, Saying, its change - a quantum leap."
+  },
+  {
+   "p": 45,
+   "title": "Archaeologists",
+   "kind": "heading",
+   "size": 15.7,
+   "snippet": "Mum, I dont want to go to school today, Cause I fear our world is in decay. I feel my teachers are part of the plot, Im the only one who sees through the rot. Scientists are cloning pigs and sheep, Saying, its change - a quantum leap."
+  },
+  {
+   "p": 47,
+   "title": "Project",
+   "kind": "activity",
+   "size": 15.7,
+   "snippet": "Collect information about any five scientists and write it in your notebooks in From the list write biography of one scientist and present it before the class. It was midnight when Susruta was awakened by a frantic knocking at the door."
+  },
+  {
+   "p": 47,
+   "title": "Susruta, an Ancient Plastic Surgeon",
+   "kind": "heading",
+   "size": 21.6,
+   "snippet": "It was midnight when Susruta was awakened by a frantic knocking at the door. Whos out there? asked the aged doctor, taking a lighted torch from its socket in the wall and approaching the door. Im a traveller, my revered Susruta, was the ang"
+  },
+  {
+   "p": 49,
+   "title": "Do You Know?",
+   "kind": "activity",
+   "size": 12.7,
+   "snippet": "1.It takes about 20 seconds for a red blood cell to circle the whole body. 2.It has been proven that people can lessen reactions to allergies by laughing. 3.Six-year-olds laugh on an average of 300 times but adults laugh only 15-100"
+  },
+  {
+   "p": 49,
+   "title": "Self Assessment",
+   "kind": "heading",
+   "size": 15.7,
+   "snippet": "How well have I understood this unit? Read and tick (9 ) in the appropriate box. I was able to take part in the discussion on Impact of scientific inventions on human life (Face sheet) I read and understood the text A. C.V. Raman ,the pride"
+  },
+  {
+   "p": 50,
+   "title": "Puru, the Brave",
+   "kind": "heading",
+   "size": 21.6,
+   "snippet": "Look at the picture and answer the questions that follow 1. What do you see in the picture? 2. What do you think may be the causes of wars in the world? Oral Discourse:Talk on - Impact of wars on human life."
+  },
+  {
+   "p": 63,
+   "title": "Home They Brought Her Warrior Dead",
+   "kind": "heading",
+   "size": 21.6,
+   "snippet": "Home they brought her warrior dead She nor swooned, nor uttered a cry All her maidens, watching, said, She must weep or she will die. Then they praised him, soft and low. Called him worthy to be loved, Truest friend and noblest foe;"
+  },
+  {
+   "p": 64,
+   "title": "Project",
+   "kind": "activity",
+   "size": 15.7,
+   "snippet": "Here is a list of a few states in India. Collect the information about the heads mentioned below in the table. After collecting this informa tion present it before the class and display it in Our Reading Corner (ORC). This is a story from C"
+  },
+  {
+   "p": 64,
+   "title": "The Magic of Silk",
+   "kind": "heading",
+   "size": 21.6,
+   "snippet": "This is a story from China. A long, long time ago, there lived an old woman in a hut in the forest. Her husband had been killed by a tiger some years ago. She was old and weak. Life was difficult for her and her daughter, Siew Mei."
+  },
+  {
+   "p": 66,
+   "title": "Self Assessment",
+   "kind": "heading",
+   "size": 15.7,
+   "snippet": "How well have I understood this unit? Read and tick (9 ) in the appropriate box. I was able to talk about what is happening in the picture ? My opinion on it. (Face sheet) I read and understood the text B. Home They Brought Her Warrior Dead"
+  },
+  {
+   "p": 67,
+   "title": "Tenali Paints a Horse",
+   "kind": "heading",
+   "size": 24.5,
+   "snippet": "Look at the picture and answer the questions that follow. Look at the title and guess what you are going to read about. Who do you think is the person with the turban? Can you name the person sitting on the throne? What do you think Tenali"
+  },
+  {
+   "p": 68,
+   "title": "Characters",
+   "kind": "heading",
+   "size": 14.7,
+   "snippet": "Poet and jester in the court One day, Raja Krishnadevaraya and his courtiers watch as an artist shows his paintings to the king. The king and most of his courtiers are impressed with the paintings. However, one of the courtiers, Tenali Rama"
+  },
+  {
+   "p": 77,
+   "title": "Dear Mum",
+   "kind": "heading",
+   "size": 21.6,
+   "snippet": "a cup went and broke itself. A crack appeared in the blue vase your great-great granddad Somehow, without me even turning on the tap the sink mysteriously overflowed. about the size of a boys hand appeared on the kitchen wall."
+  },
+  {
+   "p": 78,
+   "title": "Project",
+   "kind": "activity",
+   "size": 15.7,
+   "snippet": "Collect one story of Tenali Raman/Birbal/Nasruddin or any other humorous Kings have gone. Jesters have gone. Now, we have only jokers in circuses or comedy shows. They wear fancy dresses and a round cap on their heads. Work in pair, one stu"
+  },
+  {
+   "p": 79,
+   "title": "The Emperor’s New Clothes",
+   "kind": "heading",
+   "size": 21.6,
+   "snippet": "Many years ago there was an Emperor who was so fond of new clothes that he spent all his money on them. One day, two men came to the Emperors court. Were weavers, they said. We can make the most beautiful cloth in the world. The Emperor was"
+  },
+  {
+   "p": 81,
+   "title": "Self Assessment",
+   "kind": "heading",
+   "size": 15.7,
+   "snippet": "How well have I understood this unit? Read and tick (9 ) in the appropriate box. I was able to share a joke talk about the picture (Face sheet) I read and understood the text C. The emperors New Clothes I was able to understand the phrasal"
+  },
+  {
+   "p": 82,
+   "title": "A Trip to Andaman",
+   "kind": "heading",
+   "size": 21.6,
+   "snippet": "Look at the picture and answer the following questions What do you see in the picture? Have you ever been to a beach? If yes, which beach did you go to? What do you guess this lesson is going to talk about? Oral Discourse:Description -Descr"
+  },
+  {
+   "p": 92,
+   "title": "My Trip to the Moon",
+   "kind": "heading",
+   "size": 21.6,
+   "snippet": "I was sitting alone in my house, Studying the structure of a mouse, And science I hadnt done. Suddenly the lights went out, Then I heard a loud burst, Someone was there, outside, I went out to look, full of fright. And an astronaut in white"
+  },
+  {
+   "p": 93,
+   "title": "Project",
+   "kind": "activity",
+   "size": 15.7,
+   "snippet": "Take any three important tourist places of Telangana state, collect a few pictures and paste them on a big chart with a small write up under each picture present it before the class and display this in your classroom. The write up should in"
+  },
+  {
+   "p": 93,
+   "title": "Sindbad, the Sailor",
+   "kind": "heading",
+   "size": 21.6,
+   "snippet": "I bought a substantial stock of goods to trade, and sailed on a ship with a number of my merchant friends. We placed ourselves in the care of Allah and set off. Soon we reached an We decided to go ashore. My friends went to gather fruits an"
+  },
+  {
+   "p": 95,
+   "title": "Self Assessment",
+   "kind": "heading",
+   "size": 15.7,
+   "snippet": "How well have I understood this unit? Read and tick (9 ) in the appropriate box. I was able to describe a tourist place. (Face sheet) I read and understood the text B. My Trip to The Moon (poem) I was able to understand the usage of words a"
+  },
+  {
+   "p": 96,
+   "title": "A Hero",
+   "kind": "heading",
+   "size": 21.6,
+   "snippet": "Read the following proverb and answer the questions that follow You may have heard this proverb before. Do you know what it means? Oral Discourse:Talk on - Bravery of a boy or a girl who have shown an act of bravery. (real incident/collecti"
+  },
+  {
+   "p": 107,
+   "title": "My Nasty Adventure",
+   "kind": "heading",
+   "size": 21.6,
+   "snippet": "My plane was just about to crash. Took out my big blue parachute to glide me down and land. At last, I found a spot to land. But there was a big breeze. And so, I had to painfully land on these sharp pine trees. I was then filled with bruis"
+  },
+  {
+   "p": 108,
+   "title": "Project",
+   "kind": "activity",
+   "size": 15.7,
+   "snippet": "Collect one story of adventure from the newspapers/magazines/story books. Paste it in your notebook and write your reflections. Present it before the class."
+  },
+  {
+   "p": 109,
+   "title": "Learn How to Climb Trees",
+   "kind": "heading",
+   "size": 21.6,
+   "snippet": "(Many tigers roamed about in the thick forests in the Kumaon and Garhwal hills till the beginning of the 20th Century. Jim Corbett was brought up in this region. He loved mountains, forests and animals. He was an excellent shooter. He kille"
+  },
+  {
+   "p": 111,
+   "title": "Self Assessment",
+   "kind": "heading",
+   "size": 15.7,
+   "snippet": "How well have I understood this unit? Read and tick (9 ) in the appropriate box. I was able to talk on the fortune favours the brave (Face sheet) I read and understood the text B. My Nasty Adventure(poem) C. Learn How to Climb aTrees"
+  },
+  {
+   "p": 112,
+   "title": "The Wonderful World of Chess",
+   "kind": "heading",
+   "size": 21.6,
+   "snippet": "Look at the following pictures. Name the games and sports that you see in the picture. Name the games and sports that you play. Write the names under the appropriate picture. Oral Discourse:Talk on - Your favorite game or sport."
+  },
+  {
+   "p": 117,
+   "title": "King",
+   "kind": "heading",
+   "size": 18.6,
+   "snippet": "7.A rook, a knight, and a bishop are shown in the picture. Put a cross in all the squares that the rook can go. Put a tick in all the squares that the"
+  },
+  {
+   "p": 117,
+   "title": "Rook",
+   "kind": "heading",
+   "size": 18.6,
+   "snippet": "7.A rook, a knight, and a bishop are shown in the picture. Put a cross in all the squares that the rook can go. Put a tick in all the squares that the"
+  },
+  {
+   "p": 117,
+   "title": "Bishop",
+   "kind": "heading",
+   "size": 18.6,
+   "snippet": "7.A rook, a knight, and a bishop are shown in the picture. Put a cross in all the squares that the rook can go. Put a tick in all the squares that the"
+  },
+  {
+   "p": 117,
+   "title": "Knight",
+   "kind": "heading",
+   "size": 18.6,
+   "snippet": "7.A rook, a knight, and a bishop are shown in the picture. Put a cross in all the squares that the rook can go. Put a tick in all the squares that the"
+  },
+  {
+   "p": 117,
+   "title": "Queen",
+   "kind": "heading",
+   "size": 18.6,
+   "snippet": "7.A rook, a knight, and a bishop are shown in the picture. Put a cross in all the squares that the rook can go. Put a tick in all the squares that the"
+  },
+  {
+   "p": 123,
+   "title": "Books on Chess",
+   "kind": "heading",
+   "size": 15.7,
+   "snippet": "1.Harkness, Kenneth (1967). Official Chess Handbook. David McKay. 2.Chandler, Murray (2003). Chess Tactics for Kids. Gambit. ISBN 1901983994. 3.Wolf, Patrick. The Complete Idiots Guide to Chess. 4.Giddins, Stephen (2006). 50 Essential Chess"
+  },
+  {
+   "p": 124,
+   "title": "Health",
+   "kind": "heading",
+   "size": 14.7,
+   "snippet": "Once an intelligent girl has written some words about herself. The words start with letters A-Z."
+  },
+  {
+   "p": 124,
+   "title": "Pleasure",
+   "kind": "heading",
+   "size": 13.7,
+   "snippet": "Once an intelligent girl has written some words about herself. The words start with letters A-Z."
+  },
+  {
+   "p": 124,
+   "title": "Sports",
+   "kind": "heading",
+   "size": 13.7,
+   "snippet": "Once an intelligent girl has written some words about herself. The words start with letters A-Z."
+  },
+  {
+   "p": 124,
+   "title": "Volleyball",
+   "kind": "heading",
+   "size": 13.7,
+   "snippet": "Once an intelligent girl has written some words about herself. The words start with letters A-Z."
+  },
+  {
+   "p": 124,
+   "title": "Hurdless",
+   "kind": "heading",
+   "size": 14.7,
+   "snippet": "Once an intelligent girl has written some words about herself. The words start with letters A-Z."
+  },
+  {
+   "p": 124,
+   "title": "Chess",
+   "kind": "heading",
+   "size": 13.7,
+   "snippet": "Once an intelligent girl has written some words about herself. The words start with letters A-Z."
+  },
+  {
+   "p": 127,
+   "title": "Project",
+   "kind": "activity",
+   "size": 15.7,
+   "snippet": "How many of your friends play chess? Is there any remarkable player in your school, mandal or district? Write a short profile of that person and display it"
+  },
+  {
+   "p": 128,
+   "title": "Koneru Humpy",
+   "kind": "heading",
+   "size": 21.6,
+   "snippet": "Koneru Humpy is an Indian chess player, and the best woman at the chess board that the nation has ever produced. Among the female chess players of India, she is considered to be on par with Vishwanathan Anand. She holds the World No. 2"
+  },
+  {
+   "p": 130,
+   "title": "Self Assessment",
+   "kind": "heading",
+   "size": 15.7,
+   "snippet": "How well have I understood this unit? Read and tick (9 ) in the appropriate box. I was able to talk on,  My favourite game (Face sheet) I read and understood the text I was able to classify the sports and games and name the sports"
+  },
+  {
+   "p": 131,
+   "title": "Snakes in India",
+   "kind": "heading",
+   "size": 21.6,
+   "snippet": "I saw a snake and ran away. Some snakes are dangerous, they say; But mother says, that kind is good, And eats up insects for his food. So when he wiggles in the grass Ill stand aside and watch his pass And tell myself, There is no mistake,"
+  },
+  {
+   "p": 131,
+   "title": "Garden Snake",
+   "kind": "heading",
+   "size": 21.6,
+   "snippet": "I saw a snake and ran away. Some snakes are dangerous, they say; But mother says, that kind is good, And eats up insects for his food. So when he wiggles in the grass Ill stand aside and watch his pass And tell myself, There is no mistake,"
+  },
+  {
+   "p": 131,
+   "title": "Snakes in India",
+   "kind": "heading",
+   "size": 21.6,
+   "snippet": "What are the most dangerous animals on the Indian subcontinent? They are not lions, tigers or wolves but poisonous snakes. They attack far more frequently than most people suspect. Over 20,000 humans are bitten by venomous snakes in India e"
+  },
+  {
+   "p": 140,
+   "title": "Trees",
+   "kind": "heading",
+   "size": 21.6,
+   "snippet": "Trees are the kindest things I know, They do no harm, they simply grow And spread a shade for sleepy cows, And gather birds among their boughs They give us fruit in leaves above, And wood to make our houses of, And leaves to burn on Hallowe"
+  },
+  {
+   "p": 141,
+   "title": "Project",
+   "kind": "activity",
+   "size": 15.7,
+   "snippet": "Collect the pictures of poisonous, and non-poisonous snakes. Collect related news items from newspapers and paste them on a chart. Make a presentation in the class. Later, display it on the wall magazine. A man walks into a shop and sees a"
+  },
+  {
+   "p": 141,
+   "title": "Share this joke",
+   "kind": "heading",
+   "size": 15.7,
+   "snippet": "A man walks into a shop and sees a cute little dog. He asks the shopkeeper, Does your dog bite? The shopkeeper says, No, my dog does not bite. The man tries to play with the dog and the dog bites him. Abbaa! He says, I thought you said your"
+  },
+  {
+   "p": 142,
+   "title": "A Letter from Mother Earth",
+   "kind": "heading",
+   "size": 21.6,
+   "snippet": "All of you are bright children. You know me well. For centuries, poets and great thinkers have written in praise of me. They call me Mother Earth with love and affection. That is because, for hundreds of years, I have taken good care of peo"
+  },
+  {
+   "p": 143,
+   "title": "Self Assessment",
+   "kind": "heading",
+   "size": 15.7,
+   "snippet": "How well have I understood this unit? Read and tick (9 ) in the appropriate box. I was able to talk about my feelings on seeing a snake (Face sheet) I read and understood the text C. A Letter from Mother Earth I was able to do the exercises"
+  },
+  {
+   "p": 144,
+   "title": "Appendix - I",
+   "kind": "heading",
+   "size": 20.0,
+   "snippet": "Hi! Madhavi, welcome to city. How are you? I am fine. Thank you. How about you? Pretty well. Why are you waiting outside? Come in. When did you return from your village? It was great fun. I really enjoyed every moment in the village."
+  },
+  {
+   "p": 144,
+   "title": "Texts for Listening",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": "Hi! Madhavi, welcome to city. How are you? I am fine. Thank you. How about you? Pretty well. Why are you waiting outside? Come in. When did you return from your village? It was great fun. I really enjoyed every moment in the village."
+  },
+  {
+   "p": 144,
+   "title": "Conversation",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": "Hi! Madhavi, welcome to city. How are you? I am fine. Thank you. How about you? Pretty well. Why are you waiting outside? Come in. When did you return from your village? It was great fun. I really enjoyed every moment in the village."
+  },
+  {
+   "p": 144,
+   "title": "The Inventor of Inventors",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": "Genius is one percent inspiration and ninety-nine percent perspiration. Thomas Alva Edison, the greatest inventor of all times, is the most suitable example of his own saying. This great, outstanding US inventor had the credit of making"
+  },
+  {
+   "p": 145,
+   "title": "Nepal and the Himalayas",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": "Nepal lies between India and Tibet, among the Himalayan mountains. It is a country of mountains and valleys. The tallest mountain in the world, the Mount Everest, is in Nepal. And there are several other mountains nearly as high as the Moun"
+  },
+  {
+   "p": 146,
+   "title": "The Miser",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": "Once there was a very rich man. He was a miser. He ate cheap food and spent very little money. He lent money to small shopkeepers at a high rate of interest. In this way, he earned a lot of money. Every morning he went out to see the shopke"
+  },
+  {
+   "p": 147,
+   "title": "Gulliver in Lilliput",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": "Gulliver was a doctor on a ship. He was an Englishman. There was a bad storm and the ship hit a rock and broke into two pieces. It was night time. However, Gulliver swam forward and at last reached an island called Lilliput. The people were"
+  },
+  {
+   "p": 148,
+   "title": "Carried Away by an Eagle",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": "We often speak in fun about a bird carrying away a child. A mother might say to her little one, Dont be naughty, or a crow will carry you away. But do such things The following story however, is from real life. The place was a farmhouse nea"
+  },
+  {
+   "p": 148,
+   "title": "Health and Strength",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": "Hello children! My name is Health and my husbands name is Strength. The world is our home. We have two daughters. Their names are Games and Sports. They are twins. They look alike. People often mistake Games for Sports and Sports for"
+  },
+  {
+   "p": 149,
+   "title": "The Farmer and the Cobra",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": "At the far end of the village lived a poor farmer. He lived in a small hut, in the middle of a small piece of land. Years before, when he had come to live in the village, people had tried to be friendly. But the farmer was a strange man. He"
+  },
+  {
+   "p": 150,
+   "title": "Appendix II",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "Our World through English Class VII has been prepared in accordance with the syllabus for a ten-year course in English as a second language. Teachers should act as facilitators and encourage children to do individual and group work, in orde"
+  },
+  {
+   "p": 150,
+   "title": "About the Textbook and Assessment Procedures",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "Our World through English Class VII has been prepared in accordance with the syllabus for a ten-year course in English as a second language. Teachers should act as facilitators and encourage children to do individual and group work, in orde"
+  },
+  {
+   "p": 153,
+   "title": "The Assessment",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Language learning is a continuous process. Assessment is not an activity distinct from learning. Since learning is facilitated through group discussions, pair discussions and individually, assessment also operates at the individual level, i"
+  },
+  {
+   "p": 154,
+   "title": "Summative Assessment",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "There will be a Summative Assessment after every term. The test is for 100 marks. Out of these, 20 marks are allotted for Formative assessment and 80 marks are allotted for The average marks of Formative 1 and 2 should be added to first Sum"
+  },
+  {
+   "p": 156,
+   "title": "Targeted discourses with indicators/ features",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Conversations:contains dialogues with ten to twelve exchanges - proper sequence of exchanges - sustaining the conversation with social norms - discourse markers (well, precisely, etc.) - dialogues apt to the context - appropriate cohesive d"
+  },
+  {
+   "p": 158,
+   "title": "Irregular Verbs",
+   "kind": "heading",
+   "size": 24.0,
+   "snippet": ""
+  },
+  {
+   "p": 160,
+   "title": "General Service List - Common Words of English 1001 to 1250 Words",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": ""
+  },
+  {
+   "p": 162,
+   "title": "Mid Day Meal Scheme Upper Primary Classes (VI - VIII)",
+   "kind": "heading",
+   "size": 20.0,
+   "snippet": "Upper Primary (VI - VIII) Any other item [Egg/Banana]"
+  },
+  {
+   "p": 162,
+   "title": "Menu",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Upper Primary (VI - VIII) Any other item [Egg/Banana]"
+  },
+  {
+   "p": 162,
+   "title": "Food Norms",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Upper Primary (VI - VIII) Any other item [Egg/Banana]"
+  },
+  {
+   "p": 162,
+   "title": "III.Cooking cost w.e.f. 01-04-2012",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": ""
+  },
+  {
+   "p": 162,
+   "title": "Age-wise Height and Weight for Boys and Girls",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": ""
+  }
+ ]
+}

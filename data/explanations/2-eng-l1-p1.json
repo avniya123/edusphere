@@ -1,0 +1,20 @@
+{
+ "topicId": "2-eng-l1-p1",
+ "style": "telugu-english",
+ "parts": [
+  "చూడు చూడు! మీ ఇంటి దగ్గర garden లో ఏమున్నాలో చెప్పండి! (See, see! Tell me what you see in your garden!)",
+  "ఇప్పుడు మనం zoo కి వెళ్దాం! ఈ picture లో ఏం కనిపిస్తుందో చూద్దాం. (Now we're going to the zoo! Let’s see what we see in this picture.)",
+  "పిల్లలు ఎందుకు సంతోషంగా ఉన్నారు? ఆలోచించండి! (Why are the children so happy? Think about it!)",
+  "They are happy because they are at the zoo! Zoo lo animals చూడటానికి చాలా సరదాగా ఉంటుంది. (They are happy because they are at the zoo! It's very fun to see animals at the zoo.)",
+  "ఇప్పుడు picture లో ఏ animals ఉన్నాయో చెప్పండి. (Now tell me what animals are in the picture.)",
+  "ఒక పిల్లి ఉంది. ఒక monkey కూడా ఉంది. Do you see them? (There's a cat. There’s a monkey too. Can you see them?)",
+  "మీ ఊరి temple దగ్గర monkey లను చూశారా? అవి చాలా అల్లరి చేస్తాయి! (Have you seen monkeys near the temple in your village? They are very naughty!)",
+  "ఈ picture లో ఇంకా ఏముందో tell me. (Tell me what else is in this picture.)",
+  "అవును, elephant కూడా ఉంది! Elephant చాలా పెద్దది కదా! (Yes, there’s an elephant too! Elephants are very big, right?)",
+  "ఈ lesson లో మనం zoo లోని animals గురించి తెలుసుకుంటాం. (In this lesson, we will learn about the animals in the zoo.)",
+  "పిల్లలు సంతోషంగా ఉన్నారు ఎందుకంటే వాళ్ళు zoo లో ఉన్నారు. నిజమేనా? (The children are happy because they are at the zoo. Is that true?)"
+ ],
+ "grounded": true,
+ "model": "gemma3:12b",
+ "generatedAt": "2026-11-20T06:13:21.205Z"
+}

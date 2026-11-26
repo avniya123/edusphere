@@ -1,0 +1,2226 @@
+{
+ "pages": 194,
+ "bodySize": 13.0,
+ "scriptOk": true,
+ "headings": [
+  {
+   "p": 3,
+   "title": "CLASS VIII",
+   "kind": "heading",
+   "size": 20.0,
+   "snippet": "Dr.B. Krishna rajulu Naidu, Retd., Professor of Physics Vidya Bhawan Education Resource Centre, Osmania University, Hyderabad. Dr. Nannuru Upendar Reddy, Retd., Professor of Chemistry Professor & Head C&T Dept., Dept of Education, EFLU, Hyd"
+  },
+  {
+   "p": 6,
+   "title": "Intro ...",
+   "kind": "heading",
+   "size": 25.0,
+   "snippet": "he nature is life source for all living organisms. Rocks, water, hills and valleys, trees, animals etc. embedded in it each of them are unique by themselves. Everything has its own prominence. Human being is only a part of the nature. The a"
+  },
+  {
+   "p": 8,
+   "title": "Dear teachers...",
+   "kind": "heading",
+   "size": 15.0,
+   "snippet": "New Science Text Books are prepared in such a way that they develop childrens observation power and research enthusiasm. It is a primary duty of teachers to devise teaching- learning processes which arouse childrens natural interest of lear"
+  },
+  {
+   "p": 9,
+   "title": "Dear Students...",
+   "kind": "heading",
+   "size": 15.0,
+   "snippet": "Learning science does not mean scoring good marks in the subject. Competencies like thinking logically and working systematically, learned through it,have to be practiced in daily life. To achieve this, instead of memorizing the scientific"
+  },
+  {
+   "p": 11,
+   "title": "INDEX",
+   "kind": "heading",
+   "size": 40.0,
+   "snippet": ""
+  },
+  {
+   "p": 11,
+   "title": "Force",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": ""
+  },
+  {
+   "p": 11,
+   "title": "Friction",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": ""
+  },
+  {
+   "p": 11,
+   "title": "Synthetic fibres and plastics",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": ""
+  },
+  {
+   "p": 11,
+   "title": "Metals and non-metals",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": ""
+  },
+  {
+   "p": 11,
+   "title": "Sound",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": ""
+  },
+  {
+   "p": 11,
+   "title": "Reflection of light at plane surfaces",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": ""
+  },
+  {
+   "p": 11,
+   "title": "Coal and petroleum",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": ""
+  },
+  {
+   "p": 11,
+   "title": "Combustion, fuels and flame",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": ""
+  },
+  {
+   "p": 11,
+   "title": "Electric conductivity of liquids",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": ""
+  },
+  {
+   "p": 11,
+   "title": "Some natural phenomena",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": ""
+  },
+  {
+   "p": 11,
+   "title": "11Stars and solar system",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": ""
+  },
+  {
+   "p": 11,
+   "title": "12Graphs of motion Revision",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": ""
+  },
+  {
+   "p": 12,
+   "title": "OUR NATIONAL ANTHEM",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Paydimarri Venkata Subba Rao"
+  },
+  {
+   "p": 12,
+   "title": "Jana-gana-mana-adhinayaka, jaya he Bharata-bhagya-vidhata. Punjab-Sindh-Gujarat-Maratha Dravida-Utkala-Banga Vindhya-Himachala-Yamuna-Ganga Uchchhala-jaladhi-taranga. Tava shubha name jage, Tava shubha asisa mage, Gahe tava jaya gatha, Jana-gana-mangala-dayaka jaya he Bharata-bhagya-vidhata. Jaya he! jaya he! jaya he! Jaya jaya jaya, jaya he!!",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Paydimarri Venkata Subba Rao"
+  },
+  {
+   "p": 12,
+   "title": "PLEDGE",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Paydimarri Venkata Subba Rao"
+  },
+  {
+   "p": 13,
+   "title": "FORCE",
+   "kind": "heading",
+   "size": 26.0,
+   "snippet": "We can observe many changes around us, like changes in seasons, change during sun rise and sun set, changes in tides of sea etc. Have you ever thought about the cause behind these changes? In ancient days, people thought that an invisible f"
+  },
+  {
+   "p": 13,
+   "title": "What is force?",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Have you ever picked a heavy stone? Later, the concept of force was How does a paper boy throw a newspaper? developed, but it was limited to explaining Have you ever wondered about this action? our efforts and actions. The words force,"
+  },
+  {
+   "p": 13,
+   "title": "Activity-1: Identifying push or pull",
+   "kind": "activity",
+   "size": 16.0,
+   "snippet": "the ground. When you open a door you the actions like digging, sucking, erasing, make an effort on the door knob with your falling, attracting, raising etc. Classify these hands either to push the door forward or actions in terms of a push"
+  },
+  {
+   "p": 15,
+   "title": "Forces acting at a distance (field forces)",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "down and after sometime it will come to a You must have done some experiments stop. What makes the ball stop? What with magnets in class VI. Let us recall some forces acting on objects, change their state Take a sewing needle. Rub it with a"
+  },
+  {
+   "p": 15,
+   "title": "1. Magnetic force",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "You must have done some experiments stop. What makes the ball stop? What with magnets in class VI. Let us recall some forces acting on objects, change their state Take a sewing needle. Rub it with a bar magnet several times always moving th"
+  },
+  {
+   "p": 15,
+   "title": "Activity-2: Observing the magnetic force.",
+   "kind": "activity",
+   "size": 16.0,
+   "snippet": "Take a sewing needle. Rub it with a bar magnet several times always moving the magnet in the same direction. Does the needle get magnetised ? You may find that the needle always acts like a magnet. With the help of a magnetic compass you ca"
+  },
+  {
+   "p": 15,
+   "title": "Types of forces",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "magnet in the same direction. Does the needle get magnetised ? You may find that the needle always acts like a magnet. With the help of a magnetic compass you can identify the north and south poles of the needle. Pin a red coloured cork bal"
+  },
+  {
+   "p": 15,
+   "title": "Contact forces and forces at a distance (Field Forces)",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "the needle always acts like a magnet. With the help of a magnetic compass you can identify the north and south poles of the needle. Pin a red coloured cork ball to South Pole and white ball to North Pole of the needle; then drop it in a bow"
+  },
+  {
+   "p": 16,
+   "title": "2. Electrostatic force 3. Gravitational force",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "It is our common experience that if a pen slips off from our hands it falls down Take a balloon. Inflate it and tie up the open end. Now cut a paper into small pieces zWhy does the pen fall down? and place them on the floor. Rub the balloon"
+  },
+  {
+   "p": 16,
+   "title": "Activity-3: Observing electrostatic forces",
+   "kind": "activity",
+   "size": 16.0,
+   "snippet": "Take a balloon. Inflate it and tie up the open end. Now cut a paper into small pieces zWhy does the pen fall down? and place them on the floor. Rub the balloon zWhat is the force which pulls the with a paper and bring the balloon near the"
+  },
+  {
+   "p": 17,
+   "title": "Explaining of force acting at a distance: concept of field",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "The force which acts between two the earth, because of this it falls down to bodies, when the bodies are not directly the ground. We call this force as a touching each other is called force at a distance. We can explain the forces at a"
+  },
+  {
+   "p": 17,
+   "title": "Activity-4: Visualizing magnetic field.",
+   "kind": "activity",
+   "size": 16.0,
+   "snippet": "(or masses) everywhere in the universe. As the earth is so massive and huge, all the other objects close to the earth are attracted or pulled towards it. When you sit in your class room, there will be a gravitational force between you and y"
+  },
+  {
+   "p": 18,
+   "title": "Activity-5: Preparing a list of examples for muscular force",
+   "kind": "activity",
+   "size": 16.0,
+   "snippet": "List at least ten activities where we apply muscular force to perform various Two identical bars, one which is steel and the other a magnet, are painted with the same colour. How can you tell which one is the magnet using only these two"
+  },
+  {
+   "p": 18,
+   "title": "Contact Forces",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Usually we are unaware of the muscular forces that are responsible for the various actions taking place inside our body, like blood circulation, expansion and contraction of lungs during breathing, heart In all the actions that we perform i"
+  },
+  {
+   "p": 18,
+   "title": "1. Muscular Force",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Usually we are unaware of the muscular forces that are responsible for the various actions taking place inside our body, like blood circulation, expansion and contraction of lungs during breathing, heart In all the actions that we perform i"
+  },
+  {
+   "p": 19,
+   "title": "Activity-6",
+   "kind": "activity",
+   "size": 16.0,
+   "snippet": "Take a dumbbell and lift it in different Try to roll a ball on different surfaces ways. Observe while doing this exercise like carpet, rough roads, smooth floor etc. which muscle is going to be shortened. See that surfaces are plane, exerte"
+  },
+  {
+   "p": 19,
+   "title": "Activity-7: Observing the changes in any",
+   "kind": "activity",
+   "size": 16.0,
+   "snippet": "Take a dumbbell and lift it in different Try to roll a ball on different surfaces ways. Observe while doing this exercise like carpet, rough roads, smooth floor etc. which muscle is going to be shortened. See that surfaces are plane, exerte"
+  },
+  {
+   "p": 19,
+   "title": "Observing the motion of a ball",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Take a dumbbell and lift it in different Try to roll a ball on different surfaces ways. Observe while doing this exercise like carpet, rough roads, smooth floor etc. which muscle is going to be shortened. See that surfaces are plane, exerte"
+  },
+  {
+   "p": 19,
+   "title": "muscle while working",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Take a dumbbell and lift it in different Try to roll a ball on different surfaces ways. Observe while doing this exercise like carpet, rough roads, smooth floor etc. which muscle is going to be shortened. See that surfaces are plane, exerte"
+  },
+  {
+   "p": 19,
+   "title": "on different surfaces",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Take a dumbbell and lift it in different Try to roll a ball on different surfaces ways. Observe while doing this exercise like carpet, rough roads, smooth floor etc. which muscle is going to be shortened. See that surfaces are plane, exerte"
+  },
+  {
+   "p": 19,
+   "title": "Activity-8: Observing the motion of objects on an inclined plane",
+   "kind": "activity",
+   "size": 16.0,
+   "snippet": "Take a tray. Place a small ice cube, When you roll a ball on a level ground eraser and a rupee coin on a line at one end it invariably stops after sometime. of the tray. Now slowly lift this end of the tray as shown in the figure-6."
+  },
+  {
+   "p": 19,
+   "title": "2. Force of Friction",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "When you roll a ball on a level ground eraser and a rupee coin on a line at one end it invariably stops after sometime. of the tray. Now slowly lift this end of the tray as shown in the figure-6. Is there any hidden force which brings"
+  },
+  {
+   "p": 20,
+   "title": "3. Normal force",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "movement of a body over the surface of force acting on the book. Did you ever experience slipping on a Place your science book on the table. floor? What conditions caused you to slip? Is it in a state of rest? Is there any force"
+  },
+  {
+   "p": 21,
+   "title": "Lab Activity: 4. Tension",
+   "kind": "activity",
+   "size": 16.0,
+   "snippet": "Aim: To find the limiting force that can be Material used: Spring balance, weights, light strings are of 10 cm length, and of equal thickness, weight hanger. 1. Arrange the system as shown in figure-11. Put some small weights like 50 gm on"
+  },
+  {
+   "p": 22,
+   "title": "Activity-9: Net force",
+   "kind": "activity",
+   "size": 16.0,
+   "snippet": "In reality, many forces can act simultaneously on a body. For example, zTry to push a heavy wooden table there exists two forces on an object placed (Fig-12a). Is it hard to push ? on a horizontal floor. One is gravitational force (vertical"
+  },
+  {
+   "p": 22,
+   "title": "Effects of net force acting on a",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "In reality, many forces can act simultaneously on a body. For example, zTry to push a heavy wooden table there exists two forces on an object placed (Fig-12a). Is it hard to push ? on a horizontal floor. One is gravitational force (vertical"
+  },
+  {
+   "p": 23,
+   "title": "Activity-10: Effects of stretched rubber bands on fingers",
+   "kind": "activity",
+   "size": 16.0,
+   "snippet": "Take a rubber band, stretch it using your fingers. When you stretch the rubber band it exerts force on your fingers and you feel the force of pull on your fingers. What When you and your friend push the table happens if you add one more sim"
+  },
+  {
+   "p": 24,
+   "title": "How to calculate net force from free body diagrams",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "The diagram showing all the forces acting on an object at a particular instant is Net force along y-axis or direction called Free Body Diagram. It is denoted as Let a car be moving with a non uniform zPlay arm wrestling with your friend."
+  },
+  {
+   "p": 25,
+   "title": "What Forces can do ?",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "with a rubber tyre by pushing it with a stick. They push the tyre again and again with the stick to increase its speed. Do you understand why the speed of the tyre increases whenever it is pushed by the stick? With every push they are apply"
+  },
+  {
+   "p": 25,
+   "title": "Activity-11: Effect of force on change of the state of motion of an object and it's direction.",
+   "kind": "activity",
+   "size": 16.0,
+   "snippet": "more force on the moving tyre in the Place a football on the ground. The direction of motion. Hence the speed of ball will remain in a state of rest unless the tyre increases continuously. someone kicks the ball. Now kick the ball"
+  },
+  {
+   "p": 25,
+   "title": "Activity-12: Effects of net force on direction of moving object",
+   "kind": "activity",
+   "size": 16.0,
+   "snippet": "Hit a carrom coin with the striker. Ask your friends to do the same. Does the coin move in the same direction in each case? If not why? (b) Force applied on a moving ball in the direction of motion. We can move the ball from its position"
+  },
+  {
+   "p": 26,
+   "title": "Pressure",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "there any other effects of force? Take a pencil. Just push its rounded end on your palm. Now push from the other side of the pencil gently so that the sharp end is on your palm. What difference did In table-3 some situations are given in"
+  },
+  {
+   "p": 26,
+   "title": "Activity-14: Change in effect of force with",
+   "kind": "activity",
+   "size": 16.0,
+   "snippet": "Take a pencil. Just push its rounded end on your palm. Now push from the other side of the pencil gently so that the sharp end is on your palm. What difference did In table-3 some situations are given in the first column showing how the for"
+  },
+  {
+   "p": 26,
+   "title": "Activity-13: area of contact",
+   "kind": "activity",
+   "size": 16.0,
+   "snippet": "Take a pencil. Just push its rounded end on your palm. Now push from the other side of the pencil gently so that the sharp end is on your palm. What difference did In table-3 some situations are given in the first column showing how the for"
+  },
+  {
+   "p": 26,
+   "title": "Effects of force on the shape of an object",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "on your palm. Now push from the other side of the pencil gently so that the sharp end is on your palm. What difference did In table-3 some situations are given in the first column showing how the force is applied on an object. Observe the s"
+  },
+  {
+   "p": 27,
+   "title": "Activity 15: Identifying effects of force",
+   "kind": "activity",
+   "size": 16.0,
+   "snippet": "Take two trays. Fill both the trays surface area on which force acting is with lime powder or fine sand. Now take larger. Hence the pressure exerted by the two rectangular bricks of equal mass and Why does the sharper side of a knife"
+  },
+  {
+   "p": 31,
+   "title": "FRICTION",
+   "kind": "heading",
+   "size": 26.0,
+   "snippet": "We have learnt about the various types of forces in the chapter 'Force'. We also have learnt about the 'force of friction' which plays an important role in daily life. Let us learn in detail about this force in this However, the speed of th"
+  },
+  {
+   "p": 31,
+   "title": "Force of friction and its Types",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Why does the book stop after covering Is the book moving with uniform speed? Why does the speed of the book change You know that the book is in non uniform motion with respect to the floor. In the \"Force\" chapter we studied that non-uniform"
+  },
+  {
+   "p": 31,
+   "title": "Activity -1: Identifying forces acting on a body and effect of frictional force",
+   "kind": "activity",
+   "size": 16.0,
+   "snippet": "Why does the speed of the book change You know that the book is in non uniform motion with respect to the floor. In the \"Force\" chapter we studied that non-uniform motion of a body takes place only when a net force acts on it."
+  },
+  {
+   "p": 32,
+   "title": "Lab Activity",
+   "kind": "activity",
+   "size": 16.0,
+   "snippet": "(i) Weight of the book (W) or gravitational force acting vertically down. (ii) Normal force (N) or reaction force applied by the floor vertically up. As there is no change in motion of the book along the vertical direction, the net"
+  },
+  {
+   "p": 34,
+   "title": "Activity-2: Observing the variation of friction",
+   "kind": "activity",
+   "size": 16.0,
+   "snippet": "starts to move as shown in fig-8. Push a heavy box which is kept on a floor with a small force to move horizontally as shown in fig-6. The box does not move because there is a frictional force which is equal and opposite to the"
+  },
+  {
+   "p": 35,
+   "title": "Factors affecting friciton",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "In which case is the distance covered Why is the distance covered by the pencil cell different on different surfaces? Discuss the result. If you do the above activity by replacing the cloth with white marble surface or glass surface, can yo"
+  },
+  {
+   "p": 35,
+   "title": "Activity-3",
+   "kind": "activity",
+   "size": 16.0,
+   "snippet": "Why is the distance covered by the pencil cell different on different surfaces? Discuss the result. If you do the above activity by replacing the cloth with white marble surface or glass surface, can you predict the distance covered by the"
+  },
+  {
+   "p": 35,
+   "title": "Effect of roughness on frictional force",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "You can conclude that smoothness / roughness of the surfaces of both the floor and the glass marble could affect the distance travelled by it. Though many surfaces look like Set up an inclined plane on the perfect planes, there exists many"
+  },
+  {
+   "p": 36,
+   "title": "Activity-4: Effect of area of contact on frictional force",
+   "kind": "activity",
+   "size": 16.0,
+   "snippet": "just begins to move. But they act in opposit direction. You can note down its value by observing the reading of the spring balance. In this way we can measure the maximum frictional force offered by the surface. Now turn the brick upright a"
+  },
+  {
+   "p": 36,
+   "title": "Activity-5: Effect of normal force on friction",
+   "kind": "activity",
+   "size": 16.0,
+   "snippet": "As in the activity-4, keep a brick on the horizontal floor and pull it with the spring balance attached to it and measure the"
+  },
+  {
+   "p": 37,
+   "title": "Is friction necessary?",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "tied to the spring balance or press it Try to walk on muddy or slippery vertically with your hand and then measure surface. Why do you find it difficult to walk the force of friction as described above. Is there any difference between"
+  },
+  {
+   "p": 37,
+   "title": "Activity-6: Friction produces heat",
+   "kind": "activity",
+   "size": 16.0,
+   "snippet": "Friction is independent of weight, but depends on normal force between surfaces of contact where friction exists. Do you agree with this"
+  },
+  {
+   "p": 38,
+   "title": "Increasing and decreasing friction",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Take a spoon and hold its head (broader portion) in the left hand and hold the mid zRub your palms against each other portion of the spoon by the right hand and for a few minutes. How do you feel? pull it towards the other end of the spoon."
+  },
+  {
+   "p": 38,
+   "title": "Activity-7: How to reduce friction ?",
+   "kind": "activity",
+   "size": 16.0,
+   "snippet": "Take a spoon and hold its head (broader portion) in the left hand and hold the mid zRub your palms against each other portion of the spoon by the right hand and for a few minutes. How do you feel? pull it towards the other end of the spoon."
+  },
+  {
+   "p": 39,
+   "title": "Activity -8: Effect of rollers on friction",
+   "kind": "activity",
+   "size": 16.0,
+   "snippet": "In some situations, however, friction is undesirable and we would like to minimize Play carom board without powder and then play with fine powder sprinkled on the In which case is the movement of the Pull a suitcase without rollers and pull"
+  },
+  {
+   "p": 40,
+   "title": "Fluid friction",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "It is always easier to roll a body than to slide it over a surface. So it is convenient to pull the suitcase fitted with rollers. When one body rolls over the surface of another body, the friction offered is Take a glass of water and stir i"
+  },
+  {
+   "p": 40,
+   "title": "Activity -10: Observing fluid friction",
+   "kind": "activity",
+   "size": 16.0,
+   "snippet": "to pull the suitcase fitted with rollers. When one body rolls over the surface of another body, the friction offered is Take a glass of water and stir it with a spoon. You know that water whirls around an axis. Stop stirring and see what ha"
+  },
+  {
+   "p": 40,
+   "title": "Activity-9: Understanding the principle of ball bearings",
+   "kind": "activity",
+   "size": 16.0,
+   "snippet": "Take a glass of water and stir it with a spoon. You know that water whirls around an axis. Stop stirring and see what happens. You may notice that whirling speed of water gradually decreases and after some time, the water comes to a stable"
+  },
+  {
+   "p": 41,
+   "title": "Activity-11: Identifying the factors influencing the fluid friction",
+   "kind": "activity",
+   "size": 16.0,
+   "snippet": "Birds and fishes have to move about in Take a tub of water. Try to move your fluids all the time. Their bodies must have hand in water in the direction of stretched evolved to shapes which would make them fingers (up and down).Now try to mo"
+  },
+  {
+   "p": 44,
+   "title": "SYNTHETIC FIBRES AND",
+   "kind": "heading",
+   "size": 26.0,
+   "snippet": "In previous classes, you were familiar with different types of fibres. You might have heard about fabrics such You know that clothes can be made from as polyester, nylon and acrylic etc. They are natural fibres such as cotton, silk and wool"
+  },
+  {
+   "p": 44,
+   "title": "PLASTICS",
+   "kind": "heading",
+   "size": 26.0,
+   "snippet": "In previous classes, you were familiar with different types of fibres. You might have heard about fabrics such You know that clothes can be made from as polyester, nylon and acrylic etc. They are natural fibres such as cotton, silk and wool"
+  },
+  {
+   "p": 44,
+   "title": "Activity-1: Identify household articles made up of natural and synthetic fibres.",
+   "kind": "activity",
+   "size": 16.0,
+   "snippet": "Identify the articles around you in your surroundings and write their names against relevant Natural fibres from plants Natural fibres from animals .......................... Synthetic Fibres and Plastics"
+  },
+  {
+   "p": 45,
+   "title": "What is synthetic fibre?",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Have you seen a bead necklace? Do you observe any pattern in arrangement of Unlike natural fibres, synthetic fibres beads ? see (Figure 2 (a)) Can you describe are made from petroleum based chemicals or petro chemicals. Petrochemicals are"
+  },
+  {
+   "p": 45,
+   "title": "Activity-2: Beads and paper clips pattern",
+   "kind": "activity",
+   "size": 16.0,
+   "snippet": "Take a few paper clips (Figure 2(b)) and join them together as shown in figure 2(c). Observe the pattern of clips. Do you zWhat made the human beings to find any similarity between the pattern of search for the alternative for"
+  },
+  {
+   "p": 46,
+   "title": "Some synthetic fibres",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "articles such as stockings. How do you find whether a fabric is synthetic or not ? Take a piece of cloth and Nylon is a polymer made of chemical pull out a thread. Unravel this thread (yarn). units called polyamides. Polyamides are"
+  },
+  {
+   "p": 46,
+   "title": "How is nylon made?",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Nylon is a polymer made of chemical pull out a thread. Unravel this thread (yarn). units called polyamides. Polyamides are How long is the fibre? Is it lustrous or not? made with monomers, hexamethylene Do these characterstics help in ident"
+  },
+  {
+   "p": 46,
+   "title": "Activity–3: Identifying fibres – burning test",
+   "kind": "activity",
+   "size": 16.0,
+   "snippet": "You can do a fibre burning test. Unravel several warp and weft yarns. Using tweezers Have you ever heard a crackling sound hold the yarn to the edge of a flame. when you take off certain types of clothes? Or did you see sparks in them when"
+  },
+  {
+   "p": 46,
+   "title": "Nylon",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Can you name few synthetic fabrics that Can you name a few things made of you wear? Have you ever heard of nylon? nylon? Tooth brush bristles, ropes, fishing Nylon is a synthetic fibre. It is prepared nets, tents, sarees, stockings and sock"
+  },
+  {
+   "p": 47,
+   "title": "Activity -4: How strong is nylon?",
+   "kind": "activity",
+   "size": 16.0,
+   "snippet": "Take an iron stand with a clamp. Take cotton, wool, nylon and silk threads about 50cm in length. Tie cotton thread to stand Arrange the threads in order of their so that it hangs freely from it. At the free end, attach a pan so that a weigh"
+  },
+  {
+   "p": 48,
+   "title": "Rayon",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "We know about natural silk which is called viscose. Viscose is forced through obtained from silkworms. Fabrics made of a Spinneret (Metal plates with very, very silk are very costly. It is not even accessible tiny holes) into a solution of"
+  },
+  {
+   "p": 48,
+   "title": "How rayon is prepared?",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "We noted that petrochemicals are the bandages and lints for dressing wounds Synthetic Fibres and Plastics"
+  },
+  {
+   "p": 49,
+   "title": "Activity-5: Why do we combine fibres?",
+   "kind": "activity",
+   "size": 16.0,
+   "snippet": "Whenever you buy clothes or Unique and different textures can be created through blending. When a fibre is readymade garments observe the brand combined with other fibre, certain qualities label. What do you notice? Or, visit a nearby"
+  },
+  {
+   "p": 50,
+   "title": "Acrylic",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "zWhat type of clothes do you wear in zWhich type of blended fabrics do All of us wear clothes which keep our you find more comfortable in body warm. We use sweaters, shawls or blankets. People feel that all these are zThe fabrics namely nat"
+  },
+  {
+   "p": 50,
+   "title": "Whysynthetic fibres?",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "What kind of umbrella would you use of a synthetic fibre called acrylic. It on a rainy day? Would you use an umbrella became commercially available in 1941. It looks like natural wool. It can be We have learnt about three different"
+  },
+  {
+   "p": 51,
+   "title": "Polyesters",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "durable, less expensive, readily available, You might have heard about polyester affordable and are easy for maintenance. clothes. You might have also heard about In activity 3, when you burn synthetic terylene. What type of fabrics are the"
+  },
+  {
+   "p": 52,
+   "title": "Activity-6: How can you say a bottle is PET",
+   "kind": "activity",
+   "size": 16.0,
+   "snippet": "notice? What are these codes? What is the Collect different kinds of water use of these codes? Are all bottles found with bottles of your classmates and look at them carefully. Do you observe any triangle First look at the soft drinks and j"
+  },
+  {
+   "p": 52,
+   "title": "bottle?",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Collect different kinds of water use of these codes? Are all bottles found with bottles of your classmates and look at them carefully. Do you observe any triangle First look at the soft drinks and juices. shaped symbol at the bottom of the"
+  },
+  {
+   "p": 52,
+   "title": "Codes",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "zWhere do you find these codes? Explore from various sources and try to know more about coded articles. Why are soft drinks stored in these PET bottles? Soft drinks are carbonated so they should be stored in containers 1.Polyethylene Tereph"
+  },
+  {
+   "p": 52,
+   "title": "Plastics around us",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "4.Low Density Polyethylene (LDPE) Observe various articles around you, in 7. Other (The category of Other includes your house, kitchen, rooms, and any resin not specifically numbered 1, 2, bathrooms. What is the most common 3, 4, 5, or 6, o"
+  },
+  {
+   "p": 52,
+   "title": "Activity -7: Identification of various articles",
+   "kind": "activity",
+   "size": 16.0,
+   "snippet": "everything seems to be made of plastic. Collect bottles of soft drinks (500 ml or Talk to the elders in your family about Synthetic Fibres and Plastics"
+  },
+  {
+   "p": 52,
+   "title": "with recycling codes",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Collect bottles of soft drinks (500 ml or Talk to the elders in your family about Synthetic Fibres and Plastics"
+  },
+  {
+   "p": 53,
+   "title": "What is plastic?",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "by Alexander Parkes. To prepare this Plastic is also a polymer like many material Parkes heated nitrated cotton synthetic fibers we have studied so far. But which previously soaked in sulfuric acid the monomers in plastic can be arranged in"
+  },
+  {
+   "p": 54,
+   "title": "Activity-8",
+   "kind": "activity",
+   "size": 16.0,
+   "snippet": "Aim: Identifying thermoplastic and Lets take two bottles made up of plastic. thermosetting plastics by flame test. One is PP bottle and another ordinary PET. Materials required: Pair of Tongs, Pour some hot water in both. What changes"
+  },
+  {
+   "p": 54,
+   "title": "Lab Activity: Types of Plastics",
+   "kind": "activity",
+   "size": 16.0,
+   "snippet": "Lets take two bottles made up of plastic. thermosetting plastics by flame test. One is PP bottle and another ordinary PET. Materials required: Pair of Tongs, Pour some hot water in both. What changes spirit lamp, samples of plastics (Collec"
+  },
+  {
+   "p": 54,
+   "title": "Procedure",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Take a spirit lamp and light it. zClamp one piece of plastic sample say piece of tooth brush with tongs. zPlace the sample on spirit lamp zObserve the changes during the zNote your observations like, whether sample is being softened or"
+  },
+  {
+   "p": 55,
+   "title": "Thermosetting Plastics",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "known samples and tested. If unknown Thermosetting plastics are simply samples are given, how do you decide whether plastics, when moulded into a shape and it is thermoplastic or thermosetting plastic? allowed to cool down, will remain in"
+  },
+  {
+   "p": 55,
+   "title": "Thermoplastics",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "This is a plastic which will soften when that gives the material a stable structure. heated and harden when cooled. A They are more likely to be used in situations thermoplastic is a polymer that turns into where thermal stability is requir"
+  },
+  {
+   "p": 56,
+   "title": "Hot Pin Test",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "To test if a piece is Bakelite, get a very very hot pin from an open flame it is Bakelite it will not penetrate. It may give off the acid smell and it may leave a purple burn mark. If the pin penetrates or melts the plastic, then it"
+  },
+  {
+   "p": 56,
+   "title": "Why do we prefer plastics?",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Plastics are non- reactive: You might pressure cookers and screw driver handles. Why are they made of plastic? Plastics are have experienced that iron gates and nails poor conductors of heat and electricity. exposed to atmosphere, soon get"
+  },
+  {
+   "p": 57,
+   "title": "Plastics and environment",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "atom bomb for future generations You must have seen garbage (waste) dumps. Some articles there seem to remain for a long time while some other disappear. Excessive use of plastic bags You may notice that most of the material"
+  },
+  {
+   "p": 58,
+   "title": "Activity-9: Biodegradable – Non-bio",
+   "kind": "activity",
+   "size": 16.0,
+   "snippet": "decompose as compared to other materials like peels of fruits, vegetables and waste Lets take peels of fruits and food stuff which decompose within a short vegetables, left over food stuff, waste paper, period. Slow decomposition causes"
+  },
+  {
+   "p": 58,
+   "title": "degradable",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "like peels of fruits, vegetables and waste Lets take peels of fruits and food stuff which decompose within a short vegetables, left over food stuff, waste paper, period. Slow decomposition causes cotton cloth and plastic bag. Keep this"
+  },
+  {
+   "p": 58,
+   "title": "Reduce, Recycle, Reuse and",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Can we avoid using plastics altogether? The entire civilization is enveloped with them. Every walk of life is linked with You observe that certain materials can plastics. Now you can understand that you break down into smaller fragments in"
+  },
+  {
+   "p": 58,
+   "title": "Recover – 4R principle",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Can we avoid using plastics altogether? The entire civilization is enveloped with them. Every walk of life is linked with You observe that certain materials can plastics. Now you can understand that you break down into smaller fragments in"
+  },
+  {
+   "p": 58,
+   "title": "Reduce",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "What do you observe when you attend a marriage or function? What plates they use to serve food? By what type of glasses The time taken for decomposition for the drinking water is supplied? What depends upon whether a material is bio"
+  },
+  {
+   "p": 59,
+   "title": "Reuse",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Have you observed that when we go to is used for pipes are currently not recycled. market to buy something we go without any The PS (code -6), used for making coffee bag? With the result that we come back cups, egg boxes, packing peanuts an"
+  },
+  {
+   "p": 59,
+   "title": "Recycling code",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "In activity-7 we raised certain questions bodys concern for an eco friendly regarding recycling symbol code and its environment. If anything you feel now out use. Now let us discuss them in this section. of fashion and you want to buy a new"
+  },
+  {
+   "p": 59,
+   "title": "Recycle",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "the resin content of containers commonly You might have noticed your mother found in the household waste stream. selling old plastic articles which are broken Plastic household containers are marked and not useful, to the local vendor. What"
+  },
+  {
+   "p": 60,
+   "title": "Recover",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Supreme Court gave a judgment on ways and means of solid waste management Each plastic is manufactured with and gave order to implement this in all the different processes. During recycling cities of India by 2003. In the solid waste"
+  },
+  {
+   "p": 60,
+   "title": "What is role of codes in recycling",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Supreme Court gave a judgment on ways and means of solid waste management Each plastic is manufactured with and gave order to implement this in all the different processes. During recycling cities of India by 2003. In the solid waste"
+  },
+  {
+   "p": 60,
+   "title": "process?",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "ways and means of solid waste management Each plastic is manufactured with and gave order to implement this in all the different processes. During recycling cities of India by 2003. In the solid waste process, if same codes are not sorted o"
+  },
+  {
+   "p": 60,
+   "title": "Uncoded plastics",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "your village/town.? How do you appreciate indentification code on them? Plastic tarps, toys, computer key boards and many other Acrylic, synthetic fibre, Bakelite, biodegradable, blend, cellulose, melamine, natural fibres, non-biodegradable"
+  },
+  {
+   "p": 64,
+   "title": "METALS AND NON -METALS",
+   "kind": "heading",
+   "size": 26.0,
+   "snippet": "In the previous classes, you have studied about some materials that are used in our daily life.You studied about natural fibres and their properties. You also studied zDo you think that steel is a metal? the soil and its properties. You lea"
+  },
+  {
+   "p": 64,
+   "title": "Physical Properties",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Before we start this section, you will Your first answer is gold. Some of you need to collect pieces of iron (iron nails), may also have added aluminium, silver, copper, zinc, sulphur powder, aluminium, lead, iron, copper, tin, mercury etc."
+  },
+  {
+   "p": 65,
+   "title": "Appearance",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "In previous classes, you learnt that No, so you need to look at several the materials which have a bright surface properties to decide if a given material is and reflect light are called lustrous materials and materials that do not shine"
+  },
+  {
+   "p": 65,
+   "title": "Sonority",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "While Aryan was carrying a geometry box he slipped and fell down. He noticed that the box made a ringing sound when it hit the hard floor. It was similar to the sound that of ringing bell. zHave you observed material used to Observe the app"
+  },
+  {
+   "p": 65,
+   "title": "Activity-1: Observing appearance and colour of some materials",
+   "kind": "activity",
+   "size": 16.0,
+   "snippet": "zHave you observed material used to Observe the appearance of your make school bell or bells in temple? samples. Look at their colour. Decide zWhy are wooden bells not used in whether they appear shining or dull and record your observations"
+  },
+  {
+   "p": 65,
+   "title": "Activity-2: Listening the sound produced by some material",
+   "kind": "activity",
+   "size": 16.0,
+   "snippet": "Your observations in the table shows Drop a piece of coal on the floor and that some materials are shining and some zDo you think coal is sonorous? zWhich of the samples did not shine even Take the pieces of zinc, copper, after you cleaned"
+  },
+  {
+   "p": 66,
+   "title": "Malleability",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Have you ever noticed the thin silver foil used to decorate sweets or the thin aluminium foil used for packing food? Try to observe a blacksmith at work. He beats a hot iron piece repeatedly till its zDo you bring a similar change in the"
+  },
+  {
+   "p": 66,
+   "title": "Activity-3: Identifying malleability of material",
+   "kind": "activity",
+   "size": 16.0,
+   "snippet": "Take a hammer and beat the material samples which are used in Activity-2 and Lustre and sonority are the properties observe the changes in material samples. associated with the metals. But there is no Record your observations in the table-3"
+  },
+  {
+   "p": 66,
+   "title": "Story of Early Tools",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Do you think tools were always made of metals? Early human beings made their tools from which were easily available - stone and wood. Later, they used the bones of Then they discovered metals like copper and iron. Tools made of copper and i"
+  },
+  {
+   "p": 67,
+   "title": "Ductility",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "zIs ductility the only property of We use wires in different situations in metal to use them as connecting wires in our daily life. Look at the samples given in Let us explore another property of You might have seen an electrician"
+  },
+  {
+   "p": 67,
+   "title": "Electrical Conductivity",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "You might have seen an electrician What materials does it contain? Why does not a screwdriver used by electricians have metal handle?"
+  },
+  {
+   "p": 68,
+   "title": "Activity-4: Identifying electric conductivity of a material",
+   "kind": "activity",
+   "size": 16.0,
+   "snippet": "Arrange an electric circuit with a are called electric conductors. Most metals battery and bulb (remember the simple like iron, copper and aluminium are good electric circuits from 7th class). Close the conductors of electricity."
+  },
+  {
+   "p": 68,
+   "title": "Activity-5: Observing heat conduction by metals",
+   "kind": "activity",
+   "size": 16.0,
+   "snippet": "Take an iron rod. Stick pins on it with the help of wax (see fig-7). Now fix the rod to a stand as shown in the fig-7. Heat one end of the rod with a spirit lamp and see how the pins fall off? Why did the pins fall from iron rod?"
+  },
+  {
+   "p": 69,
+   "title": "Chemical properties of metals",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "the heat supplied to the iron rod makes the wax to melt at one end. The wax closer to the flame melted first. This activity clearly shows that heat moves from one end of the iron rod to the other. This property of a material is known as con"
+  },
+  {
+   "p": 69,
+   "title": "Reaction with Oxygen",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "All metals do not have equal conductivity. Iron, copper and aluminium cooking vessels are preferred due to their Aim: To know the reaction of oxygen with high conductivity of heat. Material required: One metal sample On the basis of all the"
+  },
+  {
+   "p": 69,
+   "title": "Lab Activity",
+   "kind": "activity",
+   "size": 16.0,
+   "snippet": "cooking vessels are preferred due to their Aim: To know the reaction of oxygen with high conductivity of heat. Material required: One metal sample On the basis of all the activities carried (magnesium) and one non-metal sample"
+  },
+  {
+   "p": 71,
+   "title": "Activity-6: Reaction with water",
+   "kind": "activity",
+   "size": 16.0,
+   "snippet": "carried out by the teacher. Sodium is Most of the human body is made up extremely reactive and dangerous, so of water (H2O). It isnt surprising that students should see the demonstration from majority of a human bodys mass is"
+  },
+  {
+   "p": 71,
+   "title": "Is our body a metal or non-metal?",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "carried out by the teacher. Sodium is Most of the human body is made up extremely reactive and dangerous, so of water (H2O). It isnt surprising that students should see the demonstration from majority of a human bodys mass is"
+  },
+  {
+   "p": 71,
+   "title": "Rusting of Metals",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "In class VII we studied rusting of iron in detail. Recall that iron rusts when it is in contact with air that contains oxygen and moisture. When it is covered with paint, it Put the remaining sodium back in cannot come in contact with air,"
+  },
+  {
+   "p": 72,
+   "title": "Activity-7: Reaction with Acids",
+   "kind": "activity",
+   "size": 16.0,
+   "snippet": "When do you notice a pop sound with a This sound indicates the presence of You found that some metals react with dilute hydrochloric acid liberating hydrogen but non-metals usually do not Repeat the same experiment with sulphuric acid and r"
+  },
+  {
+   "p": 72,
+   "title": "Activity-8: Reactivity of metals",
+   "kind": "activity",
+   "size": 16.0,
+   "snippet": "You have already seen that some metals Take the samples given in the table 8 react with air and others do not. The reaction in separate test tubes. Add 5ml of dilute is fast in some cases like magnesium and hydrochloric acid to each of the"
+  },
+  {
+   "p": 74,
+   "title": "Some uses of non-metals",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "toffees. Aluminium and copper mixture is used in currency coins, medals and statues. uses of metals. Non-metals Zinc and iron mixture is used in making of are also useful. The three non iron sheet. Most of the agricultural instruments are m"
+  },
+  {
+   "p": 74,
+   "title": "Try this",
+   "kind": "activity",
+   "size": 16.0,
+   "snippet": "Recall the names of the some of the Activated carbon is used as a laboratory acids and bases that you know. decolourising agent and also in water Write down their names in (table -10) and identify metal/non-metal present in them,"
+  },
+  {
+   "p": 74,
+   "title": "Uses of metals",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Try to find the metals and non-metals Have you ever noticed a thin silver foil decorated on sweets and thin aluminium foil that you come across in the periodic table. Calcium hydroxide Calcium Metals, non-metals, lustrous, sonority, malleab"
+  },
+  {
+   "p": 77,
+   "title": "SOUND",
+   "kind": "heading",
+   "size": 26.0,
+   "snippet": "to sounds of objects, animals. Prepare a list Throughout the day we are constantly of sounds that we hear and the sources from exposed to different sounds. For example, which they might have originated. Write people talk, birds chirping, cr"
+  },
+  {
+   "p": 77,
+   "title": "Activity-2: Identifying different sounds",
+   "kind": "activity",
+   "size": 16.0,
+   "snippet": "Make a student to stand at the black board such that his face is turned towards the black board and ask other student in the class to make different sounds. The student at the board should tabulate the sounds he heard and sources of those s"
+  },
+  {
+   "p": 77,
+   "title": "Production of sound",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "the black board and ask other student in the class to make different sounds. The student at the board should tabulate the sounds he heard and sources of those sounds as shown Let us sit quietly for a while and listen"
+  },
+  {
+   "p": 77,
+   "title": "Activity-1: Listening to sound and predicting its source",
+   "kind": "activity",
+   "size": 16.0,
+   "snippet": "Let us sit quietly for a while and listen"
+  },
+  {
+   "p": 78,
+   "title": "Activity-3: Vibrating body produces sound",
+   "kind": "activity",
+   "size": 16.0,
+   "snippet": "Take a brass bell (bell used in pooja room or in your school). Ring the bell and listen to the sound carefully. Now hold the bell tightly with your hand as shown in fig zDo you hear sound from the bell?"
+  },
+  {
+   "p": 80,
+   "title": "Musical instruments",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "You might have observed many musical instruments like Tabala, Flute, Harmonium and Gitar. The sounds produced Take a plastic bottle and a cell phone. by these instruments are distinct. It is easy Cut the top of the bottle so that it looks"
+  },
+  {
+   "p": 80,
+   "title": "Activity-4: Sound has energy",
+   "kind": "activity",
+   "size": 16.0,
+   "snippet": "Harmonium and Gitar. The sounds produced Take a plastic bottle and a cell phone. by these instruments are distinct. It is easy Cut the top of the bottle so that it looks for us to identify sounds separately from like a glass. Play songs on"
+  },
+  {
+   "p": 81,
+   "title": "Activity-6: Observing the changes in sound",
+   "kind": "activity",
+   "size": 16.0,
+   "snippet": "Take 4 or 5 metal glass bowls or tumblers of same size. Fill them with different amount of water. Arrange them in the order of decreasing water levels. Strike gently each bowl or tumbler with a spoon. What do you hear? (This is a jalatarang"
+  },
+  {
+   "p": 81,
+   "title": "Activity-5: Producing a sound that resembles sound of rainfall",
+   "kind": "activity",
+   "size": 16.0,
+   "snippet": "Start clapping with fore finger on left hand palm, add the middle finger and clap again, then ring finger and lastly small finger successively and reverse the process Thus we conclude that sounds are gradually. If all the students in your c"
+  },
+  {
+   "p": 82,
+   "title": "Sounds produced by human beings",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "give human beings the ability to talk? Imitate different sounds made by We know that all animals produce animals. Try to mimic your friends. While sound to communicate with other animals. making these sounds, place your fingers on"
+  },
+  {
+   "p": 82,
+   "title": "Try this",
+   "kind": "activity",
+   "size": 12.0,
+   "snippet": "Imitate different sounds made by We know that all animals produce animals. Try to mimic your friends. While sound to communicate with other animals. making these sounds, place your fingers on Human beings use these sounds more"
+  },
+  {
+   "p": 82,
+   "title": "Structrure of larynx or vioce box",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Larynx is the important organ in human Honeybee makes sounds on seeing flowers to communicate to the other bees who are at a distance. Do they produce this peculiar sound through their mouth or some other organ used for that purpose?"
+  },
+  {
+   "p": 83,
+   "title": "Activity-7: Observing the movements of vocal cords during speech",
+   "kind": "activity",
+   "size": 16.0,
+   "snippet": "Ask a friend to raise his neck up. Stretch a chocolate wrapper across his mouth and ask him to blow air on the wrapper forcibly. Observe the changes in movement at his throat. Ask him to blow again slowly and observe the difference in"
+  },
+  {
+   "p": 83,
+   "title": "Propagation of sound",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "when we speak. The air from the lungs presses between them to cause vibration The sound produced by the school bell will be heard by all of us irrespective of whether we are in a room opposite to the Length of vocal cords in men is"
+  },
+  {
+   "p": 83,
+   "title": "Sound needs a medium to",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "presses between them to cause vibration The sound produced by the school bell will be heard by all of us irrespective of whether we are in a room opposite to the Length of vocal cords in men is nearly 20mm, in women it is about"
+  },
+  {
+   "p": 83,
+   "title": "propagate",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "The sound produced by the school bell will be heard by all of us irrespective of whether we are in a room opposite to the Length of vocal cords in men is nearly 20mm, in women it is about bell or in a room at the back of the bell."
+  },
+  {
+   "p": 84,
+   "title": "Mimicry",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "The mimicry artists maintain a very good control over their voices. The magic they create is solely with their voice. They exercise their vocal parts to keep them fit to be able to enthrall the audience through their voice. Dr.Nerella Venu"
+  },
+  {
+   "p": 84,
+   "title": "Activity-8: Observing sound propagation in",
+   "kind": "activity",
+   "size": 16.0,
+   "snippet": "zDoes sound travel only in air? 1) Strike one end of the table with a pen and zDoes it travel in any other gaseous ask your friend to listen to the sound produced keeping her ear touching the zDoes sound also travel in other media"
+  },
+  {
+   "p": 84,
+   "title": "solids",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "1) Strike one end of the table with a pen and zDoes it travel in any other gaseous ask your friend to listen to the sound produced keeping her ear touching the zDoes sound also travel in other media to the sound by lifting her head slightly"
+  },
+  {
+   "p": 85,
+   "title": "Acivity-9",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "3) Do you know how to make a toy telephone using tea cups? Take two paper-cups. Make small holes at the bottom of these cups. The holes should be very small so that only a thin string can pass through them. Take a long string. Make"
+  },
+  {
+   "p": 85,
+   "title": "Propagation of sound through liquids",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "3) Do you know how to make a toy telephone using tea cups? Take two paper-cups. Make small holes at the bottom of these cups. The holes should be very small so that only a thin string can pass through them. Take a long string. Make"
+  },
+  {
+   "p": 86,
+   "title": "Activity-10: Does sound travel if there is no",
+   "kind": "activity",
+   "size": 16.0,
+   "snippet": "We can demonstrate that sound does Take a glass or plastic tumbler. Make not propagate through vacuum and it sure that the tumbler is dry. It should be requires a medium, if we use perfect long enough to accommodate a cell vacuum pumps to c"
+  },
+  {
+   "p": 86,
+   "title": "medium?",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Take a glass or plastic tumbler. Make not propagate through vacuum and it sure that the tumbler is dry. It should be requires a medium, if we use perfect long enough to accommodate a cell vacuum pumps to create vacuum which is"
+  },
+  {
+   "p": 86,
+   "title": "How do we hear sound?",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Cover the glass with a small plate and again produced in our surroundings listen to the ringtone and note the with the help of our ears. The difference in volume of the sound. Now structure of ears play an suck the air from the glass keepin"
+  },
+  {
+   "p": 86,
+   "title": "Structure and functioning of the eardrum",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Our ear consists of three sections, the in its volume. Is there any change in the outer ear, the middle ear and the inner ear volume of sound observed by you or your as shown in the figure-16. Pinna of external ear collects the sound vibrat"
+  },
+  {
+   "p": 87,
+   "title": "Charecteristics of sound",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "sound travels in the form of vibrations. These vibrations strike the tympanum (ear drum) and make it to vibrate. vibration is. Now, let us characteristics of sound. Sometimes people talk loudly and sometimes softly. If we hit a table hard w"
+  },
+  {
+   "p": 87,
+   "title": "Loudness, feebleness and amplitude",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Sometimes people talk loudly and sometimes softly. If we hit a table hard we get a loud sound. If we tap the same table gently, we hear a feeble sound. The vibrations from the tympanic In our daily life we hear many loud membrane reach the"
+  },
+  {
+   "p": 88,
+   "title": "Lab Activity -1",
+   "kind": "activity",
+   "size": 16.0,
+   "snippet": "Aim: To know the relation between the intensity of sound produced by a body and the vibrations of the body. Material required: Wooden table, 30 cm metal scale or nearly 30 cm hack-saw zWhen do you hear a loud sound? zWhen do you hear a feeb"
+  },
+  {
+   "p": 89,
+   "title": "Lab Activity-2",
+   "kind": "activity",
+   "size": 16.0,
+   "snippet": "a loud sound in the above experiment? Aim: Identifying pitch or shrillness of Material required: A wooden table, Decibel is the unit for measuring two hack-saw blades or metal scales of the intensity of sound. It is denoted as"
+  },
+  {
+   "p": 90,
+   "title": "Normal sound consists of mixed frequencies",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "In our daily activities, we hear many The pitch of the sound depends upon different sounds. But we generaly do not concentrate on every sound that we hear. In the above experiment number of All these different sounds are produced"
+  },
+  {
+   "p": 91,
+   "title": "Audible range",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "One of our sense organs, ear, enable us to hear a number of sounds. Are we able to Naturally, the words that we utter do hear all sounds produced in our not have a single sound but are a combination of sounds with different zDo we hear the"
+  },
+  {
+   "p": 91,
+   "title": "Sound pollution",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "How do you feel when you hear sounds How do you feel while listening to Sound pollution is a serious problem like air, water pollution. It is harmful to Which of the above sounds are more human beings. We express the loudness of"
+  },
+  {
+   "p": 91,
+   "title": "Noise and music",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "How do you feel when you hear sounds How do you feel while listening to Sound pollution is a serious problem like air, water pollution. It is harmful to Which of the above sounds are more human beings. We express the loudness of"
+  },
+  {
+   "p": 92,
+   "title": "Effects of sound pollution",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "What are the harmful effects of sound country and people. She rendered her The first harmful effect is loss of Ghantasala Venkateswar Rao was hearing. It also leads to several health famous playback singer. He was related problems. eg: slee"
+  },
+  {
+   "p": 92,
+   "title": "Measures to control sound",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "We cannot stop production of sound but we can reduce sound pollution by some Let us list the steps which can be taken 100 films. His private songs were to reduce sound pollution equally popular and his devotional Attach silencers to bikes a"
+  },
+  {
+   "p": 92,
+   "title": "pollution",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "We cannot stop production of sound but we can reduce sound pollution by some Let us list the steps which can be taken 100 films. His private songs were to reduce sound pollution equally popular and his devotional Attach silencers to bikes a"
+  },
+  {
+   "p": 95,
+   "title": "REFLECTION OF LIGHT BY PLANE SURFACES",
+   "kind": "heading",
+   "size": 26.0,
+   "snippet": "In class 6, we have learnt about shadows and we carried out many experiments with light rays and also discussed the rectilinear propagation of In this lesson we are going to learn light i.e., light travels in a straight line. In"
+  },
+  {
+   "p": 95,
+   "title": "Activity-1: Formation of image by a pinhole",
+   "kind": "activity",
+   "size": 16.0,
+   "snippet": "When light gets reflected from a surface, the angle of reflection is equal to the angle of incidence. The incident ray, the normal at the point of incidence and the reflected ray all Recall how an image forms in a pinhole camera that you ha"
+  },
+  {
+   "p": 95,
+   "title": "camera",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "surface, the angle of reflection is equal to the angle of incidence. The incident ray, the normal at the point of incidence and the reflected ray all Recall how an image forms in a pinhole camera that you have learnt in class You must have"
+  },
+  {
+   "p": 96,
+   "title": "Activity-2: To find the shortest distance",
+   "kind": "activity",
+   "size": 16.0,
+   "snippet": "A smart crow is on a tree at point A as shown in figure-2. Some grains are on the ground [M N]. If the crow wants to take a grain and reach the point B on the other tree as early as possible(in least time), from where should the crow pick u"
+  },
+  {
+   "p": 97,
+   "title": "Plane mirror",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "and check this using a scale. As AEG=AEB, path AEB is the shortest path to reach point B from point A. It would take the least time. Plane mirrors are made by So the smart crow will pick the grain from depositing a Silver layer on one side"
+  },
+  {
+   "p": 98,
+   "title": "Activity-3: Check your understanding of reflection",
+   "kind": "activity",
+   "size": 16.0,
+   "snippet": "Look at figures 7a and 7b. Let us Let us begin the detailed discussion suppose that you have been given a plane on reflection of light by plane surfaces. Reflection of light by plane mirrors What will you do to obtain figures that"
+  },
+  {
+   "p": 98,
+   "title": "Lab Activity",
+   "kind": "activity",
+   "size": 16.0,
+   "snippet": "Place the plane mirror strip on the Aim: Verification of laws of reflection Required material: mirror strip, drawing you see one of the figures shown in figure board, white paper, pins, clamps, scale and 7b. The procedure is shown in figure"
+  },
+  {
+   "p": 99,
+   "title": "Plane of reflection",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "a pin or any object? Let us discuss. In the above activity, the incident ray is the ray which passes through the points P and Q touching the paper. The reflected ray is the ray which passes through the points R and S touching the same paper"
+  },
+  {
+   "p": 99,
+   "title": "Formation of an image by a plane mirror",
+   "kind": "heading",
+   "size": 15.0,
+   "snippet": "R and S touching the same paper, and ON In figure 9, O is a point object. Some is the normal to the mirror at point O. rays from O reach the mirror and get Do the two rays and the normal lie in reflected. When we look into the mirror,"
+  },
+  {
+   "p": 105,
+   "title": "COAL AND PETROLEUM",
+   "kind": "heading",
+   "size": 26.0,
+   "snippet": "Deekshita is struggling to take down a pickle jar which is at the top most section Grandfather: Be careful, it may fall Deekshita realizes that Grandfather was thinking of the clay jars that were used in Deekshita: No, I am taking down a"
+  },
+  {
+   "p": 105,
+   "title": "Activity-1: Identifying articles and materials used for various purposes",
+   "kind": "activity",
+   "size": 16.0,
+   "snippet": "Have a look at table 1. Column (A) gives the names of some activities and items. Ask your grandparents or other older people about the names of the materials which are used for the items given in column (A), and write them in column B. Then"
+  },
+  {
+   "p": 106,
+   "title": "Sources of materials",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "your grandparents remember using plastic We know that we get wood from trees. Do you know that we get metals like iron, copper from their ores? Which material is Now think and write the answers used to make plastic or glass? How many of the"
+  },
+  {
+   "p": 107,
+   "title": "Activity-2",
+   "kind": "activity",
+   "size": 16.0,
+   "snippet": "List out the natural resources which are limited and which are abundant and record Wind is an important natural resource. Sail boats and sailing ships have been using wind power since Resources Abundant Resources Limited thousands of years."
+  },
+  {
+   "p": 108,
+   "title": "Coal, petroleum and natural gas as fuels",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Earlier people used kiln (poyyi) for cooking food, in which wood is used as fuel but now people use gas stoves or kerosene stoves. Earlier food was cooked using wood as fuel, then coal, now kerosene and LPG are Fuel is needed not only for c"
+  },
+  {
+   "p": 109,
+   "title": "Natural gas is another important fuel",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Natural gas is found trapped between impervious rocks, sometimes along with"
+  },
+  {
+   "p": 110,
+   "title": "Other uses of coal, petroleum and natural gas",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Most of us think petroleum is a source of fuel. But advances in our understanding of various chemical processes has led to the use of both coal and petroleum as the starting materials for a wide variety of products. Petroleum is a complex m"
+  },
+  {
+   "p": 110,
+   "title": "Refining of Petroleum",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "which are now being obtained from petroleum. Initially, the available were not advanced and could separate only a few petroleum mixture. One of the first fractions to be dry cleaning fluidHeating torch Diesel generator Diesel ingine"
+  },
+  {
+   "p": 111,
+   "title": "Activity-3: Identifying various uses of petroleum.",
+   "kind": "activity",
+   "size": 16.0,
+   "snippet": "Look at the figure-2 and find the other uses of petroleum and its products. Fill in the table. Coal is processed in industry to get Coal is not as versatile as petroleum but some useful products such as coke, coaltar it is also very useful."
+  },
+  {
+   "p": 111,
+   "title": "Coal",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Coal is not as versatile as petroleum but some useful products such as coke, coaltar it is also very useful. Look at the figure-3. We can see that coal gives us coke, coaltar and coal gas. Each of these It is a tough, porous and black"
+  },
+  {
+   "p": 111,
+   "title": "Coke",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "It is a tough, porous and black components has several uses. substance. It is an almost pure form of When coal is heated in air, it burns and carbon. Coke is used in the manufacture of produces mainly carbon dioxide gas. steel and in the ex"
+  },
+  {
+   "p": 112,
+   "title": "Coal tar",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "It is a black coloured thick liquid with Coal gas is obtained during the an unpleasant smell. It is a mixture of about processing of coal to get coke. It is used 200 substances. Products obtained from the as a fuel in many industries situat"
+  },
+  {
+   "p": 112,
+   "title": "Coal gas",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "It is a black coloured thick liquid with Coal gas is obtained during the an unpleasant smell. It is a mixture of about processing of coal to get coke. It is used 200 substances. Products obtained from the as a fuel in many industries situat"
+  },
+  {
+   "p": 112,
+   "title": "Activity-4: Identifying uses of coal products.",
+   "kind": "activity",
+   "size": 16.0,
+   "snippet": "Observe the figure-3 and list out the uses are also obtained from coal tar. of coal products in the following discussion with elders and with your friends. Aim: To show that when we heat high quality coal (carbon content is more) the"
+  },
+  {
+   "p": 112,
+   "title": "Lab Activity",
+   "kind": "activity",
+   "size": 16.0,
+   "snippet": "Aim: To show that when we heat high quality coal (carbon content is more) the Material required: Two boiling tubes, Rubber corks, iron stands, delivery tube, jet tube, Bunsen burner. Procedure: Take a spoon of powdered coal into a hard boil"
+  },
+  {
+   "p": 113,
+   "title": "Natural gas and petrochemicals",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "You may notice that the brownish black Natural gas is not just an important vapours evolved in the first boiling tube. domestic and industrial fuel but also used These vapours are passed through water in the manufacture of fertilizers."
+  },
+  {
+   "p": 113,
+   "title": "Some petrochemical products",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Petrochemicals are used in preparation you imagine spending a day without using of various articles as substitutes for petrochemical products? List how often materials like wood and metals which are you use products obtained from"
+  },
+  {
+   "p": 114,
+   "title": "Why are coal and petroleum so",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Coal consists of mainly carbon while petroleum consists of a mixture of compounds called hydrocarbons (they contain mainly hydrogen and carbon). These compounds make good starting The plants in large and dense forests in materials for other"
+  },
+  {
+   "p": 114,
+   "title": "versatile?",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Coal consists of mainly carbon while petroleum consists of a mixture of compounds called hydrocarbons (they contain mainly hydrogen and carbon). These compounds make good starting The plants in large and dense forests in materials for other"
+  },
+  {
+   "p": 114,
+   "title": "Formation of coal",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "contain mainly hydrogen and carbon). These compounds make good starting The plants in large and dense forests in materials for other compounds based on low lying wetlands got burried under the carbon. Carbon is very versatile and is"
+  },
+  {
+   "p": 114,
+   "title": "Formation of petroleum",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Petroleum was formed from the era is expected to end, the only way to remains of tiny organisms called plankton meet the energy demands will be by that were found in the bottom of seas and producing this non-conventional gas. oceans. Plankt"
+  },
+  {
+   "p": 115,
+   "title": "Conserving coal and petroleum",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Why does the price of petrol go up all In simple terms, the price of anything depends on how much of it is available and Both coal and petroleum are of these resources and consequences. For exhaustible resources, but we need them,"
+  },
+  {
+   "p": 115,
+   "title": "Activity-5: Group discussion on misuse of fuel",
+   "kind": "activity",
+   "size": 16.0,
+   "snippet": "Discuss in small groups how fuel resources are being misused in our daily In our daily life while doing various life while doing various activities like... day to day activities we use many types of energy resources and fuels without"
+  },
+  {
+   "p": 115,
+   "title": "resources consequences.",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Discuss in small groups how fuel resources are being misused in our daily In our daily life while doing various life while doing various activities like... day to day activities we use many types of energy resources and fuels without"
+  },
+  {
+   "p": 115,
+   "title": "Misuse of energy resources and",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "resources are being misused in our daily In our daily life while doing various life while doing various activities like... day to day activities we use many types of energy resources and fuels without giving a thought about the exhaustibili"
+  },
+  {
+   "p": 115,
+   "title": "consequences",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "In our daily life while doing various life while doing various activities like... day to day activities we use many types of energy resources and fuels without giving a thought about the exhaustibility"
+  },
+  {
+   "p": 119,
+   "title": "COMBUSTION, FUELS AND FLAME",
+   "kind": "heading",
+   "size": 26.0,
+   "snippet": "materials as fuels for various purposes at home. You might have observed or heard You will need a pair of tongs, some about how people used to burn wood, coal, metal or clay dishes and a candle or a spirit cakes of cow dung, kerosene etc.,"
+  },
+  {
+   "p": 119,
+   "title": "Activity-1: Do all materials burn ?",
+   "kind": "activity",
+   "size": 16.0,
+   "snippet": "You will need a pair of tongs, some about how people used to burn wood, coal, metal or clay dishes and a candle or a spirit cakes of cow dung, kerosene etc., for cooking food at home. Blacksmiths in Using tongs, pick up a small piece of pap"
+  },
+  {
+   "p": 120,
+   "title": "What is needed for the process of combustion?",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Record your observation in table 1. We know that we need a match stick or What can we conclude from this a lighter to burn a material. How will you prove that air is needed We can conclude that some materials burn and others dont. In the ab"
+  },
+  {
+   "p": 121,
+   "title": "Activity-2: Testing the necessity of air for",
+   "kind": "activity",
+   "size": 16.0,
+   "snippet": "Take a small burning candle and put it Aim: To prove that oxygen helps in burning on a table. Invert a glass tumbler over it. Material required: Test tube, test tube The candle continues to burn for some time. holder, spirit lamp, match box"
+  },
+  {
+   "p": 121,
+   "title": "Lab Activity: burning",
+   "kind": "activity",
+   "size": 16.0,
+   "snippet": "Take a small burning candle and put it Aim: To prove that oxygen helps in burning on a table. Invert a glass tumbler over it. Material required: Test tube, test tube The candle continues to burn for some time. holder, spirit lamp, match box"
+  },
+  {
+   "p": 122,
+   "title": "Ignition Temperature",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "In activity 1, a candle is used to burn a How do you say that the gas released piece of paper. Can we burn paper without in the above experiment is oxygen? Can we replace potassium permanganate with any other substance to release"
+  },
+  {
+   "p": 122,
+   "title": "Activity-3: Burning a paper with sun rays",
+   "kind": "activity",
+   "size": 16.0,
+   "snippet": "On a sunny day, go out and focus the Is there any other procedure to prove sun rays on a piece of paper using a that oxygen is needed for burning? magnifying lens (Figure-5). Touch the spot A few more examples of combustion after some time."
+  },
+  {
+   "p": 123,
+   "title": "Types of Combustion",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "During summer time, dry grass catches The substances which have very low fire in the forests. It may spread to the trees ignition temperature and easily catch fire and very soon the whole forest will be on are called Inflammable Substances."
+  },
+  {
+   "p": 123,
+   "title": "Activity - 4: Understanding ignition temperature",
+   "kind": "activity",
+   "size": 16.0,
+   "snippet": "Take two small paper cups. Pour water wood. When it struck against a rough surface in one of the cups. Put the two cups on white phosphorus got ignited due to the heat different tripod stands and heat both of of friction. This starts the co"
+  },
+  {
+   "p": 124,
+   "title": "Fuels",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "We know that combustion gives heat without the application of any external and light. The sources of heat for domestic, agent is called spontaneous combustion. automobile and industrial purposes are Turn on the knob of the gas stove in the"
+  },
+  {
+   "p": 125,
+   "title": "Fire control",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "that have to be kept in mind while choosing a fuel, like purpose of use, fuel efficiency and availability, reasonable price, easy to handle and safe to store, easy to ignite and You must have seen or heard about fire put off etc. The fuel s"
+  },
+  {
+   "p": 126,
+   "title": "Flame",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "vapours which surround the burning material and prevent supply of oxygen to the burning materials. So, the fire is The most common fire extinguisher is Collect some fuels like candle, coal, water. But water works only when things"
+  },
+  {
+   "p": 126,
+   "title": "Activity - 5: Observing the behaviour of different solid fuels",
+   "kind": "activity",
+   "size": 16.0,
+   "snippet": "The most common fire extinguisher is Collect some fuels like candle, coal, water. But water works only when things domestic gas, charcoal, magnesium ribbon, wood, cakes of cow-dung, camphor, wick like wood cloth and paper are on fire. If"
+  },
+  {
+   "p": 127,
+   "title": "Structure of a flame",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "oxygen in the air to form flame. The heat of the flame melts more wax from the top of the candle. The liquid wax moves upward through the thread. It also changes Light a wax candle and watch the flame. to vapour when it reaches the top of t"
+  },
+  {
+   "p": 127,
+   "title": "Activity-6: Observing the structure of the flame",
+   "kind": "activity",
+   "size": 16.0,
+   "snippet": "Light a wax candle and watch the flame. to vapour when it reaches the top of the Carefully note the different coloured zones wick and burns with the flame. in the flame. How many colours are there Starting from the base of the flame,"
+  },
+  {
+   "p": 127,
+   "title": "Activity-7: Observing the different zones of candle flame",
+   "kind": "activity",
+   "size": 16.0,
+   "snippet": "Light a candle. Hold a glass tube with a pair of tongs and introduce its one end in the dark zone of a non flickering candle flame. Keep lighted match stick near the other end of the glass tube as shown in figure-8. What do you observe? Do"
+  },
+  {
+   "p": 131,
+   "title": "ELECTRICAL CONDUCTIVITY OF LIQUIDS",
+   "kind": "heading",
+   "size": 24.7,
+   "snippet": "Sometimes we read in newspapers shocks while starting water pumps of the wells, especially because of contacts made with switches or starters by wet hands. Do pieces of connecting wires. Set up the you know the reason behind getting electri"
+  },
+  {
+   "p": 131,
+   "title": "Activity-1: Testing the material to know which allows electric current to pass through it",
+   "kind": "activity",
+   "size": 16.0,
+   "snippet": "a piece of plastic, a paper clip, a rubber eraser, pencil graphite etc. glows or not and enter your observations"
+  },
+  {
+   "p": 132,
+   "title": "Electrical conductivity of liquids",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "In the activity-1, we have tested In the above activity, we observed that conductivity of objects like nail, paper some materials allow electric current to strip, chalk, etc. All of these are solids. pass through them. We call them as good"
+  },
+  {
+   "p": 132,
+   "title": "Activity-2: Testing the electric conductivity of liquids",
+   "kind": "activity",
+   "size": 16.0,
+   "snippet": "Take a LED, dry cell, metal pins, rubber cap of injection bottle and wires for making Electric conductivity is a property of connections. Set up an electric circuit as any given material. We can say that a material has good electrical condu"
+  },
+  {
+   "p": 135,
+   "title": "When do liquids conduct electricity?",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "container. Dissolve the Copper Sulphate In the last activity we observed that (Mylatuttam), lemon juice in 2nd and 3rd distilled water does not conduct electricity. Can we make poor conductors like distilled water to conduct electricity? Le"
+  },
+  {
+   "p": 135,
+   "title": "Activity-3: Electric",
+   "kind": "activity",
+   "size": 16.0,
+   "snippet": "Take same amount of distilled water in Dist. Water + lemon juice On the other hand distilled water is free From the above observations, what can of all salts, minerals, acids, etc. and is a we infer? Distilled water does not allow the"
+  },
+  {
+   "p": 135,
+   "title": "conductivity electrolyte",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Take same amount of distilled water in Dist. Water + lemon juice On the other hand distilled water is free From the above observations, what can of all salts, minerals, acids, etc. and is a we infer? Distilled water does not allow the"
+  },
+  {
+   "p": 136,
+   "title": "Chemical effect of electric current",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "A greenish blue spot is seen on the If solutions of different salts and acids potato around the wire connected to the conduct electricity, what do vegetables and positive terminal of the battery. But no such fruits do? Let us try to find th"
+  },
+  {
+   "p": 136,
+   "title": "Activity-4: Testing the effect of electric current on potato",
+   "kind": "activity",
+   "size": 16.0,
+   "snippet": "Take a potato. Cut into two halves and take one half of it. Construct tester zWill other vegetables also show such with LED bulb, insert two copper wires of the tester into the potato leaving some Try it out with vegetables like carrot,"
+  },
+  {
+   "p": 136,
+   "title": "Electrolytic cell",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "In all the above activities, the battery we have used is made up of dry cells. In lower classes you have studied about dry z Can you produce electric current in Do you know, how was the first cell Leave the inserted wires for 20-30"
+  },
+  {
+   "p": 137,
+   "title": "How the first cell was made?",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "experiments with various species of animals. Among them was Alessandro Volta of Italy. He too performed experiments with frogs legs. However, he discovered that if a frogs leg hung from an iron hook is touched with in different ways and con"
+  },
+  {
+   "p": 138,
+   "title": "Activity-5: Make your own cell",
+   "kind": "activity",
+   "size": 15.0,
+   "snippet": "Collect two injection bottles. Cut two by one instead of sulphuric acid to make 5 cm-long bits of thick copper wire. Use sandpaper to scrape about 1 cm of the z What other liquids can be used to make coating from both ends of the wires."
+  },
+  {
+   "p": 139,
+   "title": "Electroplating",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "flatten it instead of the above mentioned example, the clip of your Dissolve crystals of copper sulphate in pure water to prepare concentrated solution (deep blue in colour). Pour the solution in a beaker and add a few drops of dilute"
+  },
+  {
+   "p": 139,
+   "title": "Lab Activity",
+   "kind": "activity",
+   "size": 16.0,
+   "snippet": "Care should be taken that the key and Aim: Coating an iron key with copper by plate do not touch each other and are a little away from one another. Put the switch on Required material: Copper plate of size for about 10 minutes. After 10 min"
+  },
+  {
+   "p": 140,
+   "title": "Electroplating – uses",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "What will happen if you interchange the Electroplating is widely used in industry for coating metal objects with a thin layer of different metals. z Why does copper get deposited on the For example, metals like iron which are easily corrode"
+  },
+  {
+   "p": 143,
+   "title": "SOME NATURAL PHENOMENA",
+   "kind": "heading",
+   "size": 26.0,
+   "snippet": "In the earlier classes you have learnt about winds, storms and cyclones. You have learnt that cyclones can cause a lot of damage to life and property. You also course, to some extent we understand learnt that we can protect ourselves from"
+  },
+  {
+   "p": 143,
+   "title": "The Sparks that the Greeks Knew About !",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "steps we can take to reduce the destruction The ancient Greeks knew, as early as in caused by these phenomena. 600 B.C. that when amber (amber is a kind of resin) was rubbed with fur, it attracted light objects such as hair. You might have"
+  },
+  {
+   "p": 143,
+   "title": "Lightning",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "light objects such as hair. You might have seen that when you take off woollen or polyester clothes, especially in dry season the hair on your skin stands If you take off these clothes in the dark, you even see a spark and hear crackling"
+  },
+  {
+   "p": 144,
+   "title": "Charging by rubbing",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Repeat the activity by rubbing each one of the above mentioned objects (refill, Take a used ball-pen refill and bring it comb, drinking straw, balloon) and use near small pieces of paper. The refill should small pieces of dry leaf, husk, et"
+  },
+  {
+   "p": 144,
+   "title": "Activity-1: Effect of rubbing",
+   "kind": "activity",
+   "size": 16.0,
+   "snippet": "Take a used ball-pen refill and bring it comb, drinking straw, balloon) and use near small pieces of paper. The refill should small pieces of dry leaf, husk, etc as testing be close enough but not touch the pieces materials. Record your obs"
+  },
+  {
+   "p": 145,
+   "title": "Lab Activity",
+   "kind": "activity",
+   "size": 16.0,
+   "snippet": "out whether attracting paper-pieces is only Aim: To find the effects of charged bodies due to rubbing or rubbing with specific which have been rubbed by different Material required: A ball pen refill, a When a plastic refill is rubbed with"
+  },
+  {
+   "p": 146,
+   "title": "Types of charges and their interaction",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Some objects like refill, comb, etc when rubbed with some specific materials are able to attract light objects like bits of paper. But some objects like steel spoon do not attract pieces of paper even after Why do not some materials attract"
+  },
+  {
+   "p": 146,
+   "title": "Activity-2: Understanding types of charges",
+   "kind": "activity",
+   "size": 16.0,
+   "snippet": "do not attract pieces of paper even after Why do not some materials attract pieces of paper even after rubbing? Let us try to explore this phenomenon Inflate two balloons and hang them in such a way that they do not touch each other."
+  },
+  {
+   "p": 148,
+   "title": "Activity-3: To find the presence of charge on a body",
+   "kind": "activity",
+   "size": 16.0,
+   "snippet": "brought near an uncharged body Make a small ball of thermocol. (thermocol) it induces an opposite charge Collect thin silver foil used to decorate in it and hence it get attracted by the glass sweets. Wrap this thin silver foil to cover"
+  },
+  {
+   "p": 149,
+   "title": "Activity-4: Demonstrating transfer of charge",
+   "kind": "activity",
+   "size": 16.0,
+   "snippet": "Take an empty jam bottle. Take a piece charges repel each other and hence they of cardboard slightly bigger in size than the This device can be used to test whether Pierce a hole in it so that a metal paper an object is carrying charge or n"
+  },
+  {
+   "p": 150,
+   "title": "The Story of Lightning",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "occur between two or more clouds, or between clouds and the earth. Today we need not get frightened by lightning like the ancient people did. Now we understand the Scientists are trying hard to improve our understanding. However, lightning"
+  },
+  {
+   "p": 150,
+   "title": "Lightning Safety",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "1.Which is the safe place during a during the development of a thunderstorm there will be fast movement of air currents. zA house or a building of low height The clouds moving in air acquire a zIf you are travelling in a bus or in a car"
+  },
+  {
+   "p": 150,
+   "title": "Lightning Conductors",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "produce streaks of bright light and sound. Lightning Conductor is a device used We see streaks as lightning. The process is to protect buildings from the effect of called an electric discharge. lightning. A metallic rod, taller than the"
+  },
+  {
+   "p": 151,
+   "title": "Activity-5: Collecting information about the damages caused by earth quakes",
+   "kind": "activity",
+   "size": 16.0,
+   "snippet": "Ask your parents about the huge damages to life and property caused by these earthquakes. Collect a few pictures showing the damage caused by these earthquakes from newspapers and The metal columns used during Prepare a short report on the"
+  },
+  {
+   "p": 151,
+   "title": "Earthquakes",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Natural phenomena like lightning, floods, cyclones etc., can cause large scale destruction of human life and property. Fortunately, these phenomena can be predicted to some extent. The meterological department can warn the possibility of th"
+  },
+  {
+   "p": 151,
+   "title": "What is an Earthquake?",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "property. Fortunately, these phenomena can be predicted to some extent. The meterological department can warn the possibility of thunderstorm developing at a particular area. If a thunderstorm occurs there is always a possibility of"
+  },
+  {
+   "p": 152,
+   "title": "What Causes an Earthquake?",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "zWhat could cause a disturbance inside In ancient times, people did not know the true cause of earthquakes. Their ideas were, therefore, expressed in mythical/folk stories. Similar myths were prevalent in Some mythical/folk stories told tha"
+  },
+  {
+   "p": 152,
+   "title": "Activity-6: Locating the tsunami affected areas in the map",
+   "kind": "activity",
+   "size": 16.0,
+   "snippet": "Take an outline map of the world. Locate the eastern coast and Andaman and When they brush past on one another, Nicobar Islands in India. Mark other or a plate goes under another plate due to countries around the Indian Ocean which"
+  },
+  {
+   "p": 155,
+   "title": "Protection against earthquakes",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Be careful where you hang wall clocks, We know from the earlier pages that photo-frames, water heaters etc., so earthquakes cannot be predicted. We have that in the event of an earthquake, they also seen that they can be highly destructive."
+  },
+  {
+   "p": 159,
+   "title": "STARS AND",
+   "kind": "heading",
+   "size": 26.0,
+   "snippet": "Observing the night sky is a fascinating experience for everyone. You might have watched the clear blue sky some ancestors came to an understanding about times and also have observed sunrise and all these in the olden days and what they"
+  },
+  {
+   "p": 159,
+   "title": "THE SOLAR SYSTEM",
+   "kind": "heading",
+   "size": 26.0,
+   "snippet": "Observing the night sky is a fascinating experience for everyone. You might have watched the clear blue sky some ancestors came to an understanding about times and also have observed sunrise and all these in the olden days and what they"
+  },
+  {
+   "p": 159,
+   "title": "Activity-1: Observing the changes in the length of shadow",
+   "kind": "activity",
+   "size": 16.0,
+   "snippet": "Do you see the same stars during summer and winter nights? What is the shape of the moon? Why does it change? Why doesnt the sun change its shape daily like the moon? Where exactly is the sun situated in the Pick a spot in the open ground w"
+  },
+  {
+   "p": 161,
+   "title": "Activity-2: Understanding the North – South movement of the sun.",
+   "kind": "activity",
+   "size": 16.0,
+   "snippet": "Can you use your stick as a clock (sun Fix a spot near your home from where dial) to tell the time? If your answer is yes, you can observe the sunrise. You may have explain how this is possible. to go to the terrace of a RCC building or"
+  },
+  {
+   "p": 162,
+   "title": "Activity -3: Make your own sun-dial",
+   "kind": "activity",
+   "size": 16.0,
+   "snippet": "First of all, you will need to cut a right and night are different every day. Try to angled triangle ABC from a sheet of get answers through internet or from cardboard. Angle C of the triangle should other books or from teachers."
+  },
+  {
+   "p": 163,
+   "title": "Activity-4: Observing phases of the moon",
+   "kind": "activity",
+   "size": 16.0,
+   "snippet": "1. Note the date of the day after new moon day (Amavasya), when the moon first Place your board with the triangle on level ground in an open space which gets Also note the time at night when the sunlight throughout the day. Base BC of the"
+  },
+  {
+   "p": 164,
+   "title": "Activity-5: A Moon-shaped lemon",
+   "kind": "activity",
+   "size": 16.0,
+   "snippet": "Choose a day one week after the new moon day when the moon is visible in the Can you calculate the number of hours between one moon rise and the next Take a yellow lemon or a whitewashed moon rise or the number of hours clay ball and pivot"
+  },
+  {
+   "p": 165,
+   "title": "Activity-6: Why does the shape of the moon change?",
+   "kind": "activity",
+   "size": 16.0,
+   "snippet": "(Do this activity around 4p.m.) Wrap a ball tightly with a white handkerchief or with a piece of white cloth. Assume this is the moon. Hold this ball in Is the shape of the illuminated part on front of your eyes in bright sunshine as"
+  },
+  {
+   "p": 167,
+   "title": "The surface of the moon",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "We feel pleasant during the night of When astronauts landed on the moon, full moon. But sometimes on full moon they found that the moons surface is dusty day the moon loses its brightness for and barren. There are many craters of"
+  },
+  {
+   "p": 167,
+   "title": "Solar Eclipse",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "A solar eclipse occurs when the (Satellite to Moon) on 22nd October shadow of the moon falls on the earth. It 2008 to know about the moon. occurs only on new moon day. The objectives of Chandrayan-1 are 1.To check the possibility of finding"
+  },
+  {
+   "p": 167,
+   "title": "Types of solar eclipse",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "1.Total Solar eclipse: It occurs when the moon completely covers the Sun, as 2.Finding out the elements of matter on 2.Partial Solar eclipse: It can be observed when only the partially shaded 4.To make 3-dimensional atlas of the"
+  },
+  {
+   "p": 168,
+   "title": "Lunar eclipse",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "A lunar eclipse occurs when the occurs only on a new moon day? shadow of the earth falls on the moon. It However, why is it that a solar eclipse occurs only on full moon day. does not occur on every new moon day and a lunar eclipse does not"
+  },
+  {
+   "p": 168,
+   "title": "Types of lunar eclipse",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "moon day? Let us try and understand the 1.Total Lunar eclipse: It occurs when the earths shadow(Umbra) obscures all A total solar eclipse occurred on the of the moons visible surface. afternoon of February 16, 1980 (itwas 2.Partial Lunar ec"
+  },
+  {
+   "p": 169,
+   "title": "Let us know something about stars",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "When you look at the night sky, do the depicts the path of the sun. stars appear to be moving? If you wish to To find the moons path, repeat the study the movement of stars across the sky exercise, but this time use the black disc"
+  },
+  {
+   "p": 170,
+   "title": "Activity -7: Observing the movement of constellations (stars)",
+   "kind": "activity",
+   "size": 16.0,
+   "snippet": "Take a 20cm x 20cm square sheet of paper and make a 1cm diameter hole in its center. Mark a cross ( X ) on one side of the sheet of paper as shown in figure 10. (saptarishi) - position of pole star In winter, this constellation rise a few"
+  },
+  {
+   "p": 171,
+   "title": "Activity -8: Why does the pole star appears fixed at one point?",
+   "kind": "activity",
+   "size": 16.0,
+   "snippet": "whether the position of the pole star has Take an umbrella and open it. Make changed or not. If it has changed, note the about 10  15 stars out of white paper having 5 cm length, 2.5 cm breadth. Paste one star Repeat this activity as many t"
+  },
+  {
+   "p": 172,
+   "title": "Some of the Galaxies in our Universe",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": ""
+  },
+  {
+   "p": 173,
+   "title": "The solar system",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Saturn, Uranus and Neptune. the solar system.( Not to the Scale ). It is continuously emitting huge amounts of heat and light. The sun is the fact, the sun is the main source of heat and light for all planets of our solar system."
+  },
+  {
+   "p": 173,
+   "title": "The Sun",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": ""
+  },
+  {
+   "p": 174,
+   "title": "The planets",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "sun, it is very difficult to observe it, as most The planets look like stars, but they do of the time it is hidden in the glare of the not have light of their own. They merely sun. However, it can be observed just before reflect the sunligh"
+  },
+  {
+   "p": 174,
+   "title": "Venus (Sukrudu)",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "planet also rotates on its own axis like a top. The time taken by a planet to complete one rotation is called its period of Some planets are known to have moons/satellites revolving round them. Any celestial body revolving around another"
+  },
+  {
+   "p": 174,
+   "title": "Mercury (Budhudu)",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "If you get a chance, try to observe Venus through a telescope. You will observe that is nearest to the sun. It Venus shows phases just like the moon."
+  },
+  {
+   "p": 175,
+   "title": "The Earth (Bhoomi)",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "green due to the reflection of light from water and landmass on its surface. The earth has only one moon revolving around it. e n v i r o n m e n t a l conditions are responsible for the existence and continuation of life on the"
+  },
+  {
+   "p": 175,
+   "title": "Mars (Kujudu / Angarakudu)",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "e n v i r o n m e n t a l conditions are responsible for the existence and continuation of life on the earth. These include just the right distance from the sun so that it has the right temperature range, the presence of water"
+  },
+  {
+   "p": 175,
+   "title": "Jupiter (Brihaspati)",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "quite bright in the sky. If you observe it with the help of a telescope, you can also see of Jupiter is about 318 times that of our earth. It rotates very rapidly on its axis. Jupiter has a large number of satellites."
+  },
+  {
+   "p": 175,
+   "title": "Saturn (Shani)",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "of Jupiter is about 318 times that of our earth. It rotates very rapidly on its axis. Jupiter has a large number of satellites."
+  },
+  {
+   "p": 176,
+   "title": "Uranus and Neptune",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "The first four planets, mercury, venus, earth and mars are much nearer the sun than the other four planets. They are called the inner planets. The inner planets have very These are the outermost planets of the solar system. They can be seen"
+  },
+  {
+   "p": 176,
+   "title": "Uranus",
+   "kind": "heading",
+   "size": 15.0,
+   "snippet": "These are the outermost planets of the solar system. They can be seen only with The planets outside the orbit of Mars, the help of large telescopes. Like Venus, namely Jupiter, Saturn, Uranus and Neptune Uranus also rotates from east to wes"
+  },
+  {
+   "p": 176,
+   "title": "Neptune",
+   "kind": "heading",
+   "size": 15.0,
+   "snippet": "These are the outermost planets of the solar system. They can be seen only with The planets outside the orbit of Mars, the help of large telescopes. Like Venus, namely Jupiter, Saturn, Uranus and Neptune Uranus also rotates from east to wes"
+  },
+  {
+   "p": 177,
+   "title": "Asteroids",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "There is a large gap in between the orbits of mars and Jupiter (figure-17). This The diameter of the sun is 13,92,000 Km. gap is occupied by a large number of small The diameter of the earth is 12,756Km. objects that revolve around the sun."
+  },
+  {
+   "p": 177,
+   "title": "Comets",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "The ninth planet at that time was Pluto. Comets are also members of our solar In the 26th general assembly of system. They revolve around the sun in International Astronomical Union it was highly elliptical orbits. However, their"
+  },
+  {
+   "p": 177,
+   "title": "Some other members of the solar system",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "There are some other bodies which revolve around the sun. They are also members of the solar system. Let us know"
+  },
+  {
+   "p": 178,
+   "title": "Meteors and Meteorites",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "At night, when the sky is clear and the moon is not visible, you may sometimes see bright streaks of light in the sky (fig.19). Meteorites help scientists in investigating the nature of the material from which solar system was formed."
+  },
+  {
+   "p": 178,
+   "title": "Artificial satellites",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "You must have heard that there are a number of artificial satellites which are orbiting the earth. Artificial satellites are man-made. They are launched from the earth. They revolve around the earth much closer than earths natural satellite"
+  },
+  {
+   "p": 179,
+   "title": "How did people come to an",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "much about the celestial bodies and also People from olden days thought that Let us know about some of the interesting constructions of their earth is located in the center of the universe with sun, moon and stars moving around"
+  },
+  {
+   "p": 179,
+   "title": "understanding that earth rotates",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "People from olden days thought that Let us know about some of the interesting constructions of their earth is located in the center of the universe with sun, moon and stars moving around it. They also thought that sun, moon and"
+  },
+  {
+   "p": 179,
+   "title": "on its own axis?",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "People from olden days thought that Let us know about some of the interesting constructions of their earth is located in the center of the universe with sun, moon and stars moving around it. They also thought that sun, moon and"
+  },
+  {
+   "p": 179,
+   "title": "How did people come to an",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "stars are located on transparent concentric spheres sorrounding the earth, because In olden days people felt that earth is they are not falling down. flat because it looks flat. However they had The three spheres are rotating on their"
+  },
+  {
+   "p": 179,
+   "title": "understanding that earth is",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "spheres sorrounding the earth, because In olden days people felt that earth is they are not falling down. flat because it looks flat. However they had The three spheres are rotating on their a doubt, if it is flat how does the water in"
+  },
+  {
+   "p": 179,
+   "title": "spherical?",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "In olden days people felt that earth is they are not falling down. flat because it looks flat. However they had The three spheres are rotating on their a doubt, if it is flat how does the water in axis from east to west that is why sun,"
+  },
+  {
+   "p": 183,
+   "title": "GRAPHS OF MOTION",
+   "kind": "heading",
+   "size": 26.0,
+   "snippet": "In class 7, We studied about motion, types of motion and relation between speed, Can we describe motion by using Can we guess the unit of speed if the Let us try with some situations. distance covered is measured in centimeters and the time"
+  },
+  {
+   "p": 183,
+   "title": "Activity-1",
+   "kind": "activity",
+   "size": 16.0,
+   "snippet": "of speed will be kilometer per hour or Swathi walked from her home to her KMPH. We can use other units of distance school. The details of her journey are given and time to measure the speed."
+  },
+  {
+   "p": 184,
+   "title": "A graph is not a map",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "You must remember that the graph you have drawn and the other graphs you will draw in this chapter are graphs that are"
+  },
+  {
+   "p": 185,
+   "title": "Activity-2: Graphs of objects moving at different uniform speeds",
+   "kind": "activity",
+   "size": 16.0,
+   "snippet": "Can we guess how many turns are there Anish and Hitesh raced from their along the road from Swathi's home to home to school. Hitesh ran at uniform her school, or where the road crosses speed, so did Anish. But their uniform the river, by lo"
+  },
+  {
+   "p": 186,
+   "title": "Activity-3: Graphs of stationary objects.",
+   "kind": "activity",
+   "size": 16.0,
+   "snippet": "from home to school? Calculate his Bhoomika went to a journey and the data of her trip is given in table - 3. What was the average speed of Anish? If we have two graphs of uniform speed, we just by looking at the two lines can tell which sp"
+  },
+  {
+   "p": 186,
+   "title": "Relation between speed and the slope of a graph",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "If we have two graphs of uniform speed, we just by looking at the two lines can tell which speed is greater. We should look at the angle that the two graph lines make with the X-axis. We can estimate the slope of the graph lines from these"
+  },
+  {
+   "p": 187,
+   "title": "Activity-4",
+   "kind": "activity",
+   "size": 16.0,
+   "snippet": "The graph of Sana's journey is given in graph 4. Look at the graph and answer Y - axis (distance travelled in meters) X - axis (time in minutes) What is the scale for X-axis? What is the scale for Y-axis? What was Sana's average speed for"
+  },
+  {
+   "p": 187,
+   "title": "Activity-5: Graphs of non uniform motion",
+   "kind": "activity",
+   "size": 16.0,
+   "snippet": "We have learnt about graphs of When any object stops at a place, uniform motion in the activities that we the time continues to increase but the have done so far. We shall now look at distance covered does not change during graphs of motion"
+  },
+  {
+   "p": 188,
+   "title": "Activity-6",
+   "kind": "activity",
+   "size": 16.0,
+   "snippet": "falling from the beaks of swans Did the train cover equal distances in You might have heard about the story of the flight of the turtle. In this story two Which section of the graph shows non swans carry their friend turtle by holding"
+  },
+  {
+   "p": 189,
+   "title": "Activity-7",
+   "kind": "activity",
+   "size": 16.0,
+   "snippet": "Let us assume you are riding a bicycle. You don't have any problem in pedalling on the plane road with uniform motion. But when you are pedalling on a slant road against uphill, it gets difficult and your speed decreases. On other hand, whe"
+  },
+  {
+   "p": 190,
+   "title": "Activity-8",
+   "kind": "activity",
+   "size": 16.0,
+   "snippet": "Ajay set out from his village walk ing at a speed of 4 kmph. After walking for two hours he rested under the shade of a tree. An hour later he again began walking at a speed of 3 kmph. After walking for 2 hours he met his friend Rajesh. The"
+  },
+  {
+   "p": 191,
+   "title": "Activity-9",
+   "kind": "activity",
+   "size": 16.0,
+   "snippet": "Raizee and Jessika decided to visit a sweet shop after school. When they were about to leave the school, the teacher called When school was over, Mounika and Jessika. So Raizee left alone. After a short Divya left for their homes. Mounika's"
+  },
+  {
+   "p": 191,
+   "title": "Activity-10: A brain teaser",
+   "kind": "activity",
+   "size": 16.0,
+   "snippet": "When school was over, Mounika and Jessika. So Raizee left alone. After a short Divya left for their homes. Mounika's while Jessika came running and joined with house lay to the east of the school while Raizee. Then they went together to the"
+  },
+  {
+   "p": 192,
+   "title": "Activity-11: The graph of a story",
+   "kind": "activity",
+   "size": 16.0,
+   "snippet": "This is a very old story. You may have equal intervals of time then the motion heard it many times before. It is the story is said to be uniform motion. of a race between the rabbit and the Different types of motions can be tortoise. The tw"
+  }
+ ]
+}

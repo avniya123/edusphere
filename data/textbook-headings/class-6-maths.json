@@ -1,0 +1,1603 @@
+{
+ "pages": 218,
+ "bodySize": 11.6,
+ "scriptOk": true,
+ "headings": [
+  {
+   "p": 3,
+   "title": "Mathematics VI class",
+   "kind": "heading",
+   "size": 18.4,
+   "snippet": "Executive Chief Organiser Director, Govt. Text Book Press, Hyderabad. Dr. Nannuru Upender Reddy Prof. Curriculum & Text Book Department, Asst. Organising Incharge"
+  },
+  {
+   "p": 3,
+   "title": "TEXTBOOK DEVELOPMENT & PUBLISHING COMMITTEE",
+   "kind": "heading",
+   "size": 13.6,
+   "snippet": "Executive Chief Organiser Director, Govt. Text Book Press, Hyderabad. Dr. Nannuru Upender Reddy Prof. Curriculum & Text Book Department, Asst. Organising Incharge"
+  },
+  {
+   "p": 4,
+   "title": "Free distribution by T.S. Government 2020-21",
+   "kind": "heading",
+   "size": 13.6,
+   "snippet": "attheTelangana Govt. Text Book Press, Mint Compound, Hyderabad,"
+  },
+  {
+   "p": 5,
+   "title": "Textbook Development Committee Members",
+   "kind": "heading",
+   "size": 19.4,
+   "snippet": "Sri. Dr. P. Ramesh, Lecturer, Govt. IASE, Nellore Sri. M. Ramanjaneyulu, Lecturer, DIET, Vikarabad, Ranga Reddy Sri. T.V. Rama Kumar, HM, ZPHS, Mulumudi, Nellore Sri. P. Ashok, HM, ZPHS, Kumari, Adilabad Sri. P. Anthoni Reddy, HM, St. Peter"
+  },
+  {
+   "p": 5,
+   "title": "Writers",
+   "kind": "heading",
+   "size": 12.6,
+   "snippet": "Sri. Dr. P. Ramesh, Lecturer, Govt. IASE, Nellore Sri. M. Ramanjaneyulu, Lecturer, DIET, Vikarabad, Ranga Reddy Sri. T.V. Rama Kumar, HM, ZPHS, Mulumudi, Nellore Sri. P. Ashok, HM, ZPHS, Kumari, Adilabad Sri. P. Anthoni Reddy, HM, St. Peter"
+  },
+  {
+   "p": 5,
+   "title": "Co-ordinators",
+   "kind": "heading",
+   "size": 12.6,
+   "snippet": "Sri. K.K.V. Rayalu, Lecturer, Govt., IASE, Masabtank, Hyderabad. Sri. Kakulavaram Rajender Reddy, SA, UPS Thimmapur, Chandampet, Nalgonda Sri. P. Adinarayana, Retd., Lecturer, New Science College, Ameerpet, Hyderabad Professor V. Kannan, De"
+  },
+  {
+   "p": 5,
+   "title": "Editors",
+   "kind": "heading",
+   "size": 12.6,
+   "snippet": "Sri. P. Adinarayana, Retd., Lecturer, New Science College, Ameerpet, Hyderabad Professor V. Kannan, Dept. of Mathematics and Statistics, University of Hyderabad Dr. H. K. Dewan , Education Advisor, Vidya Bhavan Society, Udaipur, Rajasthan."
+  },
+  {
+   "p": 5,
+   "title": "Chairperson for Position Paper and Mathematics Curriculum and Textbook Development",
+   "kind": "heading",
+   "size": 12.6,
+   "snippet": "Professor V. Kannan, Dept. of Mathematics and Statistics, University of Hyderabad Dr. H. K. Dewan , Education Advisor, Vidya Bhavan Society, Udaipur, Rajasthan. Smt. Namrita Batra, Vidyabhavan Society Resource Centre, Udaipur, Rajasthan"
+  },
+  {
+   "p": 5,
+   "title": "Chief Advisor",
+   "kind": "heading",
+   "size": 12.6,
+   "snippet": "Dr. H. K. Dewan , Education Advisor, Vidya Bhavan Society, Udaipur, Rajasthan. Smt. Namrita Batra, Vidyabhavan Society Resource Centre, Udaipur, Rajasthan Sri. Inder Mohan, Vidyabhavan Society Resource Centre, Udaipur, Rajasthan"
+  },
+  {
+   "p": 5,
+   "title": "Academic Support Group Members",
+   "kind": "heading",
+   "size": 12.6,
+   "snippet": "Smt. Namrita Batra, Vidyabhavan Society Resource Centre, Udaipur, Rajasthan Sri. Inder Mohan, Vidyabhavan Society Resource Centre, Udaipur, Rajasthan Sri. Yashwanth Kumar Dave, Vidyabhavan Society Resource Centre, Udaipur, Rajasthan"
+  },
+  {
+   "p": 5,
+   "title": "Illustration & Design Team",
+   "kind": "heading",
+   "size": 12.6,
+   "snippet": "Sri. Prashanth Soni, Artist, Vidyabhavan Society Resource Centre, Udaipur, Rajasthan Sri. S.M. Ikram, Operator, Vidyabhavan Society Resource Centre, Udaipur, Rajasthan Sri. K. Sudhakara Chary,HM, UPS Neelikurthy, Mdl.Maripeda, Dist. Waranga"
+  },
+  {
+   "p": 7,
+   "title": "MATHEMATICS",
+   "kind": "heading",
+   "size": 18.4,
+   "snippet": ""
+  },
+  {
+   "p": 7,
+   "title": "VI class",
+   "kind": "heading",
+   "size": 18.4,
+   "snippet": ""
+  },
+  {
+   "p": 7,
+   "title": "Syllabus to be",
+   "kind": "heading",
+   "size": 12.6,
+   "snippet": ""
+  },
+  {
+   "p": 7,
+   "title": "S. No.",
+   "kind": "heading",
+   "size": 12.6,
+   "snippet": ""
+  },
+  {
+   "p": 7,
+   "title": "Contents",
+   "kind": "heading",
+   "size": 12.6,
+   "snippet": ""
+  },
+  {
+   "p": 7,
+   "title": "Page No",
+   "kind": "heading",
+   "size": 12.6,
+   "snippet": ""
+  },
+  {
+   "p": 7,
+   "title": "covered during",
+   "kind": "heading",
+   "size": 12.6,
+   "snippet": ""
+  },
+  {
+   "p": 8,
+   "title": "OUR NATIONAL ANTHEM",
+   "kind": "heading",
+   "size": 19.4,
+   "snippet": "India is my country. All Indians are my brothers and sisters. I love my country, and I am proud of its rich and varied heritage. I shall always strive to be worthy of it. I shall give my parents, teachers and all elders respect,"
+  },
+  {
+   "p": 8,
+   "title": "Rabindranath Tagore",
+   "kind": "heading",
+   "size": 12.6,
+   "snippet": "India is my country. All Indians are my brothers and sisters. I love my country, and I am proud of its rich and varied heritage. I shall always strive to be worthy of it. I shall give my parents, teachers and all elders respect,"
+  },
+  {
+   "p": 8,
+   "title": "PLEDGE",
+   "kind": "heading",
+   "size": 19.4,
+   "snippet": "India is my country. All Indians are my brothers and sisters. I love my country, and I am proud of its rich and varied heritage. I shall always strive to be worthy of it. I shall give my parents, teachers and all elders respect,"
+  },
+  {
+   "p": 8,
+   "title": "Pydimarri Venkata Subba Rao",
+   "kind": "heading",
+   "size": 12.6,
+   "snippet": "India is my country. All Indians are my brothers and sisters. I love my country, and I am proud of its rich and varied heritage. I shall always strive to be worthy of it. I shall give my parents, teachers and all elders respect,"
+  },
+  {
+   "p": 9,
+   "title": "CHAPTER - 1",
+   "kind": "heading",
+   "size": 13.6,
+   "snippet": "Latha and Uma have admitted in class VI. On the first day of the school, their maths teacher discussed the population of India, according to the recent population census. Uma couldn't understand the figures. While coming back home, Uma aske"
+  },
+  {
+   "p": 9,
+   "title": "Knowing our Numbers",
+   "kind": "heading",
+   "size": 26.2,
+   "snippet": "Latha and Uma have admitted in class VI. On the first day of the school, their maths teacher discussed the population of India, according to the recent population census. Uma couldn't understand the figures. While coming back home, Uma aske"
+  },
+  {
+   "p": 9,
+   "title": "1.1 INTRODUCTION",
+   "kind": "heading",
+   "size": 10.9,
+   "snippet": "Latha and Uma have admitted in class VI. On the first day of the school, their maths teacher discussed the population of India, according to the recent population census. Uma couldn't understand the figures. While coming back home, Uma aske"
+  },
+  {
+   "p": 10,
+   "title": "1.2 ESTIMATINGAND COMPARING NUMBERS",
+   "kind": "heading",
+   "size": 10.9,
+   "snippet": "Identify the greatest and smallest among the following numbers. We can identify them easily by simply counting the digits in the numbers. The numbers having five digits are greater than numbers having two digits. Now ask your friend to comp"
+  },
+  {
+   "p": 11,
+   "title": "1.3 ESTIMATIONANDROUNDINGOFFNUMBERS",
+   "kind": "heading",
+   "size": 10.9,
+   "snippet": "We come across many situations in our daily life such as 25,000 people nearly visited Salarjung museum in the month of November. 9 lakh students approximately will appear the S.S.C board examination this year in our state. 43,500 tonnes rou"
+  },
+  {
+   "p": 12,
+   "title": "1.4 REVISIONOFPLACEVALUE",
+   "kind": "heading",
+   "size": 10.9,
+   "snippet": "You have already learnt how to expand a number using place value. Recall how you expand a two digit, three digit, four digit and five digit number (3  100) + (2  10) + (5  1) (5  1000) + (0  100) + (7  10) + (8  1) = 5000 + 0 + 70 + 8"
+  },
+  {
+   "p": 13,
+   "title": "1.5 INTRODUCTIONOFLARGENUMBERS",
+   "kind": "heading",
+   "size": 10.9,
+   "snippet": "The greatest five digit number is 99,999. Now, we add 1 to it. This number is one lakh. One lakh comes after 99,999. how many tens are there in one lakh? how many hundreds are there in one lakh? how many thousands are there in one lakh?"
+  },
+  {
+   "p": 15,
+   "title": "1.5.1Place value of larger numbers",
+   "kind": "heading",
+   "size": 12.6,
+   "snippet": "Read the following numbers Was it difficult to read? Did you find it difficult to read the number in crores, lakhs and thousands? Now read the following nubmers. Is it comparitively easier, than above numbers ? Use of 'comma' helps us in re"
+  },
+  {
+   "p": 16,
+   "title": "1.5.2 Usage of commas",
+   "kind": "heading",
+   "size": 15.5,
+   "snippet": "In our Indian system of numeration we use ones, tens, hundreds, thousands, lakhs and crores. Commas are used to mark thousands, lakhs and crores. The first comma comes after hundred place (i.e. three digits from the right) and marks thousan"
+  },
+  {
+   "p": 17,
+   "title": "1.6 INTERNATIONAL SYSTEMOF NUMERATION",
+   "kind": "heading",
+   "size": 10.9,
+   "snippet": "The numbers in which we read and write in our country are different from that of many other countries. We use lakhs for 6-digit number, ten lakhs for 7-digit numbers and then crores and"
+  },
+  {
+   "p": 19,
+   "title": "1.7 LARGE NUMBERSUSEDIN DAILY LIFE SITUATIONS",
+   "kind": "heading",
+   "size": 10.9,
+   "snippet": "We know that we use meter (m) as unit of length, kilogram (kg) as a unit of weight and litre (l) as a unit of volume and second (s) as a unit of time. For example, in the case of length or distance, we use centimeter for measuring the lengt"
+  },
+  {
+   "p": 22,
+   "title": "Srinivasa Ramanujan (India)",
+   "kind": "heading",
+   "size": 13.6,
+   "snippet": "He worked on the number. He is the first Indian elected to the fellow of Royal Society (England). 1729 is the Mathematics Day is celebrated on 22nd December every of India in memory of Ramanujan in 2011. Govt. of India Declared 2012 as Math"
+  },
+  {
+   "p": 23,
+   "title": "CHAPTER - 2",
+   "kind": "heading",
+   "size": 13.6,
+   "snippet": "In our previous class, we learnt about counting things. While counting things, we need numbers 1, 2, 3, ..... to count. These numbers are called natural numbers. We express the set of natural numbers in the form of N = {1, 2, 3, 4, .....}"
+  },
+  {
+   "p": 23,
+   "title": "Whole Numbers",
+   "kind": "heading",
+   "size": 26.2,
+   "snippet": "In our previous class, we learnt about counting things. While counting things, we need numbers 1, 2, 3, ..... to count. These numbers are called natural numbers. We express the set of natural numbers in the form of N = {1, 2, 3, 4, .....}"
+  },
+  {
+   "p": 23,
+   "title": "2.1 INTRODUCTION",
+   "kind": "heading",
+   "size": 10.9,
+   "snippet": "In our previous class, we learnt about counting things. While counting things, we need numbers 1, 2, 3, ..... to count. These numbers are called natural numbers. We express the set of natural numbers in the form of N = {1, 2, 3, 4, .....}"
+  },
+  {
+   "p": 23,
+   "title": "2.2 WHOLE NUMBERS",
+   "kind": "heading",
+   "size": 10.9,
+   "snippet": "You might have come to know that the number '1' has no predecessor in natural numbers. We include zero to the collection of natural numbers. The natural numbers along with the zero form the collection of Whole numbers. Whole numbers are rep"
+  },
+  {
+   "p": 24,
+   "title": "2.3 REPRESENTATIONOF WHOLE NUMBERSON NUMBER LINE",
+   "kind": "heading",
+   "size": 10.9,
+   "snippet": "Draw a line. Mark a point on it. Label it as '0'. Mark as many points as you like on the line at equal distance to the right of 0. Label the points as1, 2, 3, 4, ..... respectively. The distance between any two consecutive points is the uni"
+  },
+  {
+   "p": 24,
+   "title": "Addition on number line",
+   "kind": "heading",
+   "size": 12.6,
+   "snippet": "Addition of whole numbers can be represented on number line. In the line given below, the addition of 2 and 3 is shown as below. Start from 2, we add 3 to two. We make 3 jumps to the right on the number line, as shown above. We will reach a"
+  },
+  {
+   "p": 25,
+   "title": "Subtraction on the Number Line",
+   "kind": "heading",
+   "size": 12.6,
+   "snippet": "Start from 6. Since we subtract 2 from 6, we take 2 steps to the left on the number line, as shown above. We reach 4. So, 6 - 2 = 4 .Thus moving towards left means subtraction. Show these on number line Let us now consider the multiplicatio"
+  },
+  {
+   "p": 25,
+   "title": "Multiplication on the Number Line",
+   "kind": "heading",
+   "size": 12.6,
+   "snippet": "Let us now consider the multiplication of the whole numbers on the number line. Let us find 4  2. We know that 4  2 means taking 2 steps four times. 4  2 means four jumps towards right, Start from 0, move 2 units to the right each time, mak"
+  },
+  {
+   "p": 26,
+   "title": "2.4 PROPERTIESOF WHOLE NUMBERS",
+   "kind": "heading",
+   "size": 10.9,
+   "snippet": "Studying the properties of whole numbers help us to understand numbers better. Let us look at some of the properties. Take any two whole numbers and add them. Is the result a whole number? Think of some more examples and check."
+  },
+  {
+   "p": 27,
+   "title": "Division by Zero",
+   "kind": "heading",
+   "size": 12.6,
+   "snippet": "6 Divided by 2 means, we subtract 2 from 6 repeatedly i.e. we subtract 2 from 6 again and"
+  },
+  {
+   "p": 28,
+   "title": "Commutativity of whole numbers",
+   "kind": "heading",
+   "size": 12.6,
+   "snippet": "Observe the following additions; We see in both cases that we get 5. Look at this We find that 7 + 8 and 8 + 7 are also equal. Here, the sum is same, though the order of addition of a pair of whole numbers is changed. Check it for few more"
+  },
+  {
+   "p": 29,
+   "title": "Associativity of addition and multiplication",
+   "kind": "heading",
+   "size": 12.6,
+   "snippet": "So, (3 + 4) + 5 = 3 + (4 + 5) In (i) we add 3 and 4 first and then add 5 to the sum and in (ii) we add 4 and 5 first, and then add the sum to 3. But the result is the same. This is called associative property of addition for whole numbers."
+  },
+  {
+   "p": 30,
+   "title": "Observe the following",
+   "kind": "heading",
+   "size": 12.6,
+   "snippet": "The grid paper 5  4 has been divided into two pieces 2  4 and 3  4"
+  },
+  {
+   "p": 31,
+   "title": "Identity (for addition and multiplication)",
+   "kind": "heading",
+   "size": 12.6,
+   "snippet": "When you add 7 and 5, you get a new whole number 12. Addition of two whole numbers gives a new whole number. But is this always so for all whole numbers? When we add zero to a whole number, we get the same whole Zero is called as the additi"
+  },
+  {
+   "p": 34,
+   "title": "Patterns of numbers",
+   "kind": "heading",
+   "size": 12.6,
+   "snippet": "We can use patterns to guide us in simplifying processes. Study the following 296 + 9 = 296 + 10 - 1 = 306 - 1 = 305 296 - 9 = 296 - 10 + 1 = 286 + 1 = 287 296 + 99 = 296 + 100 - 1 = 396 - 1 = 395 296 - 99 = 296 - 100 + 1 = 196 + 1 = 197"
+  },
+  {
+   "p": 36,
+   "title": "CHAPTER - 3",
+   "kind": "heading",
+   "size": 13.6,
+   "snippet": "Let us observe the situation. Hasini wants to distribute chocolates to her classmates on her birthday. Her father brought a box of 125 chocolates. There are 25 students in her class. She decided to distribute all the chocolates such that ea"
+  },
+  {
+   "p": 36,
+   "title": "Playing with Numbers",
+   "kind": "heading",
+   "size": 26.2,
+   "snippet": "Let us observe the situation. Hasini wants to distribute chocolates to her classmates on her birthday. Her father brought a box of 125 chocolates. There are 25 students in her class. She decided to distribute all the chocolates such that ea"
+  },
+  {
+   "p": 36,
+   "title": "3.1 INTRODUCTION",
+   "kind": "heading",
+   "size": 10.9,
+   "snippet": "Let us observe the situation. Hasini wants to distribute chocolates to her classmates on her birthday. Her father brought a box of 125 chocolates. There are 25 students in her class. She decided to distribute all the chocolates such that ea"
+  },
+  {
+   "p": 36,
+   "title": "3.2 DIVISIBILITY RULE",
+   "kind": "heading",
+   "size": 10.9,
+   "snippet": "Let us consider 29. When you divide 29 by 4, it leaves remainder 1 and gives quotient 7. Can you say that 29 is completely divisible by 4? Why? Find the quotient and remainder when 24 is divided by 4? Is 24 completely divisible by 4? Why?"
+  },
+  {
+   "p": 37,
+   "title": "3.2.1Divisibility by 2",
+   "kind": "heading",
+   "size": 12.6,
+   "snippet": "Let us look at the number chart given below. Now cross all the multiples of 2. Do you see any pattern in the ones place of these numbers? These numbers have only the digits 0, 2, 4, 6, 8 in the ones place. Looking at there observations we c"
+  },
+  {
+   "p": 37,
+   "title": "3.2.2Divisibility by 3",
+   "kind": "heading",
+   "size": 12.6,
+   "snippet": "Now encircle all the multiples of 3 in the above chart. You must have encircled numbers like 21, 27, 36, 54 etc. Do you see any pattern in the ones place of these numbers. No! Because numbers with the same digit in ones place may or may not"
+  },
+  {
+   "p": 38,
+   "title": "3.2.3Divisibility by 6",
+   "kind": "heading",
+   "size": 12.6,
+   "snippet": "Put a cross on the numbers which are multiples of 6 in the number chart. Do you notice anything special about them. Yes, they are divisible by both 2 and 3. If a number is divisible by both 2 and 3 then it is also divisible by 6 ."
+  },
+  {
+   "p": 38,
+   "title": "3.2.4Divisibility by 9",
+   "kind": "heading",
+   "size": 12.6,
+   "snippet": "(box) on the numbers which are multiples of 9 in the number chart. Now try to find a pattern or rule for checking the divisibility of 9. (Hint : Sum of digits) Sum of digits in these numbers are also divisible by 9. For example If we take 8"
+  },
+  {
+   "p": 38,
+   "title": "3.2.5Divisibility by 5",
+   "kind": "heading",
+   "size": 12.6,
+   "snippet": "Are all the numbers 20, 25, 30, 35, 40, 45, 50 divisible by 5? Is 53 divisible by 5? Why? Can you say that all the numbers with zero and five at ones place is divisible by 5? Consider the numbers 5785, 6021, 1000, 101010, 9005. Guess which"
+  },
+  {
+   "p": 39,
+   "title": "3.2.6Divisibility by 10",
+   "kind": "heading",
+   "size": 12.6,
+   "snippet": "Mark all the numbers divisible by 10 in the number chart. All of them have 0 at their ones place. All of them are divisible by both 5 and 2. Which of the following numbers are divisible by 2, by 3 and by 6? Determine which of the following"
+  },
+  {
+   "p": 40,
+   "title": "3.3 FACTORS",
+   "kind": "heading",
+   "size": 10.9,
+   "snippet": "We have studied the divisibility and discovered tests of divisibility for 2, 3, 5, 6, 9 and 10. Now we will learn the concepts of factors. Let us observe a situation Devi has 6 coins with her. She wants to arrange them in columns in such a"
+  },
+  {
+   "p": 41,
+   "title": "3.4 PRIMEAND COMPOSITE NUMBERS",
+   "kind": "heading",
+   "size": 10.9,
+   "snippet": "Let us observe the number of factors of a few numbers as shown below From the table say which numbers have only two factors? There are four numbers 2, 3, 5 and 7, having exactly two factors (shown with*) i.e. 1 and the number itself. These"
+  },
+  {
+   "p": 42,
+   "title": "3.4.1Co-prime or relative prime",
+   "kind": "heading",
+   "size": 12.6,
+   "snippet": "Observe the numbers 3 and 8. The factors of 3 are 1 and 3 The factors of 8 are 1, 2, 4, 8 The common factor for both 3 and 8 is 1 only."
+  },
+  {
+   "p": 43,
+   "title": "3.4.2 Twin primes",
+   "kind": "heading",
+   "size": 12.6,
+   "snippet": "Twin primes are prime numbers that differ from each other by two e.g. (3, 5), (5, 7), Are all twin primes relatively prime? Discuss From the following numbers identify different pairs of co-primes 2, 3, 4, 5, 6, 7, 8, 9 and 10"
+  },
+  {
+   "p": 44,
+   "title": "3.5.1Methods of Prime Factorization",
+   "kind": "heading",
+   "size": 12.6,
+   "snippet": "Division Method : Prime factorisation of 42 using division method we Start dividing by the least prime factor. Continue division till the resulting number to be divided is 1.  Prime factorisation of 42 is 2  3  7 Factor Tree Method : We can"
+  },
+  {
+   "p": 45,
+   "title": "3.6.1Highest Common Factor (HCF)",
+   "kind": "heading",
+   "size": 12.6,
+   "snippet": "From the above table we found that common factors of 12 and 18 are 1, 2, 3 and 6. What is the highest of these common factors? It is 6. So we can say that the Highest Common Factor (HCF) of 12 and 18 is 6. The Highest Common Factor (HCF) of"
+  },
+  {
+   "p": 45,
+   "title": "3.6.2Method of finding HCF",
+   "kind": "heading",
+   "size": 12.6,
+   "snippet": "Prime Factorisation Method The HCF of 12, 30 and 36 can also be found by prime factorisation as follows The common factor of 12, 30 and 36 is 2 x 3 = 6. Hence, HCF of 12, 30 and 36 is 6. Find the HCF of 12, 16 and 28"
+  },
+  {
+   "p": 47,
+   "title": "3.7 COMMON MULTIPLES",
+   "kind": "heading",
+   "size": 10.9,
+   "snippet": "The multiples of 4 and 6 are Multiples of 4 = 4, 8, 12, 16, 20, 24, 28, 32, 36, ....., ....., ..... Multiples of 6 = 6, 12, 18, 24, 30, 36, 42, 48, ....., ....., ..... Common multiples of both 4 and 6 = 12, 24, 36, ....., ....., ....."
+  },
+  {
+   "p": 48,
+   "title": "3.7.1Least common Multiple (LCM)",
+   "kind": "heading",
+   "size": 12.6,
+   "snippet": "Common multiples of both 4 and 6 are 12, 24, 36, ....., ....., ..... That means 12 is the lowest among the common multiples of both 4 and 6.  Lowest Common Multiple (LCM) of 4 and 6 is 12 Two bells ring together. If the bells ring at every"
+  },
+  {
+   "p": 48,
+   "title": "3.7.2 Methods of Finding LCM",
+   "kind": "heading",
+   "size": 12.6,
+   "snippet": "Prime Factorization Method The LCM of 36 and 60 can be found by prime factorization method as follows Step-1:Express each number as a product of prime factors. Factors of 60= 2  2  3  5 Step-2:Take the common factors of both"
+  },
+  {
+   "p": 48,
+   "title": "TRY THIS",
+   "kind": "activity",
+   "size": 10.9,
+   "snippet": ""
+  },
+  {
+   "p": 51,
+   "title": "3.9.1Divisibility Rule for 4",
+   "kind": "heading",
+   "size": 12.6,
+   "snippet": "From the above table, we can observe that 100 is divisible by four. Here 600, 1000, 10000, 100000 can be expressed as a multiple of 100. So, these numbers are also divisible by 4. You know that all even numbers are divisible by 2."
+  },
+  {
+   "p": 52,
+   "title": "3.9.2Divisibility Rule for 8",
+   "kind": "heading",
+   "size": 12.6,
+   "snippet": "We have learnt the divisiblity rule for 4. It is based on expanding the number. Since 10 is not divisible by 4 so we consider 100 and any number greater than 100 can be written as multiple of 100, so if the last two digits are divisible by"
+  },
+  {
+   "p": 53,
+   "title": "3.9.3Divisibility Rule for 11",
+   "kind": "heading",
+   "size": 12.6,
+   "snippet": "Fill the blanks and complete the table Sum of the digitsSum of the digitsDifferenceIs the difference What do you observe from the table? We observe that in each case the difference is either 0 or divisible by 11. All these numbers"
+  },
+  {
+   "p": 54,
+   "title": "Try this",
+   "kind": "activity",
+   "size": 15.5,
+   "snippet": "1221 is a polyndrome number, which on reversing their digits gives the same number. Thus, every polyndrome number with even number of digits, is always divisible by 11. Write a polyndrome number of 6 digits and verify whether it is"
+  },
+  {
+   "p": 55,
+   "title": "Dattathreya Ramachandra Kaprekar (India)",
+   "kind": "heading",
+   "size": 13.6,
+   "snippet": "He is a teacher, who played with numbers. 6174 is known as Kaprekar's constant. He generated demlo numbers and self numbers."
+  },
+  {
+   "p": 56,
+   "title": "CHAPTER - 4",
+   "kind": "heading",
+   "size": 13.6,
+   "snippet": "We see a variety of things around us. There are buildings, utensils, furniture, pictures and lot more. You must have seen rangoli or mehendi designs. Have you ever made these? How do you make these designs? We use various geometrical"
+  },
+  {
+   "p": 56,
+   "title": "Basic Geometrical Ideas",
+   "kind": "heading",
+   "size": 26.2,
+   "snippet": "We see a variety of things around us. There are buildings, utensils, furniture, pictures and lot more. You must have seen rangoli or mehendi designs. Have you ever made these? How do you make these designs? We use various geometrical"
+  },
+  {
+   "p": 56,
+   "title": "4.1 INTRODUCTION",
+   "kind": "heading",
+   "size": 10.9,
+   "snippet": "We see a variety of things around us. There are buildings, utensils, furniture, pictures and lot more. You must have seen rangoli or mehendi designs. Have you ever made these? How do you make these designs? We use various geometrical"
+  },
+  {
+   "p": 56,
+   "title": "4.2 POINT",
+   "kind": "heading",
+   "size": 15.5,
+   "snippet": "Take a sharpened pencil and mark a dot on the paper. As you take even more sharper pencil, the dot will become smaller. Observe the almost invisible tiny dot. It will give you an idea of a point. A point determines a location. Think of some"
+  },
+  {
+   "p": 57,
+   "title": "4.3 A LINESEGMENT",
+   "kind": "heading",
+   "size": 15.5,
+   "snippet": "Take a thick paper and fold it as shown in figure. Look at the folded edge of this paper. It gives us an idea, of what a line segment is. The crease left on the sheet represents a line segment. It has two end points named A and B. A line se"
+  },
+  {
+   "p": 57,
+   "title": "4.4 A LINE",
+   "kind": "heading",
+   "size": 15.5,
+   "snippet": "Imagine that the line segment from A to B (i.e. AB) is extended beyond A in one direction and beyond B in the other direction without any end. You now get a representation of a line. Since we cannot draw an indefinitely long line, we mark a"
+  },
+  {
+   "p": 57,
+   "title": "4.5 A RAY",
+   "kind": "heading",
+   "size": 15.5,
+   "snippet": "Sun rays, light rays, rays from a torch are some examples of the Geometrical idea of a 'ray'. A ray is a part of a line. It begins at a point (initial point) and goes on endlessly in a specified direction. Thus a ray has only one end point."
+  },
+  {
+   "p": 59,
+   "title": "POLYGONS",
+   "kind": "heading",
+   "size": 12.6,
+   "snippet": "Look at these following figures"
+  },
+  {
+   "p": 61,
+   "title": "4.7 ANGLE",
+   "kind": "heading",
+   "size": 15.5,
+   "snippet": "Angles are made when corners are formed. In the figure - 1 imagine two rays say OA JJJG . These two rays have a common end point at O. The two rays here are said to form an angle. Look at the door. When it is closed it does not seem to make"
+  },
+  {
+   "p": 62,
+   "title": "4.8 TRIANGLE",
+   "kind": "heading",
+   "size": 10.9,
+   "snippet": "Take some match sticks and try to make simple closed figures. What is the least no. of sticks needed to form a closed figure? Obviously three. Can you explain why two match sticks can not make a closed figure. The simple closed figure forme"
+  },
+  {
+   "p": 66,
+   "title": "Some other parts of the circle",
+   "kind": "heading",
+   "size": 12.6,
+   "snippet": "Region enclosed by an arc and two radii is called sector of the circle. Region enclosed by an arc and a chord is called segment of a circle. Chord of a circle divides it into two segments. Region enclosed by an arc and a diameter is a semi"
+  },
+  {
+   "p": 68,
+   "title": "CHAPTER - 5",
+   "kind": "heading",
+   "size": 13.6,
+   "snippet": "In the chapter 'Basic Geometrical Ideas', we learnt about some geometrical shapes. These included lines, angles, triangles quadrilaterals and circles. Many of these are made of line segments and angles formed by them. We can see these shape"
+  },
+  {
+   "p": 68,
+   "title": "Measures of Lines and Angles",
+   "kind": "heading",
+   "size": 26.2,
+   "snippet": "In the chapter 'Basic Geometrical Ideas', we learnt about some geometrical shapes. These included lines, angles, triangles quadrilaterals and circles. Many of these are made of line segments and angles formed by them. We can see these shape"
+  },
+  {
+   "p": 68,
+   "title": "5.1 INTRODUCTION",
+   "kind": "heading",
+   "size": 10.9,
+   "snippet": "In the chapter 'Basic Geometrical Ideas', we learnt about some geometrical shapes. These included lines, angles, triangles quadrilaterals and circles. Many of these are made of line segments and angles formed by them. We can see these shape"
+  },
+  {
+   "p": 68,
+   "title": "5.2 MEASUREOF A LINE SEGMENT",
+   "kind": "heading",
+   "size": 10.9,
+   "snippet": "The edges of a book, TV screen, bricks etc. are like a line segment drawn through any We have drawn and also seen so many line segments. We know that a triangle is made of three and a quadrilateral of four lines segments. A line segment is"
+  },
+  {
+   "p": 69,
+   "title": "5.2.1Comparing by instruments",
+   "kind": "heading",
+   "size": 12.6,
+   "snippet": "To compare any two line segments accurately, then we need proper instruments. These include the ruler (scale) and divider in the Geometry box. Have you seen and used these instruments? Look at these carefully. A ruler (scale) is divided int"
+  },
+  {
+   "p": 69,
+   "title": "4.5 cm.",
+   "kind": "heading",
+   "size": 9.8,
+   "snippet": "Place the zero mark (cm.) of the ruler at A. Read the mark against B. This gives the length Here length of AB = 4.5 cm. would be 5.5cm. Then we need to read both the points and subtract to find the length. What other errors can you find whi"
+  },
+  {
+   "p": 71,
+   "title": "5.3 MEASUREOFANANGLE",
+   "kind": "heading",
+   "size": 10.9,
+   "snippet": "We see angles around us all the time. We know as the line segments of the blade of scissors move further apart, the measure of the angle between them increases. Angle is formed between two rays or two line segments.Give some examples of thi"
+  },
+  {
+   "p": 71,
+   "title": "ACTIVITY",
+   "kind": "activity",
+   "size": 10.9,
+   "snippet": "Look at the following figures Put your hands close to your body. Keep one hand in the same position and slowly move up the other hand. As you go on moving your hand; you can observe the angle between your body Let us consider the different"
+  },
+  {
+   "p": 74,
+   "title": "5.3.1The Protractor",
+   "kind": "heading",
+   "size": 12.6,
+   "snippet": "The improvised 'Right angle tester' we made is helpful to compare angles with a right angle. But this does not give a precise comparison. So in order to compare and measure angles more precisely we need an instrument, which is 'a protractor"
+  },
+  {
+   "p": 77,
+   "title": "5.4 INTERSECTINGLINE, PERPENDICULARLINESANDPARALLELLINES",
+   "kind": "heading",
+   "size": 10.9,
+   "snippet": "Look at the following pictures. We can see that the roads and sticks can be represented by lines. The lines drawn in the pictures represent a pair of intersecting lines. These lines have a common point. How many common points two distinct l"
+  },
+  {
+   "p": 77,
+   "title": "5.4.1Intersecting lines",
+   "kind": "heading",
+   "size": 12.6,
+   "snippet": "Look at the following pictures. We can see that the roads and sticks can be represented by lines. The lines drawn in the pictures represent a pair of intersecting lines. These lines have a common point. How many common points two distinct l"
+  },
+  {
+   "p": 78,
+   "title": "5.4.2 Perpendicular lines",
+   "kind": "heading",
+   "size": 12.6,
+   "snippet": "Observe the lines formed between the edges of the Figures. Imagine the lines in the Figures. Do they make a right angles? Do they intersect each other? If two lines intersect each other at right angle, then the lines Here a line 'l' is perp"
+  },
+  {
+   "p": 78,
+   "title": "5.4.3Parallel lines",
+   "kind": "heading",
+   "size": 12.6,
+   "snippet": "Imagine the edges of scale, railway track, electrical wires. What is special in these pairs of lines? Would they meet if we extend them without changing direction. If two lines on a plane do not intersect each other at any point, they are c"
+  },
+  {
+   "p": 80,
+   "title": "CHAPTER - 6",
+   "kind": "heading",
+   "size": 13.6,
+   "snippet": "100 as pocket money from his father every month. He gives this money to his mother and takes some amount from her whenever he required. His mother makes a note of the money given by and to Rafi. 30 in the third week and wanted"
+  },
+  {
+   "p": 80,
+   "title": "Integers",
+   "kind": "heading",
+   "size": 26.2,
+   "snippet": "100 as pocket money from his father every month. He gives this money to his mother and takes some amount from her whenever he required. His mother makes a note of the money given by and to Rafi. 30 in the third week and wanted"
+  },
+  {
+   "p": 80,
+   "title": "6.1 INTRODUCTION",
+   "kind": "heading",
+   "size": 10.9,
+   "snippet": "100 as pocket money from his father every month. He gives this money to his mother and takes some amount from her whenever he required. His mother makes a note of the money given by and to Rafi. 30 in the third week and wanted"
+  },
+  {
+   "p": 81,
+   "title": "6.2 HOW NEGATIVE NUMBER'S ARISE?",
+   "kind": "heading",
+   "size": 10.9,
+   "snippet": "You would have realized that 20 marked on the either sides of zero do not mean the same. The numbers on the left of zero are negative numbers and are less than zero. The numbers on the right are positive and are greater than zero."
+  },
+  {
+   "p": 81,
+   "title": "6.3 SOME USESOF NEGATIVE NUMBERS",
+   "kind": "heading",
+   "size": 10.9,
+   "snippet": "Show the following using the ground level as zero with appropriate signs 1.A bird is flying at a height of 25 meters above the sea level and a fish at a depth of 2 meters. 2. A flag is posted on top of a mountain at the height"
+  },
+  {
+   "p": 82,
+   "title": "6.4 REPRESENTATIONOF INTEGERSON A NUMBER LINE",
+   "kind": "heading",
+   "size": 10.9,
+   "snippet": "Now, Rafi understood how his mother is representing Integers on the number line. The numbers which are on the right side of zero are positive numbers (natural numbers) and which are on the left side of zero are negative numbers. Do you agre"
+  },
+  {
+   "p": 83,
+   "title": "6.5 ORDERINGOF INTEGERS",
+   "kind": "heading",
+   "size": 10.9,
+   "snippet": "Pavan and Harish are friends and they noticed that the water level in the well of their village reduces during summer and rises during the rainy season. The level is shown by the steps made. They used the idea of the number of steps of the"
+  },
+  {
+   "p": 84,
+   "title": "EXERCISE - 6.2",
+   "kind": "heading",
+   "size": 15.5,
+   "snippet": "Put appropriate symbol > or < in the space given between the two integers Write the following integers in increasing and decreasing order Write True or False, correct those that are false Zero is on the right of -3 12 and +12 represent on t"
+  },
+  {
+   "p": 85,
+   "title": "6.6 ADDITIONAND SUBTRACTIONOF INTEGERS",
+   "kind": "heading",
+   "size": 10.9,
+   "snippet": "Take 10 identical caps of cool drink bottle. These bottle caps can be placed down words and upwards. Consider the top side of the cap to be (+1) and the bottom side to be (-1). Ask your friend to throw 10 caps in a single move after shaking"
+  },
+  {
+   "p": 86,
+   "title": "6.6.1Addition of integers on the number line",
+   "kind": "heading",
+   "size": 12.6,
+   "snippet": "Let us see how we can add any two integers using a number line. Let us add 2 and 3 on a number line. On the number line, we first move 2 steps to the right from 0 to reach 2, then we move 3 steps to the right of 3 and to reach 5. Thus we ge"
+  },
+  {
+   "p": 89,
+   "title": "6.6.2Subtraction of integers",
+   "kind": "heading",
+   "size": 12.6,
+   "snippet": "We saw that to add 5 and (-2) on a number line we can start from 5 and then move 2 steps We reach at 3 so, we have 5 + (-2) = 3 Thus, we find that to add a positive integer we move towards the right on a number line and for adding a negativ"
+  },
+  {
+   "p": 92,
+   "title": "CHAPTER - 7",
+   "kind": "heading",
+   "size": 13.6,
+   "snippet": "Ramu bought an apple and wanted to share it equally with his friend. This means that the apple has to be divided into two equal pieces. Ramu will take one piece and his friend the other. Reshma asked that if there were four friends then wha"
+  },
+  {
+   "p": 92,
+   "title": "Fractions and Decimals",
+   "kind": "heading",
+   "size": 26.2,
+   "snippet": "Ramu bought an apple and wanted to share it equally with his friend. This means that the apple has to be divided into two equal pieces. Ramu will take one piece and his friend the other. Reshma asked that if there were four friends then wha"
+  },
+  {
+   "p": 92,
+   "title": "7.1 INTRODUCTION",
+   "kind": "heading",
+   "size": 10.9,
+   "snippet": "Ramu bought an apple and wanted to share it equally with his friend. This means that the apple has to be divided into two equal pieces. Ramu will take one piece and his friend the other. Reshma asked that if there were four friends then wha"
+  },
+  {
+   "p": 92,
+   "title": "7.2 A FRACTION",
+   "kind": "heading",
+   "size": 15.5,
+   "snippet": "A fraction means a part of a group or of a whole. 12 is a fraction. We read it as 'five-twelfths'. What does '12' stand for? It is the number of equal parts into which the whole has been divided.What does '5' stand for? It is the number of"
+  },
+  {
+   "p": 93,
+   "title": "7.2.1Improper Fractions",
+   "kind": "heading",
+   "size": 12.6,
+   "snippet": "Consider fractional numbers that are more than one. They are called improper fractions. 2 etc. Check whether the denominator is greater than numerator? Write 5 more improper fractional numbers. How do we represent these improper fractions p"
+  },
+  {
+   "p": 94,
+   "title": "7.2.2Mixed Fractions",
+   "kind": "heading",
+   "size": 12.6,
+   "snippet": "Value of improper fractions are greater than one. For example 5 This has 2 complete wholes and a half, i.e., 2 2 is in the form of a mixed fraction.Similarly 5 3 has one complete wholes and two thirds besides. It can be represented as 2"
+  },
+  {
+   "p": 94,
+   "title": "7.3 NUMERATORAND DENOMINATOR",
+   "kind": "heading",
+   "size": 10.9,
+   "snippet": "We can see from above that any two whole numbers written in the form 1 represent fractional numbers. In this the only condition is that the denominator can not be equal to 0."
+  },
+  {
+   "p": 95,
+   "title": "7.4 FRACTIONAL NUMBERSONTHE NUMBER LINE",
+   "kind": "heading",
+   "size": 10.9,
+   "snippet": "We can show fractional numbers on the number line also. Let us draw a number line and mark 1 2 is greater than 0 and less than 1, so it should lie between 0 and 1. [Divided the gap between 0 [One unit has to divide into 3 5 can be shown as"
+  },
+  {
+   "p": 97,
+   "title": "7.5 EQUIVALENT FRACTIONS",
+   "kind": "heading",
+   "size": 10.9,
+   "snippet": "Consider the following four fractions and their representations. The size of the shaded part is the same in all four figures and the whole is also the same. If we look at these closely we find that the numerator and denominator of 2"
+  },
+  {
+   "p": 97,
+   "title": "7.6 STANDARDFORMOFA FRACTION",
+   "kind": "heading",
+   "size": 10.9,
+   "snippet": "Out of the equivalent fractions 1 3 is the standard form. It is the standard form as the numerator and denominator are in lowest terms and do not have any common 11 are all standard forms. 9 etc. are not in their standard forms."
+  },
+  {
+   "p": 98,
+   "title": "7.7 LIKEAND UNLIKE FRACTIONS",
+   "kind": "heading",
+   "size": 10.9,
+   "snippet": "In a mathematics exam, Ramu got 5 marks out of 25. We write it as 5 It is clear that Ravi got the highest marks of three. It is easy to see that the numerator of that fractions is the highest and the all have the same denominator."
+  },
+  {
+   "p": 99,
+   "title": "7.8 ASCENDINGAND DESCENDING ORDER FRACTIONS",
+   "kind": "heading",
+   "size": 10.9,
+   "snippet": "Whenever we have a set of numbers, we compare them. Some are bigger than the others, some are smaller. We can see that 7 is smaller than 19 and bigger than 3. We also know that 3 is bigger than -5. Can we make such comparisons in fractional"
+  },
+  {
+   "p": 99,
+   "title": "7.8.1Comparing Unlike Fractions",
+   "kind": "heading",
+   "size": 12.6,
+   "snippet": "5? Which of these is bigger? We cannot now tell just by looking at the numbers. In the first, 2 parts out of three and in the second 3 parts out of five are taken. Can we say that the one with 3 parts is bigger? We cannot directly compare t"
+  },
+  {
+   "p": 100,
+   "title": "7.8.2 Ascending and Descending Order",
+   "kind": "heading",
+   "size": 11.6,
+   "snippet": "We know that when we write numbers in a form that increase from the left to the right then they are in the ascending order. For example 1, 3, 7, 8, 12 are in ascending order 5 are also in ascending order. Here 2 4 are also in ascending orde"
+  },
+  {
+   "p": 101,
+   "title": "7.9 ADDITIONOF FRACTIONS",
+   "kind": "heading",
+   "size": 10.9,
+   "snippet": "We can not add the numerators here. Why not? So what do we do. To add such fractions we convert them into equivalent fractions with the same denominators."
+  },
+  {
+   "p": 101,
+   "title": "7.9.1Adding unlike fractions",
+   "kind": "heading",
+   "size": 12.6,
+   "snippet": "We can not add the numerators here. Why not? So what do we do. To add such fractions we convert them into equivalent fractions with the same denominators."
+  },
+  {
+   "p": 102,
+   "title": "7.9.2Addition of mixed fractions",
+   "kind": "heading",
+   "size": 12.6,
+   "snippet": "One way is to convert them into improper fractions 7 3 and add. We can also add them in the following way 1 We have added the whole number part and the fractional part separately. Then we add the"
+  },
+  {
+   "p": 103,
+   "title": "7.10 SUBTRACTION",
+   "kind": "heading",
+   "size": 10.9,
+   "snippet": "7. Here the numbers have the same denominator so they are like fractions. We take 3 one sevenths from 4 one sevenths and are left with 1 one seventh. Now take an example where fractional numbers have different denominators."
+  },
+  {
+   "p": 107,
+   "title": "7.11.1 Place Value in Decimal Number",
+   "kind": "heading",
+   "size": 12.6,
+   "snippet": "If we read a three digit number then we can find the number by deciding the place value of the digits. Lets take 3 digits as an example: 1, 2, 5. In the number 512 if 5 takes the place of the hundreds then it has the value 500. That is"
+  },
+  {
+   "p": 110,
+   "title": "7.12 ADDITIONAND SUBTRACTIONSOF DECIMAL FRACTIONS",
+   "kind": "heading",
+   "size": 10.9,
+   "snippet": "Take a circle and divide it into 10 equal parts. Shade 3 equal parts to represent 0.3"
+  },
+  {
+   "p": 114,
+   "title": "CHAPTER - 8",
+   "kind": "heading",
+   "size": 13.6,
+   "snippet": "Siri's father wants to buy a mobile phone. He asks his friends about the different types of models available in the market and writes their prices and features. He prepares the following table Siri asked her father, why he prepared the tabl"
+  },
+  {
+   "p": 114,
+   "title": "Data Handling",
+   "kind": "heading",
+   "size": 26.2,
+   "snippet": "Siri's father wants to buy a mobile phone. He asks his friends about the different types of models available in the market and writes their prices and features. He prepares the following table Siri asked her father, why he prepared the tabl"
+  },
+  {
+   "p": 114,
+   "title": "8.1 INTRODUCTION",
+   "kind": "heading",
+   "size": 10.9,
+   "snippet": "Siri's father wants to buy a mobile phone. He asks his friends about the different types of models available in the market and writes their prices and features. He prepares the following table Siri asked her father, why he prepared the tabl"
+  },
+  {
+   "p": 115,
+   "title": "8.2 RECORDINGOF DATA",
+   "kind": "heading",
+   "size": 10.9,
+   "snippet": "Laxmi is preparing to go for a picnic with her friends. She has to take fruits for everybody in the picnic. Laxmi's mother asked her to find the required number of fruits each type. Laxmi prepared a list like this Give two examples of data"
+  },
+  {
+   "p": 115,
+   "title": "8.3 ORGANISATIONOF DATA",
+   "kind": "heading",
+   "size": 10.9,
+   "snippet": "In Census 2001, an enumerator collected information about the family size of 55 families in a habitation. He asked some students to help him to organise the data. All students used tally marks to organize the data, but used them differently"
+  },
+  {
+   "p": 118,
+   "title": "Play the game",
+   "kind": "heading",
+   "size": 12.6,
+   "snippet": "Take a die. Throw it and record the number. Repeat the activity 40 times and record the numbers. Represent the data in a frequency distribution table using tally marks. 8.4 REPRESENTATIONOF DATA Data that has been organised and presented in"
+  },
+  {
+   "p": 118,
+   "title": "8.4 REPRESENTATIONOF DATA",
+   "kind": "heading",
+   "size": 10.9,
+   "snippet": "Data that has been organised and presented in frequency distribution tables can also be presented using pictographs and bar graphs. A book-shelf has books of different subjects. The number of books of each subject is represented as a picto"
+  },
+  {
+   "p": 118,
+   "title": "8.4.1 Pictographs",
+   "kind": "heading",
+   "size": 12.6,
+   "snippet": "A book-shelf has books of different subjects. The number of books of each subject is represented as a picto graph given below. Observe them."
+  },
+  {
+   "p": 122,
+   "title": "PROJECT WORK",
+   "kind": "activity",
+   "size": 10.9,
+   "snippet": "Collect as many pictographs as possible from news papers and magazines and study them carefully."
+  },
+  {
+   "p": 123,
+   "title": "8.4.2 Bar Graph",
+   "kind": "heading",
+   "size": 12.6,
+   "snippet": "Akash collected data about the qualifications of 275 persons in his locality. He organised the data into a frequency distribution table He tried to represent the data using a pictograph. But he found that this is not only time consuming but"
+  },
+  {
+   "p": 123,
+   "title": "Construction of a bar graph",
+   "kind": "heading",
+   "size": 12.6,
+   "snippet": "The professions of people living in a colony are given in the following table To represent the above data in the form of a vertical bar diagram, the steps are Draw two perpendicular lines-one horizontal (x-axis) and one vertical"
+  },
+  {
+   "p": 125,
+   "title": "PROJECT WORK",
+   "kind": "activity",
+   "size": 10.9,
+   "snippet": "Collect different kinds of bar graphs from news papers, magazines etc. and make an album. Try to interpret each of the bar graphs. Go round your colony. Note how many houses of different kinds i.e. thatched houses, tiled housed, RCC slab ho"
+  },
+  {
+   "p": 126,
+   "title": "CHAPTER - 9",
+   "kind": "heading",
+   "size": 13.6,
+   "snippet": "Our study so far has been with numbers and shapes. What we have learnt so far comes under arithmetic and geometry. Now we begin the study of another branch of mathematics called The main feature of algebra is the use of letters or alphabet"
+  },
+  {
+   "p": 126,
+   "title": "Introduction to Algebra",
+   "kind": "heading",
+   "size": 26.2,
+   "snippet": "Our study so far has been with numbers and shapes. What we have learnt so far comes under arithmetic and geometry. Now we begin the study of another branch of mathematics called The main feature of algebra is the use of letters or alphabet"
+  },
+  {
+   "p": 126,
+   "title": "9.1 INTRODUCTION",
+   "kind": "heading",
+   "size": 10.9,
+   "snippet": "Our study so far has been with numbers and shapes. What we have learnt so far comes under arithmetic and geometry. Now we begin the study of another branch of mathematics called The main feature of algebra is the use of letters or alphabet"
+  },
+  {
+   "p": 126,
+   "title": "Do you know how it was done? You too can try!!!: 9.2 PATTERNS - MAKING RULES",
+   "kind": "activity",
+   "size": 11.6,
+   "snippet": "Praveen and Moulika were making human faces as shown in the following figures. They use black stickers for eyes. Moulika took two black stickers and formed a human face as shown in the figure. Praveen also took two black stickers to form a"
+  },
+  {
+   "p": 126,
+   "title": "9.2.1 Pattern-1",
+   "kind": "heading",
+   "size": 12.6,
+   "snippet": "Praveen and Moulika were making human faces as shown in the following figures. They use black stickers for eyes. Moulika took two black stickers and formed a human face as shown in the figure. Praveen also took two black stickers to form a"
+  },
+  {
+   "p": 127,
+   "title": "9.2.2 Pattern-2",
+   "kind": "heading",
+   "size": 12.6,
+   "snippet": "To make a triangle, 3 match sticks are used. If we want to make two triangles we need 6 match sticks."
+  },
+  {
+   "p": 128,
+   "title": "9.2.3Pattern-3",
+   "kind": "heading",
+   "size": 12.6,
+   "snippet": "To make a square, 4 match sticks are needed. If we want to make two squares we need 8 match sticks If we want to make three squares we need 12 match sticks Let us arrange the above information in the following table Number of Squares to be"
+  },
+  {
+   "p": 128,
+   "title": "9.3 VARIABLE",
+   "kind": "heading",
+   "size": 10.9,
+   "snippet": "Let us consider the table in pattern-1 Number of human faces to be formed Number of black stickers required In the table as the number of human faces formed goes on increasing the number of black stickers required also goes on increasing. A"
+  },
+  {
+   "p": 130,
+   "title": "9.4 MORE PATTERNS",
+   "kind": "heading",
+   "size": 10.9,
+   "snippet": "Consider the match stick pattern constructing squares The number of squares and the match sticks required are given below Number of match sticks (m)4 Number of match sticks = 3  (number of squares) + 1 let s = number of squares"
+  },
+  {
+   "p": 133,
+   "title": "9.6 RULESFROM GEOMETRY/MENSURATION",
+   "kind": "heading",
+   "size": 10.9,
+   "snippet": "We know that perimeter of a polygon is the sum of the lengths of all its sides. A square has 4 sides and they are equal in length. Therefore the perimeter of a square = Sum of the length of the sides of the square. = 4  length of the side.("
+  },
+  {
+   "p": 134,
+   "title": "9.7 RULEFROMARITHMETIC",
+   "kind": "heading",
+   "size": 10.9,
+   "snippet": "Observe the following number pattern 2, 4 , 6 , 8 , 10 , .. . . . . . . . . . . . . . . . . To find the nth term in the given pattern, we put the sequence in a table From the table it is clear that the first even number is 2  1, the second"
+  },
+  {
+   "p": 134,
+   "title": "9.8 SIMPLE EQUATIONS",
+   "kind": "heading",
+   "size": 10.9,
+   "snippet": "Let us recall the face pattern. We know that the number of black stickers required is given by the rule 2m, if m is taken to be the number of faces to be formed. We can find the number of stickers required for a given number of faces. What"
+  },
+  {
+   "p": 135,
+   "title": "9.8.1 L.H.S & R.H.S of an Equation",
+   "kind": "heading",
+   "size": 12.6,
+   "snippet": "If we observe the equation 2m = 10 we can find that equation has sign of equality between its two sides. The value of expression to the left of the equal its sign in an equation is called Left Hand Side (LHS) and the value of which is right"
+  },
+  {
+   "p": 135,
+   "title": "9.8.2Solution of an equation (Root of the equation)- Trial & Error Method",
+   "kind": "heading",
+   "size": 12.6,
+   "snippet": "Let us take the other example considered at the beginning of the chapter. We observed a conversation between Damini and Kowshik. In that conversation Damini said that the final result was 27 and Kowshik told her friend's age as 11 years."
+  },
+  {
+   "p": 138,
+   "title": "CHAPTER - 10",
+   "kind": "heading",
+   "size": 13.6,
+   "snippet": "We studied about different shapes in chapter \"Basic Geometrical Shapes\". When we talk about plane figures, we think of regions covered by them and their boundaries. We need some measures to compare their sizes. Let us look into this now."
+  },
+  {
+   "p": 138,
+   "title": "Perimeter and Area",
+   "kind": "heading",
+   "size": 26.2,
+   "snippet": "We studied about different shapes in chapter \"Basic Geometrical Shapes\". When we talk about plane figures, we think of regions covered by them and their boundaries. We need some measures to compare their sizes. Let us look into this now."
+  },
+  {
+   "p": 138,
+   "title": "10.1 INTRODUCTION",
+   "kind": "heading",
+   "size": 10.9,
+   "snippet": "We studied about different shapes in chapter \"Basic Geometrical Shapes\". When we talk about plane figures, we think of regions covered by them and their boundaries. We need some measures to compare their sizes. Let us look into this now."
+  },
+  {
+   "p": 138,
+   "title": "10.2 PERIMETER",
+   "kind": "heading",
+   "size": 10.9,
+   "snippet": "Think of the following situations A boy is running around a circular path. He starts running from point A and stops at A. Then the distance covered by the boy is the perimeter of the circular path. A man wants to fence his field with wire."
+  },
+  {
+   "p": 140,
+   "title": "10.2.1 Perimeter of a Rectangle",
+   "kind": "heading",
+   "size": 12.6,
+   "snippet": "Let us consider a rectangle ABCD whose length and breadth are 15 cm and 10 cm respectively. What will be its perimeter? Perimeter of the rectangle = Sum of the lengths of its four sides We know that the opposite sides of a perimeter of a re"
+  },
+  {
+   "p": 142,
+   "title": "10.2.2 Perimeter of Regular shapes",
+   "kind": "heading",
+   "size": 12.6,
+   "snippet": "Polygons are the simple closed plane figures bounded by line segments. A polygon is called a regular polygon, if all its sides are of equal length and all angles are of equal measure. Equilateral triangle is a regular three sided polygon."
+  },
+  {
+   "p": 143,
+   "title": "Regular Polygon",
+   "kind": "heading",
+   "size": 12.6,
+   "snippet": "Geometrical shapes that have all the sides equal and all angles equal are called regular polygon. Square and equilateral triangles are examples of regular polygon. There can be 5-sided, 6-sided or more sided regular figures. Their perimeter"
+  },
+  {
+   "p": 145,
+   "title": "10.3 AREA",
+   "kind": "heading",
+   "size": 15.5,
+   "snippet": "Look at the closed figures given below. All of them occupy some region of a flat surface. Can you find which one occupies more region? Mark a tick (3) on them The amount of surface enclosed by a closed figure is called its area."
+  },
+  {
+   "p": 146,
+   "title": "TRY THIS",
+   "kind": "activity",
+   "size": 10.9,
+   "snippet": "Find the areas of the following figures by counting squares. Trace shapes of leaves, flower petals and other such objects on the graph paper and find their area approximately. Draw any line diagram on a graph sheet. Count the squares and us"
+  },
+  {
+   "p": 146,
+   "title": "10.3.1 Area of the rectangle",
+   "kind": "heading",
+   "size": 12.6,
+   "snippet": "With the help of the graph paper, can we tell the area of a rectangle whose length is 7 cm and breadth is 4 cm. Draw the rectangle on a graph paper having 1 cm  1 cm squares. The rectangle covers 28 squares completely.  The area of the rect"
+  },
+  {
+   "p": 147,
+   "title": "Area of rectangle = length × breadth",
+   "kind": "heading",
+   "size": 12.6,
+   "snippet": "Without using the graph paper, we can now able to find the area of a rectangle. For example if the length of a rectangle is 6 cm and breadth is 4 cmthen the Draw two different rectangles having the same perimeter. Compare their areas."
+  },
+  {
+   "p": 147,
+   "title": "Area of the Square",
+   "kind": "heading",
+   "size": 12.6,
+   "snippet": "Let us consider a square of side 4 cm If we place it on a centimeter graph paper then what do we It covers 16 squares i.e. There are four squares in each row and there are four rows."
+  },
+  {
+   "p": 152,
+   "title": "CHAPTER - 11",
+   "kind": "heading",
+   "size": 13.6,
+   "snippet": "In our day to day life, we compare quantities in different ways. In the market, we compare which vegetables look fresh, which are expensive, which are reasonably priced etc. Let us consider Every day Satya and Madhukar drink milk before goi"
+  },
+  {
+   "p": 152,
+   "title": "Ratio and Proportion",
+   "kind": "heading",
+   "size": 26.2,
+   "snippet": "In our day to day life, we compare quantities in different ways. In the market, we compare which vegetables look fresh, which are expensive, which are reasonably priced etc. Let us consider Every day Satya and Madhukar drink milk before goi"
+  },
+  {
+   "p": 152,
+   "title": "11.1 INTRODUCTION",
+   "kind": "heading",
+   "size": 10.9,
+   "snippet": "In our day to day life, we compare quantities in different ways. In the market, we compare which vegetables look fresh, which are expensive, which are reasonably priced etc. Let us consider Every day Satya and Madhukar drink milk before goi"
+  },
+  {
+   "p": 154,
+   "title": "Comparing quantities with different units",
+   "kind": "heading",
+   "size": 12.6,
+   "snippet": "The height of a tree is 13m and its picture in the book is 26cm long. Can we say that the height of the tree in the picture is twice that of the actual tree? Obviously not, as we know actual tree is taller than the tree shown in the picture"
+  },
+  {
+   "p": 155,
+   "title": "11.3Ratio in different situation",
+   "kind": "heading",
+   "size": 12.6,
+   "snippet": "Sloka is in class VI. She has `50 with her. Mahesh is also in the same class. He has `100 with him. Both of them decided to save their amounts in 'Sanchayika', a savings programme in their school. After depositing their amounts, they came t"
+  },
+  {
+   "p": 156,
+   "title": "ACTIVITY",
+   "kind": "activity",
+   "size": 10.9,
+   "snippet": "Take a square ruled paper. Throw a die and note the number on the die. Fill as many squares as the number noted with your favorite colour. Ask your friend to throw a dice and colour as many squares as the number on the die with some other c"
+  },
+  {
+   "p": 156,
+   "title": "Same ratio in different situations",
+   "kind": "heading",
+   "size": 12.6,
+   "snippet": "Length of a room is 30 m and its breadth is 20 m. So, the ratio of length of the room to the There are 24 girls and 16 boys going for a picnic. Ratio of the number of girls to the number The ratio in both the examples is 3 : 2."
+  },
+  {
+   "p": 158,
+   "title": "11.5Division of a given quantity in a given ratio",
+   "kind": "heading",
+   "size": 12.6,
+   "snippet": "On Snigdha's birthday, her father brought a flower bouquet that contain 18 flowers in all.If the ratio of red flowers to yellow is 1 : 2. Find their number. Solutioin:Ratio of red flowers to yellow flowers = 1: 2 Total parts = 1+2 = 3 parts"
+  },
+  {
+   "p": 160,
+   "title": "11.6 PROPORTION",
+   "kind": "heading",
+   "size": 10.9,
+   "snippet": "Observe the following figures. Do you find any changes in the shape? What difference do you find in the figures? The figures (i) and (ii) look different and their shapes have changed. Figure (iii) is enlarged but it does not look different."
+  },
+  {
+   "p": 161,
+   "title": "11.7 Unitary Method",
+   "kind": "heading",
+   "size": 12.6,
+   "snippet": "Ravi went to purchase 3 kg of tomatoes. One shop keeper told him that the cost of tomatoes is ` 40 for 5 kg. Another shop keeper gave the price as ` 42 for 6 kg What should Ravi do? Should he purchase tomatoes from the first shop keeper or"
+  },
+  {
+   "p": 165,
+   "title": "CHAPTER - 12",
+   "kind": "heading",
+   "size": 13.6,
+   "snippet": "Sirisha was getting ready. She noticed something interesting written on her T-shirt. Of the three words written on her T-shirt \"THE WOW FACTOR\", only \"WOW\" was looking the same in the mirror. She then took out some old alphabet cards"
+  },
+  {
+   "p": 165,
+   "title": "Symmetry",
+   "kind": "heading",
+   "size": 26.2,
+   "snippet": "Sirisha was getting ready. She noticed something interesting written on her T-shirt. Of the three words written on her T-shirt \"THE WOW FACTOR\", only \"WOW\" was looking the same in the mirror. She then took out some old alphabet cards"
+  },
+  {
+   "p": 165,
+   "title": "12.1 INTRODUCTION",
+   "kind": "heading",
+   "size": 10.9,
+   "snippet": "Sirisha was getting ready. She noticed something interesting written on her T-shirt. Of the three words written on her T-shirt \"THE WOW FACTOR\", only \"WOW\" was looking the same in the mirror. She then took out some old alphabet cards"
+  },
+  {
+   "p": 167,
+   "title": "Play with alphabet",
+   "kind": "heading",
+   "size": 12.6,
+   "snippet": "Write English alphabet A on a tracing paper, draw a dotted line vertically on it at the centre and fold it along the dotted line. Do the two parts coincide? The dotted line is a line of symmetry and the alphabet has vertical symmetry."
+  },
+  {
+   "p": 167,
+   "title": "TRY THIS",
+   "kind": "activity",
+   "size": 10.9,
+   "snippet": "Write the letters of English alphabet A to Z and find out which have Vertical lines of symmetry. Horizontal lines of symmetry. Check whether the dotted line represents the line of symmetry or not."
+  },
+  {
+   "p": 168,
+   "title": "ACTIVITY",
+   "kind": "activity",
+   "size": 10.9,
+   "snippet": "Take a piece of paper. Fold it in half and open. Spill a few drops of ink and fold. Press the halves together. Now open the fold. Will you find a symmetric design? Draw a line of symmetry for the figure. Make some more such symmetric figure"
+  },
+  {
+   "p": 168,
+   "title": "Inked-string Patterns",
+   "kind": "heading",
+   "size": 12.6,
+   "snippet": "Fold a paper into half and open. On one half-portion, place short length of string, which is dipped in different coloured inks or paints. Now press the two halves and open fold. Study the Check whether the given figures are symmetric or not"
+  },
+  {
+   "p": 169,
+   "title": "Game",
+   "kind": "heading",
+   "size": 12.6,
+   "snippet": "There are three different shapes given below Minakshi and Rahul try to make different symmetric shapes using the three given shapes."
+  },
+  {
+   "p": 170,
+   "title": "12.3 MULTIPLE LINESOF SYMMETRY",
+   "kind": "heading",
+   "size": 10.9,
+   "snippet": "There are two set square in your instrument box one has angles of Take two such identical set-squares. Place them side by side to form a 'kite' shape as shown here. How many lines of symmetry does this shape have? Do you think that some sha"
+  },
+  {
+   "p": 172,
+   "title": "Exercise - 12.2",
+   "kind": "heading",
+   "size": 15.5,
+   "snippet": "Write any five man made things which have two lines of symmetry. Write any five natural objects which have two or more than two lines of symmetry. Find the number of lines of symmetry for the following shapes. Draw the possible number of li"
+  },
+  {
+   "p": 173,
+   "title": "Class room project",
+   "kind": "heading",
+   "size": 12.6,
+   "snippet": "Take a grid paper. A grid paper is what you would have used in your arithmetic notebook in earlier classes. Draw a vertical line of symmetry on the paper (as shown in the figure). Colour any one square on one side of the vertical axis. Then"
+  },
+  {
+   "p": 174,
+   "title": "Home project",
+   "kind": "heading",
+   "size": 12.6,
+   "snippet": "Collect symmetrical figures from your environment and prepare a scrap book. Also collect Rangoli patterns and draw them in your scrap book. Try and locate symmetric portions of these patterns alongwith the lines of symmetry. Here are few ex"
+  },
+  {
+   "p": 175,
+   "title": "CHAPTER - 13",
+   "kind": "heading",
+   "size": 13.6,
+   "snippet": "Copy the following shapes in your notebook with a pencil. Do they look exactly the same? Measure their sides and angles by ruler and protractor. What do you find? You will find their measures are not exactly the same. To make them"
+  },
+  {
+   "p": 175,
+   "title": "Practical Geometry",
+   "kind": "heading",
+   "size": 26.2,
+   "snippet": "Copy the following shapes in your notebook with a pencil. Do they look exactly the same? Measure their sides and angles by ruler and protractor. What do you find? You will find their measures are not exactly the same. To make them"
+  },
+  {
+   "p": 175,
+   "title": "13.1 INTRODUCTION",
+   "kind": "heading",
+   "size": 10.9,
+   "snippet": "Copy the following shapes in your notebook with a pencil. Do they look exactly the same? Measure their sides and angles by ruler and protractor. What do you find? You will find their measures are not exactly the same. To make them"
+  },
+  {
+   "p": 175,
+   "title": "13.2 A LINE SEGMENT",
+   "kind": "heading",
+   "size": 15.5,
+   "snippet": "Let A and B be two points on a paper. Then the straight path from A to B is called a line segment AB, denoted by AB. The distance between the points A and B is called the length of AB. Thus a line segment has a definite length, which can be"
+  },
+  {
+   "p": 175,
+   "title": "13.2.1 Construction of a Line Segment of a given Length",
+   "kind": "heading",
+   "size": 12.6,
+   "snippet": "We can construct a line segment of given length in two ways."
+  },
+  {
+   "p": 177,
+   "title": "Construction of a Circle",
+   "kind": "heading",
+   "size": 12.6,
+   "snippet": "Look at the wheel shown here. Observe that every point on its boundary is at an equal distance from its centre. Think of other such objects that are of this shape. Give 5 examples. How to draw objects and figures having this shape. We can u"
+  },
+  {
+   "p": 177,
+   "title": "ACTIVITY",
+   "kind": "activity",
+   "size": 10.9,
+   "snippet": "Make a circle of desired radius in your note book. Make a point on it. Put compasses on it and make a circle without changing the radius. It will cut the circumference at two points. On both points repeat the process again, you"
+  },
+  {
+   "p": 178,
+   "title": "13.4 PERPENDICULARS",
+   "kind": "heading",
+   "size": 10.9,
+   "snippet": "You know that two lines (or rays or segments) are said to be perpendicular if they intersect such that the angles formed between them are right angles. In the figure, the lines l and m are perpendicular. The corners of a foolscap paper or y"
+  },
+  {
+   "p": 178,
+   "title": "ACTIVITY",
+   "kind": "activity",
+   "size": 10.9,
+   "snippet": "Take a tracing paper and draw a line l on it. Mark a point P lying on this line. Now, we want to draw a perpendicular We simply fold the paper at point P such that the lines on both sides of the When we unfold it, we find that the crease is"
+  },
+  {
+   "p": 178,
+   "title": "13.4.1 Constructing Perpendicular Bisector of the given Line Segment",
+   "kind": "heading",
+   "size": 12.6,
+   "snippet": "Step-1:Draw a line segment AB. Step-2:Set the compasses as radius more than half of the Step-3:With A as centre, draw arcs below and above the centre draw two arcs above and below the line segment to cut the previous arcs. Name"
+  },
+  {
+   "p": 180,
+   "title": "13.5 DRAWING ANGLESUSING PROTRACTOR",
+   "kind": "heading",
+   "size": 10.9,
+   "snippet": "Let us construct PQR = 40. Step-1:Draw a ray QR of any length. Step-2:Place the centre point of the protractor at Q and the line aligned with the QR Step-4:Join QP. Then RQP is the required angle. 13.6 CONSTRUCTINGACOPYOFANANGLEOFUNKNOWNMEA"
+  },
+  {
+   "p": 180,
+   "title": "13.6 CONSTRUCTINGACOPYOFANANGLEOFUNKNOWNMEASURE",
+   "kind": "heading",
+   "size": 10.9,
+   "snippet": "Suppose an angle (whose measure we do not know) is given and we want to replicate this angle. Let A is given, whose measure is not known. Step-1:Draw a line l and choose a point P on it. Now place the compasses at A and draw an arc"
+  },
+  {
+   "p": 181,
+   "title": "13.7 CONSTRUCTIONTO BISECTAGIVEN ANGLE",
+   "kind": "heading",
+   "size": 10.9,
+   "snippet": "Take a tracing paper. Mark a point O on it. With O as initial point, draw two rays OA Fold the sheet through O such that the rays OA JJJG be the crease of paper which is obtained after unfolding the paper. HJJG is clearly a line of symmetry"
+  },
+  {
+   "p": 182,
+   "title": "13.8 CONSTRUCTING ANGLESOF SPECIAL MEASURES",
+   "kind": "heading",
+   "size": 10.9,
+   "snippet": "There are some elegant and accurate methods to construct some angles of special sizes which do not require the use of the protractor. A few have been discussed here. You learnt the construction of any given angle by using a protractor. Now"
+  },
+  {
+   "p": 182,
+   "title": "13.8.1 Construction of 60° Angle",
+   "kind": "heading",
+   "size": 12.6,
+   "snippet": "Step-1: Draw a line l and mark a point O on it. Step-2: Place the pointer of the compasses at O and draw an arc of convenient radius which cuts the line l at a point say, A. Step-3: With the pointer at A (as centre) and the same radius as i"
+  },
+  {
+   "p": 182,
+   "title": "13.8.2 Construction of 120° Angle",
+   "kind": "heading",
+   "size": 12.6,
+   "snippet": "An angle of 120 is nothing but twice of an angle of 60. Therefore, it can be constructed Step-2: Place the pointer of the compasses at O. With O as centre and any convenient radius draw an arc cutting"
+  },
+  {
+   "p": 183,
+   "title": "13.8.3 Construction of 30°Angle",
+   "kind": "heading",
+   "size": 12.6,
+   "snippet": "Draw an angle of 60 as discussed above. Name it as AOR. Bisect this angle as shown earlier to get two angles each of 30. AOP = 60, POQ = 60 and We want to construct an angle of 90. We know that 90 = 60 + 30 and So, we need to bisect POQ to"
+  },
+  {
+   "p": 183,
+   "title": "13.8.4 Construction of 90° Angle",
+   "kind": "heading",
+   "size": 12.6,
+   "snippet": "AOP = 60, POQ = 60 and We want to construct an angle of 90. We know that 90 = 60 + 30 and So, we need to bisect POQ to get an angle of 30. BOP = 30 and AOB = 90 Think of one more way to construct a 90 angle. Construct an angle of 45 by usin"
+  },
+  {
+   "p": 185,
+   "title": "CHAPTER - 14",
+   "kind": "heading",
+   "size": 13.6,
+   "snippet": "Pictures of some objects are given below. Carefully study the shape of these objects. Classify them according to their shape in this We have learnt about triangles, squares, rectangles etc. in the previous classes. All these"
+  },
+  {
+   "p": 185,
+   "title": "Understanding 3D and 2D Shapes",
+   "kind": "heading",
+   "size": 26.2,
+   "snippet": "Pictures of some objects are given below. Carefully study the shape of these objects. Classify them according to their shape in this We have learnt about triangles, squares, rectangles etc. in the previous classes. All these"
+  },
+  {
+   "p": 185,
+   "title": "14.1 INTRODUCTION",
+   "kind": "heading",
+   "size": 10.9,
+   "snippet": "Pictures of some objects are given below. Carefully study the shape of these objects. Classify them according to their shape in this We have learnt about triangles, squares, rectangles etc. in the previous classes. All these"
+  },
+  {
+   "p": 185,
+   "title": "14.2 3D-SHAPES",
+   "kind": "heading",
+   "size": 15.5,
+   "snippet": "We have learnt about triangles, squares, rectangles etc. in the previous classes. All these shapes spread in two directions only and thus called two-dimensional or 2D shapes. All solid objects like above, have a length, breadth and height o"
+  },
+  {
+   "p": 186,
+   "title": "14.2.1 Cuboid",
+   "kind": "heading",
+   "size": 12.6,
+   "snippet": "The shapes like a closed match box are examples of a cuboid. Touch your hand on the top of the match box. This plane surface is the face of match box. How many faces The sides of the faces are the edges. How many edges does a match box have"
+  },
+  {
+   "p": 186,
+   "title": "14.2.2 Cube",
+   "kind": "heading",
+   "size": 12.6,
+   "snippet": "A dice is an example of a cube. Take a dice. Locate its faces, edges and vertices. Count them. How many faces, edges and vertices does a dice have? You will find that a die has 6 faces, 12 edges and 8 vertices, same as that"
+  },
+  {
+   "p": 186,
+   "title": "14.2.3 Cylinder",
+   "kind": "heading",
+   "size": 12.6,
+   "snippet": "Objects like a wooden log, a piece of pipe, a candle, tube light are in the shape of a cylinder. Take a candle. Slice it on the top as shown in the Now erect candle up vertically (fig.3). Does it roll?"
+  },
+  {
+   "p": 187,
+   "title": "14.2.4 Cone",
+   "kind": "heading",
+   "size": 12.6,
+   "snippet": "Raju wants to buy a special cap for his birthday. He asked Leela to come along with him. Leela said that there is no need to go to the market as they can make the cap on their own. Would you like to make a cap? Let us try. Draw a circle on"
+  },
+  {
+   "p": 187,
+   "title": "14.2.5 Sphere",
+   "kind": "heading",
+   "size": 12.6,
+   "snippet": "Balls, laddoos, marbles etc. are all in the shape of a sphere. They roll freely Can you call a coin a sphere? Does it roll on all its sides? Is the case with You may have seen lemon in your daily life. When we cut it horizontally it looks l"
+  },
+  {
+   "p": 188,
+   "title": "14.2.6 Prism",
+   "kind": "heading",
+   "size": 12.6,
+   "snippet": "Here is a diagram of a prism. Have you seen it in the laboratory? Two of its faces is in the shape of triangle. Other faces are either in the shape of rectangle or parallelogram. It is a triangular prism. If the prism has a rectangular base"
+  },
+  {
+   "p": 188,
+   "title": "14.2.7 Pyramid",
+   "kind": "heading",
+   "size": 11.6,
+   "snippet": "A pyramid is a solid shape with a base and a point vertex, the other faces are triangles. All the triangular faces meet at vertex of the prism. Here is a square pyramid. Its base is a square. Can you imagine a triangular pyramid? Attempt a"
+  },
+  {
+   "p": 188,
+   "title": "ACTIVITY",
+   "kind": "activity",
+   "size": 10.9,
+   "snippet": "Take a sheet of chart. Draw a triangle with equal sides on the chart, cut it. Then using this triangle cut out three more triangles of exactly same size from the chart. Join the edges of the four triangles, thus formed in order"
+  },
+  {
+   "p": 189,
+   "title": "14.3 POLYGONS",
+   "kind": "heading",
+   "size": 10.9,
+   "snippet": "We have learnt about open and closed figures in the chapter 'Basic Geometrical Ideas'. See the figures given below. Which of the following figures are open and which are closed? UNDERSTANDING 3D AND 2D SHAPES"
+  },
+  {
+   "p": 191,
+   "title": "TRY THIS",
+   "kind": "activity",
+   "size": 10.9,
+   "snippet": "Measure the lengths of the sides and angles of (i) and (ii). What did you find? A polygon with all equal sides, and all equal angles is called a regular polygon. Equilateral traingles and squares are examples of regular polygons."
+  },
+  {
+   "p": 191,
+   "title": "14.3.1 Regular Polygon",
+   "kind": "heading",
+   "size": 12.6,
+   "snippet": "A polygon with all equal sides, and all equal angles is called a regular polygon. Equilateral traingles and squares are examples of regular polygons. Equilateral triangle : A triangle with Square : A quadrilateral with all sides and all ang"
+  },
+  {
+   "p": 193,
+   "title": "Answers",
+   "kind": "heading",
+   "size": 26.2,
+   "snippet": "9347, 12300, 19035, 22570 89715, 89254, 45321, 1876 Seventy two thousand six hundred forty two Fifty five thousand three hundred forty five Sixty six thousand six hundred Thirty thousand three hundred one Greatest number is 7430 and smalles"
+  },
+  {
+   "p": 207,
+   "title": "INSTRUCTIONS TO TEACHERS",
+   "kind": "heading",
+   "size": 15.5,
+   "snippet": ""
+  },
+  {
+   "p": 207,
+   "title": "Dear Teachers ………",
+   "kind": "heading",
+   "size": 13.6,
+   "snippet": ""
+  },
+  {
+   "p": 209,
+   "title": "Syllabus",
+   "kind": "heading",
+   "size": 22.3,
+   "snippet": "Consolidating the sense ofNumber up to 99,999; Estimation of numbers,Comparison of numbers;Place value (recapitulation and extension); connectives: use of symbols =, <, > ; Use of brackets.  Word problems on number operations involving lar"
+  },
+  {
+   "p": 212,
+   "title": "Academic Standards",
+   "kind": "heading",
+   "size": 22.3,
+   "snippet": "Word problems on number operations involving large numbers up to a maximum of 5 digits in the answers.  Conversions of units of length and mass.  Estimation of outcome of number operations.  Comparison of numbers up to large numbers with c"
+  }
+ ]
+}

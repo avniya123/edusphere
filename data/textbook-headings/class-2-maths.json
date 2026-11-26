@@ -1,0 +1,2366 @@
+{
+ "pages": 138,
+ "bodySize": 13.0,
+ "scriptOk": true,
+ "headings": [
+  {
+   "p": 3,
+   "title": "MATHEMATICS",
+   "kind": "heading",
+   "size": 30.0,
+   "snippet": ""
+  },
+  {
+   "p": 3,
+   "title": "CLASS - II",
+   "kind": "heading",
+   "size": 30.0,
+   "snippet": ""
+  },
+  {
+   "p": 4,
+   "title": "Free Distribution by T.S. Government 2020-21",
+   "kind": "heading",
+   "size": 15.0,
+   "snippet": "attheTelangana Govt. Text Book Press, Mint Compound, Hyderabad,"
+  },
+  {
+   "p": 5,
+   "title": "Textbook Development & Publishing Committee",
+   "kind": "heading",
+   "size": 18.0,
+   "snippet": "Prof. Curriculum & Textbook Department Sri. J. Guravayya,M.R.P., Puttoor Mandalam, Chittoor District. Sri. P. Ramesh,Teacher, M.P.P.S. M.M. Puram, Vedurukuppam Mandalam, Chittoor District. Sri. T. Lakshman Kumar,Teacher, M.P.P.S. Gonugiri,"
+  },
+  {
+   "p": 5,
+   "title": "Smt. B. Seshu Kumari",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Prof. Curriculum & Textbook Department Sri. J. Guravayya,M.R.P., Puttoor Mandalam, Chittoor District. Sri. P. Ramesh,Teacher, M.P.P.S. M.M. Puram, Vedurukuppam Mandalam, Chittoor District. Sri. T. Lakshman Kumar,Teacher, M.P.P.S. Gonugiri,"
+  },
+  {
+   "p": 5,
+   "title": "Sri. R. Jesupadam",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Prof. Curriculum & Textbook Department Sri. J. Guravayya,M.R.P., Puttoor Mandalam, Chittoor District. Sri. P. Ramesh,Teacher, M.P.P.S. M.M. Puram, Vedurukuppam Mandalam, Chittoor District. Sri. T. Lakshman Kumar,Teacher, M.P.P.S. Gonugiri,"
+  },
+  {
+   "p": 5,
+   "title": "Dr. Nannuru Upender Reddy",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Prof. Curriculum & Textbook Department Sri. J. Guravayya,M.R.P., Puttoor Mandalam, Chittoor District. Sri. P. Ramesh,Teacher, M.P.P.S. M.M. Puram, Vedurukuppam Mandalam, Chittoor District. Sri. T. Lakshman Kumar,Teacher, M.P.P.S. Gonugiri,"
+  },
+  {
+   "p": 5,
+   "title": "Writers",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Sri. J. Guravayya,M.R.P., Puttoor Mandalam, Chittoor District. Sri. P. Ramesh,Teacher, M.P.P.S. M.M. Puram, Vedurukuppam Mandalam, Chittoor District. Sri. T. Lakshman Kumar,Teacher, M.P.P.S. Gonugiri, Kuppam Mandalam, Chittoor District."
+  },
+  {
+   "p": 5,
+   "title": "Coordinator",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Sri. K. Bramhaiah,Professor, S.C.E.R.T. , Hyderabad Sri. K. Yadagiri,Lecturer,, S.C.E.R.T. , Hyderabad Sri. K.K.V. Rayalu,Lecturer, IASE, Hyderabad Dr. P. Ramesh,Lecturer, IASE, Nellore. Dr. S. Sureshbabu,AMO, Rajiv Vidya Mission, (SSA), Hy"
+  },
+  {
+   "p": 5,
+   "title": "Assistance organising incharge",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Sri. K. Yadagiri,Lecturer,, S.C.E.R.T. , Hyderabad Sri. K.K.V. Rayalu,Lecturer, IASE, Hyderabad Dr. P. Ramesh,Lecturer, IASE, Nellore. Dr. S. Sureshbabu,AMO, Rajiv Vidya Mission, (SSA), Hyderabad"
+  },
+  {
+   "p": 5,
+   "title": "Editors",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Sri. K.K.V. Rayalu,Lecturer, IASE, Hyderabad Dr. P. Ramesh,Lecturer, IASE, Nellore. Dr. S. Sureshbabu,AMO, Rajiv Vidya Mission, (SSA), Hyderabad"
+  },
+  {
+   "p": 5,
+   "title": "Translator",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": ""
+  },
+  {
+   "p": 6,
+   "title": "FOREWORD",
+   "kind": "heading",
+   "size": 15.0,
+   "snippet": "Classes I and II are very important in school education. We consider them the foundation. The learning by children at higher classes depends on skills of Language and Mathematics they acquire at the primary stage. Children have some mathema"
+  },
+  {
+   "p": 8,
+   "title": "Syllabus – Expected Outcomes",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Counting different things like animals, birds, trees and writing their number Saying the sequence of numbers of things and people and writing them Saying the number before, after and between the given numbrs upto 20 Arranging numbers upto 2"
+  },
+  {
+   "p": 11,
+   "title": "CONTENTS",
+   "kind": "heading",
+   "size": 20.0,
+   "snippet": "Numbers with Three Digits Comparing Three-Digit Numbers Addition of Numbers (Carry over) Multiplication of Numbers (I) Multiplication of Tables ( 1 to 10) Multiplication of Numbers (II) Division of one number by another number"
+  },
+  {
+   "p": 12,
+   "title": "OUR NATIONAL ANTHEM",
+   "kind": "heading",
+   "size": 20.0,
+   "snippet": "Jana-gana-mana-adhinayaka, jaya he Punjab-Sindh-Gujarat-Maratha Vindhya-Himachala-Yamuna-Ganga Uchchhala-jaladhi-taranga. Jana-gana-mangala-dayaka jaya he Jaya he! jaya he! jaya he! Jaya jaya jaya, jaya he!! Pydimarri Venkata Subba Rao"
+  },
+  {
+   "p": 12,
+   "title": "PLEDGE",
+   "kind": "heading",
+   "size": 20.0,
+   "snippet": "Pydimarri Venkata Subba Rao India is my country. All Indians are my brothers and sisters. I love my country, and I am proud of its rich and varied heritage. I shall always strive to be worthy of it. I shall give my parents, teachers and all"
+  },
+  {
+   "p": 13,
+   "title": "1Numbers from 1 to 20",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": "1.Look at the following picture, count the different things in it and write 1. How many huts are there? 2. How many children are there? 3. How many cows are grazing near the palm tree? 4. How many mangoes can you see on the tree?"
+  },
+  {
+   "p": 14,
+   "title": "1. Who is the third student? ................................. 2. Who is the fifth student? ..................................",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "3. What is the ordinal number of Basha? .................... 4. What is the ordinal number of Uma? ........................ 3.Look at the picture given below. Write the ordinal number of the student What is the ordinal number of Seetha ? Fi"
+  },
+  {
+   "p": 19,
+   "title": "activity / exercise by themselves.",
+   "kind": "activity",
+   "size": 13.0,
+   "snippet": ""
+  },
+  {
+   "p": 20,
+   "title": "2Numbers from 10 to 99",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": "1.Count the bundles of sticks and the loose sticks. Write the numbers from 10 to 20 in blank boxes. Get your pupils to count the tens and the ones. Let them write the"
+  },
+  {
+   "p": 22,
+   "title": "20G1R21",
+   "kind": "heading",
+   "size": 19.0,
+   "snippet": "Get your pupils to count the tens and ones and let them write the numbers in the blank boxes."
+  },
+  {
+   "p": 23,
+   "title": "30G1R31",
+   "kind": "heading",
+   "size": 19.0,
+   "snippet": "Get your pupils to count the tens and ones and let them write the numbers in the blank boxes."
+  },
+  {
+   "p": 24,
+   "title": "40G1R41",
+   "kind": "heading",
+   "size": 19.0,
+   "snippet": "Get your pupils to count the tens and ones and let them write the correct numbers in the blank boxes."
+  },
+  {
+   "p": 25,
+   "title": "50G1R51",
+   "kind": "heading",
+   "size": 19.0,
+   "snippet": "Get your pupils to count the tens and ones let them write the correct numbers in the blank boxes."
+  },
+  {
+   "p": 26,
+   "title": "60G1R61",
+   "kind": "heading",
+   "size": 19.0,
+   "snippet": "Get your pupils to count the tens and ones and let them write the correct numbers in the blank boxes."
+  },
+  {
+   "p": 27,
+   "title": "70G1R71",
+   "kind": "heading",
+   "size": 19.0,
+   "snippet": "Get your pupils to count the tens and ones and let them write the correct numbers in the blank boxes."
+  },
+  {
+   "p": 28,
+   "title": "80G1R81",
+   "kind": "heading",
+   "size": 19.0,
+   "snippet": "Get your pupils to count the tens and ones and let them write the correct numbers in the blank boxes."
+  },
+  {
+   "p": 29,
+   "title": "90G1R91",
+   "kind": "heading",
+   "size": 19.0,
+   "snippet": "Get your pupils to count the tens and ones and let them write the correct numbers in the blank boxes."
+  },
+  {
+   "p": 35,
+   "title": "50 G 7",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "Get your pupils to understand the instructions and let them solve the"
+  },
+  {
+   "p": 36,
+   "title": "Ex: 11, 20, 24, 39, 47,",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "Get your pupils to understand the instructions and let them solve the"
+  },
+  {
+   "p": 37,
+   "title": "3Numbers with Three Digits",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": "1.Look at the bundles of sticks and the loose sticks. If you add 1 to 99, you get 100. The number that comes after 99 is 100. How many tens are there in 100? How many ones are there in 100? 100 = 10 tens. 100 = 100 ones. The last number wit"
+  },
+  {
+   "p": 39,
+   "title": "100 G 0 G 1 R 101",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "Get your pupils to count in bundles of sticks and the loose sticks in hundreds, tens, ones and help them to understand how to read the numbers from 101"
+  },
+  {
+   "p": 39,
+   "title": "100 G 0 G 2 R 102",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "Get your pupils to count in bundles of sticks and the loose sticks in hundreds, tens, ones and help them to understand how to read the numbers from 101"
+  },
+  {
+   "p": 39,
+   "title": "100 G 0 G 9 R 109",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "Get your pupils to count in bundles of sticks and the loose sticks in hundreds, tens, ones and help them to understand how to read the numbers from 101"
+  },
+  {
+   "p": 39,
+   "title": "100 G 10 G 0 R 110",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "Get your pupils to count in bundles of sticks and the loose sticks in hundreds, tens, ones and help them to understand how to read the numbers from 101"
+  },
+  {
+   "p": 39,
+   "title": "100 G 20 G 0 R 120",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "Get your pupils to count in bundles of sticks and the loose sticks in hundreds, tens, ones and help them to understand how to read the numbers from 101"
+  },
+  {
+   "p": 39,
+   "title": "100 G 40 G 0 R 140",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "Get your pupils to count in bundles of sticks and the loose sticks in hundreds, tens, ones and help them to understand how to read the numbers from 101"
+  },
+  {
+   "p": 39,
+   "title": "100 G 60 G 9 R 169",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "Get your pupils to count in bundles of sticks and the loose sticks in hundreds, tens, ones and help them to understand how to read the numbers from 101"
+  },
+  {
+   "p": 40,
+   "title": "200 G 30 G 6 R 236",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "Get your pupils to count in hundreds, tens and ones using bundles of sticks and the loose sticks. Let them understand how to write the numbers from"
+  },
+  {
+   "p": 40,
+   "title": "300 G 40 G 9 R",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "Get your pupils to count in hundreds, tens and ones using bundles of sticks and the loose sticks. Let them understand how to write the numbers from"
+  },
+  {
+   "p": 40,
+   "title": "300 G 40 G 9 R 405",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "Get your pupils to count in hundreds, tens and ones using bundles of sticks and the loose sticks. Let them understand how to write the numbers from"
+  },
+  {
+   "p": 40,
+   "title": "300 G 40 G 9 R",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "Get your pupils to count in hundreds, tens and ones using bundles of sticks and the loose sticks. Let them understand how to write the numbers from"
+  },
+  {
+   "p": 42,
+   "title": "7 I 100 R 700",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "Example-2: Observe the place, place value and face value of the digits in 805. Now write the place, place value and face value of the digits in 504. Look at the following table. Write the place and place value of the digit."
+  },
+  {
+   "p": 42,
+   "title": "4 I 10 R 40",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "Example-2: Observe the place, place value and face value of the digits in 805. Now write the place, place value and face value of the digits in 504. Look at the following table. Write the place and place value of the digit."
+  },
+  {
+   "p": 42,
+   "title": "6 I 1 R 6",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "Example-2: Observe the place, place value and face value of the digits in 805. Now write the place, place value and face value of the digits in 504. Look at the following table. Write the place and place value of the digit."
+  },
+  {
+   "p": 42,
+   "title": "8 I 100 R 800",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "Now write the place, place value and face value of the digits in 504. Look at the following table. Write the place and place value of the digit. Wherever there is 0 in a number, its place value is 0. Help your pupils to understand the digit"
+  },
+  {
+   "p": 42,
+   "title": "0 I 10 R 0",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "Now write the place, place value and face value of the digits in 504. Look at the following table. Write the place and place value of the digit. Wherever there is 0 in a number, its place value is 0. Help your pupils to understand the digit"
+  },
+  {
+   "p": 42,
+   "title": "5 I 1 R 5",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "Now write the place, place value and face value of the digits in 504. Look at the following table. Write the place and place value of the digit. Wherever there is 0 in a number, its place value is 0. Help your pupils to understand the digit"
+  },
+  {
+   "p": 44,
+   "title": "Ex: 256 R 200G50G6",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "2.The expanded form of 709 is 3.The expanded form of 650 is .......... 9.Write the number in the short form. Help your pupils to understand how to write numbers in the expanded and short forms as shown above."
+  },
+  {
+   "p": 44,
+   "title": "R200",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "2.The expanded form of 709 is 3.The expanded form of 650 is .......... 9.Write the number in the short form. Help your pupils to understand how to write numbers in the expanded and short forms as shown above."
+  },
+  {
+   "p": 44,
+   "title": "700 G0G9",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "9.Write the number in the short form. Help your pupils to understand how to write numbers in the expanded and short forms as shown above."
+  },
+  {
+   "p": 44,
+   "title": "Ex 1:` 400 G 60 G 5 R 465",
+   "kind": "heading",
+   "size": 20.0,
+   "snippet": "Help your pupils to understand how to write numbers in the expanded and short forms as shown above."
+  },
+  {
+   "p": 44,
+   "title": "Ex 2:` 800 G 0 G 5 R 805",
+   "kind": "heading",
+   "size": 20.0,
+   "snippet": "Help your pupils to understand how to write numbers in the expanded and short forms as shown above."
+  },
+  {
+   "p": 44,
+   "title": "1.900 G 50 G 6 R ..........",
+   "kind": "heading",
+   "size": 20.0,
+   "snippet": "Help your pupils to understand how to write numbers in the expanded and short forms as shown above."
+  },
+  {
+   "p": 44,
+   "title": "2. 600 G 30 G 0 R ..........",
+   "kind": "heading",
+   "size": 20.0,
+   "snippet": "Help your pupils to understand how to write numbers in the expanded and short forms as shown above."
+  },
+  {
+   "p": 46,
+   "title": "1000 R 10 hundreds, 1000 R 100 tens, 1000 R 1000 ones.",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "The last number among three - digit numbers is 999. The biggest number among three - digit numbers is 999. The first number among four - digit numbers is 1000. The smallest number among four - digit numbers is 1000. Get your pupils to obser"
+  },
+  {
+   "p": 53,
+   "title": "Example:-600G40G9 R 649",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "7.Expand the given numbers and write each one in words. one hundred and seventy five 8.Write the following numbers given in words using digits. one hundred and forty three two hundred and fifty eight four hundred and eighty six"
+  },
+  {
+   "p": 53,
+   "title": "400G40G4 R",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "7.Expand the given numbers and write each one in words. one hundred and seventy five 8.Write the following numbers given in words using digits. one hundred and forty three two hundred and fifty eight four hundred and eighty six"
+  },
+  {
+   "p": 53,
+   "title": "700G30G6 R",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "7.Expand the given numbers and write each one in words. one hundred and seventy five 8.Write the following numbers given in words using digits. one hundred and forty three two hundred and fifty eight four hundred and eighty six"
+  },
+  {
+   "p": 53,
+   "title": "900G20G4 R",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "7.Expand the given numbers and write each one in words. one hundred and seventy five 8.Write the following numbers given in words using digits. one hundred and forty three two hundred and fifty eight four hundred and eighty six"
+  },
+  {
+   "p": 53,
+   "title": "900G50G4 R",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "7.Expand the given numbers and write each one in words. one hundred and seventy five 8.Write the following numbers given in words using digits. one hundred and forty three two hundred and fifty eight four hundred and eighty six"
+  },
+  {
+   "p": 53,
+   "title": "300G10G4 R",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "7.Expand the given numbers and write each one in words. one hundred and seventy five 8.Write the following numbers given in words using digits. one hundred and forty three two hundred and fifty eight four hundred and eighty six"
+  },
+  {
+   "p": 53,
+   "title": "ñ<ë:175 R",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "8.Write the following numbers given in words using digits. one hundred and forty three two hundred and fifty eight four hundred and eighty six five hundred and twenty eight eight hundred and ninty eight Help your pupils to understand the in"
+  },
+  {
+   "p": 53,
+   "title": "100 G 70 G 5 782 R",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "8.Write the following numbers given in words using digits. one hundred and forty three two hundred and fifty eight four hundred and eighty six five hundred and twenty eight eight hundred and ninty eight Help your pupils to understand the in"
+  },
+  {
+   "p": 53,
+   "title": "700 G 80 G 2 976 R 999 R 407 R 340 R",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "8.Write the following numbers given in words using digits. one hundred and forty three two hundred and fifty eight four hundred and eighty six five hundred and twenty eight eight hundred and ninty eight Help your pupils to understand the in"
+  },
+  {
+   "p": 57,
+   "title": "400 G 60 G 5 R 465",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "Play like this one after another. At the end one who gets more points wins the Get your pupils to play this game, as per the instructions. Help them to understand digits and their place values."
+  },
+  {
+   "p": 58,
+   "title": "4Comparing Three-Digit Numbers",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": "Look at the notes and coins. Say which are of more value and which are One day Rangamma and Sitamma sold vegetables at the weekly market. They got the following notes and coins shown under their names. Who earned more ? Get your pupils to c"
+  },
+  {
+   "p": 58,
+   "title": "Rangamma earned : Sitamma earned",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "Get your pupils to compare three-digit numbers using notes and coins. Help them to understand the process of comparison."
+  },
+  {
+   "p": 59,
+   "title": "Rangamma earned : Sitamma earnd",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "It means they earned equally. Get your pupils to compare three-digit numbers using notes and coins. Help them to understand the process of comparison."
+  },
+  {
+   "p": 62,
+   "title": "Ex:294, (A)463,",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "Write the correct symbol >, < , R in the blank boxes. Write the following sets of numbers in ascending and descending orders. Help your pupils to understand the instructions for each problem. Get them to solve the problems by themselves."
+  },
+  {
+   "p": 62,
+   "title": "(A)756, (B)537,",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "Write the correct symbol >, < , R in the blank boxes. Write the following sets of numbers in ascending and descending orders. Help your pupils to understand the instructions for each problem. Get them to solve the problems by themselves."
+  },
+  {
+   "p": 62,
+   "title": "(B)670, (C)248,",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "Write the correct symbol >, < , R in the blank boxes. Write the following sets of numbers in ascending and descending orders. Help your pupils to understand the instructions for each problem. Get them to solve the problems by themselves."
+  },
+  {
+   "p": 62,
+   "title": "(C)550, (D)707,",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "Write the correct symbol >, < , R in the blank boxes. Write the following sets of numbers in ascending and descending orders. Help your pupils to understand the instructions for each problem. Get them to solve the problems by themselves."
+  },
+  {
+   "p": 62,
+   "title": "(D)856,",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "Write the correct symbol >, < , R in the blank boxes. Write the following sets of numbers in ascending and descending orders. Help your pupils to understand the instructions for each problem. Get them to solve the problems by themselves."
+  },
+  {
+   "p": 62,
+   "title": "Ex:` 304 > 201—",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "Write the following sets of numbers in ascending and descending orders. Help your pupils to understand the instructions for each problem. Get them to solve the problems by themselves."
+  },
+  {
+   "p": 64,
+   "title": "5 Addition of Numbers",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": "Look at the candles. Say what their total is. How many candles are there? Sitamma and Ramulamma make candles. One day Sitamma made 34 and Ramulamma made 25 candles. They wanted to sell them. They counted the candles they made as shown below"
+  },
+  {
+   "p": 64,
+   "title": "R 30 G 4",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "We can add the above numbers in a different way also. Get your pupils to understand the process of adding numbers. Let them add numbers as shown above."
+  },
+  {
+   "p": 64,
+   "title": "R 20 G 5",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "We can add the above numbers in a different way also. Get your pupils to understand the process of adding numbers. Let them add numbers as shown above."
+  },
+  {
+   "p": 64,
+   "title": "R 50 G 9 R 59",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "We can add the above numbers in a different way also. Get your pupils to understand the process of adding numbers. Let them add numbers as shown above."
+  },
+  {
+   "p": 64,
+   "title": "4 G 5 R 9",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "Get your pupils to understand the process of adding numbers. Let them add numbers as shown above."
+  },
+  {
+   "p": 64,
+   "title": "3 G 2 R 5",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "Get your pupils to understand the process of adding numbers. Let them add numbers as shown above."
+  },
+  {
+   "p": 65,
+   "title": "G2 1",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "Get your pupils to understand the instruction. Let them solve the problems"
+  },
+  {
+   "p": 65,
+   "title": "G8 1",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "Get your pupils to understand the instruction. Let them solve the problems"
+  },
+  {
+   "p": 65,
+   "title": "G4 3",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "Get your pupils to understand the instruction. Let them solve the problems"
+  },
+  {
+   "p": 65,
+   "title": "G4 0",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "Get your pupils to understand the instruction. Let them solve the problems"
+  },
+  {
+   "p": 65,
+   "title": "G2 3",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "Get your pupils to understand the instruction. Let them solve the problems"
+  },
+  {
+   "p": 65,
+   "title": "G1 2",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "Get your pupils to understand the instruction. Let them solve the problems"
+  },
+  {
+   "p": 66,
+   "title": "23 G 32 R ?",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "Add the following pairs of numbers.. Get your pupils to understand the instructions and let them solve the above"
+  },
+  {
+   "p": 66,
+   "title": "R 2 tensG",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "Add the following pairs of numbers.. Get your pupils to understand the instructions and let them solve the above"
+  },
+  {
+   "p": 66,
+   "title": "G 3 R 23",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "Add the following pairs of numbers.. Get your pupils to understand the instructions and let them solve the above"
+  },
+  {
+   "p": 66,
+   "title": "R 3 tensG",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "Add the following pairs of numbers.. Get your pupils to understand the instructions and let them solve the above"
+  },
+  {
+   "p": 66,
+   "title": "G 2 R 32",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "Add the following pairs of numbers.. Get your pupils to understand the instructions and let them solve the above"
+  },
+  {
+   "p": 66,
+   "title": "R 5 tensG",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "Add the following pairs of numbers.. Get your pupils to understand the instructions and let them solve the above"
+  },
+  {
+   "p": 66,
+   "title": "5 ones ¢ R",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "Add the following pairs of numbers.. Get your pupils to understand the instructions and let them solve the above"
+  },
+  {
+   "p": 66,
+   "title": "G 5 R 55",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "Add the following pairs of numbers.. Get your pupils to understand the instructions and let them solve the above"
+  },
+  {
+   "p": 66,
+   "title": "A) 45 G 24 R ?",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "Add the following pairs of numbers.. Get your pupils to understand the instructions and let them solve the above"
+  },
+  {
+   "p": 66,
+   "title": "B) 54 G 24 R ?",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "Add the following pairs of numbers.. Get your pupils to understand the instructions and let them solve the above"
+  },
+  {
+   "p": 66,
+   "title": "(B)37 G 52",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "Get your pupils to understand the instructions and let them solve the above"
+  },
+  {
+   "p": 66,
+   "title": "(C) 30 G 66",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "Get your pupils to understand the instructions and let them solve the above"
+  },
+  {
+   "p": 66,
+   "title": "(D)45 G 54",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "Get your pupils to understand the instructions and let them solve the above"
+  },
+  {
+   "p": 66,
+   "title": "(A) 46 G 23 (E) 18 G 20",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "Get your pupils to understand the instructions and let them solve the above"
+  },
+  {
+   "p": 66,
+   "title": "(F)26 G 32",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "Get your pupils to understand the instructions and let them solve the above"
+  },
+  {
+   "p": 66,
+   "title": "(G) 54 G 25",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "Get your pupils to understand the instructions and let them solve the above"
+  },
+  {
+   "p": 66,
+   "title": "(H)47 G 12 (I)34 G 32",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "Get your pupils to understand the instructions and let them solve the above"
+  },
+  {
+   "p": 66,
+   "title": "(J)68 G 21",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "Get your pupils to understand the instructions and let them solve the above"
+  },
+  {
+   "p": 66,
+   "title": "(K) 52 G 25",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "Get your pupils to understand the instructions and let them solve the above"
+  },
+  {
+   "p": 66,
+   "title": "(L)16 G 71 (M)72 G 10",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "Get your pupils to understand the instructions and let them solve the above"
+  },
+  {
+   "p": 66,
+   "title": "(N)84 G 12",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "Get your pupils to understand the instructions and let them solve the above"
+  },
+  {
+   "p": 66,
+   "title": "(O) 69 G 20",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "Get your pupils to understand the instructions and let them solve the above"
+  },
+  {
+   "p": 66,
+   "title": "(P)26 G 62",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "Get your pupils to understand the instructions and let them solve the above"
+  },
+  {
+   "p": 67,
+   "title": "42 G 26 75 G 24 22 G 6 51 G 17 43 G 6 25 G 31",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "Add the numbers shown below. Add the numbers in the columns and rows. Write the totals as shown in the Get your pupils to understand the instructions for the above problems. Let them solve them by themselves."
+  },
+  {
+   "p": 67,
+   "title": "Ex:` 13 G 21 R 34",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "Get your pupils to understand the instructions for the above problems. Let them solve them by themselves."
+  },
+  {
+   "p": 68,
+   "title": "Example:` 25 G 14 R ?",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "You also add the following numbers as shown above. Get your pupils to understand the instruction and let them solve problems"
+  },
+  {
+   "p": 68,
+   "title": "25 G 14",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "You also add the following numbers as shown above. Get your pupils to understand the instruction and let them solve problems"
+  },
+  {
+   "p": 68,
+   "title": "20 G 5",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "You also add the following numbers as shown above. Get your pupils to understand the instruction and let them solve problems"
+  },
+  {
+   "p": 68,
+   "title": "10 G 4",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "You also add the following numbers as shown above. Get your pupils to understand the instruction and let them solve problems"
+  },
+  {
+   "p": 68,
+   "title": "30 G 9",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "You also add the following numbers as shown above. Get your pupils to understand the instruction and let them solve problems"
+  },
+  {
+   "p": 68,
+   "title": "35 G 4",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "You also add the following numbers as shown above. Get your pupils to understand the instruction and let them solve problems"
+  },
+  {
+   "p": 68,
+   "title": "(A) 45 G 12",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "Get your pupils to understand the instruction and let them solve problems"
+  },
+  {
+   "p": 68,
+   "title": "(B) 45 G 12",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "Get your pupils to understand the instruction and let them solve problems"
+  },
+  {
+   "p": 69,
+   "title": "43 G 3—",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "*Ten pupils can play this game. Make 50 paper slips with numbers 1 to 50 on them. Put them in a box. Each pupil picks up 2 slips. Add the two numbers on the slips. The pupil whose total is least is out of the game. The other pupils pick up"
+  },
+  {
+   "p": 69,
+   "title": "33 G 13—",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "*Ten pupils can play this game. Make 50 paper slips with numbers 1 to 50 on them. Put them in a box. Each pupil picks up 2 slips. Add the two numbers on the slips. The pupil whose total is least is out of the game. The other pupils pick up"
+  },
+  {
+   "p": 69,
+   "title": "23 G 23—",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "*Ten pupils can play this game. Make 50 paper slips with numbers 1 to 50 on them. Put them in a box. Each pupil picks up 2 slips. Add the two numbers on the slips. The pupil whose total is least is out of the game. The other pupils pick up"
+  },
+  {
+   "p": 69,
+   "title": "33 G 14",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "*Ten pupils can play this game. Make 50 paper slips with numbers 1 to 50 on them. Put them in a box. Each pupil picks up 2 slips. Add the two numbers on the slips. The pupil whose total is least is out of the game. The other pupils pick up"
+  },
+  {
+   "p": 69,
+   "title": "26 G 12—",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "*Ten pupils can play this game. Make 50 paper slips with numbers 1 to 50 on them. Put them in a box. Each pupil picks up 2 slips. Add the two numbers on the slips. The pupil whose total is least is out of the game. The other pupils pick up"
+  },
+  {
+   "p": 69,
+   "title": "21 G 17—",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "*Ten pupils can play this game. Make 50 paper slips with numbers 1 to 50 on them. Put them in a box. Each pupil picks up 2 slips. Add the two numbers on the slips. The pupil whose total is least is out of the game. The other pupils pick up"
+  },
+  {
+   "p": 69,
+   "title": "24 G 34—",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "*Ten pupils can play this game. Make 50 paper slips with numbers 1 to 50 on them. Put them in a box. Each pupil picks up 2 slips. Add the two numbers on the slips. The pupil whose total is least is out of the game. The other pupils pick up"
+  },
+  {
+   "p": 69,
+   "title": "18 G 20",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "*Ten pupils can play this game. Make 50 paper slips with numbers 1 to 50 on them. Put them in a box. Each pupil picks up 2 slips. Add the two numbers on the slips. The pupil whose total is least is out of the game. The other pupils pick up"
+  },
+  {
+   "p": 69,
+   "title": "52 G 7—",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "*Ten pupils can play this game. Make 50 paper slips with numbers 1 to 50 on them. Put them in a box. Each pupil picks up 2 slips. Add the two numbers on the slips. The pupil whose total is least is out of the game. The other pupils pick up"
+  },
+  {
+   "p": 69,
+   "title": "57 G 2—",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "*Ten pupils can play this game. Make 50 paper slips with numbers 1 to 50 on them. Put them in a box. Each pupil picks up 2 slips. Add the two numbers on the slips. The pupil whose total is least is out of the game. The other pupils pick up"
+  },
+  {
+   "p": 69,
+   "title": "51 G 6—",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "*Ten pupils can play this game. Make 50 paper slips with numbers 1 to 50 on them. Put them in a box. Each pupil picks up 2 slips. Add the two numbers on the slips. The pupil whose total is least is out of the game. The other pupils pick up"
+  },
+  {
+   "p": 69,
+   "title": "50 G 9",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "*Ten pupils can play this game. Make 50 paper slips with numbers 1 to 50 on them. Put them in a box. Each pupil picks up 2 slips. Add the two numbers on the slips. The pupil whose total is least is out of the game. The other pupils pick up"
+  },
+  {
+   "p": 69,
+   "title": "50 G 10—",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "*Ten pupils can play this game. Make 50 paper slips with numbers 1 to 50 on them. Put them in a box. Each pupil picks up 2 slips. Add the two numbers on the slips. The pupil whose total is least is out of the game. The other pupils pick up"
+  },
+  {
+   "p": 69,
+   "title": "50 G 20—",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "*Ten pupils can play this game. Make 50 paper slips with numbers 1 to 50 on them. Put them in a box. Each pupil picks up 2 slips. Add the two numbers on the slips. The pupil whose total is least is out of the game. The other pupils pick up"
+  },
+  {
+   "p": 69,
+   "title": "30 G 30—",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "*Ten pupils can play this game. Make 50 paper slips with numbers 1 to 50 on them. Put them in a box. Each pupil picks up 2 slips. Add the two numbers on the slips. The pupil whose total is least is out of the game. The other pupils pick up"
+  },
+  {
+   "p": 69,
+   "title": "40 G 20",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "*Ten pupils can play this game. Make 50 paper slips with numbers 1 to 50 on them. Put them in a box. Each pupil picks up 2 slips. Add the two numbers on the slips. The pupil whose total is least is out of the game. The other pupils pick up"
+  },
+  {
+   "p": 69,
+   "title": "16 G 33—",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "*Ten pupils can play this game. Make 50 paper slips with numbers 1 to 50 on them. Put them in a box. Each pupil picks up 2 slips. Add the two numbers on the slips. The pupil whose total is least is out of the game. The other pupils pick up"
+  },
+  {
+   "p": 69,
+   "title": "15 G 34—",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "*Ten pupils can play this game. Make 50 paper slips with numbers 1 to 50 on them. Put them in a box. Each pupil picks up 2 slips. Add the two numbers on the slips. The pupil whose total is least is out of the game. The other pupils pick up"
+  },
+  {
+   "p": 69,
+   "title": "23 G 36—",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "*Ten pupils can play this game. Make 50 paper slips with numbers 1 to 50 on them. Put them in a box. Each pupil picks up 2 slips. Add the two numbers on the slips. The pupil whose total is least is out of the game. The other pupils pick up"
+  },
+  {
+   "p": 69,
+   "title": "17 G 32",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "*Ten pupils can play this game. Make 50 paper slips with numbers 1 to 50 on them. Put them in a box. Each pupil picks up 2 slips. Add the two numbers on the slips. The pupil whose total is least is out of the game. The other pupils pick up"
+  },
+  {
+   "p": 70,
+   "title": "6Addition of Numbers (with Regrouping/Carry over)",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Say how much they have together. Ramu has Rs. 28. Ranga has Rs. 15. Let us find out how much they have together. Let us solve the above problem using bundles and loose sticks. We can solve the above problem in this way also."
+  },
+  {
+   "p": 70,
+   "title": "28 R 2 tens G 15 R1 ten G 13",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "Get your pupils to use notes and coins or bundles of sticks and loose sticks to add numbers when regrouping/carry over is done. Let them solve the problems on the next page."
+  },
+  {
+   "p": 70,
+   "title": "G 10",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "Get your pupils to use notes and coins or bundles of sticks and loose sticks to add numbers when regrouping/carry over is done. Let them solve the problems on the next page."
+  },
+  {
+   "p": 70,
+   "title": "R 4 tens",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "Get your pupils to use notes and coins or bundles of sticks and loose sticks to add numbers when regrouping/carry over is done. Let them solve the problems on the next page."
+  },
+  {
+   "p": 70,
+   "title": "G 3 onesR 40 G 3 R 43",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "Get your pupils to use notes and coins or bundles of sticks and loose sticks to add numbers when regrouping/carry over is done. Let them solve the problems on the next page."
+  },
+  {
+   "p": 71,
+   "title": "2 tens G 1 ten R 3 tens",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "Get your pupils to understand addition of digits in ones place and those in tens place. Let them solve all the problems by themselves."
+  },
+  {
+   "p": 71,
+   "title": "8 ones G 5 ones R 13 ones",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "Get your pupils to understand addition of digits in ones place and those in tens place. Let them solve all the problems by themselves."
+  },
+  {
+   "p": 71,
+   "title": "3 tens G 1 ten R 4 tens",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "Get your pupils to understand addition of digits in ones place and those in tens place. Let them solve all the problems by themselves."
+  },
+  {
+   "p": 71,
+   "title": "13 ones R 1 ten G 3 ones",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "Get your pupils to understand addition of digits in ones place and those in tens place. Let them solve all the problems by themselves."
+  },
+  {
+   "p": 72,
+   "title": "48 R",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "(B) How much is 24 G 49 ? Get your pupils to understand the instructions for problems 1 to 9. Let them solve the problems by themselves."
+  },
+  {
+   "p": 72,
+   "title": "28 R",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "(B) How much is 24 G 49 ? Get your pupils to understand the instructions for problems 1 to 9. Let them solve the problems by themselves."
+  },
+  {
+   "p": 72,
+   "title": "24 R",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "Get your pupils to understand the instructions for problems 1 to 9. Let them solve the problems by themselves."
+  },
+  {
+   "p": 72,
+   "title": "49 R",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "Get your pupils to understand the instructions for problems 1 to 9. Let them solve the problems by themselves."
+  },
+  {
+   "p": 73,
+   "title": "(b)58 G 24",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "Solve the problem orally. Ex:There are 68 guava and 24 sweet lime trees in a garden. What is the total number of In a cricket match Laxman made 47 runs and Dravid made 26 runs. How many runs did Get your pupils to understand the instruction"
+  },
+  {
+   "p": 73,
+   "title": "37 G 28 (d)9 G 76",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "Solve the problem orally. Ex:There are 68 guava and 24 sweet lime trees in a garden. What is the total number of In a cricket match Laxman made 47 runs and Dravid made 26 runs. How many runs did Get your pupils to understand the instruction"
+  },
+  {
+   "p": 73,
+   "title": "24 G 6 (f)17 G 73",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "Solve the problem orally. Ex:There are 68 guava and 24 sweet lime trees in a garden. What is the total number of In a cricket match Laxman made 47 runs and Dravid made 26 runs. How many runs did Get your pupils to understand the instruction"
+  },
+  {
+   "p": 73,
+   "title": "46 G 27 (g)49 G 26",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "Solve the problem orally. Ex:There are 68 guava and 24 sweet lime trees in a garden. What is the total number of In a cricket match Laxman made 47 runs and Dravid made 26 runs. How many runs did Get your pupils to understand the instruction"
+  },
+  {
+   "p": 73,
+   "title": "56 G 14",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "Solve the problem orally. Ex:There are 68 guava and 24 sweet lime trees in a garden. What is the total number of In a cricket match Laxman made 47 runs and Dravid made 26 runs. How many runs did Get your pupils to understand the instruction"
+  },
+  {
+   "p": 74,
+   "title": "Example: 19 G 17 R 36",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "Observe the fisrt three numbers on each line. Write the next three numbers in the series. Look at the example. Get your pupils to understand the instructions for each problem. Let them solve the problems by themselves."
+  },
+  {
+   "p": 75,
+   "title": "27 G 46",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "8.Look at the numbers in the first column. Add each pair. Mark the range in which 9.Observe how Soni added two numbers. Correct the error / mistake. if any. Write the correct answer in the brackets ( ). Get your pupils to understand the ins"
+  },
+  {
+   "p": 75,
+   "title": "16 G 67",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "8.Look at the numbers in the first column. Add each pair. Mark the range in which 9.Observe how Soni added two numbers. Correct the error / mistake. if any. Write the correct answer in the brackets ( ). Get your pupils to understand the ins"
+  },
+  {
+   "p": 75,
+   "title": "26 G 57",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "8.Look at the numbers in the first column. Add each pair. Mark the range in which 9.Observe how Soni added two numbers. Correct the error / mistake. if any. Write the correct answer in the brackets ( ). Get your pupils to understand the ins"
+  },
+  {
+   "p": 75,
+   "title": "36 G 47",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "8.Look at the numbers in the first column. Add each pair. Mark the range in which 9.Observe how Soni added two numbers. Correct the error / mistake. if any. Write the correct answer in the brackets ( ). Get your pupils to understand the ins"
+  },
+  {
+   "p": 75,
+   "title": "18 G 19",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "8.Look at the numbers in the first column. Add each pair. Mark the range in which 9.Observe how Soni added two numbers. Correct the error / mistake. if any. Write the correct answer in the brackets ( ). Get your pupils to understand the ins"
+  },
+  {
+   "p": 75,
+   "title": "20 G 17",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "8.Look at the numbers in the first column. Add each pair. Mark the range in which 9.Observe how Soni added two numbers. Correct the error / mistake. if any. Write the correct answer in the brackets ( ). Get your pupils to understand the ins"
+  },
+  {
+   "p": 75,
+   "title": "20 G 19",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "8.Look at the numbers in the first column. Add each pair. Mark the range in which 9.Observe how Soni added two numbers. Correct the error / mistake. if any. Write the correct answer in the brackets ( ). Get your pupils to understand the ins"
+  },
+  {
+   "p": 75,
+   "title": "15 G 22",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "8.Look at the numbers in the first column. Add each pair. Mark the range in which 9.Observe how Soni added two numbers. Correct the error / mistake. if any. Write the correct answer in the brackets ( ). Get your pupils to understand the ins"
+  },
+  {
+   "p": 75,
+   "title": "27 G 35",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "8.Look at the numbers in the first column. Add each pair. Mark the range in which 9.Observe how Soni added two numbers. Correct the error / mistake. if any. Write the correct answer in the brackets ( ). Get your pupils to understand the ins"
+  },
+  {
+   "p": 75,
+   "title": "30 G 12",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "8.Look at the numbers in the first column. Add each pair. Mark the range in which 9.Observe how Soni added two numbers. Correct the error / mistake. if any. Write the correct answer in the brackets ( ). Get your pupils to understand the ins"
+  },
+  {
+   "p": 75,
+   "title": "40 G 22",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "8.Look at the numbers in the first column. Add each pair. Mark the range in which 9.Observe how Soni added two numbers. Correct the error / mistake. if any. Write the correct answer in the brackets ( ). Get your pupils to understand the ins"
+  },
+  {
+   "p": 75,
+   "title": "38 G 24",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "8.Look at the numbers in the first column. Add each pair. Mark the range in which 9.Observe how Soni added two numbers. Correct the error / mistake. if any. Write the correct answer in the brackets ( ). Get your pupils to understand the ins"
+  },
+  {
+   "p": 75,
+   "title": "47 G 35",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "8.Look at the numbers in the first column. Add each pair. Mark the range in which 9.Observe how Soni added two numbers. Correct the error / mistake. if any. Write the correct answer in the brackets ( ). Get your pupils to understand the ins"
+  },
+  {
+   "p": 75,
+   "title": "58 G 24",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "8.Look at the numbers in the first column. Add each pair. Mark the range in which 9.Observe how Soni added two numbers. Correct the error / mistake. if any. Write the correct answer in the brackets ( ). Get your pupils to understand the ins"
+  },
+  {
+   "p": 75,
+   "title": "40 G 48",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "8.Look at the numbers in the first column. Add each pair. Mark the range in which 9.Observe how Soni added two numbers. Correct the error / mistake. if any. Write the correct answer in the brackets ( ). Get your pupils to understand the ins"
+  },
+  {
+   "p": 75,
+   "title": "68 G 14",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "8.Look at the numbers in the first column. Add each pair. Mark the range in which 9.Observe how Soni added two numbers. Correct the error / mistake. if any. Write the correct answer in the brackets ( ). Get your pupils to understand the ins"
+  },
+  {
+   "p": 75,
+   "title": "34 G 12",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "9.Observe how Soni added two numbers. Correct the error / mistake. if any. Write the correct answer in the brackets ( ). Get your pupils to understand the instruction for each problem. Let them solve problems by themselves."
+  },
+  {
+   "p": 75,
+   "title": "45 G 20",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "9.Observe how Soni added two numbers. Correct the error / mistake. if any. Write the correct answer in the brackets ( ). Get your pupils to understand the instruction for each problem. Let them solve problems by themselves."
+  },
+  {
+   "p": 75,
+   "title": "27 G 11",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "9.Observe how Soni added two numbers. Correct the error / mistake. if any. Write the correct answer in the brackets ( ). Get your pupils to understand the instruction for each problem. Let them solve problems by themselves."
+  },
+  {
+   "p": 75,
+   "title": "36 G 27",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "9.Observe how Soni added two numbers. Correct the error / mistake. if any. Write the correct answer in the brackets ( ). Get your pupils to understand the instruction for each problem. Let them solve problems by themselves."
+  },
+  {
+   "p": 75,
+   "title": "28 G 25",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "9.Observe how Soni added two numbers. Correct the error / mistake. if any. Write the correct answer in the brackets ( ). Get your pupils to understand the instruction for each problem. Let them solve problems by themselves."
+  },
+  {
+   "p": 76,
+   "title": "7 Subtraction",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": "Look at the notes and coins. How much remains? We can show this process like this. Get your pupils to understand the concept of subtracton. Let them use notes and coins. Introduce the symbol   (minus) to them."
+  },
+  {
+   "p": 77,
+   "title": "R40 G 5 R20 G 3 R20 G 2",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "Get your pupils to understand the instruction for each problem. Let them solve the problems by themselves."
+  },
+  {
+   "p": 77,
+   "title": "or 45 ` 23 R 22",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "Get your pupils to understand the instruction for each problem. Let them solve the problems by themselves."
+  },
+  {
+   "p": 78,
+   "title": "Ex:54 ` 31",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "Subtract the number in the top row from that in the first column. Get your pupils to understand the instruction for each problem. Let them solve the problems by themselves."
+  },
+  {
+   "p": 78,
+   "title": "35 ` 23R",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "Subtract the number in the top row from that in the first column. Get your pupils to understand the instruction for each problem. Let them solve the problems by themselves."
+  },
+  {
+   "p": 78,
+   "title": "65 ` 24R",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "Subtract the number in the top row from that in the first column. Get your pupils to understand the instruction for each problem. Let them solve the problems by themselves."
+  },
+  {
+   "p": 78,
+   "title": "76 ` 30R",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "Subtract the number in the top row from that in the first column. Get your pupils to understand the instruction for each problem. Let them solve the problems by themselves."
+  },
+  {
+   "p": 78,
+   "title": "75 ` 15R",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "Subtract the number in the top row from that in the first column. Get your pupils to understand the instruction for each problem. Let them solve the problems by themselves."
+  },
+  {
+   "p": 78,
+   "title": "83 ` 23R",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "Subtract the number in the top row from that in the first column. Get your pupils to understand the instruction for each problem. Let them solve the problems by themselves."
+  },
+  {
+   "p": 78,
+   "title": "66 ` 61R",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "Subtract the number in the top row from that in the first column. Get your pupils to understand the instruction for each problem. Let them solve the problems by themselves."
+  },
+  {
+   "p": 78,
+   "title": "Ex:`90 ` 60 R30",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "Get your pupils to understand the instruction for each problem. Let them solve the problems by themselves."
+  },
+  {
+   "p": 79,
+   "title": "Ex:`80 ` 30 R50",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "Write the correct symbol ( + or - ) in the blank boxes. Write subtraction problems such that the difference is 10. Observe the examples. Fill in the blank boxes with the correct numbers. Get your pupils to understand the instruction for eac"
+  },
+  {
+   "p": 79,
+   "title": "Example: 20 ` 10 R 10",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "Observe the examples. Fill in the blank boxes with the correct numbers. Get your pupils to understand the instruction for each problem. Let them solve the problems by themselves."
+  },
+  {
+   "p": 79,
+   "title": "(a) .............................",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "Observe the examples. Fill in the blank boxes with the correct numbers. Get your pupils to understand the instruction for each problem. Let them solve the problems by themselves."
+  },
+  {
+   "p": 79,
+   "title": "(b) ............................. (c) ...........................",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "Observe the examples. Fill in the blank boxes with the correct numbers. Get your pupils to understand the instruction for each problem. Let them solve the problems by themselves."
+  },
+  {
+   "p": 79,
+   "title": "(d) ...........................",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "Observe the examples. Fill in the blank boxes with the correct numbers. Get your pupils to understand the instruction for each problem. Let them solve the problems by themselves."
+  },
+  {
+   "p": 80,
+   "title": "30`0 R",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "11. Fill in the blank boxes with the correct numbers. Get your pupils to understand the instruction for each problem. Let them solve the problems by themselves."
+  },
+  {
+   "p": 80,
+   "title": "75` 75 R R 80",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "11. Fill in the blank boxes with the correct numbers. Get your pupils to understand the instruction for each problem. Let them solve the problems by themselves."
+  },
+  {
+   "p": 80,
+   "title": "R 25 12` 5 R",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "11. Fill in the blank boxes with the correct numbers. Get your pupils to understand the instruction for each problem. Let them solve the problems by themselves."
+  },
+  {
+   "p": 80,
+   "title": "60` 5 R",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "11. Fill in the blank boxes with the correct numbers. Get your pupils to understand the instruction for each problem. Let them solve the problems by themselves."
+  },
+  {
+   "p": 81,
+   "title": "Example: 10, 8, 6 , 4 , 2 ,",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "Get your pupils to understand the instruction for each problem. Let them solve the problems on their own."
+  },
+  {
+   "p": 81,
+   "title": "a) 9, 7, 5,",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "Get your pupils to understand the instruction for each problem. Let them solve the problems on their own."
+  },
+  {
+   "p": 81,
+   "title": "b) 12, 9, 6,",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "Get your pupils to understand the instruction for each problem. Let them solve the problems on their own."
+  },
+  {
+   "p": 81,
+   "title": "c) 30, 25, 20,",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "Get your pupils to understand the instruction for each problem. Let them solve the problems on their own."
+  },
+  {
+   "p": 82,
+   "title": "8 Subtraction of Numbers",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": "Observe the note and coins . Say how much is 45 - 27. Lata went to a shop with Rs. 45. She bought things for Rs. 27. She gave the shopkeeper Rs. 45 she had. He gave her Rs. 8. She doubted whether he gave her the correct amount. She calculat"
+  },
+  {
+   "p": 82,
+   "title": "(Using Regrouping )",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Observe the note and coins . Say how much is 45 - 27. Lata went to a shop with Rs. 45. She bought things for Rs. 27. She gave the shopkeeper Rs. 45 she had. He gave her Rs. 8. She doubted whether he gave her the correct amount. She calculat"
+  },
+  {
+   "p": 84,
+   "title": "20G7R27",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "Get your pupils to understand the process of borrowing before subtracting certain numbers. Let them use notes and coins for subtracton of numbers"
+  },
+  {
+   "p": 84,
+   "title": "40 G 5",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "Get your pupils to understand the process of borrowing before subtracting certain numbers. Let them use notes and coins for subtracton of numbers"
+  },
+  {
+   "p": 84,
+   "title": "10G8R18",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "Get your pupils to understand the process of borrowing before subtracting certain numbers. Let them use notes and coins for subtracton of numbers"
+  },
+  {
+   "p": 85,
+   "title": "a) 50, 48, b) 80, 75,",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "LTwo pupils can play this game. LMake a dice with 0 to 5 on its faces and another with 4 to 9 on its faces. LThrow them both at a time. LWrite two numbers formed with the two digits you see on the two dice. For example, if the digits"
+  },
+  {
+   "p": 85,
+   "title": "Ex: 54 ` 45 R 09",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "LThe second pupil also does like this LThe pupil whose result of subtraction is more gets LThe pupils do this five times. LThe pupil who scores more is the winner. Get your pupils to identify the difference between consecutive numbers in"
+  },
+  {
+   "p": 86,
+   "title": "(a) 75 ` 29 R",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "Observe the grid shown below. Identify pairs of numbers whose difference is 25. Subtract those numbers on the lines given. Get your pupils to understand the instruction for each problem in the exercise. Let them solve the problems 1 to 7 by"
+  },
+  {
+   "p": 86,
+   "title": "(b) 87 ` 58 R",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "Observe the grid shown below. Identify pairs of numbers whose difference is 25. Subtract those numbers on the lines given. Get your pupils to understand the instruction for each problem in the exercise. Let them solve the problems 1 to 7 by"
+  },
+  {
+   "p": 86,
+   "title": "(c) 83 ` 59 R",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "Observe the grid shown below. Identify pairs of numbers whose difference is 25. Subtract those numbers on the lines given. Get your pupils to understand the instruction for each problem in the exercise. Let them solve the problems 1 to 7 by"
+  },
+  {
+   "p": 86,
+   "title": "(d) 61 ` 25 R",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "Observe the grid shown below. Identify pairs of numbers whose difference is 25. Subtract those numbers on the lines given. Get your pupils to understand the instruction for each problem in the exercise. Let them solve the problems 1 to 7 by"
+  },
+  {
+   "p": 86,
+   "title": "(e) 84 ` 39 R",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "Observe the grid shown below. Identify pairs of numbers whose difference is 25. Subtract those numbers on the lines given. Get your pupils to understand the instruction for each problem in the exercise. Let them solve the problems 1 to 7 by"
+  },
+  {
+   "p": 86,
+   "title": "(f) 73 ` 26 R",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "Observe the grid shown below. Identify pairs of numbers whose difference is 25. Subtract those numbers on the lines given. Get your pupils to understand the instruction for each problem in the exercise. Let them solve the problems 1 to 7 by"
+  },
+  {
+   "p": 86,
+   "title": "(g) 62 ` 38 R",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "Observe the grid shown below. Identify pairs of numbers whose difference is 25. Subtract those numbers on the lines given. Get your pupils to understand the instruction for each problem in the exercise. Let them solve the problems 1 to 7 by"
+  },
+  {
+   "p": 86,
+   "title": "(h) 55 ` 27 R",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "Observe the grid shown below. Identify pairs of numbers whose difference is 25. Subtract those numbers on the lines given. Get your pupils to understand the instruction for each problem in the exercise. Let them solve the problems 1 to 7 by"
+  },
+  {
+   "p": 86,
+   "title": "Ex: 50 ` 25 R 25",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "Get your pupils to understand the instruction for each problem in the exercise. Let them solve the problems 1 to 7 by themselves."
+  },
+  {
+   "p": 87,
+   "title": "Ex:`32 ` 18—",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "Look at the subtraction done by Madhavi. If there are mistakes, write the correct answer in the brackets ( ). Subtract the numbers in the first column. Mark the range with 9 in which your answer lies, in each case. One example is given."
+  },
+  {
+   "p": 87,
+   "title": "(a) 60, 50, 40, (b) 85, 80, 75, (c) 54, 45, 36,",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "Get your pupils to understand the instructon for each problem. Let them solve the problems by themselves."
+  },
+  {
+   "p": 88,
+   "title": "9 Multiplication of Numbers - 1",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": "Look at the following picture. Observe the rows of trees. Say how many Teacher:Ravi, how many rows of trees are there? Teacher:Ravi, how many trees are there in each row? What is their total number? There are 6 trees in each row. Their tota"
+  },
+  {
+   "p": 88,
+   "title": "6 G 6 R 12 2 I 6 R 12",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "Teacher:Rahim, how many columns of trees are there? Teacher:Rahim, how many trees are there in each column? What is their total number? Rahim :There are two trees in each column. Their total is 2 G 2 G 2 G 2 G 2 G 2 R 12. It means there are"
+  },
+  {
+   "p": 88,
+   "title": "2 G 2 G 2 G 2 G 2 G 2 R 12 6 I 2 R 12",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "Adding a number again and again is called repeated addition. Here we have used a symbol I. It is called the symbol for multiplication. Multiplication is repeated addition. Ex: 3 + 3 + 3 + 3 = 4 I 3 = 12 Get your pupils to identify the conce"
+  },
+  {
+   "p": 88,
+   "title": "2 I 6 R 12—",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "Here we have used a symbol I. It is called the symbol for multiplication. Multiplication is repeated addition. Ex: 3 + 3 + 3 + 3 = 4 I 3 = 12 Get your pupils to identify the concept of multiplicaton using the rows of trees and the number of"
+  },
+  {
+   "p": 88,
+   "title": "6 I 2 R 12",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "Here we have used a symbol I. It is called the symbol for multiplication. Multiplication is repeated addition. Ex: 3 + 3 + 3 + 3 = 4 I 3 = 12 Get your pupils to identify the concept of multiplicaton using the rows of trees and the number of"
+  },
+  {
+   "p": 89,
+   "title": "wings R 2 I 3",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "Three fans have 3 G 3 G 3 R 9 wings R 3 I 3 If you write the above multiplications in a table, Introduce the operation of multiplication to your pupils by counting the wings of the fans given above. Help them to identify the products."
+  },
+  {
+   "p": 89,
+   "title": "Four fans have 3 G 3 G 3 G 3 R 12 wings R 4 I 3",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "If you write the above multiplications in a table, Introduce the operation of multiplication to your pupils by counting the wings of the fans given above. Help them to identify the products."
+  },
+  {
+   "p": 89,
+   "title": "Five fans have 3 G 3 G 3 G 3 G 3 R 15 wings R ...................................",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "If you write the above multiplications in a table, Introduce the operation of multiplication to your pupils by counting the wings of the fans given above. Help them to identify the products."
+  },
+  {
+   "p": 89,
+   "title": "1 I 3 R 3 2 I 3 R 6",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "Introduce the operation of multiplication to your pupils by counting the wings of the fans given above. Help them to identify the products."
+  },
+  {
+   "p": 89,
+   "title": "3, 6, 9, 12, 15are called the products.",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "Introduce the operation of multiplication to your pupils by counting the wings of the fans given above. Help them to identify the products."
+  },
+  {
+   "p": 89,
+   "title": "3 I 3 R 9 4 I 3 R 12 5 I 3 R 15",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "Introduce the operation of multiplication to your pupils by counting the wings of the fans given above. Help them to identify the products."
+  },
+  {
+   "p": 90,
+   "title": "1 I 2 R 2",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "Get your pupils to observe the above picture. Let them count the number of leaps made by the frog. Get them to write the multiplication at each"
+  },
+  {
+   "p": 90,
+   "title": "2 G 2",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "Get your pupils to observe the above picture. Let them count the number of leaps made by the frog. Get them to write the multiplication at each"
+  },
+  {
+   "p": 90,
+   "title": "2 I 2 R 4",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "Get your pupils to observe the above picture. Let them count the number of leaps made by the frog. Get them to write the multiplication at each"
+  },
+  {
+   "p": 90,
+   "title": "2 G 2 G 2",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "Get your pupils to observe the above picture. Let them count the number of leaps made by the frog. Get them to write the multiplication at each"
+  },
+  {
+   "p": 90,
+   "title": "3 I 2 R",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "Get your pupils to observe the above picture. Let them count the number of leaps made by the frog. Get them to write the multiplication at each"
+  },
+  {
+   "p": 90,
+   "title": "4 I 2 R",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "Get your pupils to observe the above picture. Let them count the number of leaps made by the frog. Get them to write the multiplication at each"
+  },
+  {
+   "p": 91,
+   "title": "5 R 1 I 5 R 5",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "Number of fingers on two handsR Number of fingers on three handsR Number of fingers on four handsR Get your pupils to understand the instruction for each problem. Let them solve the problems 1 to 10 by themselves."
+  },
+  {
+   "p": 91,
+   "title": "5 G 5 R 2 I 5 R 10",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "Number of fingers on three handsR Number of fingers on four handsR Get your pupils to understand the instruction for each problem. Let them solve the problems 1 to 10 by themselves."
+  },
+  {
+   "p": 91,
+   "title": "G G R I R",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "Number of fingers on four handsR Get your pupils to understand the instruction for each problem. Let them solve the problems 1 to 10 by themselves."
+  },
+  {
+   "p": 91,
+   "title": "G G G R I R",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "Get your pupils to understand the instruction for each problem. Let them solve the problems 1 to 10 by themselves."
+  },
+  {
+   "p": 91,
+   "title": "Number of fingers on five handsR G G G G R I R",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "Get your pupils to understand the instruction for each problem. Let them solve the problems 1 to 10 by themselves."
+  },
+  {
+   "p": 92,
+   "title": "4 G 4 G 4 G 4 G 4",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "Write the following multiplications as repeated additons. One example is given. Get your pupils to understand the instruction for each problem. Let them solve the problems by themselves."
+  },
+  {
+   "p": 92,
+   "title": "7 G 7 G 7 G 7",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "Write the following multiplications as repeated additons. One example is given. Get your pupils to understand the instruction for each problem. Let them solve the problems by themselves."
+  },
+  {
+   "p": 92,
+   "title": "3 G 3G 3 G 3 G 3G 3 G 3",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "Write the following multiplications as repeated additons. One example is given. Get your pupils to understand the instruction for each problem. Let them solve the problems by themselves."
+  },
+  {
+   "p": 92,
+   "title": "6 G 6 G 6 G 6 G 6",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "Write the following multiplications as repeated additons. One example is given. Get your pupils to understand the instruction for each problem. Let them solve the problems by themselves."
+  },
+  {
+   "p": 92,
+   "title": "2 G 2 G 2 G 2 G 2 G 2",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "Write the following multiplications as repeated additons. One example is given. Get your pupils to understand the instruction for each problem. Let them solve the problems by themselves."
+  },
+  {
+   "p": 92,
+   "title": "7 I 8",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "Get your pupils to understand the instruction for each problem. Let them solve the problems by themselves."
+  },
+  {
+   "p": 92,
+   "title": "8 G 8 G 8 G 8 G 8 G 8 G 8",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "Get your pupils to understand the instruction for each problem. Let them solve the problems by themselves."
+  },
+  {
+   "p": 92,
+   "title": "3 I 4",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "Get your pupils to understand the instruction for each problem. Let them solve the problems by themselves."
+  },
+  {
+   "p": 92,
+   "title": "6 I 5",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "Get your pupils to understand the instruction for each problem. Let them solve the problems by themselves."
+  },
+  {
+   "p": 92,
+   "title": "8 I 3",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "Get your pupils to understand the instruction for each problem. Let them solve the problems by themselves."
+  },
+  {
+   "p": 92,
+   "title": "5 I 2",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "Get your pupils to understand the instruction for each problem. Let them solve the problems by themselves."
+  },
+  {
+   "p": 92,
+   "title": "4 I 6",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "Get your pupils to understand the instruction for each problem. Let them solve the problems by themselves."
+  },
+  {
+   "p": 93,
+   "title": "5 I 3 R 15 5I3 R 3I5 R 15",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "Multiply the numbers given. Multiply the number in the first column by those in the top row. Write their product in the blank box. Get your pupils to understand the instruction for each problem. Let them solve all the problems by themselves"
+  },
+  {
+   "p": 93,
+   "title": "I R I R",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "Multiply the numbers given. Multiply the number in the first column by those in the top row. Write their product in the blank box. Get your pupils to understand the instruction for each problem. Let them solve all the problems by themselves"
+  },
+  {
+   "p": 93,
+   "title": "(a)4 I 5 R",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "Multiply the number in the first column by those in the top row. Write their product in the blank box. Get your pupils to understand the instruction for each problem. Let them solve all the problems by themselves."
+  },
+  {
+   "p": 93,
+   "title": "(b)3 I 4 R",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "Multiply the number in the first column by those in the top row. Write their product in the blank box. Get your pupils to understand the instruction for each problem. Let them solve all the problems by themselves."
+  },
+  {
+   "p": 93,
+   "title": "(c)5 I 2 R",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "Multiply the number in the first column by those in the top row. Write their product in the blank box. Get your pupils to understand the instruction for each problem. Let them solve all the problems by themselves."
+  },
+  {
+   "p": 93,
+   "title": "(d)8 I 6 R",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "Multiply the number in the first column by those in the top row. Write their product in the blank box. Get your pupils to understand the instruction for each problem. Let them solve all the problems by themselves."
+  },
+  {
+   "p": 93,
+   "title": "Ex:` 2 I 4 R 8",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "Get your pupils to understand the instruction for each problem. Let them solve all the problems by themselves."
+  },
+  {
+   "p": 94,
+   "title": "4 I 3—",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "Fill in the blank boxes with the correct numbers. number of wheels of six bicycles Get your pupils to understand the instruction for each problem. Let them solve the problems by themselves."
+  },
+  {
+   "p": 94,
+   "title": "6 I 2—",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "Fill in the blank boxes with the correct numbers. number of wheels of six bicycles Get your pupils to understand the instruction for each problem. Let them solve the problems by themselves."
+  },
+  {
+   "p": 94,
+   "title": "5 I 4 2 I 8—",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "Fill in the blank boxes with the correct numbers. number of wheels of six bicycles Get your pupils to understand the instruction for each problem. Let them solve the problems by themselves."
+  },
+  {
+   "p": 94,
+   "title": "4 I 4—",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "Fill in the blank boxes with the correct numbers. number of wheels of six bicycles Get your pupils to understand the instruction for each problem. Let them solve the problems by themselves."
+  },
+  {
+   "p": 94,
+   "title": "3 I4 6 I 6—",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "Fill in the blank boxes with the correct numbers. number of wheels of six bicycles Get your pupils to understand the instruction for each problem. Let them solve the problems by themselves."
+  },
+  {
+   "p": 94,
+   "title": "7 I 6—",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "Fill in the blank boxes with the correct numbers. number of wheels of six bicycles Get your pupils to understand the instruction for each problem. Let them solve the problems by themselves."
+  },
+  {
+   "p": 94,
+   "title": "9 I 4 8 I 5—",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "Fill in the blank boxes with the correct numbers. number of wheels of six bicycles Get your pupils to understand the instruction for each problem. Let them solve the problems by themselves."
+  },
+  {
+   "p": 94,
+   "title": "8 I 3—",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "Fill in the blank boxes with the correct numbers. number of wheels of six bicycles Get your pupils to understand the instruction for each problem. Let them solve the problems by themselves."
+  },
+  {
+   "p": 94,
+   "title": "6 I 4",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "Fill in the blank boxes with the correct numbers. number of wheels of six bicycles Get your pupils to understand the instruction for each problem. Let them solve the problems by themselves."
+  },
+  {
+   "p": 94,
+   "title": "3 I 4",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "number of wheels of six bicycles Get your pupils to understand the instruction for each problem. Let them solve the problems by themselves."
+  },
+  {
+   "p": 94,
+   "title": "4 I 3 5 I 6 2 I 5",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "number of wheels of six bicycles Get your pupils to understand the instruction for each problem. Let them solve the problems by themselves."
+  },
+  {
+   "p": 94,
+   "title": "8 I 7 9 I 3",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "number of wheels of six bicycles Get your pupils to understand the instruction for each problem. Let them solve the problems by themselves."
+  },
+  {
+   "p": 94,
+   "title": "2 G 2 G 2 G 2",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "number of wheels of six bicycles Get your pupils to understand the instruction for each problem. Let them solve the problems by themselves."
+  },
+  {
+   "p": 94,
+   "title": "9 I 3",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "number of wheels of six bicycles Get your pupils to understand the instruction for each problem. Let them solve the problems by themselves."
+  },
+  {
+   "p": 94,
+   "title": "6 I 3",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "number of wheels of six bicycles Get your pupils to understand the instruction for each problem. Let them solve the problems by themselves."
+  },
+  {
+   "p": 94,
+   "title": "2 I 3",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "number of wheels of six bicycles Get your pupils to understand the instruction for each problem. Let them solve the problems by themselves."
+  },
+  {
+   "p": 94,
+   "title": "3 G 3 G 3 G 3 G 3 G 3",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "number of wheels of six bicycles Get your pupils to understand the instruction for each problem. Let them solve the problems by themselves."
+  },
+  {
+   "p": 94,
+   "title": "5 G 5 G 5",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "number of wheels of six bicycles Get your pupils to understand the instruction for each problem. Let them solve the problems by themselves."
+  },
+  {
+   "p": 94,
+   "title": "4 I 2",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "Get your pupils to understand the instruction for each problem. Let them solve the problems by themselves."
+  },
+  {
+   "p": 94,
+   "title": "3 I 5",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "Get your pupils to understand the instruction for each problem. Let them solve the problems by themselves."
+  },
+  {
+   "p": 94,
+   "title": "3 I 2",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "Get your pupils to understand the instruction for each problem. Let them solve the problems by themselves."
+  },
+  {
+   "p": 95,
+   "title": "2 I 5 R 10",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "Then the second pupil does this. Put a mark on the chart. If the same product comes it is not marked. The other pupil gets the After playing 10 times, one who has more marks on the chart is the Get your pupils to play the above game accordi"
+  },
+  {
+   "p": 96,
+   "title": "10 Multiplication Tables (1 to 10)",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": "Count the beads on the chain. Say how many are there. Each chain has 10 beads, doesnt it? Can you say how many beads are there in 2 chains? In the same manner, can you say how many beads will be there in 3, 4, 5, 6, 7, 8, 9, and 10 chains?"
+  },
+  {
+   "p": 96,
+   "title": "10G10 R 2I10 R 20",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "6, 7, 8, 9, and 10 chains? of chainsSarala counted the beads in the chains and wrote the numbers as shown below. Get your pupils to count groups of things and help them to understand how to write multiplication tables."
+  },
+  {
+   "p": 96,
+   "title": "1 I 10 R 10 2 I 10 R 20",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "Get your pupils to count groups of things and help them to understand how to write multiplication tables."
+  },
+  {
+   "p": 96,
+   "title": "10 G 10 3 I 10 R 30",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "Get your pupils to count groups of things and help them to understand how to write multiplication tables."
+  },
+  {
+   "p": 96,
+   "title": "10 G 10 G 10 4 I 10 R 40",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "Get your pupils to count groups of things and help them to understand how to write multiplication tables."
+  },
+  {
+   "p": 96,
+   "title": "10 G 10 G 10 G 10 5 I 10 R 50",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "Get your pupils to count groups of things and help them to understand how to write multiplication tables."
+  },
+  {
+   "p": 96,
+   "title": "10 G 10 G 10 G 10 G 10 6 I 10 R 60",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "Get your pupils to count groups of things and help them to understand how to write multiplication tables."
+  },
+  {
+   "p": 96,
+   "title": "10 G 10 G 10 G 10 G 10 G 10 7 I 10 R 70",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "Get your pupils to count groups of things and help them to understand how to write multiplication tables."
+  },
+  {
+   "p": 96,
+   "title": "10 G 10 G 10 G 10 G 10 G 10 G 10 8 I 10 R 80",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "Get your pupils to count groups of things and help them to understand how to write multiplication tables."
+  },
+  {
+   "p": 96,
+   "title": "10 G 10 G 10 G 10 G 10 G 10 G 10 G 10 9 I 10 R 90",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "Get your pupils to count groups of things and help them to understand how to write multiplication tables."
+  },
+  {
+   "p": 96,
+   "title": "10 G 10 G 10 G 10 G 10 G 10 G 10 G 10 G 10 10 I 10 R 100",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "Get your pupils to count groups of things and help them to understand how to write multiplication tables."
+  },
+  {
+   "p": 97,
+   "title": "1 I 5 R 5 5 G 5",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "Look at how the Multiplication Table of 2 is written. In the same way shade the boxes and write the Multiplication Table of 3. Get your pupil to understand the instruction for each table. Let them write all the tables from 1 to 11 by themse"
+  },
+  {
+   "p": 97,
+   "title": "2 I 5 R 10 5 G 5 G 5 5 G 5 G 5 G 5 5 G 5 G 5 G 5 G 5 5 G 5 G 5 G 5 G 5 G 5 5 G 5 G 5 G 5 G 5 G 5 G 5 5 G 5 G 5 G 5 G 5 G 5 G 5 G 5 5 G 5 G 5 G 5 G 5 G 5 G 5 G 5 G 5 5 G 5 G 5 G 5 G 5 G 5 G 5 G 5 G 5 G 5",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "Look at how the Multiplication Table of 2 is written. In the same way shade the boxes and write the Multiplication Table of 3. Get your pupil to understand the instruction for each table. Let them write all the tables from 1 to 11 by themse"
+  },
+  {
+   "p": 97,
+   "title": "2 I 1 R 2",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "Get your pupil to understand the instruction for each table. Let them write all the tables from 1 to 11 by themselves."
+  },
+  {
+   "p": 97,
+   "title": "3 I 1 R 3 2 I 2 R 4 2 I 3 R 6 2 I 4 R 8 2 I 5 R 10 2 I 6 R 12 2 I 7 R 14 2 I 8 R 16 2 I 9 R 18 2 I 10 R 20",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "Get your pupil to understand the instruction for each table. Let them write all the tables from 1 to 11 by themselves."
+  },
+  {
+   "p": 98,
+   "title": "4 I 1 R 4 4 I 2 R 8",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "Write the Multiplication Table of 6. 123456789012345678901234567890121234 123456789012345678901234567890121234 123456789012345678901234567890121234 123456789012345678901234567890121234 123456789012345678901234567890121234 123456789012345678"
+  },
+  {
+   "p": 98,
+   "title": "6 I 1 R 6 6 I 2 R 12",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "123456789012345678901234567890121234 Get your pupil to understand the instruction for each table. Let them fill all the tables by themselves."
+  },
+  {
+   "p": 99,
+   "title": "7 I 1 R 7 7 I 2 R 14",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "123456789012345678901234567890121234567890 Write the Multiplication Table of 9. 12345678901234567890123456789012123456789012345678901 12345678901234567890123456789012123456789012345678901 1234567890123456789012345678901212345678901234567890"
+  },
+  {
+   "p": 99,
+   "title": "9 I 1 R 9 9 I 2 R 18",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "12345678901234567890123456789012123456789012345678901 Get your pupils to understand the instruction for each tables. Let them by themselves fill the tables."
+  },
+  {
+   "p": 100,
+   "title": "1 I 0 R 0 2 I 0 R 0 3 I 0 R 0",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "Get your pupils to understand the instruction for each problem. Let them solve the problems on their own."
+  },
+  {
+   "p": 102,
+   "title": "11 Multiplication of Numbers - 2",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": "Count the pencils shown below. Say how many are there? Geeta said to Lata, There are 15 pencils in each packet. How many pencils are there in 3 such packets? Lata calculated in the following way. You observe it. Calculate how many pencils t"
+  },
+  {
+   "p": 102,
+   "title": "4 tens G 5 ones R 40 G 5 R 45",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "We can do this in another way also. Get your pupils to observe the above method of multiplying numbers. Let them understand and solve the problems on multiplication."
+  },
+  {
+   "p": 102,
+   "title": "Therefore 15 I 3 R 45",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "We can do this in another way also. Get your pupils to observe the above method of multiplying numbers. Let them understand and solve the problems on multiplication."
+  },
+  {
+   "p": 102,
+   "title": "10 G 5",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "Get your pupils to observe the above method of multiplying numbers. Let them understand and solve the problems on multiplication."
+  },
+  {
+   "p": 102,
+   "title": "30 G 15 30 G 10 G 5 40 G 5",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "Get your pupils to observe the above method of multiplying numbers. Let them understand and solve the problems on multiplication."
+  },
+  {
+   "p": 102,
+   "title": "3 I 1 R 3 tens",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "Get your pupils to observe the above method of multiplying numbers. Let them understand and solve the problems on multiplication."
+  },
+  {
+   "p": 102,
+   "title": "5 I 3 R 15 ones 3 tens G 1 ten R 4 tens",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "Get your pupils to observe the above method of multiplying numbers. Let them understand and solve the problems on multiplication."
+  },
+  {
+   "p": 102,
+   "title": "15 ones R 1 ten G 5 ones",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "Get your pupils to observe the above method of multiplying numbers. Let them understand and solve the problems on multiplication."
+  },
+  {
+   "p": 103,
+   "title": "30 G6",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "Fill in the blank boxes with the correct numbers. Get your pupils to observe the above method of multiplication. Let them fill in the blank boxes with the correct numbers."
+  },
+  {
+   "p": 103,
+   "title": "30I3 G6 I 3 R90 G 18 R90 G 10 G 8 R100 G 8 R108",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "Fill in the blank boxes with the correct numbers. Get your pupils to observe the above method of multiplication. Let them fill in the blank boxes with the correct numbers."
+  },
+  {
+   "p": 103,
+   "title": "R 18 ones R1 ten G 8 ones",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "Fill in the blank boxes with the correct numbers. Get your pupils to observe the above method of multiplication. Let them fill in the blank boxes with the correct numbers."
+  },
+  {
+   "p": 103,
+   "title": "R 10 tensG 8 ones R 100 ones G 8 ones",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "Fill in the blank boxes with the correct numbers. Get your pupils to observe the above method of multiplication. Let them fill in the blank boxes with the correct numbers."
+  },
+  {
+   "p": 103,
+   "title": "R40G7",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "Get your pupils to observe the above method of multiplication. Let them fill in the blank boxes with the correct numbers."
+  },
+  {
+   "p": 103,
+   "title": "R20G",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "Get your pupils to observe the above method of multiplication. Let them fill in the blank boxes with the correct numbers."
+  },
+  {
+   "p": 103,
+   "title": "R80G16",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "Get your pupils to observe the above method of multiplication. Let them fill in the blank boxes with the correct numbers."
+  },
+  {
+   "p": 104,
+   "title": "Ex:` 12 I 5 R 60",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "Get your pupils to understand the instruction for each problem. Let them solve all the problems 1 to 6 by themselves."
+  },
+  {
+   "p": 105,
+   "title": "(a)2, 4, 6,",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "5.Identify the number that is different from the rest. Draw  around it. One Follow the arrows and mutiply the numbers. Write the product in the blank Get the pupils to understand how to solve the problems by themselves as"
+  },
+  {
+   "p": 105,
+   "title": "(b)5, 10, 15,",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "5.Identify the number that is different from the rest. Draw  around it. One Follow the arrows and mutiply the numbers. Write the product in the blank Get the pupils to understand how to solve the problems by themselves as"
+  },
+  {
+   "p": 105,
+   "title": "(c)7, 14, 21,",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "5.Identify the number that is different from the rest. Draw  around it. One Follow the arrows and mutiply the numbers. Write the product in the blank Get the pupils to understand how to solve the problems by themselves as"
+  },
+  {
+   "p": 105,
+   "title": "(d)9, 18, 27,",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "5.Identify the number that is different from the rest. Draw  around it. One Follow the arrows and mutiply the numbers. Write the product in the blank Get the pupils to understand how to solve the problems by themselves as"
+  },
+  {
+   "p": 105,
+   "title": "Ex:` 3, 6, 9, 11, 15, 18 (a) 5, 10, 15, 21, 25, 30 (b) 8, 16, 24, 32, 38, 48 (c) 6, 12, 18, 24, 30, 32 (d) 7, 14, 21, 25, 35",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "Follow the arrows and mutiply the numbers. Write the product in the blank Get the pupils to understand how to solve the problems by themselves as"
+  },
+  {
+   "p": 106,
+   "title": "12 Division of One Number by Another Number",
+   "kind": "heading",
+   "size": 19.0,
+   "snippet": "Count the number of mangoes. Say how many equal heaps are there? The total number of mangoes in the above basket R Here the number of mangoes in each small basket. How many heaps of mangoes did we get after making heaps of 5 from 20 mangoes"
+  },
+  {
+   "p": 109,
+   "title": "R 18 R `6 R 12",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "Distribution of mangoes to 6 people for the second timeR Distribution of mangoes to 6 people for the third time By distributing equally each one gets (b)Distribute 20 marbles among 5 people equally. Marbles distributed for the first time"
+  },
+  {
+   "p": 111,
+   "title": "8 ™ 2 R 4",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "Match the following divisions and their result. Get your pupils to understand the instruction for each problem. Let them solve the problems by themselves."
+  },
+  {
+   "p": 112,
+   "title": "13 Length of Things",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": "Look at the pictures given below. Say how garlands of flowers are being KHow did everyone measure the garland with? KWhy did each one get different measurement? KAmong the three whose cubit is more? KAmong the three whose cubit is less?"
+  },
+  {
+   "p": 115,
+   "title": "14Weight of things",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": "Look at the pictures. Narrate the story What is this? This donkey is going into water every lesson by putting bags of Get your pupils to understand the concept of weight through the above"
+  },
+  {
+   "p": 118,
+   "title": "15Measure of Liquids",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": "Look at the pictures given below. Say which vessels are used to measure Ravi, Raju and Rama receive 2 litres of milk from three different people every day. Rangamma pours 4 glassful of milk at Ravis At Rajus house, milkmaid Vanajamma"
+  },
+  {
+   "p": 122,
+   "title": "16Time",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": "Look at the pictures. Say what things you do at what time. Say what activities do you do in the morning. Say what activities do you do in the afternoon. Say what activities do you do in the evening. Get your pupils to observe the above pict"
+  },
+  {
+   "p": 126,
+   "title": "17Money",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": "Look at the currency notes and coins. Identify each one. Say how much Get your pupils to observe the notes and coins. Let them identify them. Let them say how much is each of them."
+  },
+  {
+   "p": 130,
+   "title": "18Shapes",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": "Now answer the following questions orally. a)Is the flag and the blackboard in same shape? b)Identify the things which are of this shape (inside and outside your class room). Get your pupils to observe the above picture. Let them discuss th"
+  },
+  {
+   "p": 135,
+   "title": "19Let Us Record",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": "Look at the colours of flowers. Write in the following table. How many flowers of each colour are there. Get your pupils observe the colours of the flowers. Let them count the flowers of each colour. Ask them to record the correct number in"
+  }
+ ]
+}

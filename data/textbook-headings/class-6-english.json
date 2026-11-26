@@ -1,0 +1,637 @@
+{
+ "pages": 154,
+ "bodySize": 12.7,
+ "scriptOk": true,
+ "headings": [
+  {
+   "p": 2,
+   "title": "CHILDREN'S BILL OF RIGHTS",
+   "kind": "heading",
+   "size": 20.0,
+   "snippet": ""
+  },
+  {
+   "p": 5,
+   "title": "Textbook Development Committee",
+   "kind": "heading",
+   "size": 19.6,
+   "snippet": "Dr. P. Dinakar, SA, ZPSS, Venkatapur (Kalan), Warangal Dist. Sri K. Daniel Prabhakar, SA, ZPHS, Markapuram, Prakasam Dist. Sri B. Manikya Sastry, SA, GHS, Mynampadu, Prakasam Dist. Dr. M. Manjusha, Lecturer, IASE, Masab Tank, Hyderabad."
+  },
+  {
+   "p": 5,
+   "title": "English Class VI Members",
+   "kind": "heading",
+   "size": 13.7,
+   "snippet": "Dr. P. Dinakar, SA, ZPSS, Venkatapur (Kalan), Warangal Dist. Sri K. Daniel Prabhakar, SA, ZPHS, Markapuram, Prakasam Dist. Sri B. Manikya Sastry, SA, GHS, Mynampadu, Prakasam Dist. Dr. M. Manjusha, Lecturer, IASE, Masab Tank, Hyderabad."
+  },
+  {
+   "p": 5,
+   "title": "Academic Coordinators",
+   "kind": "heading",
+   "size": 13.7,
+   "snippet": "Sri K.Venkata Rama Rayudu, HM, ZPPHS Patha Tungapadu, East Godavari District Dr. A. Ramakrishna Rao, Officer in-charge, ELTC, DIET, East Godavari Dist. Dr. P. Jani Reddy, Lecturer, DIET, Vikarabad, Ranga Reddy Dist. Dr. Jayasheelan, Rtd. Pr"
+  },
+  {
+   "p": 5,
+   "title": "Chief Coordinator",
+   "kind": "heading",
+   "size": 13.7,
+   "snippet": "Dr. P. Jani Reddy, Lecturer, DIET, Vikarabad, Ranga Reddy Dist. Dr. Jayasheelan, Rtd. Professor, E.F.L.U., Hyderabad Dr. D. Kanakadurga, Rtd. Professor, Osmania University, Hyderabad. Smt Adithi Majumder, Faculty Assistant, Vidya Bhawan Edu"
+  },
+  {
+   "p": 5,
+   "title": "Academic Advisors",
+   "kind": "heading",
+   "size": 13.7,
+   "snippet": "Dr. Jayasheelan, Rtd. Professor, E.F.L.U., Hyderabad Dr. D. Kanakadurga, Rtd. Professor, Osmania University, Hyderabad. Smt Adithi Majumder, Faculty Assistant, Vidya Bhawan Education Resource Centre, Udaipur Dr. A. L. Khanna, ELT Consultant"
+  },
+  {
+   "p": 5,
+   "title": "Editors",
+   "kind": "heading",
+   "size": 13.7,
+   "snippet": "Dr. A. L. Khanna, ELT Consultant, Formerly Asst. Professor , University of Delhi Dr. K. N. Anandan, Linguist & ELT. Expert from Kerala Dr. Rama Kant Agnihotri, Rtd. Professor, University of Delhi Sri Ch. Venkata Ramana, SGT, PS. Veeryanaik"
+  },
+  {
+   "p": 5,
+   "title": "Chief Editor",
+   "kind": "heading",
+   "size": 13.7,
+   "snippet": "Dr. Rama Kant Agnihotri, Rtd. Professor, University of Delhi Sri Ch. Venkata Ramana, SGT, PS. Veeryanaik Thanda, Nalgonda Dist. Sri Narasimhulu, SA, UPS, Burgupally, Rangareddy Dist."
+  },
+  {
+   "p": 6,
+   "title": "Preface",
+   "kind": "heading",
+   "size": 25.5,
+   "snippet": "The State Council of Educational Research and Training has developed the State Curriculum Framework - 2011 and Position Papers in tune with the National Curriculum Framework - 2005 and the Right to Education Act - 2009. Accordingly a new se"
+  },
+  {
+   "p": 8,
+   "title": "Acknowledgements",
+   "kind": "heading",
+   "size": 21.6,
+   "snippet": "The State Council of Educational Research and Training, Telangana is most grateful to the following for their valuable contributions in the development of this book - Professor R.K.Agnihotri, Dr.A.L.Khanna, and Dr. K.N.Anandan."
+  },
+  {
+   "p": 9,
+   "title": "OUR NATIONAL ANTHEM",
+   "kind": "heading",
+   "size": 19.6,
+   "snippet": "Jana-gana-mana-adhinayaka, jaya he Punjab-Sindh-Gujarat-Maratha Vindhya-Himachala-Yamuna-Ganga Uchchala-Jaladhi-taranga. Tava shubha aasisha mage, Jana-gana-mangala-dayaka jaya he Jaya he, jaya he, jaya he, Pydimarri Venkata Subba Rao"
+  },
+  {
+   "p": 9,
+   "title": "PLEDGE",
+   "kind": "heading",
+   "size": 19.6,
+   "snippet": "Pydimarri Venkata Subba Rao India is my country. All Indians are my brothers and sisters. I love my country, and I am proud of its rich and varied heritage. I shall always strive to be worthy of it. I shall give my parents, teachers and all"
+  },
+  {
+   "p": 11,
+   "title": "Bridging Gap Activity",
+   "kind": "heading",
+   "size": 21.6,
+   "snippet": "The three pictures given for bridging activities are meant for classroom interaction in order to equip the children to acquire basic language competencies and familiarise with the primary discourses i.e., description, conversation and story"
+  },
+  {
+   "p": 11,
+   "title": "Picture - 1",
+   "kind": "heading",
+   "size": 19.6,
+   "snippet": "1. What is the place you see in the picture? 2. What things do you see in the picture? 3. What are the games the children are playing? 4. Which game do you like and why?"
+  },
+  {
+   "p": 12,
+   "title": "Picture - 2",
+   "kind": "heading",
+   "size": 21.6,
+   "snippet": "Interactive questions for description 1.What is the place you see in the picture? 2.What things do you see in the picture? 3.Who are the people you see in the picture? Interactive questions for conversation 1.Who are the characters speaking"
+  },
+  {
+   "p": 13,
+   "title": "Picture - 3",
+   "kind": "heading",
+   "size": 21.6,
+   "snippet": "Interactive questions for story 1.What is happening in the picture? 2.What could be the dialogues between the girl and the man? 3.What do you think the girl is narrating to the children in the meeting? 4.What would have happened before?"
+  },
+  {
+   "p": 14,
+   "title": "Peace and Harmony",
+   "kind": "heading",
+   "size": 21.6,
+   "snippet": "Look at the picture and discuss the questions that follow What does this picture tell you about the animals? Are the animals happy? How do you know? Oral Discourse:Description: Select any one animal from the above picture and describe it."
+  },
+  {
+   "p": 21,
+   "title": "Invitation - Musical Programme",
+   "kind": "heading",
+   "size": 15.7,
+   "snippet": "Made for Each Other by Elephant and Deer Victory over the Jackal by Parrots and Mynahs Health Tips for All Animals by Tiger and Deer Fine Fur of Rabbit by Cuckoo and friends"
+  },
+  {
+   "p": 21,
+   "title": "All are welcome.",
+   "kind": "heading",
+   "size": 14.7,
+   "snippet": ""
+  },
+  {
+   "p": 21,
+   "title": "By Animals of the Forest",
+   "kind": "heading",
+   "size": 14.7,
+   "snippet": ""
+  },
+  {
+   "p": 25,
+   "title": "I Want Peace",
+   "kind": "heading",
+   "size": 15.7,
+   "snippet": "I wonder if there will be peace, I hear the sound of people who are being killed, I see the people crying for life, I want to help the poor people. I feel the weight of sorrow on me, I touch the feelings of the people, I worry about the fut"
+  },
+  {
+   "p": 26,
+   "title": "Project",
+   "kind": "activity",
+   "size": 15.7,
+   "snippet": "Collect /draw 5 pictures of animals / birds and fill the table given below. Pick your favorite animal/bird from the above list and write about it. Give reasons why you like it and present it to the class. ( The animals, birds and trees were"
+  },
+  {
+   "p": 26,
+   "title": "Grand Contest in the Forest",
+   "kind": "heading",
+   "size": 21.6,
+   "snippet": "( The animals, birds and trees were excited. They began to prepare for the Great Day when they would give their best to the Great One except the little grey squirrel.) There was excitement in the air. There was going to be a grand contest."
+  },
+  {
+   "p": 35,
+   "title": "Editing",
+   "kind": "heading",
+   "size": 13.7,
+   "snippet": "Read the following passage. There is an error in each sentence. Identify and Laxmi was reading a story-book sitting of a train. It were very interesting. The story was about an wise man. Just then, an old man came there. He was not able to"
+  },
+  {
+   "p": 36,
+   "title": "67.6 Masanna",
+   "kind": "heading",
+   "size": 12.7,
+   "snippet": "Answer the following questions Name the topper of the school. Which two students scored equal percentage of marks? Who got the lowest percentage of marks? How many have scored above eighty percentage of marks? Comment on the overall perform"
+  },
+  {
+   "p": 37,
+   "title": "In the Bazaars of Hyderabad",
+   "kind": "heading",
+   "size": 19.6,
+   "snippet": "What do you sell, O ye merchants? Richly your wares are displayed. Turbans of crimson and silver, Tunics of purple brocade, Mirror with panels of amber, Daggers with handles of jade. What do you weigh, O ye vendors? Saffron and lentil and r"
+  },
+  {
+   "p": 39,
+   "title": "Project",
+   "kind": "activity",
+   "size": 15.7,
+   "snippet": "Collect the information about any five tourist places in Telangana. You may include the following details for each place. Name of the tourist place How to reach there from your place Important details (when to go there, things to see, accom"
+  },
+  {
+   "p": 39,
+   "title": "Bammera Pothana, the jewel of Telugu literature",
+   "kind": "heading",
+   "size": 19.6,
+   "snippet": "Bammera Pothana was the remarkable poet who was born in our state. He translated Bhagavatham into Telugu. He was born in Bammera village of Warangal district. He belonged to an agricultural family. His father was Kesanna and his mother was"
+  },
+  {
+   "p": 41,
+   "title": "What Can a Dollar and Eleven Cents Do?",
+   "kind": "heading",
+   "size": 20.5,
+   "snippet": "Look at the picture and discuss the questions that follow What can you say about the shop? When does one go to such shops? Why do you think the girl has come to the shop? What do you think the girl is saying to the shopkeeper?"
+  },
+  {
+   "p": 45,
+   "title": "Food and Nutrition",
+   "kind": "heading",
+   "size": 17.6,
+   "snippet": "We need a balanced diet to be healthy. Balanced diet provides us major nutrients such as carbohydrates, fats, vitamns, minerals, and protins. There are two diferent types of meet, etc. Peas and beans are important sourses of protin."
+  },
+  {
+   "p": 45,
+   "title": "operation",
+   "kind": "heading",
+   "size": 14.7,
+   "snippet": "Write words related to Hospital. Write as many words as possible."
+  },
+  {
+   "p": 45,
+   "title": "Hospital",
+   "kind": "heading",
+   "size": 14.7,
+   "snippet": ""
+  },
+  {
+   "p": 45,
+   "title": "medicine",
+   "kind": "heading",
+   "size": 14.7,
+   "snippet": ""
+  },
+  {
+   "p": 52,
+   "title": "Oral Activity",
+   "kind": "heading",
+   "size": 14.7,
+   "snippet": "Tess wanted to buy a medicine for her brother, Andrew. But she didnt know the way to reach the medical store. She approached the traffic policeman for help. Now read the following conversation between Tess and the Traffic Po"
+  },
+  {
+   "p": 54,
+   "title": "A Nation’s Strength",
+   "kind": "heading",
+   "size": 21.6,
+   "snippet": "Not gold, but only men, can make A people great and strong Men who for truth and honours sake Stand fast and suffer long. Brave men who work while others sleep Who dare while others fly They build a nations pillars deep And lift them to the"
+  },
+  {
+   "p": 55,
+   "title": "Project",
+   "kind": "activity",
+   "size": 15.7,
+   "snippet": "Visit a doctor/primary health centre/medical shop and collect the information about the common diseases given below and present it before the class."
+  },
+  {
+   "p": 56,
+   "title": "Wilma Rudolph",
+   "kind": "heading",
+   "size": 21.6,
+   "snippet": "Wilma Rudolph was born in a poor family in Tennessee. At the age of four, she had pneumonia with scarlet fever which left her paralyzed with polio. She had to wear a brace and the doctor said she would never put her foot on earth. But her"
+  },
+  {
+   "p": 57,
+   "title": "Golden Words",
+   "kind": "heading",
+   "size": 15.7,
+   "snippet": "A man who wants to do something will find a way; a man who doesnt, will find an excuse."
+  },
+  {
+   "p": 58,
+   "title": "An Adventure",
+   "kind": "heading",
+   "size": 21.6,
+   "snippet": "Look at the picture and discuss the questions that follow What do you see in the picture? Why do you think the girl was given the Bravery Award? Oral Discourse: Description - Describe/talk about the picture. Lets go, said Seema, or it will"
+  },
+  {
+   "p": 67,
+   "title": "The Naughty Boy",
+   "kind": "heading",
+   "size": 21.6,
+   "snippet": "And a naughty boy was he,"
+  },
+  {
+   "p": 68,
+   "title": "Project",
+   "kind": "activity",
+   "size": 15.7,
+   "snippet": "Collect an adventurous story and present it to the class. Display the story on"
+  },
+  {
+   "p": 69,
+   "title": "Tanaji Malusare",
+   "kind": "heading",
+   "size": 21.6,
+   "snippet": "This is a story from Maharashtra. A very inspiring story of a brave warrior.Tanaji Malusare was the name of the warrior. Perhaps no episode in Maratha history has moved the hearts of people as deeply as the death of Tanaji Malusare- the con"
+  },
+  {
+   "p": 71,
+   "title": "Plant a Tree",
+   "kind": "heading",
+   "size": 21.6,
+   "snippet": "Look at the picture and discuss the questions that follow What do you see in the picture? What do you like/dislike in it? What would happen if all the trees were cut down? How are trees helpful to everyone living on the earth?"
+  },
+  {
+   "p": 78,
+   "title": "Writing",
+   "kind": "heading",
+   "size": 15.7,
+   "snippet": "Read the following notice. This is to inform you that Green India Survey Group, Hyderabad have done a lot of work in raising awareness among the people living in Hyderabad about how all of us make our surroundings neat, clean and healthy. I"
+  },
+  {
+   "p": 78,
+   "title": "NOTICE",
+   "kind": "heading",
+   "size": 27.4,
+   "snippet": "This is to inform you that Green India Survey Group, Hyderabad have done a lot of work in raising awareness among the people living in Hyderabad about how all of us make our surroundings neat, clean and healthy. In order to make their effor"
+  },
+  {
+   "p": 78,
+   "title": "Govt. High School, Hyderabad",
+   "kind": "heading",
+   "size": 15.7,
+   "snippet": "This is to inform you that Green India Survey Group, Hyderabad have done a lot of work in raising awareness among the people living in Hyderabad about how all of us make our surroundings neat, clean and healthy. In order to make their effor"
+  },
+  {
+   "p": 78,
+   "title": "Green India Survey",
+   "kind": "heading",
+   "size": 15.7,
+   "snippet": "This is to inform you that Green India Survey Group, Hyderabad have done a lot of work in raising awareness among the people living in Hyderabad about how all of us make our surroundings neat, clean and healthy. In order to make their effor"
+  },
+  {
+   "p": 79,
+   "title": "Green India Survey Form",
+   "kind": "heading",
+   "size": 21.6,
+   "snippet": "Do you use plastic carry bags? Are you a member of Green Club? Do you organise NGC (National Green Corps) programme in your school? Do you observe the Earth Day in your school? Your local forest is very important to you, because it"
+  },
+  {
+   "p": 80,
+   "title": "The First Fruit",
+   "kind": "heading",
+   "size": 15.7,
+   "snippet": "One morning, a king went on horseback to the countryside. He came to a village and saw an old man in a field. The old man was digging the earth and planting mango saplings. He was working Good morning, my friend. Youre planting these saplin"
+  },
+  {
+   "p": 83,
+   "title": "If a Tree Could Talk",
+   "kind": "heading",
+   "size": 21.6,
+   "snippet": "If a tree could talk, what would it say? Dont chop me down, just walk away. If a river could talk, what would it say? Dont dump in trash, throw it away. If the air could talk, what would it say? The factories must learn to keep smoke away."
+  },
+  {
+   "p": 84,
+   "title": "Project",
+   "kind": "activity",
+   "size": 15.7,
+   "snippet": "Collect information about one from each type of plants/trees which give us shade, flowers, fruits and the medicines. Present it before the class."
+  },
+  {
+   "p": 85,
+   "title": "Children, Speak Up!",
+   "kind": "heading",
+   "size": 21.6,
+   "snippet": "This is an extract from a speech given by Severn Suzuki, a 13-year-old girl from Canada, on June 11, 1992, at the Earth Summit in Rio de Janeiro. Hello, Im Severn Suzuki, speaking for ECO, the Environmental Childrens Organisation. We are a"
+  },
+  {
+   "p": 87,
+   "title": "Rip Van Winkle",
+   "kind": "heading",
+   "size": 21.6,
+   "snippet": "Look at the picture and discuss the questions that follow Who do you think this old man is? What does the creeper around his leg suggest? What do his clothes convey? Oral Discourse:Description- Describe the person in the picture."
+  },
+  {
+   "p": 96,
+   "title": "Oral Activity",
+   "kind": "heading",
+   "size": 13.7,
+   "snippet": "Imagine you are a villager thinking about the sudden disappearance of Rip Van Winkle. Guess what may have happened to Rip and tell the members of your group using one of the following expressions As far as I knowI believe Lots of things mig"
+  },
+  {
+   "p": 97,
+   "title": "My Shadow",
+   "kind": "heading",
+   "size": 21.6,
+   "snippet": "I have a little shadow that goes in and out with me, And what can be the use of him is more than I can see. He is very, very like me from the heels up to the head; And I see him jump before me, when I jump into my bed. The funniest thing ab"
+  },
+  {
+   "p": 98,
+   "title": "Project",
+   "kind": "activity",
+   "size": 15.7,
+   "snippet": "In twenty years of time a lot of changes come in any village/town. Collect information in the table given below about these changes from your parents/ old people and write in the format given below. Then prepare a comparative"
+  },
+  {
+   "p": 99,
+   "title": "Gulliver’s Travels",
+   "kind": "heading",
+   "size": 19.6,
+   "snippet": "When a person tells the story of his life in his own words, it is called an autobiography. Gulliver, a sailor, was once caught in the land of Giants. This is how he describes his experience. On the 16th of June 1730 we discovered land. Our"
+  },
+  {
+   "p": 101,
+   "title": "P.T. Usha, the Golden Girl",
+   "kind": "heading",
+   "size": 21.6,
+   "snippet": "Look at the picture and discuss the questions that follow Which sport is shown in the picture? Which sport/game do you play? Why? What are the differences between the sports and games? Oral Discourse: Talk on - Why sports and games are impo"
+  },
+  {
+   "p": 109,
+   "title": "P.T. Usha - The Payyoli Express",
+   "kind": "heading",
+   "size": 17.6,
+   "snippet": "Brief Biographical Sketch"
+  },
+  {
+   "p": 111,
+   "title": "How sporty are you?",
+   "kind": "heading",
+   "size": 18.6,
+   "snippet": "How often do you play sports per week? What do you like to do on a Sunday afternoon? c. Play sports with friends How often do you watch sports on television? During the last Cricket World Cup. a. I watched some of the matches."
+  },
+  {
+   "p": 114,
+   "title": "Indian Cricket Team",
+   "kind": "heading",
+   "size": 21.6,
+   "snippet": "When the umpire puts the toss, When Gambhir hits a century, Bret Lee goes for a knee injury. When Sehwag hits the ball to the fence, When Taylors run out is taken To the third umpires decision, He loses his batting position. When India is i"
+  },
+  {
+   "p": 115,
+   "title": "Project",
+   "kind": "activity",
+   "size": 15.7,
+   "snippet": "Collect a detailed information about a game; measurment of the court, number of players, rules and regulations of the game (Volleyball, Badminton, Kabaddi, Kho Kho, Crickt, Hockey etc.) and present the report before the class."
+  },
+  {
+   "p": 115,
+   "title": "Ranji’s Wonderful Bat",
+   "kind": "heading",
+   "size": 21.6,
+   "snippet": "Hows that! shouted the wicket-keeper, holding the ball up in his gloves. Hows that! echoed the fielders. How? growled the fast bowler, glaring at the Out! said the umpire. And Suraj, the captain of the school team, was walking slowly"
+  },
+  {
+   "p": 119,
+   "title": "Half the Price",
+   "kind": "heading",
+   "size": 21.6,
+   "snippet": "Look at the picture and discuss the questions that follow Who do you think are the men at the gate? What does the man have in the basket? Why does the gatekeeper stop him at the gate? Why does the man with the basket want to go into the for"
+  },
+  {
+   "p": 127,
+   "title": "Word",
+   "kind": "heading",
+   "size": 14.7,
+   "snippet": "Words with the suffix, -ing (present participle) Read the following sentence from the text and notice the underlined word. I am getting two hundred lashes from him. The underlined word in the above paragraph is a present participle. It is f"
+  },
+  {
+   "p": 127,
+   "title": "Suffix",
+   "kind": "heading",
+   "size": 14.7,
+   "snippet": "Words with the suffix, -ing (present participle) Read the following sentence from the text and notice the underlined word. I am getting two hundred lashes from him. The underlined word in the above paragraph is a present participle. It is f"
+  },
+  {
+   "p": 127,
+   "title": "New word",
+   "kind": "heading",
+   "size": 14.7,
+   "snippet": "Words with the suffix, -ing (present participle) Read the following sentence from the text and notice the underlined word. I am getting two hundred lashes from him. The underlined word in the above paragraph is a present participle. It is f"
+  },
+  {
+   "p": 128,
+   "title": "Activity",
+   "kind": "activity",
+   "size": 11.8,
+   "snippet": "walks to the main road to board the school bus attends classes at school"
+  },
+  {
+   "p": 129,
+   "title": "III.The Present Continuous Tense",
+   "kind": "heading",
+   "size": 13.7,
+   "snippet": "Look at the underlined words in the following passage. It is 4 pm now. All the children are at play. Raju and his friends are playing Volleyball. Sindu is practising running. The Physical Director (PD) is giving instructions"
+  },
+  {
+   "p": 130,
+   "title": "Notice Board",
+   "kind": "heading",
+   "size": 15.7,
+   "snippet": "Does not wash your hands in plates.  Please paying the bill before you leave.  Saw the menu card before you order.  Be patient till the food are served.  Food from outside is no allowed here."
+  },
+  {
+   "p": 134,
+   "title": "Project",
+   "kind": "activity",
+   "size": 15.7,
+   "snippet": "Collect stories and pictures that reflect wit and humour. Present them before the class. Prepare a grid of such stories for display on the wall magazine. Use the grid and review one or two stories. Use the following format to prepare"
+  },
+  {
+   "p": 135,
+   "title": "The Sheik’s White Donkey",
+   "kind": "heading",
+   "size": 21.6,
+   "snippet": "I was travelling across the desert with Sheik Mahmoud Ibn Moosa and his caravan of ninety camels and nineteen men. The Sheik was a dignified old man with fierce dark eyes and a white beard. He rode a large white donkey, and his donkey was d"
+  },
+  {
+   "p": 138,
+   "title": "Appendix - I",
+   "kind": "heading",
+   "size": 18.0,
+   "snippet": "Once, a farmer and his wife lived in a village with their small son. They loved him very much. We must have a pet, the farmer said to his wife one day. When our son grows up, he will need a companion. This pet will be our sons companion. Hi"
+  },
+  {
+   "p": 138,
+   "title": "Texts for Listening",
+   "kind": "heading",
+   "size": 20.0,
+   "snippet": "Once, a farmer and his wife lived in a village with their small son. They loved him very much. We must have a pet, the farmer said to his wife one day. When our son grows up, he will need a companion. This pet will be our sons companion. Hi"
+  },
+  {
+   "p": 138,
+   "title": "The Friendly Mongoose",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Once, a farmer and his wife lived in a village with their small son. They loved him very much. We must have a pet, the farmer said to his wife one day. When our son grows up, he will need a companion. This pet will be our sons companion. Hi"
+  },
+  {
+   "p": 139,
+   "title": "Ramappa Temple",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Hi, Im Sambaiah. Im from Palampet, it is about 80 kilometers away from Warangal city. Have you ever heard about the Ramappa Temple? Its located in our village. This temple was built in 1213 A.D. by Racherla Rudra during the period of the"
+  },
+  {
+   "p": 139,
+   "title": "Glenn Cunningham",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Glenn Cunningham was a good runner. In races at school, he ran faster than his friends. I want to become the fastest runner in the world, Glenn told himself. One day, there was a big fire at Glenns school. He was burnt very badly. His legs"
+  },
+  {
+   "p": 140,
+   "title": "To Catch Some Thieves",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "One evening Ali was cycling home after a cricket match. It was getting dark and there was no moonlight. He was in a hurry to get home. He took the shortest way home and happened to pass by his uncles watch factory. There was a lorry outside"
+  },
+  {
+   "p": 141,
+   "title": "A Little Boy and a Kind Tree",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "There is a story about a kind tree and a little boy. The little boy played in the shade of the tree every day. The tree loved him very much. One day the boy sat at the foot of the tree. There were tears in his eyes. Why are you crying? aske"
+  },
+  {
+   "p": 141,
+   "title": "The Magic Spring",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Once in a small village near the mountains lived an old farmer and his wife. They had no children. They were very old. One morning the old farmer woke up early. He took his axe and went to the mountains. He wanted to cut some firewood. He c"
+  },
+  {
+   "p": 143,
+   "title": "The Olympic Champion and the Ducks",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "The Greeks started the Olympic Games on the plains of Olympia. Their last Olympic Games were held in 261 A.D. These games were started again in 1896 and are being held once in every four years. At the Olympic Games of 1928 in Amsterdam, Bob"
+  },
+  {
+   "p": 144,
+   "title": "The Clever Ramalinga",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Many years ago, there was a poet in the court of Vijayanagar. His name was Ramalinga. He was a very clever man. There are many stories about him. Here is one Ramalingas wife had a lot of jewels. She wore them in the day. At night she put"
+  },
+  {
+   "p": 145,
+   "title": "Appendix II",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "Our World through English Class VI has been prepared in accordance with the syllabus for a ten-year course in English as a second language. Teachers should act as facilitators and encourage children to do individual and group"
+  },
+  {
+   "p": 145,
+   "title": "About the Textbook and Assessment Procedures",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "Our World through English Class VI has been prepared in accordance with the syllabus for a ten-year course in English as a second language. Teachers should act as facilitators and encourage children to do individual and group"
+  },
+  {
+   "p": 147,
+   "title": "The Assessment",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Language learning is a continuous process. Assessment is not an activity distinct from learning. The Continuous and Comprehensive Assessment is proposed. CCE is an attempt to shift from rote-learning to constructing knowledge and applying"
+  },
+  {
+   "p": 148,
+   "title": "Summative Assessment",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "There will be a Summative Assessment after every term. The test is for 100 marks. Out of these, 20 marks are allotted for Formative assessment and 80 marks are allotted for The average marks of Formative 1 and 2 should be added to first Sum"
+  },
+  {
+   "p": 149,
+   "title": "Targeted discourses with indicators/ features",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Conversations:contains dialogues with ten to twelve exchanges - proper sequence of exchanges - sustaining the conversation with social norms - discourse markers (well, precisely, etc.) - dialogues apt to the context - appropriate cohesive d"
+  },
+  {
+   "p": 151,
+   "title": "CONSTITUTION OF INDIA",
+   "kind": "heading",
+   "size": 20.0,
+   "snippet": "Fundamental duties  It shall be the duty of every citizens of India (a) to abide by the Constitution and respect its ideals and institutions, the National Flag and (b) to cherish and follow the noble ideals which inspired our national strug"
+  },
+  {
+   "p": 151,
+   "title": "Fundamental Duties",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Fundamental duties  It shall be the duty of every citizens of India (a) to abide by the Constitution and respect its ideals and institutions, the National Flag and (b) to cherish and follow the noble ideals which inspired our national strug"
+  },
+  {
+   "p": 153,
+   "title": "General Service List - Common Words of English 701 to 1000 Words",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": ""
+  }
+ ]
+}

@@ -1,0 +1,134 @@
+/* Scene stage: a 16:9 "video frame" drawn with HTML + SVG. Sizes use container units (cqw) so
+   the lesson scales like the sample video; text multiplies by --st (the reader's size choice). */
+
+.scene-stage {
+  --sc-blue: #2b4a9a;
+  --sc-blue-soft: #dbe5ff;
+  --sc-cream: #fff8e7;
+  --sc-ink: #2d3142;
+  --sc-ink-soft: #4a5068;
+  --sc-orange: #ff8a3d;
+  --sc-green: #2f9e6e;
+  --sc-green-soft: #d8f3e6;
+  --sc-crust: #c96a1b;
+  --sc-dough: #ffe0a3;
+  --sc-red: #c0392b;
+  --sc-purple: #7a4fc4;
+  --sc-card: #ffffff;
+  container-type: inline-size;
+  position: relative;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  background: var(--sc-cream);
+  color: var(--sc-ink);
+  user-select: none;
+}
+
+/* ---- reveal animation shared by every template ---- */
+.sc-item {
+  opacity: 0;
+  transform: translateY(1.2cqw) scale(0.96);
+  transition:
+    opacity 0.45s ease,
+    transform 0.5s cubic-bezier(0.2, 0.9, 0.3, 1.25);
+}
+.sc-item[data-on="true"] {
+  opacity: 1;
+  transform: none;
+}
+.sc-svg-item {
+  opacity: 0;
+  transform-box: fill-box;
+  transform-origin: center;
+  transform: scale(0.85);
+  transition:
+    opacity 0.45s ease,
+    transform 0.5s cubic-bezier(0.2, 0.9, 0.3, 1.25);
+}
+.sc-svg-item[data-on="true"] {
+  opacity: 1;
+  transform: none;
+}
+.sc-grow {
+  transform-box: fill-box;
+  transform-origin: bottom;
+  transform: scaleY(0);
+  transition: transform 0.7s cubic-bezier(0.2, 0.9, 0.3, 1);
+}
+.sc-grow[data-on="true"] {
+  transform: scaleY(1);
+}
+.sc-draw {
+  stroke-dasharray: 1;
+  stroke-dashoffset: 1;
+  transition: stroke-dashoffset 0.9s ease;
+}
+.sc-draw[data-on="true"] {
+  stroke-dashoffset: 0;
+}
+
+@keyframes sc-bob {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-0.9cqw);
+  }
+}
+.sc-bob {
+  animation: sc-bob 2.4s ease-in-out infinite;
+}
+
+@keyframes sc-shake {
+  0%,
+  100% {
+    transform: translateX(0);
+  }
+  25% {
+    transform: translateX(-0.7cqw);
+  }
+  75% {
+    transform: translateX(0.7cqw);
+  }
+}
+.sc-shake {
+  animation: sc-shake 0.35s ease-in-out 2;
+}
+
+@keyframes sc-pulse-ring {
+  0% {
+    box-shadow: 0 0 0 0 rgb(47 158 110 / 0.5);
+  }
+  100% {
+    box-shadow: 0 0 0 1.4cqw rgb(47 158 110 / 0);
+  }
+}
+.sc-correct {
+  animation: sc-pulse-ring 0.9s ease-out 2;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .sc-item,
+  .sc-svg-item,
+  .sc-grow,
+  .sc-draw {
+    transition: opacity 0.2s ease;
+    transform: none;
+  }
+  .sc-grow {
+    transform: scaleY(1);
+  }
+  .sc-bob,
+  .sc-shake,
+  .sc-correct {
+    animation: none;
+  }
+}
+
+/* The stage is a lesson, not a document: keep it out of print and out of copy/paste. */
+@media print {
+  .scene-stage {
+    display: none;
+  }
+}

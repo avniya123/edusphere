@@ -1,0 +1,2338 @@
+{
+ "pages": 406,
+ "bodySize": 12.0,
+ "scriptOk": true,
+ "headings": [
+  {
+   "p": 2,
+   "title": "INSTRUCTIONS TO STUDENTS",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "sin theta,cos theta,tan theta symmetric difference in sets/symbol of triangle making 90 degree with a line a polynomial function in x absolute value of a real number one to one correspondence logical flow of a statement circumference of a c"
+  },
+  {
+   "p": 2,
+   "title": "We wish you all the best",
+   "kind": "heading",
+   "size": 13.0,
+   "snippet": "sin theta,cos theta,tan theta symmetric difference in sets/symbol of triangle making 90 degree with a line a polynomial function in x absolute value of a real number one to one correspondence logical flow of a statement circumference of a c"
+  },
+  {
+   "p": 2,
+   "title": "SIGNS AND SYMBOLS OF SCHOOL MATHEMATICS",
+   "kind": "heading",
+   "size": 13.0,
+   "snippet": ""
+  },
+  {
+   "p": 3,
+   "title": "Mathematics",
+   "kind": "heading",
+   "size": 25.0,
+   "snippet": "Executive Chief Organiser Director, Govt. Text Book Press, Hyderabad. Dr. Nannuru Upender Reddy, Prof. & Head, Curriculum & Text Book Department, Department of Mathematics and Statistics, HCU, Hyderabad Eminent Scholar in Mathematics,"
+  },
+  {
+   "p": 3,
+   "title": "Class-X",
+   "kind": "heading",
+   "size": 25.0,
+   "snippet": "Executive Chief Organiser Director, Govt. Text Book Press, Hyderabad. Dr. Nannuru Upender Reddy, Prof. & Head, Curriculum & Text Book Department, Department of Mathematics and Statistics, HCU, Hyderabad Eminent Scholar in Mathematics,"
+  },
+  {
+   "p": 3,
+   "title": "xtbook De",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Executive Chief Organiser Director, Govt. Text Book Press, Hyderabad. Dr. Nannuru Upender Reddy, Prof. & Head, Curriculum & Text Book Department, Department of Mathematics and Statistics, HCU, Hyderabad Eminent Scholar in Mathematics,"
+  },
+  {
+   "p": 3,
+   "title": "elopment & Pub",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Executive Chief Organiser Director, Govt. Text Book Press, Hyderabad. Dr. Nannuru Upender Reddy, Prof. & Head, Curriculum & Text Book Department, Department of Mathematics and Statistics, HCU, Hyderabad Eminent Scholar in Mathematics,"
+  },
+  {
+   "p": 3,
+   "title": "lishing Committee",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Executive Chief Organiser Director, Govt. Text Book Press, Hyderabad. Dr. Nannuru Upender Reddy, Prof. & Head, Curriculum & Text Book Department, Department of Mathematics and Statistics, HCU, Hyderabad Eminent Scholar in Mathematics,"
+  },
+  {
+   "p": 3,
+   "title": "xtbook Development & Pub",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Executive Chief Organiser Director, Govt. Text Book Press, Hyderabad. Dr. Nannuru Upender Reddy, Prof. & Head, Curriculum & Text Book Department, Department of Mathematics and Statistics, HCU, Hyderabad Eminent Scholar in Mathematics,"
+  },
+  {
+   "p": 3,
+   "title": "elopment & Publishing Committee",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Executive Chief Organiser Director, Govt. Text Book Press, Hyderabad. Dr. Nannuru Upender Reddy, Prof. & Head, Curriculum & Text Book Department, Department of Mathematics and Statistics, HCU, Hyderabad Eminent Scholar in Mathematics,"
+  },
+  {
+   "p": 3,
+   "title": "lishing Committee",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Executive Chief Organiser Director, Govt. Text Book Press, Hyderabad. Dr. Nannuru Upender Reddy, Prof. & Head, Curriculum & Text Book Department, Department of Mathematics and Statistics, HCU, Hyderabad Eminent Scholar in Mathematics,"
+  },
+  {
+   "p": 3,
+   "title": "Textbook De",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Executive Chief Organiser Director, Govt. Text Book Press, Hyderabad. Dr. Nannuru Upender Reddy, Prof. & Head, Curriculum & Text Book Department, Department of Mathematics and Statistics, HCU, Hyderabad Eminent Scholar in Mathematics,"
+  },
+  {
+   "p": 3,
+   "title": "xtbook De",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Executive Chief Organiser Director, Govt. Text Book Press, Hyderabad. Dr. Nannuru Upender Reddy, Prof. & Head, Curriculum & Text Book Department, Department of Mathematics and Statistics, HCU, Hyderabad Eminent Scholar in Mathematics,"
+  },
+  {
+   "p": 3,
+   "title": "elopment & Pub",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Executive Chief Organiser Director, Govt. Text Book Press, Hyderabad. Dr. Nannuru Upender Reddy, Prof. & Head, Curriculum & Text Book Department, Department of Mathematics and Statistics, HCU, Hyderabad Eminent Scholar in Mathematics,"
+  },
+  {
+   "p": 3,
+   "title": "lishing Committee",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Executive Chief Organiser Director, Govt. Text Book Press, Hyderabad. Dr. Nannuru Upender Reddy, Prof. & Head, Curriculum & Text Book Department, Department of Mathematics and Statistics, HCU, Hyderabad Eminent Scholar in Mathematics,"
+  },
+  {
+   "p": 3,
+   "title": "he Go",
+   "kind": "heading",
+   "size": 15.0,
+   "snippet": ""
+  },
+  {
+   "p": 3,
+   "title": "ernment of",
+   "kind": "heading",
+   "size": 15.0,
+   "snippet": ""
+  },
+  {
+   "p": 3,
+   "title": "elang",
+   "kind": "heading",
+   "size": 15.0,
+   "snippet": ""
+  },
+  {
+   "p": 3,
+   "title": "ana, Hy",
+   "kind": "heading",
+   "size": 15.0,
+   "snippet": ""
+  },
+  {
+   "p": 3,
+   "title": "he Government of",
+   "kind": "heading",
+   "size": 15.0,
+   "snippet": ""
+  },
+  {
+   "p": 3,
+   "title": "ernment of T",
+   "kind": "heading",
+   "size": 15.0,
+   "snippet": ""
+  },
+  {
+   "p": 3,
+   "title": "Telang",
+   "kind": "heading",
+   "size": 15.0,
+   "snippet": ""
+  },
+  {
+   "p": 3,
+   "title": "elangana, Hy",
+   "kind": "heading",
+   "size": 15.0,
+   "snippet": ""
+  },
+  {
+   "p": 3,
+   "title": "ana, Hyder",
+   "kind": "heading",
+   "size": 15.0,
+   "snippet": ""
+  },
+  {
+   "p": 3,
+   "title": "derabad",
+   "kind": "heading",
+   "size": 15.0,
+   "snippet": ""
+  },
+  {
+   "p": 3,
+   "title": "The Go",
+   "kind": "heading",
+   "size": 15.0,
+   "snippet": ""
+  },
+  {
+   "p": 3,
+   "title": "he Go",
+   "kind": "heading",
+   "size": 15.0,
+   "snippet": ""
+  },
+  {
+   "p": 3,
+   "title": "ernment of",
+   "kind": "heading",
+   "size": 15.0,
+   "snippet": ""
+  },
+  {
+   "p": 3,
+   "title": "elang",
+   "kind": "heading",
+   "size": 15.0,
+   "snippet": ""
+  },
+  {
+   "p": 3,
+   "title": "ana, Hy",
+   "kind": "heading",
+   "size": 15.0,
+   "snippet": ""
+  },
+  {
+   "p": 5,
+   "title": "xt Book De",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Sri Tata Venkata Rama Kumar Sri Gottumukkala V.B.S.N. Raju H.M., ZPHS Mulumudi, SPS Nellore SA, Mpl. High School, Kaspa, Vizianagaram. PGT. APTWRS Chandrashekarapuram, SPS Nellore SA,GHS Vijayanagar Colony, Hyderabad. Sri Peddada D.L.Ganapa"
+  },
+  {
+   "p": 5,
+   "title": "elopment Committee",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Sri Tata Venkata Rama Kumar Sri Gottumukkala V.B.S.N. Raju H.M., ZPHS Mulumudi, SPS Nellore SA, Mpl. High School, Kaspa, Vizianagaram. PGT. APTWRS Chandrashekarapuram, SPS Nellore SA,GHS Vijayanagar Colony, Hyderabad. Sri Peddada D.L.Ganapa"
+  },
+  {
+   "p": 5,
+   "title": "xt Book Development Committee",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Sri Tata Venkata Rama Kumar Sri Gottumukkala V.B.S.N. Raju H.M., ZPHS Mulumudi, SPS Nellore SA, Mpl. High School, Kaspa, Vizianagaram. PGT. APTWRS Chandrashekarapuram, SPS Nellore SA,GHS Vijayanagar Colony, Hyderabad. Sri Peddada D.L.Ganapa"
+  },
+  {
+   "p": 5,
+   "title": "elopment Committee",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Sri Tata Venkata Rama Kumar Sri Gottumukkala V.B.S.N. Raju H.M., ZPHS Mulumudi, SPS Nellore SA, Mpl. High School, Kaspa, Vizianagaram. PGT. APTWRS Chandrashekarapuram, SPS Nellore SA,GHS Vijayanagar Colony, Hyderabad. Sri Peddada D.L.Ganapa"
+  },
+  {
+   "p": 5,
+   "title": "Text Book De",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Sri Tata Venkata Rama Kumar Sri Gottumukkala V.B.S.N. Raju H.M., ZPHS Mulumudi, SPS Nellore SA, Mpl. High School, Kaspa, Vizianagaram. PGT. APTWRS Chandrashekarapuram, SPS Nellore SA,GHS Vijayanagar Colony, Hyderabad. Sri Peddada D.L.Ganapa"
+  },
+  {
+   "p": 5,
+   "title": "xt Book De",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Sri Tata Venkata Rama Kumar Sri Gottumukkala V.B.S.N. Raju H.M., ZPHS Mulumudi, SPS Nellore SA, Mpl. High School, Kaspa, Vizianagaram. PGT. APTWRS Chandrashekarapuram, SPS Nellore SA,GHS Vijayanagar Colony, Hyderabad. Sri Peddada D.L.Ganapa"
+  },
+  {
+   "p": 5,
+   "title": "elopment Committee",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Sri Tata Venkata Rama Kumar Sri Gottumukkala V.B.S.N. Raju H.M., ZPHS Mulumudi, SPS Nellore SA, Mpl. High School, Kaspa, Vizianagaram. PGT. APTWRS Chandrashekarapuram, SPS Nellore SA,GHS Vijayanagar Colony, Hyderabad. Sri Peddada D.L.Ganapa"
+  },
+  {
+   "p": 6,
+   "title": "Foreword",
+   "kind": "heading",
+   "size": 25.0,
+   "snippet": "Education is a process of human enlightenment and empowerment. Recognizing the enormous potential of education, all progressive societies have committed themselves to the Universalization of Elementary Education with a strong determination"
+  },
+  {
+   "p": 7,
+   "title": "Preface",
+   "kind": "heading",
+   "size": 25.0,
+   "snippet": "With this Mathematics book, children would have completed the three years of learning in the elementary classes and one year of secondary class. We hope that Mathematics learning continues for all children in class X also however, there may"
+  },
+  {
+   "p": 9,
+   "title": "Mathematics",
+   "kind": "heading",
+   "size": 25.0,
+   "snippet": "Pair of Linear Equations in Tangents and Secants to a Circle Applications of Trigonometry AppendixMathematical Modelling"
+  },
+  {
+   "p": 9,
+   "title": "Class-X",
+   "kind": "heading",
+   "size": 25.0,
+   "snippet": "Pair of Linear Equations in Tangents and Secants to a Circle Applications of Trigonometry AppendixMathematical Modelling"
+  },
+  {
+   "p": 10,
+   "title": "NATION",
+   "kind": "heading",
+   "size": 18.2,
+   "snippet": ""
+  },
+  {
+   "p": 10,
+   "title": "ANTHEM",
+   "kind": "heading",
+   "size": 18.2,
+   "snippet": ""
+  },
+  {
+   "p": 10,
+   "title": "UR N",
+   "kind": "heading",
+   "size": 18.2,
+   "snippet": ""
+  },
+  {
+   "p": 10,
+   "title": "AL A",
+   "kind": "heading",
+   "size": 18.2,
+   "snippet": ""
+  },
+  {
+   "p": 10,
+   "title": "TION",
+   "kind": "heading",
+   "size": 18.2,
+   "snippet": ""
+  },
+  {
+   "p": 10,
+   "title": "NTHEM",
+   "kind": "heading",
+   "size": 18.2,
+   "snippet": ""
+  },
+  {
+   "p": 10,
+   "title": "TIONAL",
+   "kind": "heading",
+   "size": 18.2,
+   "snippet": ""
+  },
+  {
+   "p": 10,
+   "title": "NTHEM",
+   "kind": "heading",
+   "size": 18.2,
+   "snippet": ""
+  },
+  {
+   "p": 10,
+   "title": "TION",
+   "kind": "heading",
+   "size": 18.2,
+   "snippet": ""
+  },
+  {
+   "p": 10,
+   "title": "NTHEM",
+   "kind": "heading",
+   "size": 18.2,
+   "snippet": ""
+  },
+  {
+   "p": 10,
+   "title": "Rabindranath Tagore",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": ""
+  },
+  {
+   "p": 10,
+   "title": "PLEDGE",
+   "kind": "heading",
+   "size": 17.5,
+   "snippet": ""
+  },
+  {
+   "p": 10,
+   "title": "LEDGE",
+   "kind": "heading",
+   "size": 17.5,
+   "snippet": ""
+  },
+  {
+   "p": 10,
+   "title": "Pydimarri Venkata Subba Rao",
+   "kind": "heading",
+   "size": 13.0,
+   "snippet": ""
+  },
+  {
+   "p": 11,
+   "title": "Real Numbers",
+   "kind": "heading",
+   "size": 29.9,
+   "snippet": "\"God made the integers. All else is the work of man\"  Leopold Kronecker. Life is full of numbers. Imagine the moment you were born. Your parents probably noted the time you were born, your weight, your length and the most important thing: c"
+  },
+  {
+   "p": 11,
+   "title": "1.1 INTRODUCTION",
+   "kind": "heading",
+   "size": 9.1,
+   "snippet": "\"God made the integers. All else is the work of man\"  Leopold Kronecker. Life is full of numbers. Imagine the moment you were born. Your parents probably noted the time you were born, your weight, your length and the most important thing: c"
+  },
+  {
+   "p": 13,
+   "title": "Real Numbers",
+   "kind": "heading",
+   "size": 18.0,
+   "snippet": "Find q and r for the following pairs of positive integers a and b, satisfying a = bq + r. In questions of above \"DO THIS\", what is the nature of q and r? Theorem-1.1 : (Division Algorithm) : Given positive integers a and b, there exist uniq"
+  },
+  {
+   "p": 13,
+   "title": "ACTIVITY",
+   "kind": "activity",
+   "size": 13.9,
+   "snippet": "Take two paper strips of equal width and having lengths 60 cm, and 100 cm. Our task is to find the maximum length of a strip which can measure both the strips completely Take 60 cm strip and measure the 100 cm strip with it. Cut off the lef"
+  },
+  {
+   "p": 15,
+   "title": "Real Numbers",
+   "kind": "heading",
+   "size": 18.0,
+   "snippet": "Can you find the HCF of 1.2 and 0.12 by using Euclid division algorithm? Justify your Euclid's algorithm is useful for calculating the HCF of very large numbers, and it was one of the earliest examples of an algorithm that a computer had be"
+  },
+  {
+   "p": 16,
+   "title": "1.2 THE FUNDAMENTALTHEOREMOF ARITHMETIC",
+   "kind": "heading",
+   "size": 9.1,
+   "snippet": "We know from division algorithm that for given positive integers a and b there exist unique pair of whole numbers q and r satifying If r = 0, then what is the relationship between a, b and q in a = bq + r ? From the above discussion you mig"
+  },
+  {
+   "p": 17,
+   "title": "Real Numbers",
+   "kind": "heading",
+   "size": 18.0,
+   "snippet": "Let us take any collection of prime numbers, say 2, 3, 7, 11 and 23. If we multiply some or all of these numbers, allowing them to repeat as many times as we wish, we can produce infinitely many large positive integers. Let us observe a few"
+  },
+  {
+   "p": 19,
+   "title": "1.2.1 RATIONALNUMBERSANDTHEIRDECIMALEXPANSIONS",
+   "kind": "heading",
+   "size": 8.4,
+   "snippet": "In the previous classes, we have discussed some properties of integers. How can you find the preceding or the succeeding integers for a given integer? You might have recalled that the difference between an integer and its preceding or succe"
+  },
+  {
+   "p": 21,
+   "title": "Real Numbers",
+   "kind": "heading",
+   "size": 18.0,
+   "snippet": "We can state our result formally as below Theorem-1.3 : Let x be a rational number whose decimal form terminates. Then x can be expressed in the form of q, where p and q are coprime, and the prime factorization of q is of the form 2n5m, whe"
+  },
+  {
+   "p": 22,
+   "title": "1.2.2 NON-TERMINATING, RECURRINGDECIMALSINRATIONAL",
+   "kind": "heading",
+   "size": 8.4,
+   "snippet": "Let us now consider rational numbers whose decimal expansions are non-terminating and recurring. Let us look at the decimal form of 1 7= 0.1428571428571 ..... which is a non-terminating and recurring decimal number. Notice that the block of"
+  },
+  {
+   "p": 23,
+   "title": "Real Numbers",
+   "kind": "heading",
+   "size": 18.0,
+   "snippet": "Example-5. Using the above theorems, without actual division, state whether decimal form of the following rational numbers are terminating or non-terminating, repeating decimals. has a terminating decimal form. has a terminating decimal for"
+  },
+  {
+   "p": 24,
+   "title": "1.3 IRRATIONALNUMBERS",
+   "kind": "heading",
+   "size": 9.1,
+   "snippet": "In class IX, you were introduced irrational numbers and some of their properties. You studied about their existence and how the rationals and the irrationals together made up the real numbers. You even studied how to locate irrationals on t"
+  },
+  {
+   "p": 25,
+   "title": "Real Numbers",
+   "kind": "heading",
+   "size": 18.0,
+   "snippet": "Verify the theorem proved above for p= 2, p=3, p = 5 and p=7 for a2 = 1, 4, 9, 25, 36, Now, we prove that 2 is irrational. We will use a method called proof by contradiction. Example 7. Show that 2 is irrational. Solution : Let us assume th"
+  },
+  {
+   "p": 37,
+   "title": "Suggested Projects",
+   "kind": "heading",
+   "size": 13.9,
+   "snippet": "Find the H.C.F by Euclid Algorithm by using colour ribbon or grid paper. Division Algorithm: Given positive integers a and b, there exist whole numbers q and r satisfying a = bq + r, 0 < r < b. The Fundamental Theorem of Arithmetic states t"
+  },
+  {
+   "p": 38,
+   "title": "Sets",
+   "kind": "heading",
+   "size": 29.9,
+   "snippet": "When you are asked to describe a person, how would you do it? Let us see some examples. Ramanujan was a mathematican, interested in number theory. Dasarathi was a telugu poet and also a freedom fighter. Albert Einstein was a physicist who p"
+  },
+  {
+   "p": 38,
+   "title": "2.1 INTRODUCTION",
+   "kind": "heading",
+   "size": 9.1,
+   "snippet": "When you are asked to describe a person, how would you do it? Let us see some examples. Ramanujan was a mathematican, interested in number theory. Dasarathi was a telugu poet and also a freedom fighter. Albert Einstein was a physicist who p"
+  },
+  {
+   "p": 40,
+   "title": "2.2.1 ROSTERFORMAND SETBUILDERFORM",
+   "kind": "heading",
+   "size": 13.0,
+   "snippet": "It is difficult to express a set in a long sentence. Therefore, sets are generally denoted by capital letters of English alphabet A, B, C..... For example, M is the set of molars of our teeth. We can write this set as M={first molar, second"
+  },
+  {
+   "p": 41,
+   "title": "Sets",
+   "kind": "heading",
+   "size": 18.0,
+   "snippet": "Some numbers are given below. Decide which number sets they belong to and do not belong to and express using correct symbols. Can you write the set of rational numbers in roster form? You might have concluded that like natural numbers or in"
+  },
+  {
+   "p": 44,
+   "title": "2.3 EMPTY SET",
+   "kind": "heading",
+   "size": 13.0,
+   "snippet": "Let us consider the following examples of sets A = {x : x is a natural number smaller than 1} D = {x : x is an odd number divisible by 2} How many elements are there in sets A and D? We find that there is no natural number which is smaller"
+  },
+  {
+   "p": 45,
+   "title": "Sets",
+   "kind": "heading",
+   "size": 18.0,
+   "snippet": "Which of the following sets are empty sets? Justify your answer. A = {x : x2 = 4 and 3x = 9}. The set of all triangles in a plane having the sum of their three angles less Consider the teeth set that we had discussed in the begining"
+  },
+  {
+   "p": 45,
+   "title": "2.4 UNIVERSAL SET",
+   "kind": "heading",
+   "size": 9.1,
+   "snippet": "Consider the teeth set that we had discussed in the begining of the chapter. You had classified the whole teeth set into four smaller sets namely incisors, canines, premolars and molars. But, are teeth in the set of molars also members of t"
+  },
+  {
+   "p": 46,
+   "title": "2.4.1 SUBSET",
+   "kind": "heading",
+   "size": 13.0,
+   "snippet": "Consider a set from A = {1,2,3}. How many sets can you form by taking as many elements Now, {1},{2},{3},{1,2},{2,3},{1,3} and {1,2,3} are the sets you can form. Can you form any other sets? These sets are called subsets of A. If we want to"
+  },
+  {
+   "p": 47,
+   "title": "Sets",
+   "kind": "heading",
+   "size": 18.0,
+   "snippet": "Consider the set of vowels, V = {a, e, i, o, u}. Also consider the set A, of all letters in the English alphabet. A = {a, b, c, d, .., z}. We can see that every element of set V is also an element A. But there are elements of A which are no"
+  },
+  {
+   "p": 48,
+   "title": "2.5 VENNDIAGRAMS",
+   "kind": "heading",
+   "size": 9.1,
+   "snippet": "We have already seen different ways of representing sets using diagrams. Let us learn about Venn-Euler diagram or simply Venn-diagram. It is one of the ways of representing the relationships between sets. These diagrams consist of rectangle"
+  },
+  {
+   "p": 48,
+   "title": "2.6 BASIC OPERATIONSON SETS",
+   "kind": "heading",
+   "size": 9.1,
+   "snippet": "We know that arithmetics has operations of addition, subtraction, multiplication and division on numbers. Similarly, we define the operation of union, intersection and difference of sets. Let us consider m , the set of all students in your"
+  },
+  {
+   "p": 48,
+   "title": "2.6.1 UNIONOF SETS",
+   "kind": "heading",
+   "size": 12.0,
+   "snippet": "Let us consider m , the set of all students in your school. SupposeA is the set of students in your class who were absent on Tuesday and B is the set of students who were absent on Wednesday. Then, Let A = {Roja, Ramu, Ravi} and"
+  },
+  {
+   "p": 49,
+   "title": "Sets",
+   "kind": "heading",
+   "size": 18.0,
+   "snippet": "Here, the set K is the called the union of sets A and B. The union of A and B is the set which consists of all the elements of A or B. The symbol  is used to denote the union. Symbolically, we write A  B and usually read as A union B."
+  },
+  {
+   "p": 49,
+   "title": "2.6.2 INTERSECTIONOF SETS",
+   "kind": "heading",
+   "size": 8.4,
+   "snippet": "Let us again consider the example of students who were absent. Now let us find the set L that represents the students who were absent on both Tuesday and Wednesday. We find that Here, the set L is called the intersection of sets A and B."
+  },
+  {
+   "p": 51,
+   "title": "Sets",
+   "kind": "heading",
+   "size": 18.0,
+   "snippet": "The intersection of any two disjoint sets is a null set. Justify your answer. Suppose A is the set of all odd numbers less than 10 and B is the set of prime numbers less than 10. If we consider the set of odd numbers less than 10 which are"
+  },
+  {
+   "p": 51,
+   "title": "2.6.3 DIFFERENCEOF SETS",
+   "kind": "heading",
+   "size": 8.4,
+   "snippet": "Suppose A is the set of all odd numbers less than 10 and B is the set of prime numbers less than 10. If we consider the set of odd numbers less than 10 which are not prime, then the elements in the set belong to set A, but not to the set B."
+  },
+  {
+   "p": 53,
+   "title": "Sets",
+   "kind": "heading",
+   "size": 18.0,
+   "snippet": "Consider the following sets. A = {Sachin, Dravid, Kohli} B = {Dravid, Sachin, Dhoni} C = {Kohli, Dravid, Sachin} What do you observe in the above three sets A, B and C? All the players that are in A are in C. Also, all the players that are"
+  },
+  {
+   "p": 53,
+   "title": "2.7 EQUAL SETS",
+   "kind": "heading",
+   "size": 12.0,
+   "snippet": "Consider the following sets. A = {Sachin, Dravid, Kohli} B = {Dravid, Sachin, Dhoni} C = {Kohli, Dravid, Sachin} What do you observe in the above three sets A, B and C? All the players that are in A are in C. Also, all the players that are"
+  },
+  {
+   "p": 55,
+   "title": "Sets",
+   "kind": "heading",
+   "size": 18.0,
+   "snippet": "Consider the following sets and fill up the blanks with = or  so as to make the statement B = {The first three natural numbers} F = {set of vowels in English Alphabet} In each of the following, state whether A = B or not. B = {x : x is a po"
+  },
+  {
+   "p": 59,
+   "title": "Suggested Projects",
+   "kind": "heading",
+   "size": 13.9,
+   "snippet": "Conduct a survey in your classroom. Ask your classmates whether they like circket or badminton (or choose any other two games). How many are interested in game1/ newspaper1/ TV channel1? How many are interested in game2/ newspaper2/ TV chan"
+  },
+  {
+   "p": 61,
+   "title": "Polynomials",
+   "kind": "heading",
+   "size": 29.9,
+   "snippet": "We have already learnt about Polynomials in class IX. We will do some more work with them. Let us observe the following two situations. A flower bed in a garden is in the shape of a triangle. The longest side is 3 times the"
+  },
+  {
+   "p": 61,
+   "title": "3.1 INTRODUCTION",
+   "kind": "heading",
+   "size": 9.1,
+   "snippet": "We have already learnt about Polynomials in class IX. We will do some more work with them. Let us observe the following two situations. A flower bed in a garden is in the shape of a triangle. The longest side is 3 times the"
+  },
+  {
+   "p": 61,
+   "title": "2 x2",
+   "kind": "heading",
+   "size": 13.9,
+   "snippet": "As we know, the perimeter, 5P + 2 of the triangle and the area 2x2 of the rectangle are in the form of polynomials of different degrees."
+  },
+  {
+   "p": 62,
+   "title": "3.2 WHATARE POLYNOMIALS?",
+   "kind": "heading",
+   "size": 9.1,
+   "snippet": "A polynomial in x is an expression containing the sum of a finite number of terms of the form axn for a real number a, where a z 0 and a whole number n. State which of the following are polynomials and which are not? Give reasons."
+  },
+  {
+   "p": 62,
+   "title": "3.2.1 DEGREEOFA POLYNOMIAL",
+   "kind": "heading",
+   "size": 8.4,
+   "snippet": "Recall that if p(x) is a polynomial in x, the highest power of x in p(x) is called the degree of the polynomial p(x). For example, 3x + 5 is a polynomial in the variable x. It is a polynomial of degree 1 and is called a linear polynomial. 5"
+  },
+  {
+   "p": 63,
+   "title": "Polynomials",
+   "kind": "heading",
+   "size": 18.0,
+   "snippet": "We can write a polynomial in a variable x of a degree n where n isany whole number. p(x) = a0xn + a1xn-1 + a2xn-2 + .. + an-1x +an is a polynomial of nth degree invariable x, where a0, a1, a2.. an-1, an are real coefficients of x and a0z0"
+  },
+  {
+   "p": 63,
+   "title": "3.2.2 VALUEOFA POLYNOMIAL",
+   "kind": "heading",
+   "size": 8.4,
+   "snippet": "Now, consider the polynomial p(x) = x2  2x  3. What is the value of the polynomial at any value of x? For example, what is its value at x = 1? Substituting x = 1, in the polynomial, we get p(1) = (1)2  2(1)  3 = 4. The value  4, is obtained"
+  },
+  {
+   "p": 63,
+   "title": "3.2.3 ZEROESOFA POLYNOMIAL",
+   "kind": "heading",
+   "size": 8.4,
+   "snippet": "What are the values ofp(x) = x2  2x  3 at x = 3, 1 and 2? p(3) = (3)2  2(3)  3 = 9  6  3 = 0 p(-1) = (1)2  2(1)  3 = 1 + 2  3 = 0 p(2) = (2)2  2(2)  3 = 4  4  3 = 3"
+  },
+  {
+   "p": 64,
+   "title": "3.3 WORKINGWITH POLYNOMIALS",
+   "kind": "heading",
+   "size": 9.1,
+   "snippet": "You have already learnt how to find the zeroes of a linear polynomial. For example, if k is a zero of p(x) = 2x + 5, then p(k) =0 gives 2k +5 = 0 ?k ="
+  },
+  {
+   "p": 65,
+   "title": "Polynomials",
+   "kind": "heading",
+   "size": 18.0,
+   "snippet": "In general, if k is a zero of p(x) = ax+b (a z 0), then p(k) = ak + b = 0, , or the zero of the linear polynomial ax + b is Thus, the zero of a linear polynomial is related to its coefficients, including the constant term. 3.4 GEOMETRICAL M"
+  },
+  {
+   "p": 65,
+   "title": "3.4 GEOMETRICAL MEANINGOFTHE ZEROESOFA POLYNOMIAL",
+   "kind": "heading",
+   "size": 9.1,
+   "snippet": "You know that a real number k is a zero of the polynomial p(x) if p(k) = 0. Let us see the graphical representations of linear and quadratic polynomials and the geometrical meaning of 3.4.1. GRAPHICALREPRESENTATIONOFALINEARPOLYNOMIAL"
+  },
+  {
+   "p": 65,
+   "title": "3.4.1. GRAPHICALREPRESENTATIONOFALINEARPOLYNOMIAL",
+   "kind": "heading",
+   "size": 8.4,
+   "snippet": "Consider first a linear polynomial ax + b (a z 0). You have studied in Class-IX that the graph of y = ax + b is a straight line. For example, the graph of y = 2x + 3 is a straight line intersecting the Y-axis at (0, 3) and it also passes th"
+  },
+  {
+   "p": 66,
+   "title": "3.4.2. GRAPHICAL REPRESENTATIONOFA QUADRATIC POLYNOMIAL",
+   "kind": "heading",
+   "size": 8.4,
+   "snippet": "Now, let us look for the geometrical meaning of a zero of a quadratic polynomial. Consider the quadratic polynomial x2  3x  4. Let us see how the graph of y = x2  3x  4 looks like. Let us list a few values of y = x2  3x  4 corresponding to"
+  },
+  {
+   "p": 67,
+   "title": "Polynomials",
+   "kind": "heading",
+   "size": 18.0,
+   "snippet": "From the table, we observe that -1 and 4 are zeroes of the quadratic polynomial. From the graph, we see that -1 and 4 are also x- coordinates of points of intersection of the parabola with the X-axis. Zeroes of the quadratic polynomial x2"
+  },
+  {
+   "p": 70,
+   "title": "3.4.3 GEOMETRICAL MEANINGOF ZEROESOFA CUBIC POLYNOMIAL",
+   "kind": "heading",
+   "size": 8.4,
+   "snippet": "What do you expect the geometrical meaning of the zeroes of a cubic polynomial to be? Let us find out. Consider the cubic polynomial x3  4x. To see how the graph of y = x3  4x looks like, let us list a few values of y corresponding to a few"
+  },
+  {
+   "p": 71,
+   "title": "Polynomials",
+   "kind": "heading",
+   "size": 18.0,
+   "snippet": "In y = x3, you can see that 0 (zero) is the x-coordinate of the only point where the graph of y = x3 intersects the X-axis. So, the polynomial has only one zero. Similarly, 0 and 1 are the x-coordinates of the only points where the graph of"
+  },
+  {
+   "p": 75,
+   "title": "3.5 RELATIONSHIPBETWEEN ZEROESAND COEFFICIENTSOFA POLYNOMIAL",
+   "kind": "heading",
+   "size": 9.1,
+   "snippet": "You have already seen that the zero of a linear polynomial ax + b is  b of higher degree polynomials also related to their coefficients? Think about this and discuss with friends. We will now try to explore the relationship between zeroes a"
+  },
+  {
+   "p": 77,
+   "title": "Polynomials",
+   "kind": "heading",
+   "size": 18.0,
+   "snippet": "Example-3. Find the zeroes of the quadratic polynomial x2 + 7x + 10 and verify the relationship between the zeroes and the coefficients. x2 + 7x + 10 = (x + 2) (x + 5) So, the value of x2 + 7x + 10 is zero when x + 2 = 0 or x + 5 = 0,"
+  },
+  {
+   "p": 79,
+   "title": "3.6 CUBIC POLYNOMIALS",
+   "kind": "heading",
+   "size": 9.1,
+   "snippet": "Let us now look at cubic polynomials. Do you think similar relation holds between the zeroes of a cubic polynomial and its coefficients as well? Let us consider p(x) = 2x3 5x214x + 8. We see that p(x) = 0 for x = 4, 2, 1 Since p(x) can have"
+  },
+  {
+   "p": 81,
+   "title": "Polynomials",
+   "kind": "heading",
+   "size": 18.0,
+   "snippet": "Find the zeroes of the following quadratic polynomials and verify the relationship between the zeroes and the coefficients. Find the quadratic polynomial in each case with the given numbers as the sum and product of its zeroes respectively."
+  },
+  {
+   "p": 81,
+   "title": "3.7 DIVISION ALGORITHMFOR POLYNOMIALS",
+   "kind": "heading",
+   "size": 9.1,
+   "snippet": "You know that a cubic polynomial has at most three zeroes. However, if you are given only one zero, can you find the other two? For example, let us consider the cubic polynomial x3 + 3x2  x  3. If one of its zeroes is 1, then you know that"
+  },
+  {
+   "p": 83,
+   "title": "Polynomials",
+   "kind": "heading",
+   "size": 18.0,
+   "snippet": "We are applying here an algorithm called division algorithm. If p(x) and g(x) are any two polynomials with g(x) z0, then we can find polynomials p(x) = g(x)  q(x) + r(x), where either r(x) = 0 or degree of r(x) < degree of g(x)if r(x)z 0"
+  },
+  {
+   "p": 86,
+   "title": "Suggested Projects",
+   "kind": "heading",
+   "size": 13.9,
+   "snippet": "Quadratic polynomial - Zeroes of the polynomial - geometrical meaning/ graphs. Draw graphs for quadratic polynomial ax2 + bx + c for various conditions. and comment on the graphs Polynomials of degrees 1, 2 and 3 are called linear, quadrati"
+  },
+  {
+   "p": 87,
+   "title": "Pair of Linear Equations in Two Variables",
+   "kind": "heading",
+   "size": 29.9,
+   "snippet": "One day, Siri went to a book shop with her father and bought 3 notebooks and 2 pens. Her father paid `80 for them. Her friend Laxmi liked the notebooks and pens. So, she too bought 4 notebooks and 3 pens of the same kind for `110. Now her c"
+  },
+  {
+   "p": 87,
+   "title": "4.1 INTRODUCTION",
+   "kind": "heading",
+   "size": 9.1,
+   "snippet": "One day, Siri went to a book shop with her father and bought 3 notebooks and 2 pens. Her father paid `80 for them. Her friend Laxmi liked the notebooks and pens. So, she too bought 4 notebooks and 3 pens of the same kind for `110. Now her c"
+  },
+  {
+   "p": 87,
+   "title": "4.1.1 HOW DO WE FIND UNKNOWN QUANTITIES?",
+   "kind": "heading",
+   "size": 8.4,
+   "snippet": "In the introduction, Siri bought 3 notebooks and 2 pens for `80. How can we find the cost of a notebook or the cost of a pen? Rubina and Joseph tried to guess. Rubina said that price of each notebook could be `25. Then three notebooks would"
+  },
+  {
+   "p": 88,
+   "title": "4.1.2 USING BOTH EQUATIONS TOGETHER",
+   "kind": "heading",
+   "size": 8.4,
+   "snippet": "Laxmi also bought the same types of notebooks and pens as Siri. She paid `110 for 4 So, we have two situations which can be represented as follows Cost of 3 notebooks + 2 pens = `80. Cost of 4 notebooks + 3 pens = `110. Does this help us fi"
+  },
+  {
+   "p": 89,
+   "title": "Pair of Linear Equations in Two Variables",
+   "kind": "heading",
+   "size": 18.0,
+   "snippet": "Step-2 : Increase (or decrease) the quantities in proportion to make one of the quantities equal in both situations. Here, we make the number of pens equal. In Step 2, we observe a simple proportional reasoning. Since, Siri bought 3 books a"
+  },
+  {
+   "p": 90,
+   "title": "4.2 SOLUTIONSOF PAIRSOF LINEAR EQUATIONSIN TWO VARIABLES",
+   "kind": "heading",
+   "size": 9.1,
+   "snippet": "In the introductory example of notebooks and pens, how many equations did we have? We had two equations or a pair of linear equations in two variables. What do we mean by the solution for a pair of linear equations? A pair of values of the"
+  },
+  {
+   "p": 90,
+   "title": "4.2.1 GRAPHICAL METHODOF FINDING SOLUTIONOFA PAIROF LINEAR EQUATIONS",
+   "kind": "heading",
+   "size": 8.4,
+   "snippet": "What will be the number of solutions for a pair of linear equations in two variables? Is the number of solutions infinite or unique or none? In an earlier section, we used the model method for solving the pair of linear equations."
+  },
+  {
+   "p": 91,
+   "title": "Pair of Linear Equations in Two Variables",
+   "kind": "heading",
+   "size": 18.0,
+   "snippet": "When two lines are drawn in the same plane, only one of the following three situations is The two lines may intersect at one point. The two lines may not intersect i.e., they are parallel. The two lines may be coincident. Let us write the e"
+  },
+  {
+   "p": 93,
+   "title": "4.2.3 RELATION BETWEEN COEFFICIENTSAND NATUREOF SYSTEMOF EQUATIONS",
+   "kind": "heading",
+   "size": 8.4,
+   "snippet": "Let a1, b1, c1 and a2, b2, c2 denote the coefficients of a given pair of linear equations in two variables. Then, let us write and compare the values of"
+  },
+  {
+   "p": 95,
+   "title": "Pair of Linear Equations in Two Variables",
+   "kind": "heading",
+   "size": 18.0,
+   "snippet": "Example-2.Check whether the following pair of equations is consistent. 3x + 4y = 2 and 6x + 8y = 4. Verify by a graphical representation. , therefore, they are coincident lines. So, the pair of linear equations are consistent and dependent"
+  },
+  {
+   "p": 101,
+   "title": "4.3 ALGEBRAIC METHODSOF FINDINGTHE SOLUTIONSFORA PAIROF LINEAR",
+   "kind": "heading",
+   "size": 9.1,
+   "snippet": "We have learnt how to solve a pair of linear equations graphically. But, the graphical method is not convenient in all cases where the point representing the solution has no integral co-ordinates. For example, when the solution is of the fo"
+  },
+  {
+   "p": 101,
+   "title": "4.3.1 SUBSTITUTION METHOD",
+   "kind": "heading",
+   "size": 8.4,
+   "snippet": "This method is useful for solving a pair of linear equations in two variables where one variable can easily be written in terms of the other variable. To understand this method, let us Step-1 : In one of the equations, express one variable"
+  },
+  {
+   "p": 102,
+   "title": "4.3.2 ELIMINATION METHOD",
+   "kind": "heading",
+   "size": 8.4,
+   "snippet": "In this method, first we eliminate (remove) one of the two variables by equating its coefficients. This gives a single equation which can be solved to get the value of the other variable. To understand this method, let us consider it stepwi"
+  },
+  {
+   "p": 103,
+   "title": "Pair of Linear Equations in Two Variables",
+   "kind": "heading",
+   "size": 18.0,
+   "snippet": "Let us eliminate 'y' from the given equations. The coefficients of 'y' in the given equations are 2 and 3. L.C.M.of 2 and 3 is 6. So, multiply equation (1) by 3 and equation (2) by 2. Substitute x = 5, in equation (1) Therefore, the require"
+  },
+  {
+   "p": 107,
+   "title": "4.4 EQUATIONS REDUCIBLETOA PAIROF LINEAR EQUATIONSIN TWO",
+   "kind": "heading",
+   "size": 9.1,
+   "snippet": "Now we shall discuss the solution of pairs of equations which are not linear but can be reduced to linear form by making suitable substitutions. Let us see an example Example-12. Solve the following pair of equations. Solution : Observe the"
+  },
+  {
+   "p": 109,
+   "title": "Pair of Linear Equations in Two Variables",
+   "kind": "heading",
+   "size": 18.0,
+   "snippet": "The portion of work done by one woman in one day Let the time taken by one man to finish the work The portion of work done by one man in one day Now, 8 women and 12 men can finish the work in 10 days. So the portion of work done by 8 women"
+  },
+  {
+   "p": 114,
+   "title": "Suggested Projects",
+   "kind": "heading",
+   "size": 13.9,
+   "snippet": "Construct some pairs of linear equations from daily life situations and find solutions of the equations by using graphs. Two linear equations in the same two variables are called a pair of linear equations in two where a1, a2, b1, b2, c1, c"
+  },
+  {
+   "p": 115,
+   "title": "Quadratic Equations",
+   "kind": "heading",
+   "size": 29.9,
+   "snippet": "Sports committee of Dhannur High School wants to construct a Kho-Kho court of dimensions 29 m  16 m. This is to be laid in a rectangular plot of area 558 m2. They want to leave space of equal width all around the court for the spectators."
+  },
+  {
+   "p": 116,
+   "title": "5.2 QUADRATIC EQUATIONS",
+   "kind": "heading",
+   "size": 8.8,
+   "snippet": "A quadratic equation in the variable x is an equation of the form ax2 + bx + c = 0, where a, b, c are real numbers and a  0. For example, 2x2 + x- 300 = 0 is a quadratic equation, Similarly, 2x2- 3x + 1 = 0, 4x- 3x2 + 2 = 0 and 1 -x2 + 300"
+  },
+  {
+   "p": 117,
+   "title": "Quadratic Equations",
+   "kind": "heading",
+   "size": 18.0,
+   "snippet": "There are various situations described by quadratic functions. Some of them are When a rocket is fired upward, then the path of the rocket is defined by Shapes of the satellite dish, reflecting mirror in a telescope, lens of the"
+  },
+  {
+   "p": 120,
+   "title": "5.3 SOLUTIONOFA QUADRATIC EQUATIONBY FACTORISATION",
+   "kind": "heading",
+   "size": 9.1,
+   "snippet": "We have learned to represent some of the daily life situations in the form of quadratic equation with an unknown variable x. Now, we need to find the value of x. Consider the quadratic equation 2x2  3x + 1 = 0. If we replace x by 1. Then, w"
+  },
+  {
+   "p": 121,
+   "title": "Quadratic Equations",
+   "kind": "heading",
+   "size": 18.0,
+   "snippet": "Example-3.Find the roots of the equation 2x2  5x + 3 = 0, by factorisation. Solution :Let us first split the middle term. We need to find p and q, Such that b = p + q = 5 and ac = p  q = 6 For this we have to list out all possible pairs of"
+  },
+  {
+   "p": 123,
+   "title": "5.4 SOLUTIONOFA QUADRATIC EQUATIONBY COMPLETINGTHE SQUARE",
+   "kind": "heading",
+   "size": 9.1,
+   "snippet": "In the previous section, we have learnt method of factorisation for obtaining the roots of a quadratic equation. Is method of factorisation applicable to all types of quadratic equation? Let us try to solve x2 + 4x - 4 = 0 by factorisation"
+  },
+  {
+   "p": 125,
+   "title": "Quadratic Equations",
+   "kind": "heading",
+   "size": 18.0,
+   "snippet": "Now consider the equation 3x2  5x + 2 = 0. Note that the coefficient of x2 is not 1. So we divide the entire equation by 3 so that the coefficient of x2 is 1 (take square root of both sides) Therefore, x = 1 or x = 4 Therefore, the roots of"
+  },
+  {
+   "p": 134,
+   "title": "5.5 NATUREOF ROOTS",
+   "kind": "heading",
+   "size": 13.0,
+   "snippet": "In the previous section, we have seen that the roots of the equation ax2 + bx + c = 0 are Now, let us try to study the nature of roots of a quadratic equation. Remember that zeroes are those points where value of polynomial becomes zero or"
+  },
+  {
+   "p": 135,
+   "title": "Quadratic Equations",
+   "kind": "heading",
+   "size": 18.0,
+   "snippet": "In this case, the curve neither intersects nor touches the X-axis at all. So, there are no real Since, b2  4ac determines whether the quadratic equation ax2 + bx + c = 0 (a 0) has real roots or not, b2  4ac is called the discriminant of the"
+  },
+  {
+   "p": 138,
+   "title": "Suggested Projects",
+   "kind": "heading",
+   "size": 13.9,
+   "snippet": "Solving quadratic equations by geometrical methods. Take two or three quadratic equations of the form ax2 + bx + c = 0, where a 0, for different situations like a > 0, a < 0, b = 0 and solve them by graphical methods. Standard form of quadr"
+  },
+  {
+   "p": 139,
+   "title": "Progressions",
+   "kind": "heading",
+   "size": 29.9,
+   "snippet": "You might have observed that in nature, many things follow a certain pattern such as the petals of a sunflower, the cells of a honeycomb, the grains on a maize cob, the spirals on a pineapple and on a pine cone etc. Can you see a pattern in"
+  },
+  {
+   "p": 139,
+   "title": "6.1 INTRODUCTION",
+   "kind": "heading",
+   "size": 9.1,
+   "snippet": "You might have observed that in nature, many things follow a certain pattern such as the petals of a sunflower, the cells of a honeycomb, the grains on a maize cob, the spirals on a pineapple and on a pine cone etc. Can you see a pattern in"
+  },
+  {
+   "p": 141,
+   "title": "Progressions",
+   "kind": "heading",
+   "size": 18.0,
+   "snippet": "A pair of rabbits are too young to produce in their first month. In the second, and every subsequent month, they produce a new pair. Each new pair of rabbits produce a new pair in their second month and in every subsequent month (see the fi"
+  },
+  {
+   "p": 142,
+   "title": "6.2 ARITHMETIC PROGRESSIONS",
+   "kind": "heading",
+   "size": 9.1,
+   "snippet": "Consider the following lists of numbers (iii) 3, 2, 1, 0, . . . (v)1.0, 1.5, 2.0, 2.5, . . . Each of the numbers in the pattern is called a term. Can you write the next term in each of the patterns above? If so, how will you get it?"
+  },
+  {
+   "p": 142,
+   "title": "6.2.1 WHATISAN ARITHMETIC PROGRESSION?",
+   "kind": "heading",
+   "size": 8.4,
+   "snippet": "We observe that an Arithmetic progression is a list of numbers in which each term, except the first term is obtained by adding a fixed number to the preceding term. This fixed number is called the common difference of the A.P.."
+  },
+  {
+   "p": 143,
+   "title": "Progressions",
+   "kind": "heading",
+   "size": 18.0,
+   "snippet": "Let us see some more examples of A.P. Heights ( in cm ) of some students of a school standing in a queue in the morning assembly are 147 , 148, 149, . . ., 157. Minimum temperatures ( in degree celsius ) recorded for a week, in the month of"
+  },
+  {
+   "p": 143,
+   "title": "ACTIVITY",
+   "kind": "activity",
+   "size": 9.8,
+   "snippet": "Make the following figures with match sticks"
+  },
+  {
+   "p": 144,
+   "title": "6.2.2 PARAMETERSOF ARITHMETIC PROGRESSIONS",
+   "kind": "heading",
+   "size": 8.4,
+   "snippet": "terms. Such an A.P. is called a finite A.P.. Also note that each of these Arithmetic Progressions (A.P.s) has a last term. The A.P.s in examples (i) to (v) in the section 6.2, are not finite A.P.s and so they are called infinite Arithmetic"
+  },
+  {
+   "p": 145,
+   "title": "Progressions",
+   "kind": "heading",
+   "size": 18.0,
+   "snippet": "We check the difference of the succeeding terms. In the given list we have a2  a1 = 9  6 = 3, Here, the difference of any two consecutive terms in each case is 3. So, the given list is an A.P. whose first term a is 6 and common difference d"
+  },
+  {
+   "p": 148,
+   "title": "6.3 nth TERMOFAN ARITHMETIC PROGRESSION",
+   "kind": "heading",
+   "size": 9.1,
+   "snippet": "Usha who applied for a job and got selected. Let us consider the offer made to her.She has been offered a starting monthly salary of ` 8000, with an annual increment of ` 500. What would be her monthly salary in the fifth year?"
+  },
+  {
+   "p": 149,
+   "title": "Progressions",
+   "kind": "heading",
+   "size": 18.0,
+   "snippet": "= ` [8000 + (4  1)  500] = ` (8000+500+500+500 + 500) = ` [8000 + (5  1)  500] Observe that we are getting a list of numbers 8000, 8500, 9000, 9500, 10000, . . . These numbers are in Arithmetic Progression. Looking at the pattern above, can"
+  },
+  {
+   "p": 155,
+   "title": "6.4 SUMOF FIRST n TERMSIN ARITHMETIC PROGRESSION",
+   "kind": "heading",
+   "size": 9.1,
+   "snippet": "Let us consider the situation again given in Section 6.1 in which Hema put ` 1000 in the money box when her daughter was one year old, ` 1500 on her second birthday, ` 2000 on her third birthday and will continue in the same way. How much m"
+  },
+  {
+   "p": 155,
+   "title": "6.4.1 HOW ‘GAUSS’ FOUNDTHESUMOFTERMS",
+   "kind": "heading",
+   "size": 12.0,
+   "snippet": "We consider the problem given to Gauss, to solve when he was just 10 years old. He was asked to find the sum of the positive integers from 1 to 100. He replied that the sum is 5050. Can you guess how could he do it? LetS = 1 + 2 + 3 + . . ."
+  },
+  {
+   "p": 156,
+   "title": "6.4.2 SUMOF n TERMSOFAN A.P..",
+   "kind": "heading",
+   "size": 12.0,
+   "snippet": "We will now use the same technique that was used by Gauss to find the sum of the first n terms of an A.P. : a, a + d, a + 2d, . . . The nth term of this A.P. is a + (n  1) d. Let Sn denote the sum of the first n terms of the A.P."
+  },
+  {
+   "p": 157,
+   "title": "Progressions",
+   "kind": "heading",
+   "size": 18.0,
+   "snippet": "We use Snin place of S to denote the sum of first n terms of the A.P. so that we know how many terms we have added. We write S20 to denote the sum of the first 20 terms of an A.P.. The formula for the sum of the first n terms involves four"
+  },
+  {
+   "p": 162,
+   "title": "6.5 GEOMETRIC PROGRESSIONS",
+   "kind": "heading",
+   "size": 9.1,
+   "snippet": "Consider the following patterns 30, 24, 19.2, 15.36, 12.288 Can we write the next term in each of the patterns above? In (i), each term is obtained by multiplying the preceding term by 3. In (ii), each term is obtained by multiplying the pr"
+  },
+  {
+   "p": 163,
+   "title": "Progressions",
+   "kind": "heading",
+   "size": 18.0,
+   "snippet": "Find which of the following are not GPs 4, -20, -100, -500, ..... Some more example of GP are A person writes a letter to four of his friends. He asks each one of them to copy the letter and give it to four different persons with same instr"
+  },
+  {
+   "p": 167,
+   "title": "6.6 nthTERMOFA G.P.",
+   "kind": "heading",
+   "size": 13.0,
+   "snippet": "Let us examine a problem. The number of bacteria in a certain petri dish culture triples every hour. If there were 30 bacteria present in the petri dish originally, then what would be the number of bacteria in fourth hour? To answer this, l"
+  },
+  {
+   "p": 169,
+   "title": "Progressions",
+   "kind": "heading",
+   "size": 18.0,
+   "snippet": "Hence 128 is the 13th term of the G.P. Example-22. In a GP the 3rd term is 24 and 6th term is 192. Find the 10th term. Dividing (2) by (1) we get Substituting r = 2 in (1) we get a = 6. \\a10 = ar9 = 6(2)9 = 3072. For each geometric progress"
+  },
+  {
+   "p": 172,
+   "title": "Suggested Projects",
+   "kind": "heading",
+   "size": 13.9,
+   "snippet": "Write down a sequence and verify whether it is an A.P. or not, using a grid paper. Find the sum of n terms in an A.P. using grid paper. In this chapter, you have studied the following points An arithmetic progression (A.P.) is a list of num"
+  },
+  {
+   "p": 173,
+   "title": "Coordinate Geometry",
+   "kind": "heading",
+   "size": 29.9,
+   "snippet": "You know that in chess, the Knight moves in L shape or two and a half steps (see figure). It can jump over other pieces too. A Bishop moves diagonally, as many steps as are free in front of it. Find out how other pieces move. Also locate"
+  },
+  {
+   "p": 173,
+   "title": "7.1 INTRODUCTION",
+   "kind": "heading",
+   "size": 9.1,
+   "snippet": "You know that in chess, the Knight moves in L shape or two and a half steps (see figure). It can jump over other pieces too. A Bishop moves diagonally, as many steps as are free in front of it. Find out how other pieces move. Also locate"
+  },
+  {
+   "p": 173,
+   "title": "7.2 DISTANCE BETWEEN TWO POINTS",
+   "kind": "heading",
+   "size": 9.1,
+   "snippet": "The two points (2, 0) and (6, 0) lie on the X-axis as shown in figure. It is easy to see that the distance between two points A and B as 4 units. We can say the distance between points lying on X-axis is the difference between the"
+  },
+  {
+   "p": 175,
+   "title": "Coordinate Geometry",
+   "kind": "heading",
+   "size": 18.0,
+   "snippet": "1.Where do points (0, -3), (0, -8), (0, 6) and (0, 4) lie on coordinate plane? 2.Find the distance between points (i) (0, -3) and (0, 6); (ii) (0, 3) and (0, 8)? How will you find the distance between two points in which x or y coordinates"
+  },
+  {
+   "p": 177,
+   "title": "7.4 DISTANCE BETWEEN ANY TWO POINTSINTHEX-YPLANE",
+   "kind": "heading",
+   "size": 9.1,
+   "snippet": "Let A(x1, y1) and B(x2, y2) be any two points in a plane as shown in figure. Draw AP and BQ perpendiculars to X-axis Draw a perpendicular AR from the point Observe the shape of APQR. It is a AB2 = AR2 + RB2 (By Pythagorean theorem)"
+  },
+  {
+   "p": 179,
+   "title": "Coordinate Geometry",
+   "kind": "heading",
+   "size": 18.0,
+   "snippet": "= AC. Therefore, the three points (4, 2), (7, 5) and (9, 7) lie on a straight line. Example-5. Do the points (3, 2), (-2, -3) and (2, 3) form a triangle? Solution :Let us apply the distance formula to find the lengths PQ, QR and PR, where"
+  },
+  {
+   "p": 183,
+   "title": "7.5 SECTION FORMULA",
+   "kind": "heading",
+   "size": 13.0,
+   "snippet": "A and B are two towns. To reach B from A, we have to travel 36 km East and 15 km North from there (as shown in the wants to position a relay tower at P between A and B in such a way that the distance of the tower from B is twice its"
+  },
+  {
+   "p": 185,
+   "title": "Coordinate Geometry",
+   "kind": "heading",
+   "size": 18.0,
+   "snippet": "Special Case : Let A (x1, y1) and B (x2, y2) be any two points. Then the midpoint of the line segment AB divides the line segment in the ratio 1 : 1. Therefore, the coordinates of the mid Let us solve few examples based on the section formu"
+  },
+  {
+   "p": 186,
+   "title": "7.6 TRISECTIONAL POINTSOFA LINE",
+   "kind": "heading",
+   "size": 9.1,
+   "snippet": "The points which divide a line segment into 3 equal parts are said to be the trisectional Find the coordinates of the points of trisection of the line segment joining the points A(2,-2) and B(-7, 4). Solution : Let P and Q be the points of"
+  },
+  {
+   "p": 187,
+   "title": "Coordinate Geometry",
+   "kind": "heading",
+   "size": 18.0,
+   "snippet": "Let A(4, 2), B(6, 5) and C(1, 4) be the vertices of DABC 1.AD is the median on BC. Find the coordinates of the point D. 2.Find the coordinates of the point P on AD such that AP : PD = 2 : 1. 3.Find the points Q and R which divide the median"
+  },
+  {
+   "p": 192,
+   "title": "7.8 AREAOFTHE TRIANGLE",
+   "kind": "heading",
+   "size": 9.1,
+   "snippet": "Consider the points A(0, 4) and B(6, 0) which form a triangle with origin O on a plane as What is the area of the DAOB? DAOB is a right angle triangle with the base as 6 units (i.e., x coordinate) and height as 4 units (i.e., y coordinate)."
+  },
+  {
+   "p": 193,
+   "title": "Coordinate Geometry",
+   "kind": "heading",
+   "size": 18.0,
+   "snippet": "Let ABC be any triangle whose vertices are A(x1, y1), B(x2, y2) and C(x3, y3) . Draw AP, BQ and CR perpendiculars from A, B and C respectively to the X-axis. Clearly ABQP, APRC and BQRC are Now from the figure, it is clear that"
+  },
+  {
+   "p": 193,
+   "title": "Area of the triangle",
+   "kind": "heading",
+   "size": 13.0,
+   "snippet": "Let ABC be any triangle whose vertices are A(x1, y1), B(x2, y2) and C(x3, y3) . Draw AP, BQ and CR perpendiculars from A, B and C respectively to the X-axis. Clearly ABQP, APRC and BQRC are Now from the figure, it is clear that"
+  },
+  {
+   "p": 195,
+   "title": "Coordinate Geometry",
+   "kind": "heading",
+   "size": 18.0,
+   "snippet": "So, the area of quadrilateral ABCD = Area of DABD + area of DBCD Find the area of the square formed by (0, -1), (2, 1) (0, 3) and (-2, 1) as vertices. Find the area of the triangle formed by the following points (i)(2, 0), (1, 2), (1, 6)"
+  },
+  {
+   "p": 195,
+   "title": "7.8.1. COLLINEARITY",
+   "kind": "heading",
+   "size": 8.4,
+   "snippet": "We know that the points that lie on the same line are called collinear points. Suppose the points A(x1, y1), B(x2, y2) and C(x3, y3) are collinear i.e. they are lying on a line. Then, they can not form a triangle. i.e. area of DABC is zero."
+  },
+  {
+   "p": 196,
+   "title": "7.8.2. AREAOFA TRIANGLE- ‘HERON’S FORMULA’",
+   "kind": "heading",
+   "size": 12.0,
+   "snippet": "We know the formula for area of the triangle is 1 Any given triangle may be a right angled triangle, equilateral triangle or an isosceles triangle. How do we calculate its area?"
+  },
+  {
+   "p": 197,
+   "title": "Coordinate Geometry",
+   "kind": "heading",
+   "size": 18.0,
+   "snippet": "If we know the base and height directly, we apply the above formula to find the area of a triangle. However, if the height (h) is not known, how do we For this Heron, an Ancient Greek mathematician, derived a formula for a triangle whose le"
+  },
+  {
+   "p": 198,
+   "title": "7.9 STRAIGHT LINES",
+   "kind": "heading",
+   "size": 9.1,
+   "snippet": "Bharadwaj and Meena are trying to find solutions for a linear equation in two variable. Bharadwaj : Can you find solutions for 2x + 3y = 12 Meena : Yes, I have found some of them. Meena : Can you write these solutions Bharadwaj : Yes, (0, 4"
+  },
+  {
+   "p": 199,
+   "title": "Coordinate Geometry",
+   "kind": "heading",
+   "size": 18.0,
+   "snippet": "What does this figure represent? Meena : It is a straight line. Bharadwaj : Can you identify some more points on this line? Can you help Meena to find some more points on this line? ..................., ..................., ................"
+  },
+  {
+   "p": 199,
+   "title": "7.9.1 SLOPEOFTHESTRAIGHTLINE",
+   "kind": "heading",
+   "size": 12.0,
+   "snippet": "You might have seen a slide in a park. Two slides have been shown here. On which of them can you slide faster? Obviously your answer will be second. Why?"
+  },
+  {
+   "p": 200,
+   "title": "ACTIVITY",
+   "kind": "activity",
+   "size": 9.8,
+   "snippet": "Consider the line given in the figure identify the points on the line and fill the table below. We can observe that y coordinates change when x coordinates change. When y coordinate increases from So the change in y is = ..................."
+  },
+  {
+   "p": 201,
+   "title": "Coordinate Geometry",
+   "kind": "heading",
+   "size": 18.0,
+   "snippet": "What do you conclude from the above activity? Therefore, the ratio of change in y to change in x, on a line, has a relation with the angle made by the line with X-axis. Let us discuss about this relationship now. 7.9.2 SLOPEOFALINEJOINING T"
+  },
+  {
+   "p": 201,
+   "title": "7.9.2 SLOPEOFALINEJOINING TWO POINTS",
+   "kind": "heading",
+   "size": 12.0,
+   "snippet": "Let A(x1, y1) and B(x2, y2) be two points on a line l not parallel to Y-axis as shown in the Slope will be denoted by m and the line l makes the angle q with X-axis. So, AB line segment makes the same angle q with It is the formula to find"
+  },
+  {
+   "p": 203,
+   "title": "Coordinate Geometry",
+   "kind": "heading",
+   "size": 18.0,
+   "snippet": "1.Find the slope of the line passing through the given two points A(-1.4, -3.7) and B(-2.4, 1.3) (viii)A(0, 4) and B(4, 0) 1.Centre of a circle Q is on the Y-axis. The circle passes through the points (0, 7) and (0, -1). If it intersects th"
+  },
+  {
+   "p": 205,
+   "title": "Similar Triangles",
+   "kind": "heading",
+   "size": 29.9,
+   "snippet": "There is a tall tree in the backyard of Snigdhas house. She wants to find out the height of that tree but she is not sure how to find it. Meanwhile, her uncle arrives at home. Snigdha requests her uncle to help her to find the height of the"
+  },
+  {
+   "p": 205,
+   "title": "8.1 INTRODUCTION",
+   "kind": "heading",
+   "size": 9.1,
+   "snippet": "There is a tall tree in the backyard of Snigdhas house. She wants to find out the height of that tree but she is not sure how to find it. Meanwhile, her uncle arrives at home. Snigdha requests her uncle to help her to find the height of the"
+  },
+  {
+   "p": 205,
+   "title": "8.2 SIMILAR FIGURES",
+   "kind": "heading",
+   "size": 13.0,
+   "snippet": "Observe the object (car) in the figure (i). If breadth of the figure is kept the same and the length is doubled, it appears as in fig.(ii)."
+  },
+  {
+   "p": 207,
+   "title": "Similar Triangles",
+   "kind": "heading",
+   "size": 18.0,
+   "snippet": "To understand the similarity of figures more clearly, let us perform the following activity. Suspend a transparent plastic sheet horizontally from the ceiling of the roof. Fix a glowing bulb at the point of suspension. Then, a shadow"
+  },
+  {
+   "p": 207,
+   "title": "ACTIVITY",
+   "kind": "activity",
+   "size": 9.8,
+   "snippet": "Suspend a transparent plastic sheet horizontally from the ceiling of the roof. Fix a glowing bulb at the point of suspension. Then, a shadow of quadrilateral ABCD is cast on the table. Mark the outline of the shadow as quadrilateral A B C D"
+  },
+  {
+   "p": 208,
+   "title": "8.3 SIMILARITYOF TRIANGLES",
+   "kind": "heading",
+   "size": 9.1,
+   "snippet": "In the example of finding a trees height by Snigdha, we had drawn two triangles which showed the property of similarity. We know that, two triangles are similar if their (i)Corresponding angles are equal and (ii)Lengths of the corresponding"
+  },
+  {
+   "p": 209,
+   "title": "Similar Triangles",
+   "kind": "heading",
+   "size": 18.0,
+   "snippet": "Further, in triangles DABC and DDEC, corresponding angles are equal. So, they are called equiangular triangles. The ratio of any two corresponding sides in two equiangular triangles is always the same. For proving this, Basic Proportionalit"
+  },
+  {
+   "p": 209,
+   "title": "ACTIVITY",
+   "kind": "activity",
+   "size": 9.8,
+   "snippet": "Take any ruled paper and draw a triangle on it with base on one of the lines. Several lines will cut the triangle ABC. Select any one line among them and name the points where it meets the sides AB and AC as P and Q. The ratios will be equa"
+  },
+  {
+   "p": 209,
+   "title": "8.3.1 BASIC PROPORTIONALITY THEOREM (THALES THEOREM)",
+   "kind": "heading",
+   "size": 8.4,
+   "snippet": "Theorem-8.1 : If a line is drawn parallel to one side of a triangle to intersect the other two sides in distinct points, then the other two sides are divided in the same ratio. Given : In DABC, DE || BC, and DE intersects sides AB and AC at"
+  },
+  {
+   "p": 210,
+   "title": "ACTIVITY",
+   "kind": "activity",
+   "size": 9.8,
+   "snippet": "Draw an angle XAY in your note book and on ray AX, mark points B1, B2, B3, B4 and B which are equidistant respectively. AB1 = B1B2 = B2B3 = B3B4 = B4B = 1cm (say) Similarly on ray AY, mark points C1, C2, C3, C4 and C such that"
+  },
+  {
+   "p": 211,
+   "title": "Similar Triangles",
+   "kind": "heading",
+   "size": 18.0,
+   "snippet": "Similarly, joining B2C2, B3C3 and B4C4, you see that check whether C1B1 || C2B2 || C3B3 || C4 B4 || CB? From this we obtain the following theorem called converse of the Thales theorem Theorem-8.2 :If a line divides two sides of a triangle i"
+  },
+  {
+   "p": 212,
+   "title": "ACTIVITY",
+   "kind": "activity",
+   "size": 9.8,
+   "snippet": "Take a sheet of paper from a lined note book. Number the lines by 1, 2, 3, ... starting with the bottom Take a thick cardboard paper (or file card or chart strip) and place it against the given line segment AB and transfer its length to the"
+  },
+  {
+   "p": 213,
+   "title": "Similar Triangles",
+   "kind": "heading",
+   "size": 18.0,
+   "snippet": "2.With A as centre and with any length draw an arc on ray AX and label the point A1. A1 as centre draw another arc and locate A2. 4.Like this, locate 5 points (=m + n) A1, A2, A3, A4, A5 such that AA1 = A1A2 = A2A3 = A3A4 = A4A5"
+  },
+  {
+   "p": 217,
+   "title": "8.4 CRITERIAFOR SIMILARITYOF TRIANGLES",
+   "kind": "heading",
+   "size": 9.1,
+   "snippet": "We know that two triangles are similar if corresponding angles are equal and corresponding sides are proportional. For checking the similarity of two triangles, we should check for the equality of corresponding angles and equality of ratios"
+  },
+  {
+   "p": 217,
+   "title": "ACTIVITY",
+   "kind": "activity",
+   "size": 9.8,
+   "snippet": "Use a protractor and ruler to draw two non congruent triangles so that each triangle should have 40 and 60 angle. Check the figures made by you by measuring the third angles It should be each 80 (why?) Measure the lengths of the sides of th"
+  },
+  {
+   "p": 218,
+   "title": "8.4.1 AAA CRITERIONFOR SIMILARITYOF TRIANGLES",
+   "kind": "heading",
+   "size": 12.0,
+   "snippet": "Theorem-8.3 :In two triangles, if corresponding angles are equal, then their corresponding sides are in proportion and hence the triangles are similar. Given : In triangles ABC and DEF, Construction : If AB<DE and AC<DF, locate points P and"
+  },
+  {
+   "p": 218,
+   "title": "ACTIVITY",
+   "kind": "activity",
+   "size": 9.8,
+   "snippet": "Draw two triangles ABC and DEF such that AB = 3 cm, BC = 6 cm, CA = 8 cm, DE = 4.5 cm, EF = 9 cm and FD = 12 cm. Now, measure the angles of both the triangles. What do you observe? What can you say about the corresponding angles? They are e"
+  },
+  {
+   "p": 219,
+   "title": "Similar Triangles",
+   "kind": "heading",
+   "size": 18.0,
+   "snippet": "8.4.2. SSS Criterion for Similarity of Triangles Theorem-8.4 :In two triangles, if corresponding sides are proportional, then their corresponding angles are equal and hence the triangles are similar. Given :DABC and DDEF are such that"
+  },
+  {
+   "p": 219,
+   "title": "8.4.2. SSS Criterion for Similarity of Triangles",
+   "kind": "heading",
+   "size": 12.0,
+   "snippet": "Theorem-8.4 :In two triangles, if corresponding sides are proportional, then their corresponding angles are equal and hence the triangles are similar. Given :DABC and DDEF are such that Construction : Let DE > AB. Locate points P and Q on D"
+  },
+  {
+   "p": 220,
+   "title": "ACTIVITY",
+   "kind": "activity",
+   "size": 9.8,
+   "snippet": "Draw two triangles ABC and DEF such that AB = 2 cm, . Also measure BC and EF. So, the two triangles are similar. Repeat the same for triangles with different measurements, which gives the following criterion for similarity of triangles."
+  },
+  {
+   "p": 220,
+   "title": "8.4.3 SAS CRITERIONFOR SIMILARITYOF TRIANGLES",
+   "kind": "heading",
+   "size": 12.0,
+   "snippet": "Theorem-8.5 : If one angle of a triangle is equal to one angle of the other triangle and the including sides of these angles are proportional, then the two triangles are similar. Construction : Locate points P and Q on DE and DF respectivel"
+  },
+  {
+   "p": 221,
+   "title": "Similar Triangles",
+   "kind": "heading",
+   "size": 18.0,
+   "snippet": "1.Are triangles formed in each figure similar? If so, name the criterion of similarity. Write the similarity relation in symbolic form. 2.If pairs of the triangles are similar and then find the value of x."
+  },
+  {
+   "p": 221,
+   "title": "2.5 cm.",
+   "kind": "heading",
+   "size": 10.1,
+   "snippet": "2.If pairs of the triangles are similar and then find the value of x."
+  },
+  {
+   "p": 222,
+   "title": "1.6 cm 1.5 cm",
+   "kind": "heading",
+   "size": 10.1,
+   "snippet": "Construction : To construct a triangle similar to a given triangle as per given scale factor. a)Construct a triangle similar to a given triangle ABC with its sides equal to 3 sides of DABC (scale factor 3 Steps : 1. Draw a ray BX, making an"
+  },
+  {
+   "p": 222,
+   "title": "1.65 m.",
+   "kind": "heading",
+   "size": 10.1,
+   "snippet": "Solution:After representing in the form of a figure, In DABC and DPQR (AC || PR, all suns rays are parallel at any instance) DABC ~ DPQR ( by AA similarity) (corresponding parts of Similar triangles)"
+  },
+  {
+   "p": 222,
+   "title": "1.8 m.",
+   "kind": "heading",
+   "size": 10.1,
+   "snippet": "Solution:After representing in the form of a figure, In DABC and DPQR (AC || PR, all suns rays are parallel at any instance) DABC ~ DPQR ( by AA similarity) (corresponding parts of Similar triangles)"
+  },
+  {
+   "p": 222,
+   "title": "5.4 m.",
+   "kind": "heading",
+   "size": 10.1,
+   "snippet": "Solution:After representing in the form of a figure, In DABC and DPQR (AC || PR, all suns rays are parallel at any instance) DABC ~ DPQR ( by AA similarity) (corresponding parts of Similar triangles)"
+  },
+  {
+   "p": 223,
+   "title": "Similar Triangles",
+   "kind": "heading",
+   "size": 18.0,
+   "snippet": "The height of the lamp post is 4.95m. Example-6. A man sees the top of a tower in a mirror which is at a distance of 87.6m from the tower. The mirror is on the ground facing upwards. The man is 0.4m away from the mirror and his height is 1."
+  },
+  {
+   "p": 223,
+   "title": "1.5 m.",
+   "kind": "heading",
+   "size": 10.1,
+   "snippet": "Hence, the height of the tower is 328.5m. Example7. Gopal is worrying that his neighbour can peep into his living room from the top floor of his house. He has decided raise the height of the fence that is high enough to block the"
+  },
+  {
+   "p": 223,
+   "title": "0.4 m.C",
+   "kind": "heading",
+   "size": 7.9,
+   "snippet": "Hence, the height of the tower is 328.5m. Example7. Gopal is worrying that his neighbour can peep into his living room from the top floor of his house. He has decided raise the height of the fence that is high enough to block the"
+  },
+  {
+   "p": 223,
+   "title": "87.6 m",
+   "kind": "heading",
+   "size": 10.1,
+   "snippet": "Hence, the height of the tower is 328.5m. Example7. Gopal is worrying that his neighbour can peep into his living room from the top floor of his house. He has decided raise the height of the fence that is high enough to block the"
+  },
+  {
+   "p": 223,
+   "title": "1.2 m.",
+   "kind": "heading",
+   "size": 10.1,
+   "snippet": "DABD ~ DACE (by AA similarity) Total height of the fence required is 1.5 m. + 0.3 m. = 1.8m to block the neighbours view."
+  },
+  {
+   "p": 223,
+   "title": "1.5 m.",
+   "kind": "heading",
+   "size": 10.1,
+   "snippet": "Total height of the fence required is 1.5 m. + 0.3 m. = 1.8m to block the neighbours view."
+  },
+  {
+   "p": 224,
+   "title": "7.5 cm",
+   "kind": "heading",
+   "size": 10.1,
+   "snippet": "4.A girl of height 90 cm is walking away from the base of a lamp post at a speed of 1.2 m/sec. If the lamp post is 3.6m above the ground, find the length of her shadow after 5.Given that DABC ~ DPQR, CM and RN are respectively the medians o"
+  },
+  {
+   "p": 224,
+   "title": "4.5 cm",
+   "kind": "heading",
+   "size": 10.1,
+   "snippet": "4.A girl of height 90 cm is walking away from the base of a lamp post at a speed of 1.2 m/sec. If the lamp post is 3.6m above the ground, find the length of her shadow after 5.Given that DABC ~ DPQR, CM and RN are respectively the medians o"
+  },
+  {
+   "p": 225,
+   "title": "Similar Triangles",
+   "kind": "heading",
+   "size": 18.0,
+   "snippet": "8.A flag pole 4m tall casts a 6 m shadow. At the same time, a nearby building casts a shadow of 24m. How tall is the building ? 9.CD and GH are respectively the bisectors of on sides AB and FE of DABC and DFEG respectively. If DABC ~ DFEG,"
+  },
+  {
+   "p": 225,
+   "title": "8.5 AREASOF SIMILAR TRIANGLES",
+   "kind": "heading",
+   "size": 9.1,
+   "snippet": "For two similar triangles, ratios of their corresponding sides is the same. Do you think there is any relationship between the ratios of their areas and the ratios of their corresponding sides ? Let us do the following activity to understan"
+  },
+  {
+   "p": 225,
+   "title": "ACTIVITY",
+   "kind": "activity",
+   "size": 13.0,
+   "snippet": "Make a list of pairs of similar (i)the ratio of similarity (scale factor) You will observe that ratio of areas is the square of the ratio of their corresponding sides. Let us prove it like a theorem."
+  },
+  {
+   "p": 227,
+   "title": "Similar Triangles",
+   "kind": "heading",
+   "size": 18.0,
+   "snippet": "Example-8.Prove that if the areas of two similar triangles are equal, then they are congruent. From which we get AB = PQ \\DABC @DPQR (by SSS congruency) Example-9.DABC ~ DDEF and their areas are respectively 64cm2 and 121 cm2."
+  },
+  {
+   "p": 228,
+   "title": "8.6 PYTHAGORAS THEOREM",
+   "kind": "heading",
+   "size": 9.1,
+   "snippet": "You are familar with the Pythagoras theorem. You had verified this theorem through some activities. Now, we shall prove this theorem using the concept of similarity of triangles. For this, we make use of the following result."
+  },
+  {
+   "p": 229,
+   "title": "Similar Triangles",
+   "kind": "heading",
+   "size": 18.0,
+   "snippet": "Proof: ABC is a right triangle, right angled at B. Let BD be the perpendicular to hypotenuse AC. Similarly, DBDC ~ DABC (how?) So from (1) and (2), triangles on both sides of the perpendicular BD are similar to the So DADB ~ DBDC (Transitiv"
+  },
+  {
+   "p": 229,
+   "title": "8.6.1 PYTHAGORAS THEOREM (BAUDHAYANA THEOREM)",
+   "kind": "heading",
+   "size": 8.4,
+   "snippet": "Theorem-8.8 : In a right triangle, the square of length of the hypotenuse is equal to the sum of the squares of lengths of the other two sides. Given: DABC is a right triangle right angled at B. Construction : Draw BD^ AC."
+  },
+  {
+   "p": 231,
+   "title": "Similar Triangles",
+   "kind": "heading",
+   "size": 18.0,
+   "snippet": "Now let us take some examples. Example-11.A ladder 25m long reaches a window of building 20m above the ground. Determine the distance from the foot of the ladder to the building. Hence, the foot of the ladder is at a distance of 15m from th"
+  },
+  {
+   "p": 235,
+   "title": "8.7 DIFFERENTFORMSOFTHEORITICALSTATEMENTS",
+   "kind": "heading",
+   "size": 9.8,
+   "snippet": "We have a statement and if we add Not in the statement, we will get a new statement; which is called negation of the statement. For example take a statement DABC is a equilateral. If we denote it by p, we can p : Triangle ABC is equilateral"
+  },
+  {
+   "p": 235,
+   "title": "1. Negation of a statement",
+   "kind": "heading",
+   "size": 13.0,
+   "snippet": "We have a statement and if we add Not in the statement, we will get a new statement; which is called negation of the statement. For example take a statement DABC is a equilateral. If we denote it by p, we can p : Triangle ABC is equilateral"
+  },
+  {
+   "p": 236,
+   "title": "3. Proof by contradiction",
+   "kind": "heading",
+   "size": 13.0,
+   "snippet": "In this proof by contradiction, we assume that the negation of the statement as true; which we have to prove. In the process of proving, we get contradiction somewhere. Then, we realize that this contradiction occurs because of our wrong as"
+  },
+  {
+   "p": 237,
+   "title": "Similar Triangles",
+   "kind": "heading",
+   "size": 18.0,
+   "snippet": "2.Ravi is 1.82m tall. He wants to find the height of a tree in his backyard. From the trees base he walked 12.20 m. along the trees shadow to a position where the end of his shadow exactly overlaps the end of the trees shadow."
+  },
+  {
+   "p": 237,
+   "title": "1.82 m.",
+   "kind": "heading",
+   "size": 10.1,
+   "snippet": "exactly overlaps the end of the trees shadow. He is now 6.10m from the end of the shadow. 3.The diagonal AC of a parallelogram ABCD intersects DP at the point Q, where P is any point on side AB. Prove that CQPQ = QAQD. 4.DABC and DAMP are t"
+  },
+  {
+   "p": 237,
+   "title": "12.20 m.",
+   "kind": "heading",
+   "size": 10.1,
+   "snippet": "3.The diagonal AC of a parallelogram ABCD intersects DP at the point Q, where P is any point on side AB. Prove that CQPQ = QAQD. 4.DABC and DAMP are two right triangles right angled at B and M respectively. Prove that (i) DABC ~ DAMP and"
+  },
+  {
+   "p": 237,
+   "title": "6.10 m.",
+   "kind": "heading",
+   "size": 10.1,
+   "snippet": "3.The diagonal AC of a parallelogram ABCD intersects DP at the point Q, where P is any point on side AB. Prove that CQPQ = QAQD. 4.DABC and DAMP are two right triangles right angled at B and M respectively. Prove that (i) DABC ~ DAMP and"
+  },
+  {
+   "p": 237,
+   "title": "Suggested Projects",
+   "kind": "heading",
+   "size": 13.9,
+   "snippet": "Find the height of a tree/ tower/ temple etc. using the properties of similar triangles, use the procedure discussed in Introduction of Similar Triangles chapter. 1.Two figures having the same shape with all parts in proportion are called s"
+  },
+  {
+   "p": 239,
+   "title": "Tangents and Secants",
+   "kind": "heading",
+   "size": 29.9,
+   "snippet": "We have seen that two lines in a plane may intersect at a point or may not intersect. In some situations, they may coincide with each other. Similarly, what are the possible relative positions of a curve and a line given in a plane? A"
+  },
+  {
+   "p": 239,
+   "title": "to a Circle",
+   "kind": "heading",
+   "size": 29.9,
+   "snippet": "We have seen that two lines in a plane may intersect at a point or may not intersect. In some situations, they may coincide with each other. Similarly, what are the possible relative positions of a curve and a line given in a plane? A"
+  },
+  {
+   "p": 239,
+   "title": "9.1 INTRODUCTION",
+   "kind": "heading",
+   "size": 9.1,
+   "snippet": "We have seen that two lines in a plane may intersect at a point or may not intersect. In some situations, they may coincide with each other. Similarly, what are the possible relative positions of a curve and a line given in a plane? A"
+  },
+  {
+   "p": 239,
+   "title": "9.1.1 A LINEAND A CIRCLE",
+   "kind": "heading",
+   "size": 12.0,
+   "snippet": "You are asked to draw a circle and a line on a paper. Abhiram argues that there can only be 3 possible ways of presenting them on a paper. Consider a circle with centre O and a line PQ. The three possibilities are given in the"
+  },
+  {
+   "p": 240,
+   "title": "Do you know?",
+   "kind": "activity",
+   "size": 12.0,
+   "snippet": "The word tangent comes from the latin word tangere, which means to touch and was introduced by Danish mathematician Thomas Fineke in 1583. Draw a circle with any radius. Draw four tangents at different points. How many more tangents can you"
+  },
+  {
+   "p": 240,
+   "title": "9.2 TANGENTSOFA CIRCLE",
+   "kind": "heading",
+   "size": 9.1,
+   "snippet": "We can see that tangent to a circle can be drawn at any point on the circle. How many tangents can be drawn at any point on the circle? To understand this let us consider the following activity. Take a circular wire and attach a straight wi"
+  },
+  {
+   "p": 240,
+   "title": "ACTIVITY",
+   "kind": "activity",
+   "size": 9.8,
+   "snippet": "Take a circular wire and attach a straight wire AB at a point P of the circular wire, so that the system can rotate about the point P in a plane. The circular wire represents a circle and the straight wire AB represents a line"
+  },
+  {
+   "p": 241,
+   "title": "Tangents and Secants to a Circle",
+   "kind": "heading",
+   "size": 18.0,
+   "snippet": "of AB). This is the position of a tangent at the point P to the circle. You can check that in all other positions of AB, it will intersect the circle at P at another point. Thus AB tangent to the circle at P. We see that there is only one"
+  },
+  {
+   "p": 242,
+   "title": "9.2.1 CONSTRUCTIONOF TANGENTTOA CIRCLE",
+   "kind": "heading",
+   "size": 8.4,
+   "snippet": "How can we construct a line that would be tangent to a circle at a given point on it? We use what we just found i.e. the tangent has to be perpendicular to the radius at the point of contact. To draw a tangent through the point of contact w"
+  },
+  {
+   "p": 243,
+   "title": "Tangents and Secants to a Circle",
+   "kind": "heading",
+   "size": 18.0,
+   "snippet": "Construction : Construct a tangent to a circle at a given point on it, when the centre of the circle We have a circle with centre O and a point P anywhere on its circumference. Then, we have to construct a tangent through P."
+  },
+  {
+   "p": 243,
+   "title": "9.2.2 FINDING LENGTHOFTHE TANGENT",
+   "kind": "heading",
+   "size": 12.0,
+   "snippet": "Can we find the length of the tangent to a circle from a given point? Example : Find the length of the tangent to a circle with centre O and radius = 6 cm. from a point P such that OP = 10 cm. Solution : Tangent is perpendicular to the radi"
+  },
+  {
+   "p": 244,
+   "title": "ACTIVITY",
+   "kind": "activity",
+   "size": 9.8,
+   "snippet": "(i)Draw a circle on a paper. Take a point P inside it. Can you draw a tangent to the circle through this point ? You will find that all the lines through this point intersect the circle in two points. What are these ? These are all secants"
+  },
+  {
+   "p": 245,
+   "title": "Tangents and Secants to a Circle",
+   "kind": "heading",
+   "size": 18.0,
+   "snippet": "(iii)Now, take a point P outside the circle and try to draw tangents to the circle from this point. What do you observe? You will find that you can draw exactly two tangents to the circle through this point (See the adjacent figure)"
+  },
+  {
+   "p": 246,
+   "title": "9.3.1. CONSTRUCTIONOF TANGENTSTOA CIRCLEFROMAN EXTERNALPOINT",
+   "kind": "heading",
+   "size": 8.4,
+   "snippet": "You have seen that if a point lies outside the circle, there will be exactly two tangents to the circle from this point. We shall now see how to draw these tangents. Construction : To construct the tangents to a circle from a point outside"
+  },
+  {
+   "p": 247,
+   "title": "Tangents and Secants to a Circle",
+   "kind": "heading",
+   "size": 18.0,
+   "snippet": "OQP = PRO = 90o (Theorem 9.1) Therefore, OP is the bisector angle of Hence, the centre lies on the bisector of the angle between the two tangents. Statement-2 : In two concentric circles, the chord of the bigger circle, that touches the sma"
+  },
+  {
+   "p": 251,
+   "title": "9.4 SEGMENTOFACIRCLEFORMEDBYASECANT",
+   "kind": "heading",
+   "size": 9.1,
+   "snippet": "We have seen a line and a circle. When a line meets a circle in only one point, it is a tangent. A secant is a line which intersects the circle at two distinct points and the line segment between the points is a chord. Here, l is the secant"
+  },
+  {
+   "p": 251,
+   "title": "3.5 cm",
+   "kind": "heading",
+   "size": 10.1,
+   "snippet": ""
+  },
+  {
+   "p": 253,
+   "title": "Tangents and Secants to a Circle",
+   "kind": "heading",
+   "size": 18.0,
+   "snippet": "You know that the area of a circle is pr2 and the angle measured at the centre is 360. So, when the degree measure of the angle at the centre is 1, then area of the corresponding Therefore, when the degree measure of the angle at the centre"
+  },
+  {
+   "p": 257,
+   "title": "3.5 cm",
+   "kind": "heading",
+   "size": 10.1,
+   "snippet": "AB and CD are respectively arcs of two concentric circles of radii 21 cm and 7 cm with centre O (See figure). If AOB = 30, find the area of the shaded region. (use 8. Calculate the area of the designed region in figure, common"
+  },
+  {
+   "p": 259,
+   "title": "Mensuration",
+   "kind": "heading",
+   "size": 29.9,
+   "snippet": "In classes VIII and IX, we have learnt about surface area and volume of regular solid shapes. We use them in real life situations to identify what we need and what is to be measured or estimated. For example, to find the quantity of paint r"
+  },
+  {
+   "p": 259,
+   "title": "10.1 INTRODUCTION",
+   "kind": "heading",
+   "size": 9.1,
+   "snippet": "In classes VIII and IX, we have learnt about surface area and volume of regular solid shapes. We use them in real life situations to identify what we need and what is to be measured or estimated. For example, to find the quantity of paint r"
+  },
+  {
+   "p": 261,
+   "title": "Mensuration",
+   "kind": "heading",
+   "size": 18.0,
+   "snippet": "Now, let us see some examples to illustrate the method of finding CSA (Curved Surface Area), TSA (Total Surface Area) of the shapes given in the table. Example-1.The radius of a conical tent is 7m and its height is 10 meters. Calculate the"
+  },
+  {
+   "p": 263,
+   "title": "2.1 cm",
+   "kind": "heading",
+   "size": 10.1,
+   "snippet": ""
+  },
+  {
+   "p": 264,
+   "title": "3.5 cm",
+   "kind": "heading",
+   "size": 10.1,
+   "snippet": "Total surface area = 3pr2 1.A jokers cap is in the form of right circular cone whose base radius is 7cm and height is 24 cm. Find the area of the sheet required to make 10 such caps. 2.A sports company was ordered to prepare 100 paper cylin"
+  },
+  {
+   "p": 265,
+   "title": "Mensuration",
+   "kind": "heading",
+   "size": 18.0,
+   "snippet": "10.2 SURFACE AREAOFTHE COMBINATIONOF SOLIDS We have seen solids which are made up of combination of solids known like sphere, cylinder and cone. We can observe in our real life also like wooden things, house items, medicine capsules, bottle"
+  },
+  {
+   "p": 265,
+   "title": "10.2 SURFACE AREAOFTHE COMBINATIONOF SOLIDS",
+   "kind": "heading",
+   "size": 9.1,
+   "snippet": "We have seen solids which are made up of combination of solids known like sphere, cylinder and cone. We can observe in our real life also like wooden things, house items, medicine capsules, bottles, oil-tankers etc. We eat ice-cream in our"
+  },
+  {
+   "p": 267,
+   "title": "Mensuration",
+   "kind": "heading",
+   "size": 18.0,
+   "snippet": "Example-8.Koushik got a playing top as his birthday present, which surprisingly had no colour on it. He wanted to colour it with his crayons. The top is shaped like a cone surmounted by a hemisphere. The entire top is 5cm. in height and the"
+  },
+  {
+   "p": 267,
+   "title": "3.5 cm",
+   "kind": "heading",
+   "size": 10.1,
+   "snippet": "cone and hemisphere having equal radii of circular base. i.e. TSA of the toy = CSA of hemisphere + CSA of cone Now, the curved surface area of the hemisphere Also, the height of the cone = height of the top  height (radius) of the hemispher"
+  },
+  {
+   "p": 269,
+   "title": "Mensuration",
+   "kind": "heading",
+   "size": 18.0,
+   "snippet": "Therefore, area to be painted yellow = 195.465 cm2 1.A toy is in the form of a cone mounted on a hemisphere of the same diameter. The diameter of the base and the height of the cone are 6 cm and 4 cm respectively. Determine the"
+  },
+  {
+   "p": 270,
+   "title": "10.3 VOLUMEOF COMBINATIONOF SOLIDS",
+   "kind": "heading",
+   "size": 9.1,
+   "snippet": "Let us understand volume of a combined solid Suresh runs an industry in a shed which is in the shape of a cuboid surmounted by a half cylinder. The base of the shed is of dimensions 7 m. 15 m. and the height of the cuboidal portion is 8 m."
+  },
+  {
+   "p": 271,
+   "title": "Mensuration",
+   "kind": "heading",
+   "size": 18.0,
+   "snippet": "1.If the diameter of the cross - section of a wire is decreased by 5%, by what percentage should the length be increased so that the volume remains the same ? 2.Surface areas of a sphere and cube are equal. Then find the ratio of their volu"
+  },
+  {
+   "p": 275,
+   "title": "10.4 CONVERSIONOF SOLIDFROM ONE SHAPETO ANOTHER",
+   "kind": "heading",
+   "size": 9.1,
+   "snippet": "A women self help group (DWACRA) prepares candles by melting down cuboid shape wax. In gun factories, spherical bullets are made by melting solid cube of lead, goldsmith prepares various ornaments by melting cubiod gold biscuts. In all thes"
+  },
+  {
+   "p": 277,
+   "title": "Mensuration",
+   "kind": "heading",
+   "size": 18.0,
+   "snippet": "A copper rod of diameter 1 cm. and length 8 cm. is drawn into a wire of length 18m of uniform thickness. Find the thickness of the wire. Pravalis house has a water tank in the shape of a cylinder on the roof. This is filled by"
+  },
+  {
+   "p": 279,
+   "title": "0.2 cm.",
+   "kind": "heading",
+   "size": 10.1,
+   "snippet": "Now, diameter of cross section of cylindrical wire = 0.2 cm. \\ Radius of cross section of cylinder wire = 0.1 cm. Let the length of wire be l cm. Since the metallic sphere is converted into a cylidrical shaped wire of length h cm."
+  },
+  {
+   "p": 281,
+   "title": "Mensuration",
+   "kind": "heading",
+   "size": 18.0,
+   "snippet": "Let x be the number of candles Volume of x cylindrical wax candles = 22 Q Volume of x cylindrical candles = volume of wax in rectangular shape Hence, the number of cylindrical wax candles that can be prepared is 1500. 1.A metallic sphere of"
+  },
+  {
+   "p": 282,
+   "title": "Suggested Projects",
+   "kind": "heading",
+   "size": 13.9,
+   "snippet": "Make an open box from a 20cm by 20cm piece of cardboard by cutting out four squares from corners folding the flaps. What is the biggest volume of box you can make in this way? Can you find a relation between the size of paper and the size o"
+  },
+  {
+   "p": 283,
+   "title": "Trigonometry",
+   "kind": "heading",
+   "size": 29.9,
+   "snippet": "We have learnt about triangles and their properties in previous classes. There, we observed different daily life situations where triangles Lets again look at some of the daily life examples. Electric poles are present everywhere. They are"
+  },
+  {
+   "p": 285,
+   "title": "11.1.1 NAMING THE SIDESINA RIGHT TRIANGLE",
+   "kind": "heading",
+   "size": 12.0,
+   "snippet": "Lets take a right triangle ABC as show in the figure. In triangle ABC, we can consider  BAC as A where angle A is an acute angle. Since AC is the longest side, it is called hypotenuse. Here, you observe the position of side BC with respect"
+  },
+  {
+   "p": 286,
+   "title": "11.2 TRIGONOMETRIC RATIOS",
+   "kind": "heading",
+   "size": 9.1,
+   "snippet": "We have seen some examples in the beginning of the chapter which are related to our daily life situations. Lets know about the trigonometric ratios and how they are defined. Draw a horizontal line on a paper. Let the initial point be A and"
+  },
+  {
+   "p": 286,
+   "title": "ACTIVITY",
+   "kind": "activity",
+   "size": 9.8,
+   "snippet": "Draw a horizontal line on a paper. Let the initial point be A and mark other points B, C, D and E at a distance of 3cm, 6cm, 9cm, 12 cm respectively from A. Draw the perpendiculars BP, CQ, DR and ES of lengths 4cm, 8cm, 12cm, 16cm from the"
+  },
+  {
+   "p": 287,
+   "title": "Trigonometry",
+   "kind": "heading",
+   "size": 18.0,
+   "snippet": "11.2.1 DEFINING TRIGONOMETRIC RATIOS In the above activity, when we observe right angled triangles ABP, ACQ, ADR and AES,  A is common,  B,  C,  D and  E are right angles and  P, ,  Q,  R and  S are also equal. Hence, we can say that triang"
+  },
+  {
+   "p": 287,
+   "title": "11.2.1 DEFINING TRIGONOMETRIC RATIOS",
+   "kind": "heading",
+   "size": 8.4,
+   "snippet": "In the above activity, when we observe right angled triangles ABP, ACQ, ADR and AES,  A is common,  B,  C,  D and  E are right angles and  P, ,  Q,  R and  S are also equal. Hence, we can say that triangles ABP, ACQ, ADR and AES are similar"
+  },
+  {
+   "p": 289,
+   "title": "Trigonometry",
+   "kind": "heading",
+   "size": 18.0,
+   "snippet": "There are three more ratios defined in trigonometry which are considered as multiplicative inverses of the above three ratios. Multiplicative inverse of sine A is cosecant A, simply written as cosec A, it is also some times written as cscA"
+  },
+  {
+   "p": 292,
+   "title": "11.3.1 TRIGONOMETRIC RATIOSOF 45",
+   "kind": "heading",
+   "size": 8.4,
+   "snippet": "In isosceles right angled triangle ABC right angled at B  A =  C = 45o (why ?) and BC = AB (why ?) Lets assume the length of BC = AB = a = AB2 + BC2 (by Pythagoras theorem) Using the definitions of trigonometric ratios, Lengthof theopposite"
+  },
+  {
+   "p": 292,
+   "title": "11.3.2 TRIGONOMETRIC RATIOSOF 30",
+   "kind": "heading",
+   "size": 8.4,
+   "snippet": "Let us now calculate the trigonometric ratios of 30o and 60o. Consider an equilateral triangle ABC. Since each angle is 60o in an equilateral triangle, we have A =B =C = 60o and let the sides of equilateral triangle be Draw the perpendicula"
+  },
+  {
+   "p": 293,
+   "title": "Trigonometry",
+   "kind": "heading",
+   "size": 18.0,
+   "snippet": "Perpendicular AD acts also as angle bisector of angle A and bisector of the side BC in the equilateral triangle DABC. Therefore,  BAD =  DAC = 30o . Since point D divides the side BC in two equal parts, Consider, right angled triangle DABD"
+  },
+  {
+   "p": 294,
+   "title": "11.3.3 TRIGONOMETRIC RATIOSOF 0",
+   "kind": "heading",
+   "size": 8.4,
+   "snippet": "Till now, we have discussed trigonometric ratios of 30o, 45o and 60o. Now let us determine the trigonometric ratios of angles 0o and 90o. Suppose a segment AC of length r is making an acute angle with ray AB. Height of C from B is BC. When"
+  },
+  {
+   "p": 295,
+   "title": "Trigonometry",
+   "kind": "heading",
+   "size": 18.0,
+   "snippet": "Discuss with your friends about the following conditions What can you say about cosec 0o = sin0? Is it defined? Why? What can you say about cot 0o = tan 0. Is it defined? Why? Now, let us see what happens when angle made by AC"
+  },
+  {
+   "p": 299,
+   "title": "11.4 TRIGONOMETRIC RATIOSOF COMPLEMENTARYANGLES",
+   "kind": "heading",
+   "size": 9.1,
+   "snippet": "We already know that two angles are said to be complementary, if their sum is equal to 90o. Consider a right angled triangle ABC with right angle at B. Are there any complementary angles Since, angle B is 90o, sum of other two angles must b"
+  },
+  {
+   "p": 301,
+   "title": "Trigonometry",
+   "kind": "heading",
+   "size": 18.0,
+   "snippet": "Example-9.If cos 7A = sin(A - 6o), where 7A is an acute angle, find the value of A. Solution :Given cos 7A = sin(A - 6o) sin (90 - 7A) = sin (A - 6o) since, (90 - 7A) & (A - 6o) are both acute angles, therefore, 90o- 7A = A - 6o"
+  },
+  {
+   "p": 308,
+   "title": "Applications of",
+   "kind": "heading",
+   "size": 29.9,
+   "snippet": "You have studied in social studies that the highest mountain peak in the world is Mount Everest and its height is 8848 meters. Kuntala waterfall in Adilabad district is the highest natural waterfall in Telangana. Its height is 147 feet."
+  },
+  {
+   "p": 308,
+   "title": "Trigonometry",
+   "kind": "heading",
+   "size": 29.9,
+   "snippet": "You have studied in social studies that the highest mountain peak in the world is Mount Everest and its height is 8848 meters. Kuntala waterfall in Adilabad district is the highest natural waterfall in Telangana. Its height is 147 feet."
+  },
+  {
+   "p": 308,
+   "title": "12.1 INTRODUCTION",
+   "kind": "heading",
+   "size": 9.1,
+   "snippet": "You have studied in social studies that the highest mountain peak in the world is Mount Everest and its height is 8848 meters. Kuntala waterfall in Adilabad district is the highest natural waterfall in Telangana. Its height is 147 feet."
+  },
+  {
+   "p": 309,
+   "title": "Applications of Trigonometry",
+   "kind": "heading",
+   "size": 18.0,
+   "snippet": "standing on the top of your school building and you want to find the distance of borewell from the building on which you are standing. For that, you have to observe the base of the Then, the line of sight from your eye to the base of borewe"
+  },
+  {
+   "p": 309,
+   "title": "12.2 DRAWING FIGURESTO SOLVE PROBLEMS",
+   "kind": "heading",
+   "size": 9.1,
+   "snippet": "When we want to solve the problems of heights and distances, we should consider the All the objects such as towers, trees, buildings, ships, mountains etc. shall be considered as linear for mathematical convenience. The angle of elevation o"
+  },
+  {
+   "p": 311,
+   "title": "Applications of Trigonometry",
+   "kind": "heading",
+   "size": 18.0,
+   "snippet": "Draw diagram for the following situations A person is flying a kite at an angle of elevation a and the length of thread from his hand to kite is l. A person observes two banks of a river at angles of depression q1 and q2 (q1 < q2 ) from the"
+  },
+  {
+   "p": 313,
+   "title": "12.3 SOLUTIONFOR TWO TRIANGLES",
+   "kind": "heading",
+   "size": 9.1,
+   "snippet": "We have discussed the solution of a one triangle problem. What will be the solution if there Suppose, you are standing in front of a tree. You want to find the height of the tree observing the tree from different points of observation"
+  },
+  {
+   "p": 315,
+   "title": "Applications of Trigonometry",
+   "kind": "heading",
+   "size": 18.0,
+   "snippet": "Example-6.Two men on either side of a temple of 30 meter height observe its top at the angles of elevation 30 and 60 respectively. Find the distance between the two men. Solution :Height of the temple BD = 30 meter. Angle of elevation of on"
+  },
+  {
+   "p": 318,
+   "title": "Suggested Projects",
+   "kind": "heading",
+   "size": 13.9,
+   "snippet": "Find the heights and distances Using clinometer - find the height of a tower/ tree/ building. In this chapter, we have studied the following points The line of sight is the line drawn from the eye of an observer to a point on the object"
+  },
+  {
+   "p": 319,
+   "title": "Probability",
+   "kind": "heading",
+   "size": 29.9,
+   "snippet": "Kumar and Sudha were walking together to play a carroms match Kumar:Do you think that we would win? Sudha :There are 50 percent chances for that. We may win. Kumar:How do you say 50 percent? Do you think Sudha is right in her statement?"
+  },
+  {
+   "p": 319,
+   "title": "13.1 INTRODUCTION",
+   "kind": "heading",
+   "size": 9.1,
+   "snippet": "Kumar and Sudha were walking together to play a carroms match Kumar:Do you think that we would win? Sudha :There are 50 percent chances for that. We may win. Kumar:How do you say 50 percent? Do you think Sudha is right in her statement?"
+  },
+  {
+   "p": 319,
+   "title": "13.1.1 WHATIS PROBABILITY",
+   "kind": "heading",
+   "size": 8.4,
+   "snippet": "Consider an experiment: A normal coin was tossed 1000 times. Head turned up 455 times and tail turned up 545 times. If we try to find the likelihood of getting heads we may say it is 455 This estimation of probability is based on the result"
+  },
+  {
+   "p": 320,
+   "title": "13.2 PROBABILITY - A THEORETICAL APPROACH",
+   "kind": "heading",
+   "size": 9.1,
+   "snippet": "Let us consider the following situation: Suppose a fair coin is tossed at random. When we speak of a coin, we assume it to be 'fair', that is, it is symmetrical so that there is no reason for it to come down more often on one side than the"
+  },
+  {
+   "p": 321,
+   "title": "Probability",
+   "kind": "heading",
+   "size": 18.0,
+   "snippet": "Outcomes of which of the following experiments are equally likely? 1.Getting a digit 1, 2, 3, 4, 5 or 6 when a dice is rolled. 2.Selecting a different colour ball from a bag of 5 red balls, 4 blue balls and 1 black 3.Winning in a game of ca"
+  },
+  {
+   "p": 321,
+   "title": "ACTIVITY",
+   "kind": "activity",
+   "size": 9.8,
+   "snippet": "Take any coin, toss it 50 times, 100 times and 150 times and count the number of times a head and a tail come up seperately. Record your observations in the following table What do you observe? Obviously, as the number of experiments increa"
+  },
+  {
+   "p": 322,
+   "title": "13.3 MUTUALLY EXCLUSIVE EVENTS",
+   "kind": "heading",
+   "size": 9.1,
+   "snippet": "If a coin is tossed, we get a head or a tail, but not both. Similarly, if we select a student of a high school that he/ she may belong to one of either 6, 7, 8, 9 or 10 classes, but not to any two or more classes. In both these examples, oc"
+  },
+  {
+   "p": 323,
+   "title": "Probability",
+   "kind": "heading",
+   "size": 18.0,
+   "snippet": "13.4.1 FINDING PROBABILITY How do we find the probability of events that are equally likely? We consider the tossing of a coin as an event associated with experiments where the equally likely assumption holds. In order to proceed, we recall"
+  },
+  {
+   "p": 323,
+   "title": "13.4.1 FINDING PROBABILITY",
+   "kind": "heading",
+   "size": 8.4,
+   "snippet": "How do we find the probability of events that are equally likely? We consider the tossing of a coin as an event associated with experiments where the equally likely assumption holds. In order to proceed, we recall that there are two possibl"
+  },
+  {
+   "p": 325,
+   "title": "Probability",
+   "kind": "heading",
+   "size": 18.0,
+   "snippet": "13.4.2 COMPLEMENTARY EVENTSAND PROBABILITY In the previous section, we read about elementary events. Then in example-3, we calculated probability of events which are not elementary. We saw, Here, F is the same as 'not E' because there are o"
+  },
+  {
+   "p": 325,
+   "title": "13.4.2 COMPLEMENTARY EVENTSAND PROBABILITY",
+   "kind": "heading",
+   "size": 8.4,
+   "snippet": "In the previous section, we read about elementary events. Then in example-3, we calculated probability of events which are not elementary. We saw, Here, F is the same as 'not E' because there are only two events. We denote the event 'not E'"
+  },
+  {
+   "p": 325,
+   "title": "13.4.3 IMPOSSIBLEAND CERTAIN EVENTS",
+   "kind": "heading",
+   "size": 12.0,
+   "snippet": "Consider the following about the throws of a dice with sides marked as 1, 2, 3, 4, 5, 6. What is the probability of getting a number 7 in a single throw of a dice? We know that there are only six possible outcomes in a single throw of this"
+  },
+  {
+   "p": 327,
+   "title": "Probability",
+   "kind": "heading",
+   "size": 18.0,
+   "snippet": "13.5 DECKOF CARDSAND PROBABILITY cards consists of 52 cards suits of 13 cards each. They are black spades (), red The cards in each suit are Ace, King, Queen, Jack, 10, 9, 8, 7, 6, 5, 4, 3 and 2. Kings, Queens and Jacks are called face card"
+  },
+  {
+   "p": 327,
+   "title": "13.5 DECKOF CARDSAND PROBABILITY",
+   "kind": "heading",
+   "size": 8.4,
+   "snippet": "cards consists of 52 cards suits of 13 cards each. They are black spades (), red The cards in each suit are Ace, King, Queen, Jack, 10, 9, 8, 7, 6, 5, 4, 3 and 2. Kings, Queens and Jacks are called face cards. Many games are played with thi"
+  },
+  {
+   "p": 328,
+   "title": "13.6 USEOF PROBABILITY",
+   "kind": "heading",
+   "size": 9.1,
+   "snippet": "Let us look at some more occasions where probability may be useful. We know that in sports some countries are strong and others are not so strong. We also know that when two players are playing it is not that they win equal times. The proba"
+  },
+  {
+   "p": 329,
+   "title": "Probability",
+   "kind": "heading",
+   "size": 18.0,
+   "snippet": "(ii) P(Sarada and Hamida have the same birthday) = 1 - P (both have different birthdays) 365 [ Using P( E ) = 1 - P(E)] = 1 Example-7.There are 40 students in Class X of a school of whom 25 are girls and 15 are boys. The class teacher has t"
+  },
+  {
+   "p": 330,
+   "title": "13.7 MORE APPLICATIONSOF PROBABILITY",
+   "kind": "heading",
+   "size": 9.1,
+   "snippet": "We have seen some examples of using probability. Think about the contents and ways probability has been used in these. We have seen again that probability of complementary events add to 1. Can you identify in the examples and exercises give"
+  },
+  {
+   "p": 331,
+   "title": "Probability",
+   "kind": "heading",
+   "size": 18.0,
+   "snippet": "(i) The number of outcomes favourable to the event (W = 2) Example-9.Harpreet tosses two different coins simultaneously (say, one is of D1 and other of D2). What is the probability that she gets at least one head? Solution : We write H for"
+  },
+  {
+   "p": 337,
+   "title": "Statistics",
+   "kind": "heading",
+   "size": 29.9,
+   "snippet": "Ganesh recorded the marks of 26 children in his class in the mathematics Summative Assessment - I in the register as follows Whether the recorded data is organised properly or not? Why? His teacher asked him to report on how his class stude"
+  },
+  {
+   "p": 337,
+   "title": "14.1 INTRODUCTION",
+   "kind": "heading",
+   "size": 9.1,
+   "snippet": "Ganesh recorded the marks of 26 children in his class in the mathematics Summative Assessment - I in the register as follows Whether the recorded data is organised properly or not? Why? His teacher asked him to report on how his class stude"
+  },
+  {
+   "p": 338,
+   "title": "14.2 MEANOF UNGROUPED DATA",
+   "kind": "heading",
+   "size": 9.1,
+   "snippet": "We know that the mean (or average) of observations is the ratio of sum of the values of all the observations divided by the total number of observations. Let x1, x2,. . ., xn be observations with respective frequencies f1, f2, . . ., fn. Th"
+  },
+  {
+   "p": 339,
+   "title": "Statistics",
+   "kind": "heading",
+   "size": 18.0,
+   "snippet": "Solution : Let us re-organize this data and find the sum of all observations. Therefore, the mean marks are 59.3. In most of our real life situations, data is usually so large that to make a meaningful study, it needs to be condensed as a g"
+  },
+  {
+   "p": 342,
+   "title": "ACTIVITY",
+   "kind": "activity",
+   "size": 9.8,
+   "snippet": "Consider the data given in example 1 and calculate the arithmetic mean by deviation method by taking successive values of xii.e., 17.5, 32.5, ... as assumed means. Now discuss 1.Are the values of arithmetic mean in all the above cases equal"
+  },
+  {
+   "p": 343,
+   "title": "Statistics",
+   "kind": "heading",
+   "size": 18.0,
+   "snippet": "Now, we calculate uiin this way and continue as before (i. e., find fi ui and then  fi ui). Taking h = 15 [generally size of the class is taken as h but it need not be size of the class Here again, let us find the relation between uand x ."
+  },
+  {
+   "p": 348,
+   "title": "14.3 MODE",
+   "kind": "heading",
+   "size": 13.0,
+   "snippet": "A mode is that value among the observations which occurs most frequently. Before learning, how to calculate the mode of grouped data, let us first recall how we found the mode for ungrouped data through the following example."
+  },
+  {
+   "p": 349,
+   "title": "Statistics",
+   "kind": "heading",
+   "size": 18.0,
+   "snippet": "In a grouped frequency distribution, it is not possible to determine the mode by looking at the frequencies. Here, we can only locate a class with the maximum frequency, called the modal class. The mode is a value inside the modal class, an"
+  },
+  {
+   "p": 352,
+   "title": "14.4 MEDIANOF GROUPED DATA",
+   "kind": "heading",
+   "size": 13.0,
+   "snippet": "Median is a measure of central tendency which gives the value of the middle-most observation in the data. Recall that for finding the median of ungrouped data, we first arrange the data values or the observations in ascending order."
+  },
+  {
+   "p": 353,
+   "title": "Statistics",
+   "kind": "heading",
+   "size": 18.0,
+   "snippet": "Here n = 100, which is even. The median will be the average of the 2 st observations. To find the position of these middle values, we observations, i.e., the 50 construct cumulative frequency. Now we add another column depicting this inform"
+  },
+  {
+   "p": 359,
+   "title": "14.5 WHICHVALUEOF CENTRAL TENDENCY",
+   "kind": "heading",
+   "size": 13.0,
+   "snippet": "Which measure would be best suited for a particular requirement. The mean is the most frequently used measure of central tendency because it takes into account all the observations, and lies between the extremes, i.e., the largest and the s"
+  },
+  {
+   "p": 361,
+   "title": "Statistics",
+   "kind": "heading",
+   "size": 18.0,
+   "snippet": "The following table gives the distribution of the life-time of 400 neon lamps Find the median life time of a lamp. 100 surnames were randomly picked up from a local telephone directory and the frequency distribution of the number of letters"
+  },
+  {
+   "p": 361,
+   "title": "14.6 GRAPHICAL REPRESENTATIONOF CUMULATIVE FREQUENCY DISTRIBUTION",
+   "kind": "heading",
+   "size": 9.1,
+   "snippet": "As we all know, pictures speak better than words. A graphical representation helps us in understanding given data at a glance. In Class IX, we have represented the data through bar graphs, histograms and frequency polygons. Let us now repre"
+  },
+  {
+   "p": 363,
+   "title": "Statistics",
+   "kind": "heading",
+   "size": 18.0,
+   "snippet": "Is it possible to obtain the median from these two cumulative frequency curves . Let us see. One obvious way is to locate on on the y-axis. From this point, draw a line parallel to the X-axis cutting the curve at a point. From this point,"
+  },
+  {
+   "p": 363,
+   "title": "14.6.1 OBTAINING MEDIANFROMAGIVENCURVE",
+   "kind": "heading",
+   "size": 13.0,
+   "snippet": "Is it possible to obtain the median from these two cumulative frequency curves . Let us see. One obvious way is to locate on on the y-axis. From this point, draw a line parallel to the X-axis cutting the curve at a point. From this point,"
+  },
+  {
+   "p": 363,
+   "title": "Another way of obtaining the median",
+   "kind": "heading",
+   "size": 13.0,
+   "snippet": "Draw both ogives (i.e., of the less than type and of the more than type) on the same axis. The two ogives will intersect each other at a point. From this point, if we draw a perpendicular on the x-axis, the point at which it cuts the x-axis"
+  },
+  {
+   "p": 365,
+   "title": "Statistics",
+   "kind": "heading",
+   "size": 18.0,
+   "snippet": "The following distribution gives the daily income of 50 workers of a factory. Daily income (in Rupees)250-300 Convert the distribution above to a less than type cumulative frequency distribution, and draw its During the medical check-up of"
+  },
+  {
+   "p": 366,
+   "title": "Suggested Projects",
+   "kind": "heading",
+   "size": 13.9,
+   "snippet": "Finding mean - median - mode. Applications of daily life situation. Collecting information from available sources. Drawing graphs for mean, median and mode for the above collected data. In this chapter, you have studied the following points"
+  },
+  {
+   "p": 367,
+   "title": "Mathematical Modelling",
+   "kind": "heading",
+   "size": 29.9,
+   "snippet": "On 25th February 2013, the ISRO launcher PSLV C20, placed the satellite SARAL into orbit. The satellite weighs 407 kg. It is at an altitude of 781 km and its orbit is inclined at an angle On reading the above information, we may wonder"
+  },
+  {
+   "p": 380,
+   "title": "Answers",
+   "kind": "heading",
+   "size": 29.9,
+   "snippet": "0.18, Non-terminating, repeating (ii) Non-terminating, repeating Non-terminating, repeating (x) Non-terminating, repeating Rational, Prime factors of q will be either 2 or 5 or both only Rational, Prime factors of q will also have a factor"
+  },
+  {
+   "p": 402,
+   "title": "Syllabus",
+   "kind": "heading",
+   "size": 25.0,
+   "snippet": "I. NUMBER SYSTEM (23 PERIODS) Real numbers (15 periods) More about rational and irrational numbers. Euclid Division algorithm. Fundamental theorem of Arithmetic - Statements. Proofs of results - irrationality of 2,3 etc. and decimal expansi"
+  },
+  {
+   "p": 405,
+   "title": "Academic Standards - High School",
+   "kind": "heading",
+   "size": 25.0,
+   "snippet": "Academic Standards : Academic standards are clear statements about what students must know and be able to do. The following are categories on the basis of which we lay Using concepts and procedures to solve mathematical Problems can take va"
+  }
+ ]
+}

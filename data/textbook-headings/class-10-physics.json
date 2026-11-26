@@ -1,0 +1,2555 @@
+{
+ "pages": 306,
+ "bodySize": 13.0,
+ "scriptOk": true,
+ "headings": [
+  {
+   "p": 2,
+   "title": "INSPIRE AWARDS",
+   "kind": "heading",
+   "size": 20.0,
+   "snippet": "Inspire is a National level programme to strengthen the roots of our traditional and technological development. The major aims of Innovations in Science Pursuit for Inspired Research (INSPIRE) programme are... Attract intelligent students t"
+  },
+  {
+   "p": 3,
+   "title": "CLASS X",
+   "kind": "heading",
+   "size": 18.0,
+   "snippet": "Vidya Bhawan Education Resource Centre, Dr.B. Krishnarajulu Naidu, Retd., Professor of Chemistry Retd., Professor of Physics Osmania University, Hyderabad. Osmania University, Hyderabad. Retd., Reader in Chemistry Retd., Professor of Physic"
+  },
+  {
+   "p": 6,
+   "title": "Intro ...",
+   "kind": "heading",
+   "size": 25.0,
+   "snippet": "We believe that class-10 education is a key aspect of school education and a turning point in students life. The present tenth class Science textbook in your hands is developed in accordance with the National and State Curriculum Framework"
+  },
+  {
+   "p": 8,
+   "title": "Dear teachers...",
+   "kind": "heading",
+   "size": 15.0,
+   "snippet": "New Science Text Books are prepared in such a way that they develop childrens observation power and research enthusiasm. The official documents of National and State Curriculum Frame Works and the Right to Education Act are aspairing to bri"
+  },
+  {
+   "p": 9,
+   "title": "Dear Students...",
+   "kind": "heading",
+   "size": 15.0,
+   "snippet": "Learning science does not mean scoring good marks in the subject. Competencies like thinking logically and working systematically, learned through it,have to be practiced in daily life. To achieve this, instead of memorizing the scientific"
+  },
+  {
+   "p": 12,
+   "title": "OUR NATIONAL ANTHEM",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Jana-gana-mana-adhinayaka, jaya he Punjab-Sindh-Gujarat-Maratha Vindhya-Himachala-Yamuna-Ganga Uchchhala-jaladhi-taranga. Jana-gana-mangala-dayaka jaya he Jaya he! jaya he! jaya he! Jaya jaya jaya, jaya he!! Pydimarri Venkata Subba Rao"
+  },
+  {
+   "p": 12,
+   "title": "PLEDGE",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Pydimarri Venkata Subba Rao"
+  },
+  {
+   "p": 13,
+   "title": "Reflection of light at",
+   "kind": "heading",
+   "size": 37.0,
+   "snippet": "In class 7 and 8 you have learnt about the image formation in plane mirrors. You also discussed about the spherical mirrors. You know that why the curved surfaces are known as spherical mirrors. You might have got many doubts while observin"
+  },
+  {
+   "p": 13,
+   "title": "curved surfaces",
+   "kind": "heading",
+   "size": 37.0,
+   "snippet": "In class 7 and 8 you have learnt about the image formation in plane mirrors. You also discussed about the spherical mirrors. You know that why the curved surfaces are known as spherical mirrors. You might have got many doubts while observin"
+  },
+  {
+   "p": 14,
+   "title": "Reflection of light by spherical mirrors",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "The first law of reflection tells us; A light ray incident at an angle with the normal at the point of incidence will get reflected making equal angle with the normal. This law is true for all surfaces, be it a plane surface or a curved one"
+  },
+  {
+   "p": 14,
+   "title": "Activity 1",
+   "kind": "activity",
+   "size": 16.0,
+   "snippet": "Take a small piece of thin foam or rubber (like the sole of a slipper). Put some pins along a straight line on the foam as shown in the fig.-1(a). All these pins are perpendicular to the plane of foam. If the foam is considered as a mirror,"
+  },
+  {
+   "p": 15,
+   "title": "Verifying your drawing with experiment",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "To verify this we must first find out some way of obtaining a beam of parallel rays. How do we do that? First we need to create a situation in which one gets parallel rays of"
+  },
+  {
+   "p": 16,
+   "title": "Activity 2",
+   "kind": "activity",
+   "size": 16.0,
+   "snippet": "Hold a concave mirror such that sunlight falls on it. Take a small paper and slowly move it in front of the mirror and find out the point where you get the smallest and brightest spot, which will be the image of the sun. (See to it that you"
+  },
+  {
+   "p": 17,
+   "title": "Think and discuss",
+   "kind": "activity",
+   "size": 14.0,
+   "snippet": "See fig.-5. A set of parallel rays are falling on a convex mirror. What conclusions can you draw from this? Will you get a point image if you place a paper at the focal point? When parallel rays are incident on a concave mirror, on reflecti"
+  },
+  {
+   "p": 17,
+   "title": "Lab Activity",
+   "kind": "activity",
+   "size": 16.0,
+   "snippet": "Aim: Observing the types of images and measuring the object distance and image distance from the mirror. Material required: A candle, paper, concave mirror (known focal length), V-stand, measuring tape or meter scale. Procedure: Place the c"
+  },
+  {
+   "p": 18,
+   "title": "Ray diagrams for concave mirror",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "In activity-5 we saw the ray diagram of sunrays parallel to the concave mirror and the image of the sun was very small at the focal point"
+  },
+  {
+   "p": 22,
+   "title": "Think and discuss",
+   "kind": "activity",
+   "size": 14.0,
+   "snippet": "Do you get an image when object is placed at F? Draw a ray diagram. Do the experiment. From the ray diagrams and the observations you may have noticed some peculiar properties of concave mirrors. They enlarge the image when the"
+  },
+  {
+   "p": 23,
+   "title": "Ray diagrams for convex mirrors",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "One can draw ray diagrams for a convex mirror too. The easy rays that we identified earlier can be used in this case with small modification. Here there are three rules which describe these rays. The procedure for drawing the diagram is sim"
+  },
+  {
+   "p": 24,
+   "title": "Derivation of formula for curved mirrors",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "The ray from the tip (B) of the object AB is emanating parallel to principle axis and striking the mirror at X. This ray passes through F after reflection. Another ray starting from B, passes through centre of curvature (C) and strikes the"
+  },
+  {
+   "p": 26,
+   "title": "Magnification (m)",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "The image formed by a spherical mirror varies in size, here we discuss the variation in height only. A ray coming from OI is incident at pole with an angle of incidence , and get reflected with same angle . From fig. 22 we can say that POOI"
+  },
+  {
+   "p": 26,
+   "title": "Example",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "An object 4cm in size, is placed at 25cm infront of a concave mirror of focal length 15cm. At what distance from the mirror whould a screen be placed in order to obtain a sharp image?Find the nature and the size of the"
+  },
+  {
+   "p": 27,
+   "title": "Solution",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Accordint to sign convention object distance (u) = 25cm Substitute the above values in the equation So the screen should be placed at 37.5cm from the pole of the mirror. by substituting the above values So, the image is inverted and enlarge"
+  },
+  {
+   "p": 27,
+   "title": "Making of solar cooker",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "You might have heard the story of Archimedes burning ships using mirrors. Can we at least heat up a vessel using a mirror? We have already learnt that a concave mirror focuses parallel sun rays at the focal point of the mirror. So with a"
+  },
+  {
+   "p": 32,
+   "title": "Chemical Equations",
+   "kind": "heading",
+   "size": 37.0,
+   "snippet": "We had discussed in the previous classes on different changes that occur around us and we have classified those changes into Physical and Now, just think about the changes involved in the following processes The process of digestion."
+  },
+  {
+   "p": 33,
+   "title": "Activity 1",
+   "kind": "activity",
+   "size": 16.0,
+   "snippet": "Take about 1 g of quick lime (calcium oxide) in a beaker. Add 10 ml of water to this. Touch the beaker with your finger. You notice that the beaker is hot. The reason is that the calcium oxide (quick lime) reacts with water with the liberat"
+  },
+  {
+   "p": 33,
+   "title": "Activity 2",
+   "kind": "activity",
+   "size": 16.0,
+   "snippet": "Take about 100 ml of water in a beaker and dissolve a small quantity of sodium sulphate (Na2SO4). Take about 100ml of water in another beaker and dissolve a small quantity of barium chloride (BaCl2). Observe the colours of the solutions obt"
+  },
+  {
+   "p": 33,
+   "title": "Activity 3",
+   "kind": "activity",
+   "size": 16.0,
+   "snippet": "Take some zinc granules in a conical flask. Add about 20 ml of dilute hydrochloric acid to the zinc granules in the conical flask. Observe the changes in the conical flask. What changes do you notice? Now keep a burning match stick near the"
+  },
+  {
+   "p": 34,
+   "title": "Chemical Equations",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "In activity 1, when calcium oxide reacts with water a new substance is formed which is unlike to either calcium oxide or water. The description of chemical reactions in a sentence in activity-1 is quite long. It can be written in shorter fo"
+  },
+  {
+   "p": 34,
+   "title": "Writing a Chemical Equation",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Can you write a chemical reaction in any other shorter way other than the way we discussed above? Chemical equations can be made more precise and useful if we use chemical formulae instead of words. Generally, a compound is written by givin"
+  },
+  {
+   "p": 35,
+   "title": "Balancing Chemical Equations",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "According to the law of conservation of mass, the total mass of the products formed in chemical reaction must be equal to the total mass of reactants consumed. You know that an atom is the smallest particle of an element that takes part in"
+  },
+  {
+   "p": 36,
+   "title": "Eg-1: Combustion of propane (C3H8)",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Propane, C 3 H8 is a colourless, odourless gas often used as a heating and cooking fuel. Write the chemical equation for the combustion reaction of propane. The reactants are propane and oxygen and the products are"
+  },
+  {
+   "p": 38,
+   "title": "Eg-2",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Iron oxide reacts with Aluminum to form iron and Aluminum trioxide. Write the chemical equation to show the reaction and balance it. Step 1: Write the equation using the correct chemical symbols and formulae for all the reactants and produc"
+  },
+  {
+   "p": 39,
+   "title": "Making Chemical Equations more informative",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Chemical equations can be made more informative by expressing following characteristics of the reactants and products. ii.Heat changes (exothermic or endothermic change) iv.Precipitate formed (if any) i.Expressing the physical state: To mak"
+  },
+  {
+   "p": 40,
+   "title": "Interpreting a balanced chemical equation",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "i. A chemical equation gives information about the reactants and products through their symbols and formulae. ii. It gives the ratio of molecules of reactants and products. iii. As molecular masses are expressed in Unified Masses (U), the"
+  },
+  {
+   "p": 45,
+   "title": "Do you know?",
+   "kind": "activity",
+   "size": 14.0,
+   "snippet": "Litmus solution is a dye extracted from lichen, a plant belonging to the division of Thallophyta and is used as indicator. In neutral solution litmus colour is purple. Coloured petals of some flowers such as Hydrangea, Petunia and Geranium"
+  },
+  {
+   "p": 46,
+   "title": "Chemical properties of Acids and Bases",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Response of various laboratory substances with indicators. Collect the following samples from the science laboratory; hydrochloric acid (HCl), sulphuric acid (H2SO4), nitric acid (HNO3), acetic acid (CH3COOH), sodium hydroxide (NaOH), calci"
+  },
+  {
+   "p": 46,
+   "title": "Activity 1",
+   "kind": "activity",
+   "size": 16.0,
+   "snippet": "Collect the following samples from the science laboratory; hydrochloric acid (HCl), sulphuric acid (H2SO4), nitric acid (HNO3), acetic acid (CH3COOH), sodium hydroxide (NaOH), calcium hydroxide [Ca(OH)2], magnesium hydroxide [Mg(OH)2],ammon"
+  },
+  {
+   "p": 47,
+   "title": "Activity 2",
+   "kind": "activity",
+   "size": 16.0,
+   "snippet": "Put some finely chopped onions in a plastic bag along with some clean cloth. Tie up the bag tightly and keep it overnight in the fridge. The cloth strips can now be used to test for acid or base. Check the odour of the cloth strips."
+  },
+  {
+   "p": 47,
+   "title": "Think and discuss",
+   "kind": "activity",
+   "size": 14.0,
+   "snippet": "Can you give example for use of olfactory indicators in daily life? Discuss with Why pickles and sour substances are not stored in brass and copper Aim: To observe the reaction of Acids with Metals. granules with dil. HCl and"
+  },
+  {
+   "p": 47,
+   "title": "Reaction of Acids and Bases with Metals",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Aim: To observe the reaction of Acids with Metals. granules with dil. HCl and testing hydrogen gas by a"
+  },
+  {
+   "p": 47,
+   "title": "Lab Activity",
+   "kind": "activity",
+   "size": 16.0,
+   "snippet": "Aim: To observe the reaction of Acids with Metals. granules with dil. HCl and testing hydrogen gas by a"
+  },
+  {
+   "p": 48,
+   "title": "Activity 3",
+   "kind": "activity",
+   "size": 16.0,
+   "snippet": "Place a few granules of zinc metal in one of the test tubes and add 10 ml of sodium hydroxide (NaOH) solution and warm the contents of the Repeat the rest of the steps as in activity-2 and record your In this activity also you will notice t"
+  },
+  {
+   "p": 49,
+   "title": "Reaction of acids with carbonates and metal hydrogen carbonates",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Take two test tubes; label them as A and B. Take about 0.5 gm of sodium carbonate (Na2CO3) in test tube A and about 0.5 gm of sodium hydrogen carbonate (NaHCO3) in test tube B. Add about 2 ml of dilute HCl to both Pass the gas produced in e"
+  },
+  {
+   "p": 49,
+   "title": "Activity 4",
+   "kind": "activity",
+   "size": 16.0,
+   "snippet": "Take two test tubes; label them as A and B. Take about 0.5 gm of sodium carbonate (Na2CO3) in test tube A and about 0.5 gm of sodium hydrogen carbonate (NaHCO3) in test tube B. Add about 2 ml of dilute HCl to both Pass the gas produced in e"
+  },
+  {
+   "p": 50,
+   "title": "Neutralization reaction",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Acid  base (Neutralization) reaction Take about 2 ml of dilute NaOH solution in a test tube and add one drop of phenolphthalein indicator. Observe the colour of the solution. Add dilute HCl solution to the above solution drop by drop. Is"
+  },
+  {
+   "p": 50,
+   "title": "Activity 5",
+   "kind": "activity",
+   "size": 16.0,
+   "snippet": "Acid  base (Neutralization) reaction Take about 2 ml of dilute NaOH solution in a test tube and add one drop of phenolphthalein indicator. Observe the colour of the solution. Add dilute HCl solution to the above solution drop by drop. Is"
+  },
+  {
+   "p": 50,
+   "title": "Think and discuss",
+   "kind": "activity",
+   "size": 14.0,
+   "snippet": "Is the substance present in antacid tablet acidic or basic? What type of reaction takes place in stomach when an antacid tablet is consumed? Take a small amount of copper oxide (CuO) in a beaker and slowly add dilute hydrochloric acid while"
+  },
+  {
+   "p": 50,
+   "title": "Reaction of Acids with metal oxides",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Take a small amount of copper oxide (CuO) in a beaker and slowly add dilute hydrochloric acid while stirring. Observe the changes in the"
+  },
+  {
+   "p": 51,
+   "title": "Reaction of base with non-metal oxide",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "You saw the reaction between carbon dioxide and calcium hydroxide (lime water) in activity-4. Calcium hydroxide, which is a base, reacts with carbon dioxide to produce a salt and water. This reaction is similar to the reaction between a bas"
+  },
+  {
+   "p": 51,
+   "title": "Think and discuss",
+   "kind": "activity",
+   "size": 14.0,
+   "snippet": "You are provided with three test tubes containing distilled water, an acid and a base solution respectively. If you are given only blue litmus paper, how do you identify the contents of each test tube? A compound of Calcium reacts with dilu"
+  },
+  {
+   "p": 52,
+   "title": "Activity 7",
+   "kind": "activity",
+   "size": 16.0,
+   "snippet": "Prepare solutions of glucose, alcohol, hydrochloric acid and sulphuric Connect two different coloured electrical wires to graphite rods separately in a 100 ml beaker as shown in figure. Connect free ends of the wire to 230 volts AC plug and"
+  },
+  {
+   "p": 52,
+   "title": "Properties of Bases",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Repeat the Activity-7 using alkalis such as sodium hydroxide, calcium hydroxide solutions etc., instead of acid solutions. What do you conclude from the results of this activity? In electrolysis blub glows as bases gives hydroxide (OH) a na"
+  },
+  {
+   "p": 53,
+   "title": "Activity 8",
+   "kind": "activity",
+   "size": 16.0,
+   "snippet": "Take about 1.0g of solid NaCl in a clean and dry test tube. Add some concentrated sulphuric acid to the test tube. What do you observe? Is there a gas coming out of the delivery tube? Let us write chemical equation for the above reaction."
+  },
+  {
+   "p": 54,
+   "title": "What do you observe when water is mixed with acid or base?",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Take 10 ml water in a test tube. Add a few drops of concentrated H2SO4 to it and swirl the test tube slowly. Touch the bottom of the test tube. Is it an exothermic or endothermic process? Carry out the above activity with sodium hydroxide"
+  },
+  {
+   "p": 54,
+   "title": "Activity 9",
+   "kind": "activity",
+   "size": 16.0,
+   "snippet": "Take 10 ml water in a test tube. Add a few drops of concentrated H2SO4 to it and swirl the test tube slowly. Touch the bottom of the test tube. Is it an exothermic or endothermic process? Carry out the above activity with sodium hydroxide"
+  },
+  {
+   "p": 55,
+   "title": "Think and discuss",
+   "kind": "activity",
+   "size": 14.0,
+   "snippet": "Why do HCl, HNO3 etc., show acidic characters in aqueous solutions while solutions of compounds like alcohol and glucose do not show acidic character? While diluting an acid, why is it recommended that the acid should be added to"
+  },
+  {
+   "p": 55,
+   "title": "Strength of acid or base",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "A test to know whether the Acid is strong or weak. Take two beakers A and B. Fill the beaker A with dil. CH3 COOH (acetic acid) and beaker B with dil. HCl (Hydrochloric Acid) Arrange the apparatus as used in activity-7, and pass electric cu"
+  },
+  {
+   "p": 55,
+   "title": "Activity 10",
+   "kind": "activity",
+   "size": 16.0,
+   "snippet": "A test to know whether the Acid is strong or weak. Take two beakers A and B. Fill the beaker A with dil. CH3 COOH (acetic acid) and beaker B with dil. HCl (Hydrochloric Acid) Arrange the apparatus as used in activity-7, and pass electric cu"
+  },
+  {
+   "p": 56,
+   "title": "pH scale",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "A scale for measuring hydrogen ion concentration in a solution is called pH scale. (The p in pH stands for Potenz. In German Language Potenz is power). pH value of a solution is simply a number which indicates the acidic or basic nature of"
+  },
+  {
+   "p": 56,
+   "title": "Activity 11",
+   "kind": "activity",
+   "size": 16.0,
+   "snippet": "Test the pH value of solutions given in table using pH paper. Record your observations in column three of Table  2. Write approximate pH values in column 4 using Universal Indicator What is the nature of each substance on the basis of your"
+  },
+  {
+   "p": 57,
+   "title": "ACID",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "The strength of acid or base depends on the concentraction of H3O+ ions or OH produced in solution. If we take hydrochloric acid and acetic acid of the same concentration then they produce different concentration of hydrogen ions. Acids tha"
+  },
+  {
+   "p": 57,
+   "title": "NEUTRAL",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "The strength of acid or base depends on the concentraction of H3O+ ions or OH produced in solution. If we take hydrochloric acid and acetic acid of the same concentration then they produce different concentration of hydrogen ions. Acids tha"
+  },
+  {
+   "p": 57,
+   "title": "ALKALI",
+   "kind": "heading",
+   "size": 17.0,
+   "snippet": "The strength of acid or base depends on the concentraction of H3O+ ions or OH produced in solution. If we take hydrochloric acid and acetic acid of the same concentration then they produce different concentration of hydrogen ions. Acids tha"
+  },
+  {
+   "p": 58,
+   "title": "Do you know?",
+   "kind": "activity",
+   "size": 14.0,
+   "snippet": "To avoid the negative powers of H+ concentration in dilute acid and base solutions Sorensen introduced the concept of pH. Due to this pH concept may be restricted for solutions of [H+] The pH scale is from 0-14. The pH is an indication of"
+  },
+  {
+   "p": 58,
+   "title": "Importance of pH in everyday life",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Living organisms can survive only in a narrow range of pH change. When pH of rain water is less than 5.6, it is called acid rain. When acid rain flows in to the rivers, it lowers the pH of the river water, the survival of aquatic life in su"
+  },
+  {
+   "p": 58,
+   "title": "1. Are plants and animals pH sensitive?",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Living organisms can survive only in a narrow range of pH change. When pH of rain water is less than 5.6, it is called acid rain. When acid rain flows in to the rivers, it lowers the pH of the river water, the survival of aquatic life in su"
+  },
+  {
+   "p": 58,
+   "title": "Think and discuss",
+   "kind": "activity",
+   "size": 14.0,
+   "snippet": "What will happen if the pH value in our body increases? Why do living organism have narrow pH range?"
+  },
+  {
+   "p": 59,
+   "title": "2. Is pH change cause of tooth decay?",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Tooth decay starts when the pH of the mouth is lower than 5.5. Tooth enamel, made of calcium phosphate is the hardest substance in the body. It does not dissolve in water, but is corroded when the pH in the mouth is below 5.5. Bacteria pres"
+  },
+  {
+   "p": 59,
+   "title": "3. pH in our digestive system",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "It is very interesting to note that our stomach produces hydrochloric acid. It helps in the digestion of food without harming the stomach. During indigestion the stomach produces too much acid and this causes pain and irritation. To get rid"
+  },
+  {
+   "p": 59,
+   "title": "Activity 12",
+   "kind": "activity",
+   "size": 16.0,
+   "snippet": "Take dil. HCl in a beaker and add two to three drops methyl orange indicator. Note the colour of the solution Mix antacid tablet powder to the above solution in the beaker. Now observe the change in colour of solution. What is the reason fo"
+  },
+  {
+   "p": 59,
+   "title": "4. pH of the soil",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Plants require a specific pH range for their healthy growth. To find out the pH required for the healthy growth of a plant, you can collect the soil samples from various places and check the pH in the manner described below in the following"
+  },
+  {
+   "p": 59,
+   "title": "Activity 13",
+   "kind": "activity",
+   "size": 16.0,
+   "snippet": "Put about 2g soil in a test tube and add 5ml water to it. Shake the contents of the test tube. Filter the contents and collect the filtrate in a Check the pH of this filtrate with the help of universal indicator paper. What can you conclude"
+  },
+  {
+   "p": 59,
+   "title": "Think and discuss",
+   "kind": "activity",
+   "size": 14.0,
+   "snippet": "What can you conclude about the ideal soil pH for the growth of plants in your region? Under what soil conditions a farmer would treat the soil of his fields with quicklime or calcium"
+  },
+  {
+   "p": 60,
+   "title": "Self defense by animals and plants through chemical war fare?",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Have you ever been stung by a honey-bee? Bee sting leaves an acid which causes pain and irritation. Use of a mild base like baking soda on the stung area gives relief. Stinging hair of leaves of nettle plant, inject methanoic acid (formic a"
+  },
+  {
+   "p": 60,
+   "title": "Salts",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "In the previous sections you have studied the formation of salts by the neutralization reaction of base with an acid. Let us understand more about the preparation, properties and uses of salts. Write the formulae of the following salts."
+  },
+  {
+   "p": 60,
+   "title": "Family of salts",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Write the formulae of the following salts. Potassium sulphate, sodium sulphate, calcium sulphate, magnesium sulphate, copper sulphate, sodium chloride, sodium nitrate, sodium corbonate and ammonium chloride. Identify the acids and bases fro"
+  },
+  {
+   "p": 60,
+   "title": "Activity 14",
+   "kind": "activity",
+   "size": 16.0,
+   "snippet": "Write the formulae of the following salts. Potassium sulphate, sodium sulphate, calcium sulphate, magnesium sulphate, copper sulphate, sodium chloride, sodium nitrate, sodium corbonate and ammonium chloride. Identify the acids and bases fro"
+  },
+  {
+   "p": 60,
+   "title": "pH of Salts",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Collect the salt samples like, sodium chloride, aluminum chloride, copper sulphate, sodium acetate, ammonium chloride, sodium hydrogen carbonate and sodium carbonate. Dissolve them in distilled water. Check the action of these solutions wit"
+  },
+  {
+   "p": 60,
+   "title": "Activity 15",
+   "kind": "activity",
+   "size": 16.0,
+   "snippet": "Collect the salt samples like, sodium chloride, aluminum chloride, copper sulphate, sodium acetate, ammonium chloride, sodium hydrogen carbonate and sodium carbonate. Dissolve them in distilled water. Check the action of these solutions wit"
+  },
+  {
+   "p": 61,
+   "title": "Chemicals from common salt",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Salts are the ionic compounds which are produced by the neutralization of acid with base. Salts are electrically neutral. There are number of salts but sodium chloride is the most common among them. Sodium chloride is also known as table sa"
+  },
+  {
+   "p": 61,
+   "title": "Common salt – A raw material for chemicals",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "The common salt is an important raw material for various materials of daily use, such as sodium hydroxide, baking soda, washing soda, bleaching powder and many more. Let us see how one substance is used for making all these different substa"
+  },
+  {
+   "p": 61,
+   "title": "Sodium hydroxide from common salt",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "When electricity is passed through an aqueous solution of sodium chloride (called brine), it decomposes to form sodium hydroxide. The process is called the chloro-alkali process  because of the products formed chloro for chlorine and alkali"
+  },
+  {
+   "p": 62,
+   "title": "Do you know?",
+   "kind": "activity",
+   "size": 14.0,
+   "snippet": "Salt  a symbol of freedom struggle: You know common salt as a substance which enhances the taste of food; it also has played a remarkable role in motivating the people towards freedom on common food substance (salt), for both the"
+  },
+  {
+   "p": 62,
+   "title": "Bleaching Powder",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "You know that chlorine is produced during the electrolysis of aqueous sodium chloride (brine). This chlorine gas is used for the manufacture of bleaching powder. Bleaching powder is produced by the action of chlorine"
+  },
+  {
+   "p": 63,
+   "title": "Baking soda",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Baking soda is sometimes added for faster cooking. The chemical name of the compound is sodium hydrogen carbonate (NaHCO3). It is NaCl + H2O + CO2 + NH3J NH4 Cl + NaHCO3 Can you find the pH of sodium hydrogen carbonate as you have done"
+  },
+  {
+   "p": 64,
+   "title": "Washing soda (sodium carbonate)",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Another chemical that can be obtained from sodium chloride is Na2CO3. 10 H2O(washing soda). You have seen above that sodium carbonate can be obtained by heating baking soda. Recrystallisation of sodium carbonate gives washing soda. It is al"
+  },
+  {
+   "p": 64,
+   "title": "Uses of Washing soda",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Sodium carbonate (washing soda) is used in glass, soap and paper ii)It is used in the manufacture of sodium compounds such as borax. iii)Sodium carbonate can be used as a cleaning agent for domestic iv)It is used for removing permanent hard"
+  },
+  {
+   "p": 64,
+   "title": "Activity 16",
+   "kind": "activity",
+   "size": 16.0,
+   "snippet": "Take a few crystals of copper sulphate in a dry test tube and heat notice in the colour of the copper Did you notice water droplets on sides of the test tube? Where did they come from? Add 2-3 drops of water on the sample of copper sulphate"
+  },
+  {
+   "p": 65,
+   "title": "Plaster of paris (CaSO4· ½ H2O)",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "On careful heating of gypsum (CaSO4 2 H2O) at 373 K it loses water molecules partially to become calcium sulphate hemihydrate (CaSO4 H2O). This is called plaster of paris, the substance which doctors use as plaster for supporting fractured"
+  },
+  {
+   "p": 66,
+   "title": "Reflections on concepts",
+   "kind": "heading",
+   "size": 15.0,
+   "snippet": "An acid or a base is mixed with water .Is this process exothermic or endothermic one? (AS1) Distilled water does not conduct electricity. Why? (AS1)"
+  },
+  {
+   "p": 67,
+   "title": "Application of concepts",
+   "kind": "heading",
+   "size": 15.0,
+   "snippet": "Five solutions A, B, C, D and E when tested with universal indicator showed pH as 4, 1, 11, 7 and 9, respectively, classify the solutions as given below.(AS1) (a) neutral (b) strongly alkaline (c) strongly acidic (d) weakly acidic (e) weakl"
+  },
+  {
+   "p": 69,
+   "title": "Refraction of Light at",
+   "kind": "heading",
+   "size": 37.0,
+   "snippet": "It is a common observation that some people use spectacles for reading. The watch repairer uses a small magnifying glass to see tiny parts Have you ever touched a magnifying glass with your hand? Have you touched the glass in the spectacles"
+  },
+  {
+   "p": 69,
+   "title": "Curved Surfaces",
+   "kind": "heading",
+   "size": 37.0,
+   "snippet": "It is a common observation that some people use spectacles for reading. The watch repairer uses a small magnifying glass to see tiny parts Have you ever touched a magnifying glass with your hand? Have you touched the glass in the spectacles"
+  },
+  {
+   "p": 69,
+   "title": "Refraction of light at a curved surface",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Draw an arrow of length 4 cm using a black sketch pen on a thick sheet of paper. Take an empty cylindrical-shaped transparent vessel such as glass tumbler. Keep it on the table. Ask your friend to bring that sheet of paper on which arrow wa"
+  },
+  {
+   "p": 69,
+   "title": "Activity 1",
+   "kind": "activity",
+   "size": 16.0,
+   "snippet": "Draw an arrow of length 4 cm using a black sketch pen on a thick sheet of paper. Take an empty cylindrical-shaped transparent vessel such as glass tumbler. Keep it on the table. Ask your friend to bring that sheet of paper on which arrow wa"
+  },
+  {
+   "p": 72,
+   "title": "Image formation - Derivation of curved surface formula",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Consider a curved surface separating two media of refractive indices n1 and n2 ( fig.- 5). A point object is placed on the principal axis at point O. The ray, which travels along the principal axis passes through the pole undeviated. The se"
+  },
+  {
+   "p": 74,
+   "title": "Example 1",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "A bird is flying down vertically towards the surface of water in a pond with constant speed. There is a fish inside the water. If that fish is exactly vertically below the bird, then the bird will appear to the fish to be farther away than"
+  },
+  {
+   "p": 75,
+   "title": "Example 2",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "A transparent sphere of radius R and refractive index n is kept in air. At what distance from the surface of the sphere should a point object be placed on the principal axis so as to form a real image at the same distance from the"
+  },
+  {
+   "p": 75,
+   "title": "Example 3",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "A transparent (glass) sphere has a small, opaque dot at its centre. Does the apparent position of the dot appear to be the same as its actual position when observed from outside? Solution:Let refractive index of glass n1= n refractive index"
+  },
+  {
+   "p": 76,
+   "title": "Lenses",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "A lens is formed when a transparent material is bounded by two surfaces of which one (or) both surfaces are spherical. That is a lens is bounded by atleast one curved surface. Lenses can be of various types. Some typical lenses along with t"
+  },
+  {
+   "p": 77,
+   "title": "Focal length of the lens",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "A parallel beam of light incident on a lens converges to a point as shown in fig.- 8(a) or seems to emanate from a point on the principal axis as shown in fig.- 8(b). The point of convergence (or) the point from which rays seem to emanate i"
+  },
+  {
+   "p": 81,
+   "title": "Example 4",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Draw a ray diagram to locate the position of image when a point source (S) is placed on optical axis MN of a convex lens, in such a way that it is beyond focal point (F2). See fig.- E(4). Draw a perpendicular line to principal axis passing"
+  },
+  {
+   "p": 82,
+   "title": "Example 5",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Complete the ray diagram to show the paths of the rays after refraction through the lenses shown in the fig.-s Solution: Follow the steps mentioned in Example (4) to complete the ray diagrams. You will notice that the paths of the rays are"
+  },
+  {
+   "p": 82,
+   "title": "Lab Activity",
+   "kind": "activity",
+   "size": 16.0,
+   "snippet": "Aim: Observing the types of images and measuring the object distance and image distance from the lens. Material required: A candle, paper, convex lens (known focal length), V-stand, measuring tape or meter scale. Procedure: Take a v-stand a"
+  },
+  {
+   "p": 84,
+   "title": "Lens formula",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "The ray, starting at OI and moving parallel to the principal axis and which falls on the lens, should pass through the focal point F1 as shown in consider another ray that passes through the optic centre P. We know that any ray passing thro"
+  },
+  {
+   "p": 85,
+   "title": "Magnification",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Let us discuss the size of the image formed by a lens. Observe object OOI,image III  OOI P,  III P are similar. Substituting the values as per sign convention in the above equation, we get Is the focal length same for each set of values?"
+  },
+  {
+   "p": 85,
+   "title": "Example 6",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "An electric lamp and a screen are placed on the table, in a line at a distance of 1m. In what positions of convex lens of focal length of f = 21 cm will the image of lamp be sharp? The distance between the lamp and screen is 100cm and x be"
+  },
+  {
+   "p": 86,
+   "title": "Activity 2",
+   "kind": "activity",
+   "size": 16.0,
+   "snippet": "Take the same lens that was used in lab activity. Note the average focal length of the lens that was calculated in the activity. Take a cylindrical vessel such as glass tumbler. Its height must be much greater than the focal length of the l"
+  },
+  {
+   "p": 86,
+   "title": "Lens maker’s formula",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Imagine a point object O placed on the principal axis of the thin lens as shown in fig.- 22. Let this lens be placed in a medium of refractive index na and let refractive index of lens medium be nb. Consider a ray, from O which is incident"
+  },
+  {
+   "p": 88,
+   "title": "Example 7",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "What is the focal length of double concave lens kept in air with two spherical surfaces of radii R1 = 30cm and R2 =60cm. Take refractive index From the fig.- E-7 using sign convention we get R1 = -30cm, R2 = 60cm and also given"
+  },
+  {
+   "p": 93,
+   "title": "Human Eye and",
+   "kind": "heading",
+   "size": 37.0,
+   "snippet": "You have studied refraction of light through lenses in the previous chapter. You have learnt about nature, position and relative size of image formed by lenses for various distances of objects. In class IX, chapter VI on sense organs in Bio"
+  },
+  {
+   "p": 93,
+   "title": "Colourful world",
+   "kind": "heading",
+   "size": 37.0,
+   "snippet": "You have studied refraction of light through lenses in the previous chapter. You have learnt about nature, position and relative size of image formed by lenses for various distances of objects. In class IX, chapter VI on sense organs in Bio"
+  },
+  {
+   "p": 93,
+   "title": "Least distance of distinct vision",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Take a text book and hold it with your hands in front of you at a certain distance. Now try to read the contents on the page. Slowly move the book towards your eye till it is very close to your eyes. What changes do you notice?"
+  },
+  {
+   "p": 93,
+   "title": "Activity 1",
+   "kind": "activity",
+   "size": 16.0,
+   "snippet": "Take a text book and hold it with your hands in front of you at a certain distance. Now try to read the contents on the page. Slowly move the book towards your eye till it is very close to your eyes. What changes do you notice?"
+  },
+  {
+   "p": 94,
+   "title": "Activity 2",
+   "kind": "activity",
+   "size": 16.0,
+   "snippet": "Collect a few wooden sticks used in cloth roller in clothes store (or) collect waste PVC pipes that are used for electric wiring. Prepare sticks or pipes of 20 cm, 30 cm, 35 cm, 40 cm, 50 cm from them. Place a retort stand on a table and st"
+  },
+  {
+   "p": 96,
+   "title": "Structure of human eye",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "The human eye is one of the most important sense organs. It enables us to see the object and components of human eye. The eye ball is nearly spherical in shape. The front portion is more sharply curved and is covered by a transparent"
+  },
+  {
+   "p": 99,
+   "title": "Myopia",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Some people cannot see objects at long distances but can see nearby objects clearly. This type of defect in vision is called Myopia. It is also called near sightedness. For these people the maximum focal length is less than 2.5 cm. In such"
+  },
+  {
+   "p": 100,
+   "title": "Hypermetropia",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Hypermetropia is also known as far sightedness. A person with hypermetropia can see distant objects clearly but cannot see objects at near distances, because the minimum focal length of eye lens for the person of hypermetropia is greater th"
+  },
+  {
+   "p": 102,
+   "title": "Presbyopia",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Presbyopia is vision defect when the ability of accommodation of the eye usually decreases with ageing. For most people the near point gradually recedes away. They find it difficult to see nearby objects clearly and This happens due to grad"
+  },
+  {
+   "p": 103,
+   "title": "Example1",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Doctor advised to use 2D lens. What is its focal length? Solution: Given that power of lens P = 2D The lens has focal length, f = 50 cm. You might have seen a rainbow form in the sky just after a rain shower. It must have fascinated you wit"
+  },
+  {
+   "p": 103,
+   "title": "Dispersion and Scattering of Light",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "You might have seen a rainbow form in the sky just after a rain shower. It must have fascinated you with spectacular colours appearing as a semi circular band of colours. How could the white light of the sun give us various colours of the"
+  },
+  {
+   "p": 104,
+   "title": "Prism",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "A prism is a transparent medium separated from the surrounding medium by at least two plane surfaces which are inclined at a certain angle in such a way that, light incident on one of the plane surfaces emerges from the other plane surface."
+  },
+  {
+   "p": 104,
+   "title": "Lab Activity",
+   "kind": "activity",
+   "size": 16.0,
+   "snippet": "Aim: Finding the refractive index of a prism. Material required: Prism, piece of white chart of size 20x20 cm, pencil, pins, scale and protractor. Procedure: Take a prism and place it on the white chart in such a way that the triangular bas"
+  },
+  {
+   "p": 106,
+   "title": "Derivation of formula for refractive index of a prism",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Observe the ray diagram in the fig.- 10(a). From triangle OMN, we get From triangle PMN, we have A + (900-r1) + (900-r2) = 1800 By simplification, we get From (1) and (2), we have"
+  },
+  {
+   "p": 108,
+   "title": "Example 2",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "A prism with an angle A = 600 produces an angle of minimum deviation of 300. Find the refractive index of material of the prism. Solution:Given that A = 600 and D = 300. thus, the refractive index of the given prism = 2 Let us take up a sim"
+  },
+  {
+   "p": 108,
+   "title": "Activity 3",
+   "kind": "activity",
+   "size": 16.0,
+   "snippet": "Do this activity in the dark room. Take a prism and place it on the table near a vertical white wall. Take a thin wooden plank. Make a small hole in it and fix it vertically on the table. Place the prism between the wooden plank and wall. P"
+  },
+  {
+   "p": 109,
+   "title": "Activity 4",
+   "kind": "activity",
+   "size": 16.0,
+   "snippet": "Take a metal tray and fill it with water. Place a mirror in the water such that it makes an angle to the water surface. Now focus white light on the mirror through the water as shown in fig.- 11. Try to obtain colours on a white card board"
+  },
+  {
+   "p": 109,
+   "title": "Dispersion of Light",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "In activity 3, we observe that the angle of deviation is minimum for red as compared to the angles of deviation of other colours and maximum for violet. The splitting of white light into different colours (VIBGYOR) is called dispersion."
+  },
+  {
+   "p": 111,
+   "title": "Activity 5",
+   "kind": "activity",
+   "size": 16.0,
+   "snippet": "Select a white coloured wall on which the sun rays fall. Stand in front of a wall in such a way that the sun rays fall on your back. Hold a tube through which water is flowing. Place your finger in the tube to obstruct the flow of water. Wa"
+  },
+  {
+   "p": 112,
+   "title": "Think and discuss",
+   "kind": "activity",
+   "size": 14.0,
+   "snippet": "Can you imagine the shape of rainbow when observed during travel in an airplane? Discuss with your friends and collect information."
+  },
+  {
+   "p": 113,
+   "title": "Scattering of Light",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Scattering of light is a complex phenomenon. Let us try to understand Do you know what happens to the free atom or molecule when it is exposed to certain frequency of light? Atoms or molecules which are exposed to light absorb light energy"
+  },
+  {
+   "p": 114,
+   "title": "Activity 6",
+   "kind": "activity",
+   "size": 16.0,
+   "snippet": "Take a solution of sodium-thio-sulphate (hypo) and sulphuric acid in a glass beaker. Place the beaker in an open place where abundant sun light is available. Watch the formation of grains of sulphur and observe changes You will notice that"
+  },
+  {
+   "p": 115,
+   "title": "Do you know?",
+   "kind": "activity",
+   "size": 14.0,
+   "snippet": "Our beloved scientist and Noble prize winner, Sir C.V. Raman explained the phenomenon of light scattering in gases and liquids. He found experimentally that the frequency of scattered light by the liquids is greater than the frequency of"
+  },
+  {
+   "p": 119,
+   "title": "Activity 1",
+   "kind": "activity",
+   "size": 16.0,
+   "snippet": "On the basis of your previous knowledge you prepare a model of an Can you arrange the sub-atomic particles in any other way in an atom? (Take the help of your friends, your teacher and the Internet). Observe your atomic model and the models"
+  },
+  {
+   "p": 120,
+   "title": "Spectrum",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "You must have observed the formation of a rainbow. There are seven colours namely violet, indigo, blue, green, yellow, orange and red (VIBGYOR) in a rainbow. You can find the colours spreading continuously and the intensity of"
+  },
+  {
+   "p": 120,
+   "title": "Characterstics of electromagnetic wave",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Electromagnetic energy travelling through a vaccum behaves in some way like ocean waves travelling through water. Like ocean waves, electromagnetic energy is characterized by wavelength (), and frequency"
+  },
+  {
+   "p": 121,
+   "title": "Electromagnetic spectrum",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Electromagnetic waves can have a wide variety of wavelengths. The entire range of wavelengths is known as the electromagnetic spectrum. The electromagnetic spectrum consists of a continuous range of wavelengths of gamma rays at the shorter"
+  },
+  {
+   "p": 122,
+   "title": "Activity 2",
+   "kind": "activity",
+   "size": 16.0,
+   "snippet": "Take a pinch of cupric chloride in a watch glass and make a paste with concentrated hydrochloric acid. Take this paste on a platinum loop and introduce it into a non-luminous flame. What colour do you observe? Carry out similar activity wit"
+  },
+  {
+   "p": 123,
+   "title": "Niels Henrik David",
+   "kind": "heading",
+   "size": 14.2,
+   "snippet": "Bohr was a Danish physicist correspond to certain discrete wavelengths of light and are called line spectra. The lines in atomic spectra can be used to identify unknown atoms, just like fingerprints are structure and quantum theory,"
+  },
+  {
+   "p": 123,
+   "title": "Bohr’s model of hydrogen atom and its limitations",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "What does a line spectrum tell us about the electrons in an atom occupy stationary orbits (states) of fixed energy at different distances from When an electron jumps from a lower energy state (ground state) to higher energy states (excited"
+  },
+  {
+   "p": 124,
+   "title": "Bohr-Sommerfeld model of an atom",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "In an attempt to account for the structure (splitting) of line spectra known as fine spectra, Sommerfeld modified Bohrs atomic model by adding elliptical orbits. While retaining the first of Bohrs circular orbit as such, he added one ellipt"
+  },
+  {
+   "p": 125,
+   "title": "Karl",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "a German theoretical physicist who originated quantum theory, which won him the Nobel Prize in Physics in 1918. Planck made many contributions to theoretical physics, but his fame rests primarily on his role as originator of the"
+  },
+  {
+   "p": 125,
+   "title": "Ernst",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "a German theoretical physicist who originated quantum theory, which won him the Nobel Prize in Physics in 1918. Planck made many contributions to theoretical physics, but his fame rests primarily on his role as originator of the"
+  },
+  {
+   "p": 125,
+   "title": "Ludwig",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "a German theoretical physicist who originated quantum theory, which won him the Nobel Prize in Physics in 1918. Planck made many contributions to theoretical physics, but his fame rests primarily on his role as originator of the"
+  },
+  {
+   "p": 125,
+   "title": "Planck",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "a German theoretical physicist who originated quantum theory, which won him the Nobel Prize in Physics in 1918. Planck made many contributions to theoretical physics, but his fame rests primarily on his role as originator of the"
+  },
+  {
+   "p": 125,
+   "title": "Quantum mechanical model of an atom",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Do the electrons follow defined paths around the nucleus? If the electron revolves around the nucleus in defined paths or orbits, the exact position of the electron at various times will be known. For that we have to answer two questions"
+  },
+  {
+   "p": 126,
+   "title": "Quantum numbers",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Each electron in an atom is described by a set of three numbers n, l, and ml .These numbers are called quantum numbers. These numbers indicate the probability of finding the electron in the space around the What information do the quantum n"
+  },
+  {
+   "p": 126,
+   "title": "1. Principal Quantum Number (n)",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "The principal quantum number is related to the size and energy of the n has positive integer values of 1, 2, 3, As n increases, the shells become larger and the electrons in those shells are farther from the nucleus. An increase in n also m"
+  },
+  {
+   "p": 126,
+   "title": "2. The angular - momentum quantum number (l)",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "lhas integer values from 0 to n-1 for each value of n. Each l value represents one sub-shell. Each value of l is related to the shape of a particular sub-shell in the space around the nucleus. The value of l for a particular sub-shell is ge"
+  },
+  {
+   "p": 127,
+   "title": "3. The magnetic quantum number (ml)",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "The magnetic quantum number (ml) has integer values between -l and l, including zero. Thus for a certain value of l, there are (2l +1) integer l, (-l+1) . . ., 1, 0, 1, . . . (+l - 1), +l These values describe the orientation of the orbital"
+  },
+  {
+   "p": 128,
+   "title": "4. Spin Quantum Number (ms)",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "The three quantum numbers n, l, and ml describe the size (energy), shape, and orientation, respectively, of an atomic orbital in space. As you have observed in the case of street lights (sodium vapour lamp), yellow light is emitted. This ye"
+  },
+  {
+   "p": 129,
+   "title": "Electronic Configuration",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Let us first consider the hydrogen atom for understanding the arrangement of electrons, as it contains only one electron. The shorthand notation consists of the principal energy level (n value), the letter representing sub-level (l value),"
+  },
+  {
+   "p": 129,
+   "title": "nl x",
+   "kind": "heading",
+   "size": 18.0,
+   "snippet": "For the hydrogen (H) atom having atomic number (Z) = 1, the number of electrons is one, then the electronic configuration is 1s1. Denotes the angular momentum The electron configuration can also be represented by showing the"
+  },
+  {
+   "p": 130,
+   "title": "The Pauli Exclusion Principle",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Helium atom has two electrons. The first electron occupies 1s orbital. The second electron joins the first in the 1s-orbital, so the electron configuration of the ground state of He is 1s2. Then the question is: What are the spins of these"
+  },
+  {
+   "p": 130,
+   "title": "Aufbau Principle",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "As we pass from one element to another one of next higher atomic number, one electron is added every time to the atom. The maximum number of electrons in any shell is 2n2, where n is the principal quantum number. The maximum number of elect"
+  },
+  {
+   "p": 131,
+   "title": "Hund’s Rule",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "According to this rule electron pairing in orbitals starts only when all available empty orbitals of the same energy (degenerate orbitals) are The configuration of Carbon (C) atom (Z=6) is 1s22s22p2. The first four electrons go into the 1s"
+  },
+  {
+   "p": 132,
+   "title": "Activity 3",
+   "kind": "activity",
+   "size": 16.0,
+   "snippet": "Complete the electronic configuration of the following elements. Electronic configuration of elements Wave, spectrum, intensity, discrete energy, line spectrum, orbital, quantum numbers, shell, sub-shell, shapes of orbitals electron spin, e"
+  },
+  {
+   "p": 135,
+   "title": "Classification of Elements The Periodic Table",
+   "kind": "heading",
+   "size": 35.0,
+   "snippet": "A medical shop contains a vast number of medicines. The shop keeper finds it difficult to remember all the names of medicines that he has. When you go to a medical shop and ask the shopkeeper for a particular medicine, he hands over it to y"
+  },
+  {
+   "p": 135,
+   "title": "Need for the arrangement of elements in an organised manner",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Robert Boyle (1661) defined an element as any substance that cannot be decomposed into a further simple substance by a physical or chemical At his time, about thirteen elements were known. Towards the end of the eighteenth century, by the t"
+  },
+  {
+   "p": 136,
+   "title": "Dobereiner’s law of Triads",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "A German chemist Johann Wolfgang Dbereiner (1829) noted that there were groups of elements with three elements known as triads in each group with similar chemical properties.He tried to give a relationship between the properties of elements"
+  },
+  {
+   "p": 136,
+   "title": "Activity 1",
+   "kind": "activity",
+   "size": 16.0,
+   "snippet": "Observe the following table. Elements in each row represent a triad. GroupElements and their Atomic weights Arithmetic mean of Atomic weight Manganese(Mn)Chromium(Cr)"
+  },
+  {
+   "p": 137,
+   "title": "Limitations",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "All the known elements at that time could not be arranged in the form of triads. ii.The law failed for very low mass or for very high mass elements. In case of F, Cl, Br, the atomic weight of Cl is not an arithmetic mean of atomic weights o"
+  },
+  {
+   "p": 137,
+   "title": "Think and discuss",
+   "kind": "activity",
+   "size": 14.0,
+   "snippet": "What relation about elements did Dbereiner want to establish? The densities of calcium (Ca) and barium (Ba) are 1.55 and 3.51 gcm-3 respectively. Based on Dobereiners law of triads can you give the approximate density of strontium (Sr)?"
+  },
+  {
+   "p": 137,
+   "title": "Newlands’ law of Octaves",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "John Newlands was a British chemist. Newlands (1865) found that when elements were arranged in the ascending order of their atomic weights they appeared to fall into seven groups. Each group contained elements with similar chemical properti"
+  },
+  {
+   "p": 138,
+   "title": "Think and discuss",
+   "kind": "activity",
+   "size": 14.0,
+   "snippet": "Do you know why Newlands proposed the law of octaves? Explain your answer in terms of the modern structure of the atom. Do you think that Newlands law of octaves is correct? Justify Newlands table is not without problems. There are instance"
+  },
+  {
+   "p": 139,
+   "title": "Do you know?",
+   "kind": "activity",
+   "size": 14.0,
+   "snippet": "Are you familiar with musical notes? In the Indian system of music, there are seven musical notes in a scale  sa, re ga, ma, pa, da, ni. In the west, they use the notations - do, re, mi, fa, so, la, ti. Naturally, there must be some repetit"
+  },
+  {
+   "p": 139,
+   "title": "Mendeleeff’s Periodic Table",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Mendeleeff arranged the elements known at that time in a chart in a systematic order in the increasing order of their atomic weights refer to table 2 the modified Mendeleefs periodic table 2a . He divided the chart into 8 vertical columns k"
+  },
+  {
+   "p": 140,
+   "title": "The Periodic Law",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Based on Mendeleeffs observations regarding the properties of elements in the periodic table, a law known as the periodic law of the properties of elements was proposed as follows. The law states that the physical and chemical properties of"
+  },
+  {
+   "p": 141,
+   "title": "Salient features and achievements of the Mendeleeff’s periodic",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "1.Groups and sub-groups: There are eight vertical columns in Mendeleeffs periodic table called groups. They are represented by Roman numerals I to VIII. Elements present in a given vertical column (group) have similar properties. Each group"
+  },
+  {
+   "p": 142,
+   "title": "Do you know?",
+   "kind": "activity",
+   "size": 14.0,
+   "snippet": "Do you know what Mendeleeff said about the melting point of eka Al? If I hold it in my hand, it will melt. The melting point of Ga is 30.2oC and our 4.Correction of atomic weights: The placement of elements in Mendeleeffs periodic table hel"
+  },
+  {
+   "p": 143,
+   "title": "Limitations of Mendeleeff’s periodic table",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "1.Anomalous pair of elements: Certain elements of highest atomic weights precede those with lower atomic weights. For example, tellurium (atomic weight 127.6) precedes iodine (atomic 2.Dissimilar elements placed together: elements with diss"
+  },
+  {
+   "p": 143,
+   "title": "Think and discuss",
+   "kind": "activity",
+   "size": 14.0,
+   "snippet": "Why Mendeleeff had to leave certain blank spaces in his periodic table? What is your explanation for this? What is your understanding about Ea2O3, EsO2? All alkali metals are solids but hydrogen is a gas with diatomic molecules. Do you just"
+  },
+  {
+   "p": 143,
+   "title": "Modern Periodic Table",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "H.J. Moseley (1913) found that each element emits a characteristic pattern of X-rays when subjected to bombardment with high energy electrons. By analyzing the X ray patterns, Moseley was able to calculate the number of positive charges in"
+  },
+  {
+   "p": 144,
+   "title": "Positions of elements in the Modern Periodic Table",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "The modern periodic table has eighteen vertical columns known as groups and seven horizontal rows known as periods. Let us see what decides the position of an element in modern periodic We can explain the classification of the elements in t"
+  },
+  {
+   "p": 146,
+   "title": "Groups",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "The vertical columns in the periodic table are known as groups. There are eighteen groups in long form of periodic table. They are represented by using Roman numeral I through VIII with letters A and B in traditional According to latest rec"
+  },
+  {
+   "p": 146,
+   "title": "Activity 2",
+   "kind": "activity",
+   "size": 16.0,
+   "snippet": "Some main group elements of s-block and p-block have family names as given in the following table. Observe the long form of the periodic table and complete the table"
+  },
+  {
+   "p": 147,
+   "title": "Periods",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "The horizontal rows in the periodic table are called periods. There are seven periods in the modern periodic table. These periods are represented by Arabic numerals 1 to 7. 1.The number of main shells present in the atom of particular eleme"
+  },
+  {
+   "p": 147,
+   "title": "Do you know?",
+   "kind": "activity",
+   "size": 14.0,
+   "snippet": "Do you know how the names of certain families of elements are derived? Alkali metal family: aliquili = plant ash, Na, K etc.... were obtained from plant ash, group IA elements are called alkali metals family. Chalcogen family: chalcogenous"
+  },
+  {
+   "p": 149,
+   "title": "Think and discuss",
+   "kind": "activity",
+   "size": 14.0,
+   "snippet": "Why lanthanoids and actinoids placed separately at the bottom of the If they are inserted within the table imagine how the table would be? You have learnt about the properties of metals in the chapter Metals and Non Metals in class VIII. Le"
+  },
+  {
+   "p": 149,
+   "title": "Metals and Non metals",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "You have learnt about the properties of metals in the chapter Metals and Non Metals in class VIII. Let us study the metallic properties of elements in periodic table. The elements with three or less electrons in the outer shell are"
+  },
+  {
+   "p": 149,
+   "title": "Periodic properties of the elements in the modern table",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "The modern periodic table is organized on the basis of the electronic configuration of the atoms of elements. Physical and chemical properties of elements are related to their electronic configurations particularly the outer shell configura"
+  },
+  {
+   "p": 150,
+   "title": "Activity 3: Atomic radius",
+   "kind": "activity",
+   "size": 16.0,
+   "snippet": "Atomic radius of an element may be defined as the distance from the centre of the nucleus of the atom to its outermost shell."
+  },
+  {
+   "p": 151,
+   "title": "Variation of atomic radii in group",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Atomic radii increase from top to bottom in a group (column) of the periodic table. As we go down in a group, the atomic number of the element increases. Therefore to accommodate more number of electrons, more shells are required. As a resu"
+  },
+  {
+   "p": 151,
+   "title": "Variation of atomic radii in period",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Atomic radii of elements decrease across a period from left to right. As we go to right, electrons enter into the same main shell or even inner shell in case of d block and f block elements. Therefore, there should be no change in distance"
+  },
+  {
+   "p": 153,
+   "title": "Ionization Energy",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "The energy required to remove an electron from the outer most orbit or shell of a neutral gaseous atom is called ionization energy. The energy required to remove the first electron from the outer most orbit or shell of a neutral gaseous ato"
+  },
+  {
+   "p": 153,
+   "title": "Think and discuss",
+   "kind": "activity",
+   "size": 14.0,
+   "snippet": "Second ionization energy of an element is higher than its first ionization Ionization energy of an element depends on its 1. Nuclear charge: more the nuclear charge more is the ionization eg:Between 11Na and 17Cl, Chlorine atom has more ion"
+  },
+  {
+   "p": 154,
+   "title": "Electron affinity - Electron gain enthalpy",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Atoms of some elements gain electrons while forming ionic compounds. An atom is able to gain an electron only when the electron outside the atom is attracted by its nucleus. Attraction involves the"
+  },
+  {
+   "p": 155,
+   "title": "Think and discuss",
+   "kind": "activity",
+   "size": 14.0,
+   "snippet": "The calculated electron gain enthalpy values for alkaline earth metals and noble gases are positive. How can you explain this? The second period element for example F has less electron gain enthalpy than the third period element of the same"
+  },
+  {
+   "p": 155,
+   "title": "Electronegativity",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "The ionization energy and the electron gain enthalpy are properties of isolated atoms of elements. There has been a need to have a comparative"
+  },
+  {
+   "p": 156,
+   "title": "Metallic and Non-Metallic Properties",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Metals generally show less electronegative character. In compounds, they generally show a tendency to remain as positive ions. This property is often termed as electropositive character. Metals are electropositive Non metals are generally m"
+  },
+  {
+   "p": 163,
+   "title": "Do you know?",
+   "kind": "activity",
+   "size": 14.0,
+   "snippet": "Humphry Davy (1778-1819), a professor of chemistry at the Royal Institution in London, constructed a battery of over 250 metallic plates. In 1807, using electricity from this battery, he was able to extract highly reactive metals like potas"
+  },
+  {
+   "p": 165,
+   "title": "Activity 1",
+   "kind": "activity",
+   "size": 16.0,
+   "snippet": "Write the Lewis structures of the given elements in the table. Also consult the periodic table and fill in the group number of the element."
+  },
+  {
+   "p": 166,
+   "title": "Electronic theory of valence by Lewis and Kossel",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "There were number of attempts to explain the chemical bond formation between atoms in terms of electrons but a satisfactory explanation for this concept was given by Kossel and Lewis in 1916. They gave this concept independently. The basis"
+  },
+  {
+   "p": 168,
+   "title": "Octet rule",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "It may be stated as The atoms of elements tend to undergo chemical changes that help to leave their atoms with eight outer-shell electrons. Lewis depicted the atom in terms of a positively charged kernel (Kernel is the nucleus and all other"
+  },
+  {
+   "p": 168,
+   "title": "Ionic and Covalent bonds",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Kossel proposed the ionic bond (electrostatic bond) based on the Ionic bond is formed between atoms of two dissimilar elements due to transfer of electrons from the atom of one element to the other. ii.There are highly reactive metals like"
+  },
+  {
+   "p": 168,
+   "title": "A. Ionic bond",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Kossel proposed the ionic bond (electrostatic bond) based on the Ionic bond is formed between atoms of two dissimilar elements due to transfer of electrons from the atom of one element to the other. ii.There are highly reactive metals like"
+  },
+  {
+   "p": 169,
+   "title": "Do you know?",
+   "kind": "activity",
+   "size": 14.0,
+   "snippet": "The number of electrons lost from a metal atom is the valence of its element which is equal to its group number. Ex. Na and Mg have valence 1 and 2 respectively. To attain eight electrons in the outermost shell, non-metal atoms that"
+  },
+  {
+   "p": 169,
+   "title": "Formation of ionic bond",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "The positive ions (cations) and negative ions (anions) that are formed due to the transfer of electrons from the metal atoms to the non-metal atoms experience the electrostatic forces and get attracted to form chemical bond. As this bond is"
+  },
+  {
+   "p": 170,
+   "title": "Cation formation",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "When sodium (Na) atom loses one electron to get octet electron configuration it forms a cation (Na+) and gets electron configuration that Chlorine has shortage of one electron to get octet in its valence shell. So it gains the electron from"
+  },
+  {
+   "p": 170,
+   "title": "Anion formation",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Chlorine has shortage of one electron to get octet in its valence shell. So it gains the electron from Na atom to form anion and gets electron configuration as that of argon (Ar). Electronic configuration 2, 8, 7 Formation of the compound N"
+  },
+  {
+   "p": 170,
+   "title": "Cation formation",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Electronic configuration 2, 8, 2 2, 8 Electronic configuration 2, 8, 7"
+  },
+  {
+   "p": 170,
+   "title": "Anion formation",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Electronic configuration 2, 8, 7"
+  },
+  {
+   "p": 172,
+   "title": "The arrangement of ions in ionic compounds",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "How do cations and anions of an ionic compound exist in its solid Let us explain this with sodium chloride as our example Do you think that pairs of Na+ Cl- as units would be present in the solid If you think so, it is not correct. Remember"
+  },
+  {
+   "p": 173,
+   "title": "B. Covalent bond",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "G.N. Lewis (1916) proposed that atoms of some elements could achieve an octet in their valence shells without transfer of electrons between them. They can attain octet configuration in their valence shells by sharing the valence electrons w"
+  },
+  {
+   "p": 174,
+   "title": "Formation of O2 molecule",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "The electronic configuration of 8O is 2, 6. Oxygen atom has six electrons in its valence shell. It requires two more electrons to get octet in its valence shell. Therefore oxygen atoms come close and each oxygen atom contributes two electro"
+  },
+  {
+   "p": 174,
+   "title": "Nitrogen (N2) molecule",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "The electronic configuration of N atom is 2,5 and to have octet in the valence shell it requires three more electrons. When two nitrogen atoms approach each other, each atom contributes 3 electrons for bonding. There are six electrons share"
+  },
+  {
+   "p": 175,
+   "title": "Methane (CH4) molecule",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "In the formation of methane, CH4 molecule, carbon contributes 4 electrons, (one electron to each hydrogen atom) and 4 hydrogen atoms contribute one electron each. Thus in CH4 molecule, there are four C  H covalent bonds as shown below"
+  },
+  {
+   "p": 175,
+   "title": "Ammonia (NH3) molecule",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "In ammonia molecule, three N  H single covalent bonds are present. Electron configuration of 7N is 2, 5 and 1H is 1. Nitrogen atom contributes three electrons for bonding. Three hydrogen atoms at the same time contribute one electron each f"
+  },
+  {
+   "p": 176,
+   "title": "Water (H2O) molecule",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "In water molecule (H2O), there are two O  H single covalents bonds. Electron configuration of 8O is 2,6 and 1H is 1. Oxygen atom needs 2 electrons to attain octet in its valence shell. Therefore it shares 2 electron with two hydrogen atoms"
+  },
+  {
+   "p": 176,
+   "title": "The Bond lengths and Bond energies of covalent bonds",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Bond length or bond distance is the equilibrium distance between the nuclei of two atoms which form a covalent bond. It is generally given in nm (nanometer) or A Bond energy or Bond dissociation energy is the energy needed to break"
+  },
+  {
+   "p": 176,
+   "title": "Do you know?",
+   "kind": "activity",
+   "size": 14.0,
+   "snippet": "0) is a unit of length equal to 10-10 metre, or 0.1 nanometre, or 1) When a covalent bond is formed between any two atoms, irrespective of the nature of the atoms, the bond lengths and bond energies are expected to be the same. This is beca"
+  },
+  {
+   "p": 176,
+   "title": "Draw backs of electronic theory of valence",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "1) When a covalent bond is formed between any two atoms, irrespective of the nature of the atoms, the bond lengths and bond energies are expected to be the same. This is because any covalent bond between any two atoms is a result of mere sh"
+  },
+  {
+   "p": 177,
+   "title": "Valence shell electron pair repulsion theory",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "angles in the molecules with attached to a central atom theory called the valence (VSEPRT) was proposed by Sidgwick and Powell (1940). It was further improved by Gillespie and Nyholm (1957). This theory suggests the following points."
+  },
+  {
+   "p": 180,
+   "title": "Valence bond theory",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "To describe covalent bonding, a quantum mechanical model called valence bond theory has been suggested by Linus Pauling (1954). It is 1.A covalent bond between two atoms is formed when the two atoms approach each other closely and one atom"
+  },
+  {
+   "p": 180,
+   "title": "Consider Cl-Cl molecule",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "17Cl - 1s2 2s2 2p6 3s2 3px In the formation of Cl2 molecule, the 3pz orbital of one chlorine atom containing an unpaired electron overlaps the 3pz orbital of other chlorine atom that contains unpaired electron of opposite spin."
+  },
+  {
+   "p": 181,
+   "title": "Formation of N2 molecule",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "7N has electronic configuration 1s2 2s2 2px orbital of one N atom overlaps the px orbital of the other N atom giving  px - px bond along the inter-nuclear axis. The py and pz orbitals of one N atom overlap the py and pz orbital of other N a"
+  },
+  {
+   "p": 181,
+   "title": "Formation of O2 molecule",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "8O has electronic configuration 1s2 2s2 2px of one O atom overlaps the py orbital of other O atom along the inter nuclear axis, a sigma py- py bond (py- py) is formed. pz orbital of one O atom overlaps the pz orbital of other O atom lateral"
+  },
+  {
+   "p": 181,
+   "title": "Valence bond theory-Hybridisation",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "4Be has electronic configuration 1s2 2s2. It has no unpaired electrons. It is expected not to form covalent bonds, but it forms two covalent bonds one each with two chlorine atoms. To explain this, an excited state is suggested for Berylliu"
+  },
+  {
+   "p": 181,
+   "title": "Formation of BeCl2 (Beryllium chloride) molecule",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "4Be has electronic configuration 1s2 2s2. It has no unpaired electrons. It is expected not to form covalent bonds, but it forms two covalent bonds one each with two chlorine atoms. To explain this, an excited state is suggested for Berylliu"
+  },
+  {
+   "p": 182,
+   "title": "Formation of BF3 molecule",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "5B has electronic configuration 1s2 2s2 2px As it has one unpaired electron (2px 1) it should form only one covalent bond to give B-F molecule. But we get practically BF3 molecule. To explain this, it is suggested that, i.Boron (B) first un"
+  },
+  {
+   "p": 183,
+   "title": "Formation of NH3 molecule",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "One nitrogen atom and three hydrogen atoms are present in one ammonia molecule. All the three N-H bonds are of same strength and 7N has electronic configuration 1s2 2s2 2px If three hydrogen atoms overlap their 1s orbitals on the three p"
+  },
+  {
+   "p": 183,
+   "title": "Shape of water molecule",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "It is found that HOH is 104031/ . The electronic configuration of 8O is 1s2 2s2 2px Therefore, there should be two  s-p bonds due to the overlap of s orbitals of two hydrogen atoms, the p orbitals of oxygen atom which contain unpaired elect"
+  },
+  {
+   "p": 184,
+   "title": "Properties of ionic and covalent compounds",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Physical appearanceWhite crystalline solid Soluble in polar solventsSoluble in non-polar Highly reactive in polarModerately From the above table we understand that ionic compounds like NaCl are solids at room temperature. Polar compounds li"
+  },
+  {
+   "p": 188,
+   "title": "Activity 1",
+   "kind": "activity",
+   "size": 16.0,
+   "snippet": "Situation 1: Take a bulb, a battery, a switch and few insulated copper wires. Connect the ends of the copper wires to the terminals of the battery through the bulb and switch. Now switch on the circuit and observe the Situation 2: Remove th"
+  },
+  {
+   "p": 190,
+   "title": "Electric current",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Electric current is defined as the amount of charge crossing any cross section of the conductor in one second. Let Q be the charge crossing through any cross section of the conductor in a time interval t. Then the amount of charge crossing"
+  },
+  {
+   "p": 192,
+   "title": "Potential Difference",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Where do the electrons get energy for their motion from? When the ends of a conducting wire are connected to the terminals of a battery, an electric field is setup throughout the conductor. This field exerts a force on the charge (electron)"
+  },
+  {
+   "p": 195,
+   "title": "Electromotive force (emf)",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "When the ends of the conductor are connected to the terminals of a battery, the electrons in the conductor move with a drift speed from negative terminal to positive terminal because of the electric force acting on them. At the same time ne"
+  },
+  {
+   "p": 196,
+   "title": "Ohm’s law",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Aim: To show that the ratio V/I is a constant for a conductor. Materials required: 5 dry cells of 1.5V each, conducting wires, an ammeter, a volt meter, thin iron/manganin spoke of length 10cm, LED and key. Procedure: Connect a circuit as s"
+  },
+  {
+   "p": 196,
+   "title": "Lab Activity",
+   "kind": "activity",
+   "size": 16.0,
+   "snippet": "Aim: To show that the ratio V/I is a constant for a conductor. Materials required: 5 dry cells of 1.5V each, conducting wires, an ammeter, a volt meter, thin iron/manganin spoke of length 10cm, LED and key. Procedure: Connect a circuit as s"
+  },
+  {
+   "p": 198,
+   "title": "Limitations of Ohm’s Law",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Ohms law is valid for metal conductors provided the temperature and other physical conditions remain constant. The resistance of the material changes with temperature. Hence for changing temperature the V-I graph for a conductor will be non"
+  },
+  {
+   "p": 198,
+   "title": "Electric shock",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Let us assume that human body is a resistor. The resistance of the human body generally varies from 100  (if body is wet with salt water) to 5,00,000  (if the skin is very dry). Let us calculate the amount of current that flows through the"
+  },
+  {
+   "p": 200,
+   "title": "Do you know?",
+   "kind": "activity",
+   "size": 14.0,
+   "snippet": "A multi meter is an electronic measuring instrument that combines several measurement functions in one unit. Digital multi meter displays the measured value in A multi meter has three parts Display: The display usually has four digits and t"
+  },
+  {
+   "p": 200,
+   "title": "Factors affecting the resistance of a material",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Measure the resistance of the bulb when it is in open circuit using a multi meter. To measure the resistance of a bulb set the multi meter as ohm meter and place the multi meter knob at 20K . Now place the leads of the multi meter on the te"
+  },
+  {
+   "p": 200,
+   "title": "Temperature and resistance",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Measure the resistance of the bulb when it is in open circuit using a multi meter. To measure the resistance of a bulb set the multi meter as ohm meter and place the multi meter knob at 20K . Now place the leads of the multi meter on the te"
+  },
+  {
+   "p": 200,
+   "title": "Activity 2",
+   "kind": "activity",
+   "size": 16.0,
+   "snippet": "Measure the resistance of the bulb when it is in open circuit using a multi meter. To measure the resistance of a bulb set the multi meter as ohm meter and place the multi meter knob at 20K . Now place the leads of the multi meter on the te"
+  },
+  {
+   "p": 201,
+   "title": "Nature of material and resistance",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Collect different metal rods of the same length and same cross sectional area like copper, aluminium, iron etc. Make different metal rods are connected a circuit as shown in fig.- 14. P and Q are the free ends of the conducting wires. Conne"
+  },
+  {
+   "p": 201,
+   "title": "Activity 3",
+   "kind": "activity",
+   "size": 16.0,
+   "snippet": "Collect different metal rods of the same length and same cross sectional area like copper, aluminium, iron etc. Make different metal rods are connected a circuit as shown in fig.- 14. P and Q are the free ends of the conducting wires. Conne"
+  },
+  {
+   "p": 202,
+   "title": "Length of the conductor and resistance",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Collect iron spokes of different lengths with the same cross sectional areas. Make a circuit as shown in fig.- 14. Connect one of the iron spokes, say 10cm length, between P and Q. Measure the value of the current using the ammeter connecte"
+  },
+  {
+   "p": 202,
+   "title": "Activity 4",
+   "kind": "activity",
+   "size": 16.0,
+   "snippet": "Collect iron spokes of different lengths with the same cross sectional areas. Make a circuit as shown in fig.- 14. Connect one of the iron spokes, say 10cm length, between P and Q. Measure the value of the current using the ammeter connecte"
+  },
+  {
+   "p": 202,
+   "title": "Crosssection area and resistance",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Collect iron rods of equal lengths but different cross section areas. Make a circuit as shown in fig.- 14. Connect one of the rods between points P and Q. Note the value of the current using the ammeter connected to the circuit and note it"
+  },
+  {
+   "p": 202,
+   "title": "Activity 5",
+   "kind": "activity",
+   "size": 16.0,
+   "snippet": "Collect iron rods of equal lengths but different cross section areas. Make a circuit as shown in fig.- 14. Connect one of the rods between points P and Q. Note the value of the current using the ammeter connected to the circuit and note it"
+  },
+  {
+   "p": 204,
+   "title": "Electric Circuits",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "A closed path created by the connecting wires through a battery along which electrons can flow is called a circuit. For a continuous flow of electrons in the circuit it must be a complete circuit with no gaps left in between. Usually a gap"
+  },
+  {
+   "p": 204,
+   "title": "Series connection of resistors",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Take different bulbs. Measure their resistances with a multi meter. Connect them as shown in fig.- 16. Measure the potential difference between terminals of the battery connected to the circuit. Measure the potential differences between the"
+  },
+  {
+   "p": 204,
+   "title": "Activity 6",
+   "kind": "activity",
+   "size": 16.0,
+   "snippet": "Take different bulbs. Measure their resistances with a multi meter. Connect them as shown in fig.- 16. Measure the potential difference between terminals of the battery connected to the circuit. Measure the potential differences between the"
+  },
+  {
+   "p": 205,
+   "title": "Equivalent resistance of a series connection",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Observe fig.- 17. In this fig.- the bulbs are shown as resistors with symbols. In series connection of resistors there is only one path for the flow of current in the circuit. Hence, the current in the circuit is Potential difference across"
+  },
+  {
+   "p": 206,
+   "title": "Parallel Connection of resistors",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Use the bulbs used in activity 6 and connect these bulbs as shown in fig.- 19. Measure the potential difference across each bulb using a voltmeter or multi meter. Note these values in your note book. What do you notice? The potential differ"
+  },
+  {
+   "p": 206,
+   "title": "Activity 7",
+   "kind": "activity",
+   "size": 16.0,
+   "snippet": "Use the bulbs used in activity 6 and connect these bulbs as shown in fig.- 19. Measure the potential difference across each bulb using a voltmeter or multi meter. Note these values in your note book. What do you notice? The potential differ"
+  },
+  {
+   "p": 206,
+   "title": "Equivalent resistance of a parallel connection",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "The schematic circuit of fig.- 19 is shown in According to the Ohms law, Current through R1 is, I1 = Current through R2 is, I2 = Current through R3, is, I3 = Let Req be the equivalent resistance of the resistors is parallel. It is shown in"
+  },
+  {
+   "p": 208,
+   "title": "Kirchhoff’s laws",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Two simple rules called Kirchhoffs rules are applicable to any DC circuit containing batteries and resistors connected in any way. We have seen that the current divides at P. The current drawn from the battery is equal to the sum"
+  },
+  {
+   "p": 208,
+   "title": "Junction Law",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "We have seen that the current divides at P. The current drawn from the battery is equal to the sum of the currents through the resistors. P is called junction. The junction is a point where three or more conducting wires meet."
+  },
+  {
+   "p": 208,
+   "title": "Loop Law",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "The algebraic sum of the increases and decreases in potential difference across various components of the circuit in a closed circuit loop must be"
+  },
+  {
+   "p": 211,
+   "title": "Electric power",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "The electric appliances that we use in our daily life like heater, cooker, fan, and refrigerator etc. consume electric energy. Let us consider a conductor of resistance R through which an electric current I passes. We know that"
+  },
+  {
+   "p": 214,
+   "title": "Think and discuss",
+   "kind": "activity",
+   "size": 14.0,
+   "snippet": "What do you mean by short circuit? Why does a short circuit damage electric wiring and devices connected to it? Charge, Potential difference, Electric current, Multi-meter, Ohms law, Resistance, Resistivity, Kirchhoffs laws, Electric power,"
+  },
+  {
+   "p": 219,
+   "title": "Can we apply Newton law’s to the motion of electrons?",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Let us consider a conductor of length l and cross sectional area A. Let n be the density of electrons of a conductor. The current passing through the conductor when the ends of the conductor is maintained at a constant potential difference"
+  },
+  {
+   "p": 222,
+   "title": "Activity 1: Oersted experiment",
+   "kind": "activity",
+   "size": 16.0,
+   "snippet": "Take a thermocole sheet and fix two thin wooden sticks of height 1cm which have small slit at the top of their ends. Arrange a copper wire of 24 gauge so that it passes through these slits and make a circuit. The circuit consists of a 3 (or"
+  },
+  {
+   "p": 222,
+   "title": "Magnetic Field",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "We use the term field when a force gets applied on an object by another object without there being any physical contact between them. You have observed this already in activity 1. Let us call this field which is responsible"
+  },
+  {
+   "p": 223,
+   "title": "Activity 2",
+   "kind": "activity",
+   "size": 16.0,
+   "snippet": "Take a sheet of white paper and place it on the horizontal table. Place a bar magnet in the middle of the sheet. Place a magnetic compass near the magnet. It settles to a certain direction. Use a pencil and put dots on the sheet on either s"
+  },
+  {
+   "p": 224,
+   "title": "Lines of magnetic field",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "How can we find the strength of the field and direction of the field? You know that the direction of the field can be determined by using a compass. Let us find out how to determine the strength of the field. Place a white sheet of paper on"
+  },
+  {
+   "p": 224,
+   "title": "Activity 3",
+   "kind": "activity",
+   "size": 16.0,
+   "snippet": "Place a white sheet of paper on a horizontal table. Place a compass in the middle of it. Put two dots on either side of the compass needle. Take it out. Draw a line connecting the dots which shows the North and South of the earth. Now place"
+  },
+  {
+   "p": 225,
+   "title": "Magnetic flux - Magnetic flux density",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Consider a uniform magnetic field in space. Imagine a plane of certain area A placed perpendicular to the field at a certain point in the magnetic field as shown in figure 3(a). You notice that a few field lines pass through this plane. Thi"
+  },
+  {
+   "p": 226,
+   "title": "Magnetic field due to currents",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "In activity 1 we observed that the compass needle is deflected when current flows through the circuit. This observation helps us to conclude that, Current carrying wire produces magnetic field. Let us discuss about the magnetic fields produ"
+  },
+  {
+   "p": 227,
+   "title": "(i) Magnetic field due to straight wire carrying current",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Take a wooden plank and make a hole as shown in figure 4(a). Place this plank on the table. Now place a retort stand on the plank as shown in figure 4(a). Pass 24 gauge copper wire through hole of the plank and rubber knob of the retort sta"
+  },
+  {
+   "p": 227,
+   "title": "Activity 4",
+   "kind": "activity",
+   "size": 16.0,
+   "snippet": "Take a wooden plank and make a hole as shown in figure 4(a). Place this plank on the table. Now place a retort stand on the plank as shown in figure 4(a). Pass 24 gauge copper wire through hole of the plank and rubber knob of the retort sta"
+  },
+  {
+   "p": 228,
+   "title": "(ii) Magnetic field due to circular coil",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Take a thin wooden plank covered with white paper and make two holes on its surface as shown in figure 5(a). Pass insulated copper wire (24 gauge) through the holes and wind the wire 4 to 5 times through holes such that it looks like a coil"
+  },
+  {
+   "p": 228,
+   "title": "Activity 5",
+   "kind": "activity",
+   "size": 16.0,
+   "snippet": "Take a thin wooden plank covered with white paper and make two holes on its surface as shown in figure 5(a). Pass insulated copper wire (24 gauge) through the holes and wind the wire 4 to 5 times through holes such that it looks like a coil"
+  },
+  {
+   "p": 229,
+   "title": "(iii) Magnetic field due to solenoid",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Take a wooden plank covered with white paper. Make equidistant holes on its surface as shown in shown in figure 6(a). This forms a coil. Join the ends of the coil to a battery through a switch. Switch on the circuit. Current passes through"
+  },
+  {
+   "p": 229,
+   "title": "Activity 6",
+   "kind": "activity",
+   "size": 16.0,
+   "snippet": "Take a wooden plank covered with white paper. Make equidistant holes on its surface as shown in shown in figure 6(a). This forms a coil. Join the ends of the coil to a battery through a switch. Switch on the circuit. Current passes through"
+  },
+  {
+   "p": 229,
+   "title": "Activity 7",
+   "kind": "activity",
+   "size": 16.0,
+   "snippet": "Take a bar magnet and bring it near the TV screen (The old CRT type You can observe that the picture on the screen is distorted. Why does the picture get distorted? Is the motion of electrons reaching the screen affected by the magnetic"
+  },
+  {
+   "p": 231,
+   "title": "Example 1",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "A charged particle q is moving with a speed v perpendicular to the magnetic field of induction B. Find the radius of the path and time period of the particle. Solution: Let us assume that the field is directed into the page as shown"
+  },
+  {
+   "p": 233,
+   "title": "Activity 8",
+   "kind": "activity",
+   "size": 16.0,
+   "snippet": "Take a wooden plank. Fix two long wooden sticks on it. These wooden sticks are split at their top ends. A copper wire is passed through these splits and the ends of the wire are connected to battery of 3 volt, through a switch. Close the sw"
+  },
+  {
+   "p": 234,
+   "title": "Electric Motor",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "To understand the working of an electric motor we need to understand the behaviour of a current carrying coil kept in a uniform magnetic field. Consider a rectangular coil kept in a uniform magnetic field as shown in figure 12(a). Switch on"
+  },
+  {
+   "p": 236,
+   "title": "Do you know?",
+   "kind": "activity",
+   "size": 14.0,
+   "snippet": "The relation between direction of induced current, magnetic field and force can also be explained by Flemings left hand rule. Stretch the left hand thumb, middle finger and forefinger in such a way that they are mutually perpendicular to ea"
+  },
+  {
+   "p": 236,
+   "title": "Electromagnetic induction",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "The discovery and understanding of electromagnetic induction are based on a long series of experiments carried out by Faraday and Henry. Let us try to do one of those experiements. Connect the terminals of a coil to a sensitive"
+  },
+  {
+   "p": 237,
+   "title": "Faraday’s Law",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Whenever there is a continuous change of magnetic flux linked with a closed coil, a current is generated in the coil. This is one form of Faradays law. The current generated is called induced current and is set up by an induced electromotiv"
+  },
+  {
+   "p": 238,
+   "title": "Lenz Law",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "When we push the bar magnet towards the coils, current is generated, in other word electromagnetic induction takes place and mechanical energy is converted into electrical energy. Let us discuss it in detail. We know that when a bar magnet"
+  },
+  {
+   "p": 239,
+   "title": "Derivation of Faraday’s Law",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Let us arrange an apparatus as shown in figure 15. It consists of a pair of parallel bare conductors which are spaced l meters apart in uniform magnetic field of B. We can hold another bare conductor in such a way that it is in contact with"
+  },
+  {
+   "p": 241,
+   "title": "Example 1",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "The magnetic flux inside a coil of 400 turns changes for each single turn with time as shown in Determine the maximum induced emf generated in the coil. Is there any change in induced EMF from t = 0.1 second to 0.3 second? Solution: From th"
+  },
+  {
+   "p": 241,
+   "title": "Example 2",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Find the length of the conductor which is moving with a speed of 10 m/s in the direction perpendicular to the direction of magnetic field of induction 0.8T, if it induces an emf of 8V between the ends of the Solution:Given that B = 0.8T, v"
+  },
+  {
+   "p": 241,
+   "title": "Applications of Faraday’s law of electromagnetic induction",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Electromagnetic induction is all around us. You might have seen that, during security check, people are made to walk through a large upright coil of wire which produces a weak AC (alternating) magnetic field. If we are carrying any signific"
+  },
+  {
+   "p": 242,
+   "title": "Magnetic Levitation",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Take a wooden base as shown in figure 16(a). Fix a soft iron cylinder on the wooden base vertically. Wind copper wire around the soft iron as shown in figure 16(a). Now take a metal ring which is slightly greater in radius than the radius o"
+  },
+  {
+   "p": 243,
+   "title": "Electric Generator and Alternating - Direct Currents",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "What happens when a coil is continuously rotated in a uniform magnetic Does it help us to generate electric current?"
+  },
+  {
+   "p": 249,
+   "title": "Principles of Metallurgy",
+   "kind": "heading",
+   "size": 40.0,
+   "snippet": "In class 8 you have studied about certain properties of metals like, malleability, ductility, sonarity etc. Metals play an important role in our daily life. We use various metals for various purposes like gold and silver as jewellery, coppe"
+  },
+  {
+   "p": 249,
+   "title": "Occurrence of the metals in nature",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "How the metals are present in nature? The earths crust is the major source of metals. Sea water also contains some soluble salts such as sodium chloride and magnesium chloride etc."
+  },
+  {
+   "p": 250,
+   "title": "Think and discuss",
+   "kind": "activity",
+   "size": 14.0,
+   "snippet": "Do you agree with the statement All ores are minerals but all minerals need not be ores? Why? Look at the following ores. Identify the metal present in each ore. Carnallite KCl MgCl26H2O"
+  },
+  {
+   "p": 250,
+   "title": "Activity 1",
+   "kind": "activity",
+   "size": 16.0,
+   "snippet": "Look at the following ores. Identify the metal present in each ore. Carnallite KCl MgCl26H2O"
+  },
+  {
+   "p": 251,
+   "title": "Extraction of metals from the ores",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "The extraction of a metal from its ore involves mainly three stages. I)Concentration or Dressing II)Extraction of crude metal III)Refining or purification of the metal."
+  },
+  {
+   "p": 252,
+   "title": "I. Concentration or Dressing of the ore",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Ores that are mined from the earth are usually contaminated with large amount of impurities such as soil and sand etc. Concentration or Dressing means, simply getting rid of as much of the unwanted rocky material as possible from the ore. T"
+  },
+  {
+   "p": 254,
+   "title": "Reactivity of Metals Table-4",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": ""
+  },
+  {
+   "p": 255,
+   "title": "II Extraction of crude metal from the ore",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Extraction of the metal from its ores depends on the reactivity of the metal. To understand the order of reactivity of metals that are very familiar, we study their chemical reactions with cold water, steam, dilute, strong acids and Cl2 and"
+  },
+  {
+   "p": 255,
+   "title": "Reduction of purified ore to the metal",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "The method used for a particular metal for the reduction of its ore to the metal depends mainly on the position of the metal in the activity series. (K, Na, Ca, Mg and Al). Simple chemical reduction methods like heating with C, CO etc to re"
+  },
+  {
+   "p": 255,
+   "title": "A) Extraction of Metals at the top of the activity series",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "(K, Na, Ca, Mg and Al). Simple chemical reduction methods like heating with C, CO etc to reduce the ores of these metals are not feasible. The temperature required for the reduction is too high and more expensive. To make the process econom"
+  },
+  {
+   "p": 255,
+   "title": "B) Extraction of metals in the middle of the activity series",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "(Zinc, iron, tin, lead and copper): The ores of these metals are generally present as sulphides or carbonates in nature. Therefore prior to reduction of ores of these metals, they must be converted into metal oxides. Sulphide ores are conve"
+  },
+  {
+   "p": 257,
+   "title": "C) Extraction of metals at the bottom of the activity series (Ag, Hg etc)",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Metals at the bottom of the activity series are often found in free state. Their reactivity with other atoms is very low. The oxides of these metals can be reduced to metals by heat alone and sometimes by displacement from their aqueous sol"
+  },
+  {
+   "p": 257,
+   "title": "III. Purification of the crude metal",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "The metal obtained by the reduction of the ore is usually contaminated with impurities like unchanged ore, other metals present in the ore and non metals from the anions in the ore. For example, the (blister) copper obtained from its sulphi"
+  },
+  {
+   "p": 259,
+   "title": "Corrosion",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "The rusting of iron (iron oxide), tarnishing of silver (silver sulphide), development of green coating on copper (copper carbonate) and bronze are some of the examples of corrosion. Do you know why corrosion occurs? Take three test tubes an"
+  },
+  {
+   "p": 259,
+   "title": "Activity 2",
+   "kind": "activity",
+   "size": 16.0,
+   "snippet": "Take three test tubes and place clean iron nails in each of them. Label these test tubes A,B and C. pour some water in test tube A and Pour boiled distilled water in test tube B, add about 1 ml of oil and cork it. The oil will float on wate"
+  },
+  {
+   "p": 260,
+   "title": "Prevention of corrosion",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Prevention of corrosion is of prime importance. It not only saves money but also helps in preventing accidents such as a bridge collapse or failure of a key component due to corrosion. One of the simplest methods of preventing corrosion is"
+  },
+  {
+   "p": 260,
+   "title": "Do you know?",
+   "kind": "activity",
+   "size": 14.0,
+   "snippet": "Alloying is a method of improving the properties of a metal. We can get desired properties by this method. For example, iron is the most widely used metal. But it is never used in its pure state. This is because pure iron is very soft and s"
+  },
+  {
+   "p": 261,
+   "title": "A few important processes used in metallurgy",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Smelting: Smelting is a pyrochemical (pyre = heat) process, in which the ore is mixed with flux and fuel and strongly heated. The heat is so strong that the ore is reduced to even metal as in the case of iron (Fe), and the metal is obtained"
+  },
+  {
+   "p": 265,
+   "title": "Carbon and its",
+   "kind": "heading",
+   "size": 40.0,
+   "snippet": "The food you eat, the clothes you wear, the cosmetics you use, the fuels you use to run automobiles are all the compounds of carbon. Carbon was discovered in prehistory and it was known to the ancients. They used to manufacture charcoal by"
+  },
+  {
+   "p": 265,
+   "title": "Compounds",
+   "kind": "heading",
+   "size": 40.0,
+   "snippet": "The food you eat, the clothes you wear, the cosmetics you use, the fuels you use to run automobiles are all the compounds of carbon. Carbon was discovered in prehistory and it was known to the ancients. They used to manufacture charcoal by"
+  },
+  {
+   "p": 267,
+   "title": "Promotion of an electron",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "When bonds are formed, energy is released and the system becomes more stable. If carbon forms four bonds rather than two, still more energy is released and so the resulting molecule becomes even more stable."
+  },
+  {
+   "p": 268,
+   "title": "Hybridisation",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "The concept of hybridisation was introduced by Linus Pauling (1931). The redistribution of orbitals of almost equal energy in individual atoms to give equal number of new orbitals with identical properties like energy and shape is called hy"
+  },
+  {
+   "p": 269,
+   "title": "sp2 hybridisation",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "How do you explain the ability of C  atom to form two single covalent bonds and one double bond? Consider ethene / ethylene (CH2 = CH2) molecule as the example. In the formation of CH2=CH2 each carbon atom in its excited state"
+  },
+  {
+   "p": 270,
+   "title": "sp hybridisation",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Each carbon is only joining to two other atoms rather than four (as in methane or ethane) or three (as in ethene). Here the carbon atoms hybridise their outer orbitals before forming bonds, this time they only hybridise They use the s orbit"
+  },
+  {
+   "p": 271,
+   "title": "Think and discuss",
+   "kind": "activity",
+   "size": 14.0,
+   "snippet": "Discuss the bond distance between the nuclei of carbon atoms that form bonds and bond energies order of HC=_  H in CH4, C2H4 and C2H2 molecules? The property of an element to exist in two or more physical forms having more or less similar c"
+  },
+  {
+   "p": 271,
+   "title": "Allotropes of Carbon",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "The property of an element to exist in two or more physical forms having more or less similar chemical properties but different physical properties is called allotropy. The different forms of the element are called allotropes. Allotropes fo"
+  },
+  {
+   "p": 272,
+   "title": "Amorphous forms",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Different amorphous allotropes of carbon are: Coal; Coke; Wood Charcoal; Animal charcoal; Lamp black; Gas carbon; Petroleum coke; Sugar Carbon atoms can arrange themselves into different hybridised chemical bonds. Therefore they exhibit dif"
+  },
+  {
+   "p": 272,
+   "title": "Crystalline forms",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Carbon atoms can arrange themselves into different hybridised chemical bonds. Therefore they exhibit different physical and chemical structures such as diamond and graphite. Carbon in solid phase can exist in three crystalline allotropic fo"
+  },
+  {
+   "p": 272,
+   "title": "Diamond",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "In diamond each carbon atom undergoes in its excited state sp3 hybridisation. Hence, each carbon atom has a tetrahedral environment. The three dimensional structure of diamond is as shown Lattice structure of diamond As C-C bonds are very s"
+  },
+  {
+   "p": 272,
+   "title": "Graphite",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Graphite forms a two dimensional layer structure with C-C bonds within the layers. There are relatively weak interactions between the layers. In the layer structure, the carbon atoms are in a trigonalplanar environment. This is consistent w"
+  },
+  {
+   "p": 273,
+   "title": "Buckminsterfullerene (C60)",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Buckminsterfullerenes are molecules of varying sizes that are composed entirely of carbon. The arrangement of these molecules leads to the form of a hollow sphere, ellipsoid, or tube depending upon their orientations. Fullerenes are formed"
+  },
+  {
+   "p": 273,
+   "title": "Do you know?",
+   "kind": "activity",
+   "size": 14.0,
+   "snippet": "The buckminsterfullerene, or usually just fullerene for short, was discovered in 1985 by a team of scientists, Robert F. Curl, Harold W. Kroto and Richard E. Smalley from Rice University and the University of Sussex, three of whom were"
+  },
+  {
+   "p": 274,
+   "title": "Nanotubes",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Nanotubes are another allotropic form of carbon discovered in 1991by Sumio li jima. Nano tubes consist of hexagonal arrays of covalently bonded carbon atoms, similar to the sheets in graphite. Unlike the flat graphite sheets, in nanotubes t"
+  },
+  {
+   "p": 274,
+   "title": "Versatile nature of carbon",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "By the eighteenth century scientists tried to explain the difference between the compounds in a broader way."
+  },
+  {
+   "p": 275,
+   "title": "Do you know?",
+   "kind": "activity",
+   "size": 14.0,
+   "snippet": "Graphene - The new wonder material 3D illustration showing a sheet of A piece of graphene aerogel - weighing only 0.16 milligrams per cubic centimeter - is placed on a flower. As its name indicates, graphene is extracted from graphite, the"
+  },
+  {
+   "p": 276,
+   "title": "Catenation",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Another peculiar behaviour of carbon is its ability to form longest chains with its own atoms. If any element forms bonds between its own atoms to give big molecules we call that property as catenation property. Carbon has the ability to fo"
+  },
+  {
+   "p": 277,
+   "title": "Hydrocarbons",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "The compounds containing only carbon and hydrogen in their molecules Hydrocarbons are classified into two categories known as open chain hydrocarbons and closed chain hydrocarbons. Open chain hydrocarbons are also called aliphatic hydrocarb"
+  },
+  {
+   "p": 277,
+   "title": "Open and closed chain hydrocarbons",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Let us observe the following structural formulae of different 1)CH3CH2CH2CH2CH3 n-pentane, a straight chain compound 2)CH3CHCH2CH3. Iso pentane, a branched chain compound 3)CH2  CH2 cyclo pentane, a cyclic compound or a ring compound"
+  },
+  {
+   "p": 278,
+   "title": "Saturated and unsaturated hydrocarbons",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "The hydrocarbons containing only CC single bonds are known as saturated hydrocarbons. All alkanes are saturated hydrocarbons. The hydrocarbons that contain at least one double bond (C=C) or contain atleast one triple bond (C C) between the"
+  },
+  {
+   "p": 278,
+   "title": "Binding of carbon with other elements",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "We have understood that the compounds of carbon and hydrogen are Can carbon form bonds with the atoms of other elements? Practical observations reveal that carbon forms compounds not only with atoms of hydrogen but also with atoms of other"
+  },
+  {
+   "p": 279,
+   "title": "Functional groups in carbon compounds",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Thecharacteristic properties of an organic compound depend mainly on an atom or group of atoms in its molecule known as the functional Organic compounds are classified by the type of functional group they contain. Functional groups are resp"
+  },
+  {
+   "p": 279,
+   "title": "Carbon compounds with C, H, X.",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Compounds containing C, H, X where X represents halogens (Cl, Br, Eg: CH3Cl, CH3 CH2Br, CH2Cl CH2I, CH3 CHCl2 These are known as halogen derivatives of hydrocarbons or halo Compounds containing C, H, O are of different types"
+  },
+  {
+   "p": 279,
+   "title": "Carbon compounds with C, H, O.",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Compounds containing C, H, O are of different types If a hydrogen atom of H2O molecule is replaced by R we get alcohols The hydrocarbons that contain OH group are called alcohols. Observe CH3OH, CH3CH2OH, CH3-CHOH-CH3 etc."
+  },
+  {
+   "p": 279,
+   "title": "Halo Hydrocarbons",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Compounds containing C, H, O are of different types If a hydrogen atom of H2O molecule is replaced by R we get alcohols The hydrocarbons that contain OH group are called alcohols. Observe CH3OH, CH3CH2OH, CH3-CHOH-CH3 etc."
+  },
+  {
+   "p": 279,
+   "title": "Alcohols",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "If a hydrogen atom of H2O molecule is replaced by R we get alcohols The hydrocarbons that contain OH group are called alcohols. Observe CH3OH, CH3CH2OH, CH3-CHOH-CH3 etc. General formula of alcohols is R  OH where R is alkyl group, CnH2n+1."
+  },
+  {
+   "p": 279,
+   "title": "Aldehydes",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "The hydrocarbons with functional group CHO are called aldehydes. Observe the following examples H  C = O, CH3  C = O, CH3  CH2 - C = O etc. Formaldehyde Acetaldehyde Propionaldehyde General formula of aldehydes is R  CHO, where R = alkyl gr"
+  },
+  {
+   "p": 280,
+   "title": "Ketones",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "The hydrocarbons with functional group are called ketones. CH3  C  CH3, CH3  CH2  C  CH3 etc. Di methyl ketone ethyl methyl ketone group is known as Ketone group(common system) General formula of Ketones is R and R1 are alkyl groups which m"
+  },
+  {
+   "p": 280,
+   "title": "Carboxylic acids",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "The general molecular formula of carboxylic acid is R  COOH, where R is an alkyl group or H atom. C = O group is called the carboxyl group. Ethers are carbon compounds related to H2O in such a way that both hydrogen atoms are replaced by tw"
+  },
+  {
+   "p": 280,
+   "title": "Ethers",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Ethers are carbon compounds related to H2O in such a way that both hydrogen atoms are replaced by two alkyl groups which may be same or Eg: CH3  O  CH3 , CH3  CH2  O  CH3, CH2 = CH  O  CH3 etc. Di methyl ether ethyl methyl ether"
+  },
+  {
+   "p": 280,
+   "title": "Esters",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "These compounds are derivatives of carboxylic acids. If the hydrogen atom of - COOH gets replaced by R, the alkyl group esters are obtained. CH3 - C - OCH3, CH3 - CH2  C - OCH3 , CH3 - CH2  C  OCH2CH3 etc. If hydrogen atom is replaced from"
+  },
+  {
+   "p": 280,
+   "title": "Compounds containing C, H, N",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "If hydrogen atom is replaced from NH3 by an alkyl group are called Amines. - NH2group is called amine group."
+  },
+  {
+   "p": 280,
+   "title": "Amines",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "If hydrogen atom is replaced from NH3 by an alkyl group are called Amines. - NH2group is called amine group."
+  },
+  {
+   "p": 281,
+   "title": "Do you know?",
+   "kind": "activity",
+   "size": 14.0,
+   "snippet": "We may compare amines to NH3 as we have done ROH and R  O  R/ to H2O. If one Hydrogen Atom is replaced from NH3 by an alkyl group we get primary amines. If two hydrogen atoms of NH3 are replaced by two alkyl groups (same or"
+  },
+  {
+   "p": 281,
+   "title": "Isomerism",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Observe the following two structures (a) CH3CH2CH2CH3 (b) CH3CHCH3 How about their structures? Are they same? How many carbon and hydrogen atoms are there in (a) and (b) structures? Write the condensed molecular formulae for (a) and (b).Do"
+  },
+  {
+   "p": 282,
+   "title": "Homologous series",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Till now we have classified Organic compounds on the basis of carbon chains and functional groups. There is another classification based on Homologous series. The series of carbon compounds in which two successive compounds differ by CH2 un"
+  },
+  {
+   "p": 283,
+   "title": "Nomenclature of organic compounds",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "We have millions of organic compounds. As number of organic compound is very big it is difficult to remember their names individually. To overcome this problem they have to be properly named. For this, the International Union of Pure and Ap"
+  },
+  {
+   "p": 286,
+   "title": "Numbering carbon atoms",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "We can number carbon atoms from left to right or from right to left so that sum of the numbers indicating the positions of substituents and functional groups should be minimum possible. The functional group carbon should be given the lowest"
+  },
+  {
+   "p": 287,
+   "title": "Activity 1",
+   "kind": "activity",
+   "size": 16.0,
+   "snippet": "Observe the names of the following compounds. Divide the given name as per the notations given above and identify the parts in the name through the numbers given above from (1) to (11) and write them in your note book. Take the help of your"
+  },
+  {
+   "p": 292,
+   "title": "Chemical properties of carbon compounds",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Though we have millions of organic compounds, the reactions they undergo are limited. Some important reactions among them are discussed 4) Substitution reactions Carbon, and its compounds burn in presence of oxygen or air to give"
+  },
+  {
+   "p": 292,
+   "title": "1. Combustion reactions",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Carbon, and its compounds burn in presence of oxygen or air to give The process of burning of carbon or carbon compound in excess of oxygen to give heat and light is called the combustion reaction. In the reactions carbon is in its maximum"
+  },
+  {
+   "p": 293,
+   "title": "2. Oxidation reactions",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Though combustion is generally oxidation reaction, all oxidation reactions are not combustion reactions. Oxidation reactions may be carried out using oxidizing agents. Oxidizing agents or Oxidants are substances that oxidize other substance"
+  },
+  {
+   "p": 293,
+   "title": "3. Addition reactions",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Unsaturated organic compounds that contain multiple bonds bonds) like alkenes and alkynes undergo addition reactions to become saturated. During the reactions addition of the reagent takes place at the double bonded or triple bonded carbon"
+  },
+  {
+   "p": 293,
+   "title": "Do you know what a ’catalyst’ is?",
+   "kind": "activity",
+   "size": 13.0,
+   "snippet": "A catalyst is a substance which increases the rate of a given reaction without itself finally undergoing any chemical change. These reactions are commonly used in the hydrogenation of vegetable oils using nickel as catalyst. Vegetable oils"
+  },
+  {
+   "p": 293,
+   "title": "Think and discuss",
+   "kind": "activity",
+   "size": 14.0,
+   "snippet": "Why we are advised not to use animal fats for cooking? Which oil is recommended for cooking? Why? Fats and oils are both of fatty acids. Oils are generally liquids at room temperature due to unsaturated fatty acids but fats are solids due t"
+  },
+  {
+   "p": 294,
+   "title": "4. Substitution reactions",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "A reaction in which an atom or a group of atoms in a given compound is replaced by other atom or group of atoms is called a substitution reaction. Alkanes, the saturated hydrocarbons are chemically least reactive. Therefore they are also ca"
+  },
+  {
+   "p": 294,
+   "title": "Some important carbon compounds",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Many carbon compounds are invaluable to us. But here we study, the properties of Ethanol (Ethyl alcohol) and Ethanoic acid (Acetic acid) which are two very important carbon compounds. Preparation: Ethanol is prepared on large scale from eth"
+  },
+  {
+   "p": 294,
+   "title": "Ethanol (Ethyl alcohol)",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Preparation: Ethanol is prepared on large scale from ethene by the addition of water vapour to it in the presence of catalysts like P2O5 , Tungsten oxide at high pressure and temperature. 100-300 atm ethyl alcohol Grains such as corn, wheat"
+  },
+  {
+   "p": 294,
+   "title": "Properties",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Ethanol is a colourless liquid with characteristic sweet odour. Pure ethanol boils at 78.3 oC. Pure ethanol is called absolute (100 %) alcohol."
+  },
+  {
+   "p": 295,
+   "title": "Chemical properties",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "As ethanol is similar to water molecule (H2O) with C2H5 group in place of hydrogen, it reacts with metallic sodium to liberate hydrogen and form 2C2H5OH + 2Na J 2C2H5ONa + H2 Action of conc. H2SO4: Ethanol reacts with conc. H2SO4 at about"
+  },
+  {
+   "p": 295,
+   "title": "Ethanoic acid (Acetic acid or CH3COOH)",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Ethanoic acid is a colourless liquid with characteristic unpleasant odour. It is soluble in water and more acidic than H2O or ethanol, but less acidic"
+  },
+  {
+   "p": 296,
+   "title": "Chemical Reactions",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Acidity: (Reaction with metals and alkalies) 1)Ethanoic acid reacts with active metals like Na to liberate hydrogen. This reaction is similar to that of ethanol. 2CH3COOH + 2Na J 2CH3COONa + H2 2)Ethanoic acid reacts with NaOH to form sodiu"
+  },
+  {
+   "p": 296,
+   "title": "4) Esterification Reactions",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Esters contain the functional group The general formula is R  COO - R/ . R and R/ are alkyl groups or Take 1 ml of ethanol (absolute alcohol) and 1ml of glacial acetic acid along with a few drops of concentrated sulphuric acid in a test tub"
+  },
+  {
+   "p": 296,
+   "title": "Activity -2",
+   "kind": "activity",
+   "size": 16.0,
+   "snippet": "Take 1 ml of ethanol (absolute alcohol) and 1ml of glacial acetic acid along with a few drops of concentrated sulphuric acid in a test tube. Warm it in a water-bath or a beaker containing water for at least five minutes as shown in Fig."
+  },
+  {
+   "p": 296,
+   "title": "Activity 2",
+   "kind": "activity",
+   "size": 16.0,
+   "snippet": "Take 1 ml of ethanol (absolute alcohol) and 1ml of glacial acetic acid along with a few drops of concentrated sulphuric acid in a test tube. Warm it in a water-bath or a beaker containing water for at least five minutes as shown in Fig."
+  },
+  {
+   "p": 297,
+   "title": "Esterification",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "The reaction between carboxylic acid and an alcohol in the presence of conc. H2SO4 to form a sweet odoured substance, ester with the functional group is called esterification. The esterification reaction is slow and reversible."
+  },
+  {
+   "p": 297,
+   "title": "Soaps – Saponification and Micelles",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Do you know what soap is? Soap is a sodium or potassium salt of a higher fatty acid like palmitic acid (C15H31COOH), stearic acid (C17H35COOH), oleic acid (C17H33COOH) etc. The formula of a soap in general is RCOONa or RCOOK, where"
+  },
+  {
+   "p": 297,
+   "title": "Saponification reaction",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Alkaline hydrolysis of tri esters of higher fatty acids producing soaps is called saponification."
+  },
+  {
+   "p": 298,
+   "title": "Micelle",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "A spherical aggregate of soap molecules in water is called micelle. When soap is dissolved in water, it forms a colloidal suspension in which the soap molecules cluster together to form spherical micelles. Micelle 3D structure of a micelle"
+  },
+  {
+   "p": 298,
+   "title": "Activity 3",
+   "kind": "activity",
+   "size": 16.0,
+   "snippet": "Micelle 3D structure of a micelle Take about 10 ml of water each in two test tubes. Add a drop of oil (cooking oil) to both the test tubes and label them as Add a few drops of soap solution to test tube B. Now shake both the test tubes vigo"
+  },
+  {
+   "p": 298,
+   "title": "Activity 3: Formation of micelle",
+   "kind": "activity",
+   "size": 16.0,
+   "snippet": "Take about 10 ml of water each in two test tubes. Add a drop of oil (cooking oil) to both the test tubes and label them as Add a few drops of soap solution to test tube B. Now shake both the test tubes vigorously for the same period of time"
+  },
+  {
+   "p": 299,
+   "title": "Cleansing action of soap",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Suppose that we put dirty cloth in the soap solution. Dirt is mainly greasy matter. The soap molecules are arranged radially with hydrocarbon ends directed inwards into the greasy matter and ionic part directed outwards When a dirty cloth i"
+  },
+  {
+   "p": 304,
+   "title": "Nomenclature of carbon compounds",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Secondary functional group"
+  },
+  {
+   "p": 305,
+   "title": "Homi Jehangir Bhabha",
+   "kind": "heading",
+   "size": 20.0,
+   "snippet": "Homi J. Bhabha, (30 October 1909  24 January 1966) was a nuclear Physicist, founding Director and Professor of Physics at TIFR, Mumbai. He is known as the father of the Indian Nuclear Programme. Bhabha was the founding director of two well-"
+  }
+ ]
+}

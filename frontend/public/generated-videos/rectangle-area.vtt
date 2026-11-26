@@ -1,0 +1,21 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:16.000
+Opposite sides of a rectangle are equal and every corner is 90 degrees.
+
+2
+00:00:16.000 --> 00:00:32.000
+Perimeter traces all four outer edges once around the shape.
+
+3
+00:00:32.000 --> 00:00:48.000
+Area counts how many 1 cm x 1 cm tiles cover the interior without gaps.
+
+4
+00:00:48.000 --> 00:01:04.000
+For length 8 cm and breadth 5 cm, Area = 8 x 5 = 40 sq cm.
+
+5
+00:01:04.000 --> 00:01:20.000
+Area = 9 x 4 = 36 sq m; Perimeter = 2(9 + 4) = 26 m.

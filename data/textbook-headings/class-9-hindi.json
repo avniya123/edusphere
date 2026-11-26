@@ -1,0 +1,1267 @@
+{
+ "pages": 82,
+ "bodySize": 18.0,
+ "scriptOk": true,
+ "headings": [
+  {
+   "p": 2,
+   "title": "u∆qÁ N˛Á ÃÓ∫\\ “{ uåN˛¬Á,",
+   "kind": "heading",
+   "size": 25.0,
+   "snippet": ""
+  },
+  {
+   "p": 2,
+   "title": "“Áz ∫“Á “{ E§ G\\Á¬Á, EÁÂQı QÁz¬Áz@ “™N˛Áz ßy “{ u¬QåÁ-ú‰jåÁ, “™N˛Áz ßy “{ EÁTz §‰jåÁ, oÏ™ ßy §Áz¬Áz@ \\Áz å“Î ú‰j ÃN˛oÁ GÃNz˛ ÃÁ™åz \\{Ãz EÂáz∫Á “{, \\Áz å“Î ú‰j ÃN˛oÁ GÃN˛Áz LN˛ ™\\§Ó∫y åz Vz∫Á “{, FåN˛y Æz ™\\§Óu∫ÆÁÂ u∆qÁ u™bÁ tzTy, Gãåuo Nz˛ ∫ÁÀoz u∆qÁ utQÁ tzTy, G™¿ YÁ“z \\Áz ßy “Áz, ™¯ N˛“ÓÂ EÁ{∫ oÏ™ N˛“Áz, N˛ßy ßy, N˛“Î ßy “™N˛Áz ú‰jåÁ “{, EÁTz §‰jåÁ “{@",
+   "kind": "heading",
+   "size": 20.0,
+   "snippet": ""
+  },
+  {
+   "p": 3,
+   "title": "ÃÏTÊá -1",
+   "kind": "heading",
+   "size": 30.0,
+   "snippet": "Class-IX Hindi (Second Language) Eq, uty uT, { E\\t z Gt| uut, {tt qzy utzN, Ny uty s, {tt uty uT, Gu uut, {tt N zz, Ny uty s, {tt"
+  },
+  {
+   "p": 3,
+   "title": "N˛qÁ - 9u“Êty (tΩuƒoyÆ ßÁ Á)",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": "Eq, uty uT, { E\\t z Gt| uut, {tt qzy utzN, Ny uty s, {tt uty uT, Gu uut, {tt N zz, Ny uty s, {tt [ {uqN E L uqm u t,"
+  },
+  {
+   "p": 9,
+   "title": "åƒÎ N˛qÁ - u“Êty (tΩuƒoyÆ ßÁ Á)",
+   "kind": "heading",
+   "size": 24.0,
+   "snippet": "u\\ tz  TT oy {.. GYN E s   ozTm [ N t uN uom 2020-21"
+  },
+  {
+   "p": 9,
+   "title": "uƒ Æ ÃÓYy",
+   "kind": "heading",
+   "size": 24.0,
+   "snippet": "u\\ tz  TT oy {.. GYN E s   ozTm [ N t uN uom 2020-21"
+  },
+  {
+   "p": 10,
+   "title": "Ã“ßÁTy Tm",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": "N, [ {uqN E L uqm u t, ozTm [ [ {uqN E L uqm u t, ozTm [ [ {uqN E L uqm u t, ozTm [ [ uty N, ozTm [ [ uty N, ozTm ["
+  },
+  {
+   "p": 10,
+   "title": "»y Ã´Æt ™oyå E“™t",
+   "kind": "heading",
+   "size": 23.0,
+   "snippet": "N, [ {uqN E L uqm u t, ozTm [ [ {uqN E L uqm u t, ozTm [ [ {uqN E L uqm u t, ozTm [ [ uty N, ozTm [ [ uty N, ozTm ["
+  },
+  {
+   "p": 12,
+   "title": "“ÁzeÁı úz ÃYÁF| ∫“oy “{,",
+   "kind": "heading",
+   "size": 27.0,
+   "snippet": ""
+  },
+  {
+   "p": 12,
+   "title": "\\“ÁÂ ut¬ ™ı Ã„¢˛ÁF| ∫“oy “{@",
+   "kind": "heading",
+   "size": 27.0,
+   "snippet": ""
+  },
+  {
+   "p": 12,
+   "title": "“™ GÃ tz∆ Nz˛ ƒÁÃy “¯,",
+   "kind": "heading",
+   "size": 27.0,
+   "snippet": ""
+  },
+  {
+   "p": 12,
+   "title": "u\\Ã tz∆ ™ı TÊTÁ §“oy “{@@",
+   "kind": "heading",
+   "size": 27.0,
+   "snippet": ""
+  },
+  {
+   "p": 12,
+   "title": "™z“™ÁÂ \\Áz “™Á∫Á “ÁzoÁ “{,",
+   "kind": "heading",
+   "size": 27.0,
+   "snippet": ""
+  },
+  {
+   "p": 12,
+   "title": "ƒÁz \\Áå Ãz õÆÁ∫Á “ÁzoÁ “{@",
+   "kind": "heading",
+   "size": 27.0,
+   "snippet": ""
+  },
+  {
+   "p": 12,
+   "title": "„[ÆÁtÁ N˛Á å“Î ¬Á¬Y “™N˛Áz,",
+   "kind": "heading",
+   "size": 27.0,
+   "snippet": ""
+  },
+  {
+   "p": 12,
+   "title": "sÁz‰gz ™ı TÏ„\\Á∫Á “ÁzoÁ “{@",
+   "kind": "heading",
+   "size": 27.0,
+   "snippet": ""
+  },
+  {
+   "p": 13,
+   "title": "u™¬\\Ï¬ Nz˛ ∫“Áz EÁ{∫ õÆÁ∫ N˛∫Áz,",
+   "kind": "heading",
+   "size": 27.0,
+   "snippet": "ozTm [ N t uN uom2020-21"
+  },
+  {
+   "p": 13,
+   "title": "LN˛ Yy„\\ Æ“y oÁz ∫“oy “{@",
+   "kind": "heading",
+   "size": 27.0,
+   "snippet": "ozTm [ N t uN uom2020-21"
+  },
+  {
+   "p": 13,
+   "title": "“™ GÃ tz∆ Nz˛ ƒÁÃy “¯,",
+   "kind": "heading",
+   "size": 27.0,
+   "snippet": "ozTm [ N t uN uom2020-21"
+  },
+  {
+   "p": 13,
+   "title": "u\\Ã tz∆ ™ı TÊTÁ §“oy “{@@",
+   "kind": "heading",
+   "size": 27.0,
+   "snippet": "ozTm [ N t uN uom2020-21"
+  },
+  {
+   "p": 13,
+   "title": "“ÁzeÁı úz ÃYÁF| ∫“oy “{,",
+   "kind": "heading",
+   "size": 27.0,
+   "snippet": "ozTm [ N t uN uom2020-21"
+  },
+  {
+   "p": 13,
+   "title": "\\“ÁÂ ut¬ ™ı Ã„¢˛ÁF| ∫“oy “{@",
+   "kind": "heading",
+   "size": 27.0,
+   "snippet": "ozTm [ N t uN uom2020-21"
+  },
+  {
+   "p": 13,
+   "title": "“™ GÃ tz∆ Nz˛ ƒÁÃy “¯,",
+   "kind": "heading",
+   "size": 27.0,
+   "snippet": "ozTm [ N t uN uom2020-21"
+  },
+  {
+   "p": 13,
+   "title": "u\\Ã tz∆ ™ı TÊTÁ §“oy “{@@",
+   "kind": "heading",
+   "size": 27.0,
+   "snippet": "ozTm [ N t uN uom2020-21"
+  },
+  {
+   "p": 14,
+   "title": "N˛uƒ úu∫YÆ",
+   "kind": "heading",
+   "size": 25.0,
+   "snippet": "1. oyz Nz z  Nuo  M o T {? 2. o Ny NZ ut Nz z  oFL@ (E)Nuo Nz E  GuYo N tyu\\L@ u\\ Nz z E{  Nz  z uo Nuo Ny uMo uuQL@ 1.   u\\N oz @"
+  },
+  {
+   "p": 17,
+   "title": "LN˛ ∫Á\\Á sÁ@ ƒ“ §“Ïo “y ÃÏÊt∫ ™“¬ ™ı ∫“oÁ sÁ@ GÃz Eúåz ™“¬ ú∫",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": "ozTm [ N t uN uom2020-21"
+  },
+  {
+   "p": 17,
+   "title": "§“Ïo Tƒ| sÁ@ GÃ ™“¬ N˛Áz tzQåz ÃÊÃÁ∫ Nz˛ N˛Ázåz-N˛Ázåz Ãz ÆÁﬁy EÁoz sz@ ÆÁuﬁÆÁı",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": "ozTm [ N t uN uom2020-21"
+  },
+  {
+   "p": 17,
+   "title": "åz Eúåz ÆÁﬁÁ ƒm|å ™ı ™“¬ N˛y ÃÏÊt∫oÁ Nz˛ §Á∫z ™ı N˛F| §Áoı u¬QÎ@ Gã“Áıåz LN˛",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": "ozTm [ N t uN uom2020-21"
+  },
+  {
+   "p": 17,
+   "title": "TÁåz ƒÁ¬y uYu‰gÆÁ Nz˛ §Á∫z ™ı ßy u¬QÁ@ Æ“ uYu‰gÆÁ ™“¬ Nz˛ úÁÃ ƒÁ¬z \\ÊT¬",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": "ozTm [ N t uN uom2020-21"
+  },
+  {
+   "p": 17,
+   "title": "™ı ∫“oy sy EÁ{∫ §“Ïo ™áÏ∫ Àƒ∫ ™ı TÁoy sy@",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": "ozTm [ N t uN uom2020-21"
+  },
+  {
+   "p": 17,
+   "title": "∫Á\\Á åz FÃ uYu‰gÆÁ N˛Áz N˛ßy å“Î tzQÁ sÁ@ ÆÁuﬁÆÁı N˛Á ÆÁﬁÁ ƒm|å ú‰jåz",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": "ozTm [ N t uN uom2020-21"
+  },
+  {
+   "p": 17,
+   "title": "Ãz ∫Á\\Á N˛Áz uYu‰gÆÁ Nz˛ §Á∫z ™ı úoÁ Y¬Á@ ∫Á\\Á åz GÃ uYu‰gÆÁ N˛Áz tzQåÁ YÁ“Á",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": "ozTm [ N t uN uom2020-21"
+  },
+  {
+   "p": 17,
+   "title": "EÁ{∫ Eúåz ÃzƒN˛Áı N˛Áz §Ï¬ÁN˛∫ N˛“Á, <<oÏ™ ¬ÁzTÁı åz N˛ßy ™Ï^z TÁåz ƒÁ¬y uYu‰gÆÁ",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": "ozTm [ N t uN uom2020-21"
+  },
+  {
+   "p": 17,
+   "title": "Nz˛ uƒ Æ ™ı å“Î §oÁÆÁ@ \\ÁEÁz! \\ÊT¬ Ãz GÃ uYu‰gÆÁ N˛Áz úN˛‰g ¬z, EÁEÁz@ ™¯",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": "ozTm [ N t uN uom2020-21"
+  },
+  {
+   "p": 17,
+   "title": "GÃN˛Á TÁåÁ ÃÏååÁ YÁ“oÁ “ÓÂ@>>",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": "ozTm [ N t uN uom2020-21"
+  },
+  {
+   "p": 17,
+   "title": "∫Á\\Á Nz˛ ÃzƒN˛Áı åz ßy GÃ uYu‰gÆÁ N˛Áz N˛ßy å“Î tzQÁ sÁ EÁ{∫ å “y úÓ∫z",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": "ozTm [ N t uN uom2020-21"
+  },
+  {
+   "p": 17,
+   "title": "t∫§Á∫ ™ı N˛ÁzF| FÃ uƒ Æ Nz˛ §Á∫z ™ı NÏ˛Z \\ÁåoÁ sÁ@ uYu‰gÆÁ N˛Áz ‰jÓÂ‰jåz Ã{uåN˛",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": "ozTm [ N t uN uom2020-21"
+  },
+  {
+   "p": 17,
+   "title": "\\ÊT¬ ™ı TÆz@ jÂÓ‰joz-‰jÓÂ‰joz Gã“ı LN˛ ¬‰gN˛y u™¬y, u\\Ãåz uYu‰gÆÁ N˛Áz TÁoz “ÏL",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": "ozTm [ N t uN uom2020-21"
+  },
+  {
+   "p": 17,
+   "title": "tzQÁ sÁ@ TÁåz ƒÁ¬y uYu‰gÆÁ N˛Á åÁ™ ¬zoz “y ƒ“ §Áz¬y, <<“ÁÂ-“ÁÂ ™¯ \\Áåoy “ÓÂ",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": "ozTm [ N t uN uom2020-21"
+  },
+  {
+   "p": 17,
+   "title": "GÃ TÁåz ƒÁ¬y uYu‰gÆÁ N˛Áz@ EÁz“! ƒ“ uN˛oåz ™áÏ∫ Àƒ∫ ™ı TÁoy “{z@ \\§ ™¯",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": "ozTm [ N t uN uom2020-21"
+  },
+  {
+   "p": 17,
+   "title": "Æ“ÁÂ Ãz N˛Á™ Ã™Áõo N˛∫Nz˛ ÃÊÜÆÁ Ã™Æ V∫ ¬Á{boy “ÓÂ oÁz ƒ“ ™Ï^z ∫ÁÀoz ß∫",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": "ozTm [ N t uN uom2020-21"
+  },
+  {
+   "p": 17,
+   "title": "EúåÁ ™yeÁ-™yeÁ TÁåÁ ÃÏåÁoy “{@ FÃÃz ™z∫y ÃÁ∫y sN˛Áå tÓ∫ “Áz \\Áoy “{@>>",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": "ozTm [ N t uN uom2020-21"
+  },
+  {
+   "p": 17,
+   "title": "Ã{uåN˛ÁzÊ Nz˛ EåÏ∫Ázá ú∫ ¬‰gN˛y åz uYu‰gÆÁ N˛Áz",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": "ozTm [ N t uN uom2020-21"
+  },
+  {
+   "p": 17,
+   "title": "EÁƒÁ„\\ ty, <<™z∫y ZÁzby ÃÏÊt∫ uYu‰gÆÁ! “™Á∫z ∫Á\\Á",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": "ozTm [ N t uN uom2020-21"
+  },
+  {
+   "p": 17,
+   "title": "oÏ©“Á∫Á ™áÏ∫ ÃÊTyo ÃÏååÁ YÁ“oz “¯@ MÆÁ oÏ™ Gã“ı",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": "ozTm [ N t uN uom2020-21"
+  },
+  {
+   "p": 17,
+   "title": "EúåÁ TÁåÁ ÃÏåÁEÁzTy?>>",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": "ozTm [ N t uN uom2020-21"
+  },
+  {
+   "p": 17,
+   "title": "¬‰gN˛y N˛y §Áoı ÃÏåN˛∫ uYu‰gÆÁ §Áz¬y,",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": "ozTm [ N t uN uom2020-21"
+  },
+  {
+   "p": 17,
+   "title": "<<™z∫Á ÃÊTyo oÁz Få “∫z-ß∫z \\ÊT¬Áı, QzoÁı",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": "ozTm [ N t uN uom2020-21"
+  },
+  {
+   "p": 17,
+   "title": "™ı EXZÁ ¬ToÁ “{@ u¢˛∫ ßy ™¯ ∫Á\\Á",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": "ozTm [ N t uN uom2020-21"
+  },
+  {
+   "p": 17,
+   "title": "N˛Áz EúåÁ TÁåÁ Eƒ≈Æ ÃÏåÁHÂTy@>>",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": "ozTm [ N t uN uom2020-21"
+  },
+  {
+   "p": 17,
+   "title": "ET¬z utå",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": "ozTm [ N t uN uom2020-21"
+  },
+  {
+   "p": 17,
+   "title": "t∫§Á∫ ¬TÁ",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": "ozTm [ N t uN uom2020-21"
+  },
+  {
+   "p": 17,
+   "title": "“ÏEÁ sÁ@ ¬‰gN˛y Ãu“o Ãßy GúuÀso",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": "ozTm [ N t uN uom2020-21"
+  },
+  {
+   "p": 17,
+   "title": "sz@ oßy G‰goy “ÏF| uYu‰gÆÁ ƒ“ÁÂ EÁÆy",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": "ozTm [ N t uN uom2020-21"
+  },
+  {
+   "p": 17,
+   "title": "EÁ{∫ Eúåy ™áÏ∫ EÁƒÁ„\\ ™ı TÁåz ¬Ty@",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": "ozTm [ N t uN uom2020-21"
+  },
+  {
+   "p": 18,
+   "title": "GÃN˛Á TÁåÁ ÃÏå N˛∫ Ãßy ™ÏSá “Áz TL@ ∫Á\\Á N˛y EÁÂQÁı ™ı oÁz QÏ∆y Nz˛ EÁÂÃÓ",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": ""
+  },
+  {
+   "p": 18,
+   "title": "EÁ TÆz@ ƒz §Áz¬z, <<õÆÁ∫y uYu‰gÆÁ! oÏ™ Æ“Î “™Á∫z úÁÃ ∫“Áz@ \\Áz oÏ™ ™ÁÂTÁzTy,",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": ""
+  },
+  {
+   "p": 18,
+   "title": "ƒ“ oÏ©“ı u™¬zTÁ>> uYu‰gÆÁ §Áz¬y, <<™“Á∫Á\\! ™¯ EÁú Nz˛ úÁÃ ∫“ÓÂTy@ ™¯åz",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": ""
+  },
+  {
+   "p": 18,
+   "title": "EÁúN˛y EÁÂQÁı ™ı QÏ∆y Nz˛ EÁÂÃÓ \\Áz tzQz “¯@>> uYu‰gÆÁ Nz˛ u¬L ÃÁzåz N˛Á uúÊ\\∫Á",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": ""
+  },
+  {
+   "p": 18,
+   "title": "§åƒÁÆÁ TÆÁ@ u\\Ã uN˛Ãy Yy„\\ N˛y ƒ“ FXZÁ N˛∫oy, ∫Á\\Á GÃz úÓ∫Á N˛∫oÁ@",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": ""
+  },
+  {
+   "p": 18,
+   "title": "ÃÁ∫z ∫Á[Æ ™ı GÃ uYu‰gÆÁ N˛z ÃÊTyo N˛y áÓ™ ™Y TF|@",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": ""
+  },
+  {
+   "p": 18,
+   "title": "LN˛ utå uYu‰gÆÁ N˛Áz QzoÁı ™ı ™z“åo N˛∫åz ƒÁ¬z uN˛ÃÁåÁı N˛y ÆÁt EÁÆy@",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": ""
+  },
+  {
+   "p": 18,
+   "title": "Gå Ã§Ãz u™¬åz ƒ“ QzoÁı N˛y EÁz∫ uåN˛¬ ú‰gy@ \\§ ∫Á\\Á N˛Áz uYu‰gÆÁ utQÁÆy",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": ""
+  },
+  {
+   "p": 18,
+   "title": "å“Î ty, oÁz ƒ“ tÏQy “ÏEÁ EÁ{∫ EÀƒÀs “Áz TÆÁ@ ÃÁ∫y ü\\Á ∫Á\\Á N˛y EÀ√ÁÀsoÁ",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": ""
+  },
+  {
+   "p": 18,
+   "title": "Nz˛ §Á∫z ™ı uYÊuoo sy@ Ãßy ÃÁzYåz ¬Tz uN˛ ∫Á\\Á N˛Áz N{˛Ãz §YÁ ¬ı?",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": ""
+  },
+  {
+   "p": 18,
+   "title": "LN˛ utå ∫Á\\Á åz N˛™„\\Áz∫ EÁƒÁ„\\ ™ı N˛“Á, <<ÃÊTyo..! ÃÊTyo..! uYu‰gÆÁ N˛Á",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": ""
+  },
+  {
+   "p": 18,
+   "title": "TÁåÁ ÃÏåƒÁEÁz@>> Ãßy t∫§Á∫y ÃÁzYåz ¬Tz uN˛ uYu‰gÆÁ N˛Áz N{˛Ãz §Ï¬ÁÆı? oßy",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": ""
+  },
+  {
+   "p": 18,
+   "title": "Gã“ı ™áÏ∫ ÃÊTyo ÃÏåÁÆy utÆÁ@ ƒz Ã§ EÁƒÁ„\\ N˛y EÁz∫ tzQåz ¬Tz@ uYu‰gÆÁ",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": ""
+  },
+  {
+   "p": 18,
+   "title": "Eúåy ™áÏ∫ EÁƒÁ„\\ ™ı TÁ ∫“y sy@ Æ“ tzQoz “y Ã§N˛y˛ \\Áå ™ı \\Áå EÁ",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": ""
+  },
+  {
+   "p": 18,
+   "title": "TÆy@",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": ""
+  },
+  {
+   "p": 18,
+   "title": "uN˛ÃÁåÁı Nz˛ tΩƒÁ∫Á uYu‰gÆÁ åz ∫Á\\Á N˛y EÀƒÀsoÁ Nz˛ §Á∫z ™ı ÃÏå u¬ÆÁ sÁ@",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": ""
+  },
+  {
+   "p": 18,
+   "title": "oÏ∫Êo ƒ“ ∫Á\\Á N˛Áz EúåÁ ÃÊTyo ÃÏåÁåz EÁ ú“ÏÂYy@ \\{Ãz-\\{Ãz ƒ“ TÁåÁ TÁoy,",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": ""
+  },
+  {
+   "p": 18,
+   "title": "ƒ{Ãz-ƒ{Ãz ∫Á\\Á N˛y EÀƒÀsoÁ tÓ∫ “Ázoy@ áy∫z-áy∫z ∫Á\\Á ÀƒÀs “Áz TÆz@ ƒz uYu‰gÆÁ",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": ""
+  },
+  {
+   "p": 18,
+   "title": "Ãz §Áz¬z, <<õÆÁ∫y uYu‰gÆÁ ™z∫z úÁÃ ¬Á{b EÁEÁz@ ™¯ oÏ©“ı “™z∆Á ∫Á\\™“¬ ™ı",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": ""
+  },
+  {
+   "p": 18,
+   "title": "∫QÓÂTÁ@>> uYu‰gÆÁ §Áz¬y, <<å“Î ™“Á∫Á\\! ™Ï^z EúåÁ ÃÊTyo ™z“åo N˛∫åz ƒÁ¬Áı",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": ""
+  },
+  {
+   "p": 18,
+   "title": "N˛Áz ßy ÃÏåÁåÁ “{@ ™¯ “∫ utå Æ“ÁÂ EÁHÂTy@ EÁúN˛Áz ßy EúåÁ ÃÊTyo ÃÏåÁHÂTy@>>",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": ""
+  },
+  {
+   "p": 18,
+   "title": "uYu‰gÆÁ N˛y §ÁoÁı åz ∫Á\\Á ú∫ T“∫Á EÃ∫ gÁ¬Á@ ∫Á\\Á åz N˛“Á, <<ƒÁ“! oÏ™",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": ""
+  },
+  {
+   "p": 18,
+   "title": "™“Áå “Áz uYu‰gÆÁ! oÏ™ ™„\\tÓ∫Áı EÁ{∫",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": ""
+  },
+  {
+   "p": 18,
+   "title": "uN˛ÃÁåÁı Nz˛ u¬L ∫Á\\™“¬ N˛Á ÃÏQ",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": ""
+  },
+  {
+   "p": 18,
+   "title": "nÆÁT N˛∫ ÃN˛oy “Áz, oÁz MÆÁ ™¯ GåNz˛",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": ""
+  },
+  {
+   "p": 18,
+   "title": "u¬L NÏ˛Z å“Î N˛∫ ÃN˛oÁ...?>> uYu‰gÆÁ",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": ""
+  },
+  {
+   "p": 18,
+   "title": "§Áz¬y, <<MÆÁı å“Î ™“Á∫Á\\! ™„\\tÓ∫Áı",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": ""
+  },
+  {
+   "p": 18,
+   "title": "EÁ{∫ uN˛ÃÁåÁı Nz˛ §Á∫z ™ı ÃÁzYåÁ EÁ{∫",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": ""
+  },
+  {
+   "p": 18,
+   "title": "GåN˛y Ã“ÁÆoÁ N˛∫åÁ “™Á∫Á N˛o|√Æ",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": ""
+  },
+  {
+   "p": 18,
+   "title": "“{@ MÆÁıuN˛ ƒz “™Á∫z ÃÏQtÁoÁ EÁ{∫",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": ""
+  },
+  {
+   "p": 18,
+   "title": "EãåtÁoÁ “¯@>>",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": ""
+  },
+  {
+   "p": 22,
+   "title": "ÃÊÆÏMo ∫Á…b~ ÃÊV ™ı ú“¬y §Á∫ LzÃÁ “ÏEÁ@ oz∫“ ƒ | N˛y LN˛ ¬‰gN˛y åz Ãßy N˛Áz ÃÁzYåz ú∫ ™\\§Ó∫ N˛∫ utÆÁ@ uN˛Ãy Nz˛ úÁÃ ßy GÃNz˛ ÃƒÁ¬Áı N˛Á \\ƒÁ§ å“Î sÁ@ Eúåz ÃƒÁ¬Áı Ãz Ã§N˛Áz ÃÁzYåz ú∫ ™\\§Ó∫ N˛∫åz ƒÁ¬y GÃ ¬‰gN˛y N˛Á åÁ™ ÆÏT∫nåÁ »yƒÁÀoƒ “{@ ßÁ∫o N˛y FÃ ¬Á‰g¬y ú∫ Ã§N˛Áz Tƒ| “{@ uÃoÊ§∫, 2009 ™ı ÃÊÆÏMo ∫Á…b~ ÃÊV ™ı ÆÏT∫nåÁ »yƒÁÀoƒ åz ßÁ m tzoz “ÏL",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": ""
+  },
+  {
+   "p": 22,
+   "title": "FÃ o∫“ N˛“Á- <<u“™Á¬Æ uúV¬oÁ \\Á ∫“Á “{@ á¿ÏƒyÆ ßÁ¬Ó ™∫oz \\Á ∫“z “¯@ “∫ úÁÂY ™ı Ãz tÁz √ÆuMoÆÁı N˛Áz úyåz N˛Á ÃÁ„¢˛ úÁåy å“Î u™¬oÁ “{@ EÁ\\ “™ Gå úz‰g-úÁ{áÁı N˛Áz QÁzåz N˛y N˛TÁ∫ ú∫ “¯, \\Áz ¬Ïõo “Ázoz \\Á ∫“z “¯@ ü∆ÁÊo ™“ÁÃÁT∫ Nz˛ úÁåy N˛Á Ào∫ §‰joÁ “y \\Á ∫“Á “{@ MÆÁ “™ Eúåz ßuƒ…Æ N˛y úy‰jy N˛Áz Æ“y tzåz \\Á ∫“z “¯? u§¡NÏ˛¬ å“Î@ “™Á∫z úÓƒ|\\Áı åz “™ı ÀƒXZ EÁ{∫ ÀƒÀs T¿“ utÆÁ sÁ EÁ{∫ “™ MÆÁ N˛∫ ∫“z “¯? “™ Eúåz ßuƒ…Æ N˛y úy‰jy N˛Áz ütÓu o EÁ{∫ u§T‰gy “ÏF| á∫oy tzåz \\Á ∫“z “¯? MÆÁ LzÃÁ N˛∫åÁ eyN˛ “{? ÃÁzYÁz ÜÆÁå ¬TÁN˛∫ ÃÁzYÁz@ EÁt∫myÆ ÃßÁ\\åÁz! E§ Ã™Æ EÁ TÆÁ “{ uN˛ “™ NÏ˛Z „N˛t™ GeÁÆı@ “™ı Eúåy á∫oy §YÁåy “ÁzTy@ Eúåz u¬L “y å“Î, §u¡N˛ ßuƒ…Æ Nz˛ u¬L ßy@ Æ“ N˛Á™ Æ“ÁÂ å“Î “ÁzTÁ, oÁz N˛“ÁÂ “ÁzTÁ? E§ å“Î “ÁzTÁ, oÁz N˛§ “ÁzTÁ? “™ å“Î N˛∫ıTz, oÁz N˛Á{å N˛∫zTÁ? “™Á∫Á EÁúÃz uåƒztå “{- EÁú “™Á∫y EÁƒÁ„\\ ÃÏåı@ ßuƒ…Æ Nz˛ u¬L ™„\\§Óo F∫ÁtÁı N˛y „\\ø∫o “{@ ™„\\§Óo åzownƒ N˛y „\\ø∫o “{@ “ÁFbzN˛ Ã™Á\\ §åÁ ¬zåz ÆÁ §¯N˛Áı",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": ""
+  },
+  {
+   "p": 23,
+   "title": "™ı N˛∫Áz‰gÁı ªúÆz \\™Á N˛∫åz Ãz “™ Eúåy á∫oy å“Î §YÁ ÃN˛oz@ Æ“ÁÂ “™ úÆÁ|ƒ∫m N˛y Ã™ÀÆÁ ÃÏ¬^Áåz Nz˛ u¬L “y LN˛uﬁo å“Î “ÏL “¯ §u¡N˛ ¬ÁzTÁı N˛y ÃÁzY §t¬åz Nz˛ u¬L ßy LN˛uﬁo “ÏL “¯@ E§ “∫ §Á¬N˛ N˛Áz úÆÁ|ƒ∫m N˛y u∆qÁ Nz˛ üuo \\ÁTøN˛ N˛∫åÁ “ÁzTÁ@ “∫ N˛qÁ N˛y uN˛oÁ§Áı ™ı úÆÁ|ƒ∫m Nz˛ úÁe Eƒ≈Æ “Ázåz YÁu“L@ uƒN˛ÁÃ N˛Áz ∫ÁzN˛åz Nz˛ u¬L ™¯ å“Î N˛“oy@ ™¯ Æ“ N˛“åÁ YÁ“oy “ÓÂ- \\{ƒu™ﬁ oN˛åyN˛Áı ™ı §‰jÁzo∫y “Ázåy YÁu“L \\Áz ÃÀoy EÁ{∫ EXZy “Áz@ LzÃz ÃÊÃÁáåÁı N˛Á GúÆÁzT “ÁzåÁ YÁu“L \\Áz úÏå: üÁõo uN˛Æz \\Á ÃN˛oz “¯@ ™¯ tÏuåÆÁ Nz˛ Ãßy åzoÁEÁzÊ Ãz tÁz ü≈å úÓZåÁ YÁ“oy “ÓÂ MÆÁ úÆÁ|ƒ∫myÆ Ã™ÀÆÁEÁzÊ N˛y ú“YÁå uN˛Ãy ßÁ{TÁzu¬N˛, ∫Á\\å{uoN˛ Ãy™ÁEÁzÊ EÁ{∫ EÁÆÏ Ã™Ó“Áı Nz˛ tÁÆ∫z ™Êz “Ázoy “{? ™z∫Á G\u0007∫ uåu≈Yo oÁ{∫ ú∫ å“Î “{@ FÃyu¬L oÁz ÃÊÆÏMo ∫Á…b~ ÃÊV “{@ ƒz LzÃz ™ÏtΩtÁı ú∫ LN˛-tÓÃ∫z Ãz §ÁoYyo N˛∫ƒÁÆı@ FÃ §ÁoYyo ™ı §XYÁı EÁ{∫ ÆÏƒN˛ÁzÊ N˛y EÁƒÁ„\\ ßy ∆Áu™¬ N˛y \\ÁÆ@ Æut ∫Á…b~ N˛y ÃÏ∫qÁ, ∆ÁÊuo EÁ{∫ EÁus|N˛ uƒN˛ÁÃ “y EÁú Nz˛ u¬L „\\ø∫y “{, oÁz úÆÁ|ƒ∫m §t¬Áƒ „\\ø∫y ™ÏtΩtÁ MÆÁı å“Î “ÁzåÁ YÁu“L? ™¯ EÁ∆Á N˛∫oy “ÓÂ uN˛ ÃÊÆÏMo ∫Á…b~ ÃÊV ™ÁåƒyÆ twu…bN˛Ázm Ãz ÃÁzYzTÁ@ úÏ∫Áåy §ÁoÁı N˛Áz ßÏ¬ÁN˛∫ åÆz „N˛t™ GeÁÆzTÁ@ E§ “™Á∫z “Ás ™ı Nz˛ƒ¬ ƒo|™Áå EÁ{∫ ßuƒ…Æ “¯@ E§ “™ı NÏ˛Z LzÃÁ N˛∫åÁ “ÁzTÁ, u\\ÃÃz ßuƒ…Æ N˛Á ÃÊ∫qm “Áz@ EÁt∫myÆ åzoÁ Tm! \\§ EÁú N˛ÁzF| åyuo §åÁÆzÊ oÁz “™ åÁtÁå §XYÁı EÁ{∫ ¬Ïõo “Ázoz \\Áåƒ∫Áı Nz˛ §Á∫z ™ı ßy ÃÁzYÊz@ ™“Án™Á TÁÂáy åz N˛“Á sÁ- <<á∫oy Nz˛ úÁÃ Ãßy N˛y EÁƒ≈ÆN˛oÁEÁzÊ N˛y úÓuo| N˛∫åz N˛y q™oÁ “{@ uN˛Ãy Nz˛ ¬Á¬Y N˛y å“Î@>> úqy EÁÃ™Áå ™ı G‰goÁ “{, ™Z¬y úÁåy ™ı o{∫oy “{, YyoÁ oz„\\y Ãz tÁ{‰goÁ “{ ¬zuN˛å F|≈ƒ∫ åz “™ı ƒ∫tÁå Nz˛ øú ™ı ÃÁzYåz Nz˛ u¬L §ÏtΩuá ty “{@ FÃÃz “™ úu∫ƒo|å EÁ{∫ ÃÏáÁ∫ tÁzåÁı ¬Á ÃN˛oz “¯@ Y¬Áz E§ “™ EÁTz §‰jı@ Eúåy \\ã™ßÓu™ N˛Áz §YÁ ¬ı... Eúåz V∫ N˛Áz §YÁ ¬ı... Eúåy á∫oy ™ÁÂ N˛Áz §YÁ ¬ı... áãÆƒÁt@>>",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": "ozTm [ N t uN uom2020-21"
+  },
+  {
+   "p": 26,
+   "title": "§XYz EÁzÃ N˛y §ÓÂtÁı N˛y o∫“ ∆ÏtΩá EÁ{∫ úuƒﬁ",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": ""
+  },
+  {
+   "p": 26,
+   "title": "“Ázoz “¯@ ƒz N˛¬ Nz˛ åÁTu∫N˛ “¯@ EÁ\\N˛¬ üÁÆ: V∫ V∫ Ãz <bÁ}úÃ|> EÁ{∫ <∫¯N˛Ã|> o{ÆÁ∫ N˛∫åz N˛y N˛Ázu∆∆",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": ""
+  },
+  {
+   "p": 26,
+   "title": "N˛y \\Á ∫“y “{@ N˛F| ¬ÁzT Æ“ å“Î ÃÁzYoz uN˛ §XYÁı Nz˛",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": ""
+  },
+  {
+   "p": 26,
+   "title": "™å ™ı MÆÁ “{? ƒz MÆÁ ÃÁzYoz “¯? GåNz˛ MÆÁ uƒYÁ∫",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": ""
+  },
+  {
+   "p": 26,
+   "title": "Fã“Î ü≈åÁı N˛Áz EÁu™∫ „QÁå åz Eúåy u¢˛¡™ <oÁ∫z „\\™Î ú∫> ™ı GeÁÆÁ “{@",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": ""
+  },
+  {
+   "p": 26,
+   "title": "u¢˛¡™ N˛y N˛“Áåy FÃ üN˛Á∫ “{",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": ""
+  },
+  {
+   "p": 26,
+   "title": "EÁe ƒ y|Æ F|∆Áå EƒÀsy (t∆y|¬ Ã„¢˛Á∫y) N˛Á ™å ú‰jÁF| Nz˛ §\\ÁÆ NÏ˛\u0007Áı, ™Zu¬ÆÁı EÁ{∫ úıubÊT ™ı ¬ToÁ “{@ GÃNz˛ ™ÁoÁ-uúoÁ YÁ“oz “¯ uN˛ ƒ“ Eúåy",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": ""
+  },
+  {
+   "p": 26,
+   "title": "ú‰jÁF| ú∫ ÜÆÁå tzÊ, ¬zuN˛å N˛ÁzF| åoy\\Á å“Î uåN˛¬oÁ@ F|∆Áå V∫ ú∫ ™ÁoÁ-uúoÁ",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": ""
+  },
+  {
+   "p": 26,
+   "title": "N˛y gÁÂb QÁoÁ “{ EÁ{∫ ÀNÓ˛¬ ™ı EÜÆÁúN˛Áı N˛y@ N˛ÁzF| ßy Æ“ \\Áååz N˛y N˛Ázu∆∆ å“Î N˛∫oÁ uN˛ F|∆Áå ú‰jÁF| ú∫ ÜÆÁå MÆÁı å“Î tz ∫“Á “{@ FÃNz˛ §\\ÁÆ ƒz F|∆Áå",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": ""
+  },
+  {
+   "p": 26,
+   "title": "N˛Áz §Ázug˙T ÀNÓ˛¬ ßz\\ tzoz “¯@",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": ""
+  },
+  {
+   "p": 26,
+   "title": "uQ¬uQ¬ÁoÁ F|∆Áå ƒ“ÁÂ \\ÁN˛∫ ™Ï∫^Á \\ÁoÁ “{@ ƒ“ “™z∆Á Ã“™Á EÁ{∫ GtÁÃ ∫“åz ¬ToÁ “{@ GÃ ú∫ uåTÁ“ \\Áoy “{ <N˛¬Á EÜÆÁúN˛> ∫Á™∆ÊN˛∫",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": ""
+  },
+  {
+   "p": 26,
+   "title": "uåNÏ˛Êß (EÁu™∫ QÁå) N˛y@ uåNÏ˛Êß Ã∫ GÃN˛y GtÁÃy N˛Á úoÁ ¬TÁoz “¯ EÁ{∫",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": ""
+  },
+  {
+   "p": 26,
+   "title": "Gã“ı úoÁ Y¬oÁ “{ uN˛ F|∆Áå §“Ïo üuoßÁ∆Á¬y “{, ¬zuN˛å ugÃ¬zuMÃÆÁ N˛y",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": ""
+  },
+  {
+   "p": 27,
+   "title": "Ã™ÀÆÁ Ãz úyu‰go “{@ GÃz Eq∫Áı N˛Áz ú‰jåz ™ı oN˛¬y„¢˛ “Ázoy “{@ Eúåz õÆÁ∫ EÁ{∫",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": "NzF|  NzF| tu E{ N{ zo {@  tu z NF| o Nz N| zz zoz {@ guN E{ gNz   z tu zoz  E{ \\z y N| N Y, N Noz @ o M t ? o M N Yoz z?"
+  },
+  {
+   "p": 27,
+   "title": "tÏ¬Á∫ Ãz uåNÏ˛Êß Ã∫ F|∆Áå Nz˛ EÊt∫ uZúy üuoßÁ Ã§Nz˛ ÃÁ™åz ¬Áoz “¯@ N˛“Áåy Ã∫¬ “{, u\\Ãz EÁu™∫ „QÁå åz §z“t üuoßÁ∆Á¬y jÊT Ãz ú∫tz ú∫",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": "NzF|  NzF| tu E{ N{ zo {@  tu z NF| o Nz N| zz zoz {@ guN E{ gNz   z tu zoz  E{ \\z y N| N Y, N Noz @ o M t ? o M N Yoz z?"
+  },
+  {
+   "p": 27,
+   "title": "GoÁ∫Á “{@ úbN˛sÁ N˛y §ÏåÁƒb LN˛t™ YÏÀo “{@ ZÁzbz-ZÁzbz ßÁƒÁn™N˛ tw≈Æ ∫Qz",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": "NzF|  NzF| tu E{ N{ zo {@  tu z NF| o Nz N| zz zoz {@ guN E{ gNz   z tu zoz  E{ \\z y N| N Y, N Noz @ o M t ? o M N Yoz z?"
+  },
+  {
+   "p": 27,
+   "title": "TÆz “¯, \\Áz Ãyáz ut¬ N˛Áz ZÓ \\Áoz “¯@ F|∆Áå N˛Á ÀNÓ˛¬ Ãz ßÁTN˛∫ Ã‰gN˛Áı ú∫ VÓ™åÁ, oÁ„\\y “ƒÁ ™ı ÃÁÂÃ ¬zåÁ,",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": "NzF|  NzF| tu E{ N{ zo {@  tu z NF| o Nz N| zz zoz {@ guN E{ gNz   z tu zoz  E{ \\z y N| N Y, N Noz @ o M t ? o M N Yoz z?"
+  },
+  {
+   "p": 27,
+   "title": "u§u¡gÊT N˛Áz N˛¬∫ “Ázoz tzQåÁ, „¢Ï˛búÁs ú∫ ∫“åzƒÁ¬z §XYÁı N˛Áz EÁ„\\Áty Ãz Qz¬oz",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": "NzF|  NzF| tu E{ N{ zo {@  tu z NF| o Nz N| zz zoz {@ guN E{ gNz   z tu zoz  E{ \\z y N| N Y, N Noz @ o M t ? o M N Yoz z?"
+  },
+  {
+   "p": 27,
+   "title": "tzQN˛∫ GtÁÃ “ÁzåÁ, §∫„¢˛ N˛Á ¬gΩgÓ QÁåÁ \\{Ãz tw≈ÆÁı N˛Áz tzQN˛∫ N˛F| ¬ÁzTÁı N˛Áz Eúåz §Yúå N˛y ÆÁt oÁ„\\Á “Áz EÁoy “{@",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": "NzF|  NzF| tu E{ N{ zo {@  tu z NF| o Nz N| zz zoz {@ guN E{ gNz   z tu zoz  E{ \\z y N| N Y, N Noz @ o M t ? o M N Yoz z?"
+  },
+  {
+   "p": 27,
+   "title": "Ã§Ãz §‰gy §Áo Æ“ “{ uN˛ F|∆Áå Nz˛ ™ÁÜÆ™ Ãz §XYz ™ı uZúy üuoßÁ ÃÏÊt∫",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": "NzF|  NzF| tu E{ N{ zo {@  tu z NF| o Nz N| zz zoz {@ guN E{ gNz   z tu zoz  E{ \\z y N| N Y, N Noz @ o M t ? o M N Yoz z?"
+  },
+  {
+   "p": 27,
+   "title": "jÊT Ãz GßÁ∫y TÆy “{@ u¢˛¡™ Nz˛ EÊo ™ı FÃN˛Á úu∫YÆ F|∆Áå N˛y uYﬁN˛Á∫y Ãz “ÁzoÁ “{@ uYﬁN˛Á∫y üuoÆÁzuToÁ ™ı GÃz üs™ úÏ∫ÀN˛Á∫ u™¬oÁ “{@ FÃy tw≈Æ ™ı EÁu™∫",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": "NzF|  NzF| tu E{ N{ zo {@  tu z NF| o Nz N| zz zoz {@ guN E{ gNz   z tu zoz  E{ \\z y N| N Y, N Noz @ o M t ? o M N Yoz z?"
+  },
+  {
+   "p": 27,
+   "title": "åz GÃN˛y ™ÁÃÓu™Æo N˛Áz Eúåz uYﬁ Ãz GßÁ∫Á “{@ FÃ o∫“ u∆…Æ Eúåz EÜÆÁúN˛",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": "NzF|  NzF| tu E{ N{ zo {@  tu z NF| o Nz N| zz zoz {@ guN E{ gNz   z tu zoz  E{ \\z y N| N Y, N Noz @ o M t ? o M N Yoz z?"
+  },
+  {
+   "p": 27,
+   "title": "N˛y üz∫mÁ Ãz uN˛Ã o∫“ EÁTz §‰j ÃN˛oÁ “{, FÃN˛Á ü™Ám “y Æ“ u¢˛¡™ “{@ F|∆Áå N˛y ßÓu™N˛Á ™ı t∆y|¬ Ã„¢˛Á∫y FÃ u¢˛¡™ N˛y \\Áå “{@ uƒ≈ƒÁÃ “y",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": "NzF|  NzF| tu E{ N{ zo {@  tu z NF| o Nz N| zz zoz {@ guN E{ gNz   z tu zoz  E{ \\z y N| N Y, N Noz @ o M t ? o M N Yoz z?"
+  },
+  {
+   "p": 27,
+   "title": "å“Î “ÁzoÁ uN˛ Æ“ §XYÁ EußåÆ N˛∫ ∫“Á “{@ ™ÁÃÓ™ Ãz utQåz ƒÁ¬z FÃ §XYz",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": "NzF|  NzF| tu E{ N{ zo {@  tu z NF| o Nz N| zz zoz {@ guN E{ gNz   z tu zoz  E{ \\z y N| N Y, N Noz @ o M t ? o M N Yoz z?"
+  },
+  {
+   "p": 27,
+   "title": "åz ßÆ, N¿˛Ázá, GtÁÃy EÁ{∫ “ÁÀÆ Nz˛ “∫ ßÁƒ N˛Áz Eúåz Yz“∫z Ãz t∆Á|ÆÁ “{@ ∆ÁÆt FÃyu¬L GÃz ÃÊƒÁt N˛™ utÆz TÆz “¯@",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": "NzF|  NzF| tu E{ N{ zo {@  tu z NF| o Nz N| zz zoz {@ guN E{ gNz   z tu zoz  E{ \\z y N| N Y, N Noz @ o M t ? o M N Yoz z?"
+  },
+  {
+   "p": 29,
+   "title": "N˛uƒ úu∫YÆ",
+   "kind": "heading",
+   "size": 25.0,
+   "snippet": "Tyty YEz Nz Nu z \\z z z tuzty N \\  1906  E@ FNy Q YL - {y, \\Tyo, zT, oy, T, Nm, Yzo, y os XY Nz uL to Eut@ FNy YL b~yo E{ o Ny uYN @ o"
+  },
+  {
+   "p": 29,
+   "title": "úƒ|o N˛“oÁ ∆y∆ GeÁN˛∫, oÏ™ ßy HÂYz §å \\ÁEÁz@ ÃÁT∫ N˛“oÁ “{ ¬“∫ÁN˛∫, ™å ™ı T“∫ÁF| ¬ÁEÁz@@ Ã™^ ∫“z “Áz MÆÁ N˛“oy “{, Ge-Ge uT∫ N˛∫ o∫¬ o∫ÊT@ ß∫ ¬Áz, ß∫ ¬Áz Eúåz ™å ™ı, ™yez-™yez ™wtÏ¬ G™ÊT@@ úw·ƒy N˛“oy, á{Æ| å ZÁz‰gÁz, uN˛oåÁ “y “Áz uÃ∫ ú∫ ßÁ∫@ åß N˛“oÁ “{, ¢{˛¬Áz FoåÁ, jN˛ ¬Áz oÏ™ ÃÁ∫Á ÃÊÃÁ∫@@",
+   "kind": "heading",
+   "size": 27.0,
+   "snippet": "ozTm [ N t uN uom2020-21"
+  },
+  {
+   "p": 33,
+   "title": "¢Ï˛b§Á}¬ üÁÆ: “™Á∫z Ãßy ÀNÓ˛¬Áı ™ı Qz¬Á \\ÁoÁ",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": "ozTm [ N t uN uom2020-21"
+  },
+  {
+   "p": 33,
+   "title": "“{@ ¢Ï˛b§Á}¬ u™¬Á EÁ{∫ ¬zN˛∫ Qz¬åz uåN˛¬ TÆz@",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": "ozTm [ N t uN uom2020-21"
+  },
+  {
+   "p": 33,
+   "title": "ÆÁı ßy “™ ¬ÁzT ƒÁ}¬y§Á¬ oÁz Qz¬oz “y EÁÆz “¯@",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": "ozTm [ N t uN uom2020-21"
+  },
+  {
+   "p": 33,
+   "title": "FÃ o∫“ Qz¬oz-Qz¬oz ¢Ï˛b§Á}¬ ßy Qz¬åz N˛Á",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": "ozTm [ N t uN uom2020-21"
+  },
+  {
+   "p": 33,
+   "title": "∆Á{N˛ ú{tÁ “Áz TÆÁ EÁ{∫ ¢Ï˛b§Á}¬ ™z∫Á uüÆ Qz¬",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": "ozTm [ N t uN uom2020-21"
+  },
+  {
+   "p": 33,
+   "title": "§å TÆÁ@ MÆÁ utå, MÆÁ ∫Áo, MÆÁ Qzo, MÆÁ ™{tÁå, \\§ Ã™Æ u™¬Á, ™¯ “ÓÂ EÁ{∫ ™z∫Á",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": "ozTm [ N t uN uom2020-21"
+  },
+  {
+   "p": 33,
+   "title": "¢Ï˛b§Á}¬@ ∆Ïø-∆Ïø ™ı oÁz ™¯ ENz˛¬Á “y ¢Ï˛b§Á}¬ Qz¬oÁ ∫“Á@ o§ Æ“ ™z∫z u¬L",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": "ozTm [ N t uN uom2020-21"
+  },
+  {
+   "p": 33,
+   "title": "uQ¬Á{åÁ sÁ@ §Át ™ı ™Á¬Ó™ “ÏEÁ uN˛ Æ“ oÁz Ã§N˛y Yy„\\ “{@ EåÁzQy Yy„\\ “{@",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": "ozTm [ N t uN uom2020-21"
+  },
+  {
+   "p": 33,
+   "title": "“ÁÂ! ¢Ï˛b§Á}¬ Ã§N˛y Yy„\\ “{@ tÁz by™ı Qz¬oy “¯@ “„\\Á∫Áı ¬ÁzT tzQoz “¯@ ¢Ï˛b§Á}¬ N˛Á Qz¬ ENz˛¬z LN˛ EÁt™y N˛Á Qz¬ å“Î@ Æ“ by™ N˛Á Qz¬ “{,",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": "ozTm [ N t uN uom2020-21"
+  },
+  {
+   "p": 33,
+   "title": "u™¬\\Ï¬N˛∫ Qz¬åz N˛Á Qz¬ “{, Æ“ oÁ„N˛o EÁ{∫ ÃÁƒáÁåy N˛Á Qz¬ “{, Æ“ YÏÀoy",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": "ozTm [ N t uN uom2020-21"
+  },
+  {
+   "p": 33,
+   "title": "N˛Á Qz¬ “{, Æ“ å„\\∫ N˛Á Qz¬ “{@ ¢Ï˛b§Á}¬ ú∫ å„\\∫, ÃÁusÆÁı ú∫ å„\\∫,",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": "ozTm [ N t uN uom2020-21"
+  },
+  {
+   "p": 33,
+   "title": "uƒúuqÆÁı ú∫ å„\\∫, TÁz¬ ú∫ å„\\∫, ¬ÁFå ú∫ å„\\∫, Ã™Æ ú∫ å„\\∫, Eúåz ú∫",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": "ozTm [ N t uN uom2020-21"
+  },
+  {
+   "p": 33,
+   "title": "å„\\∫@ Æ“ LzÃÁ Qz¬ “{ u\\Ã™ı LN˛ N˛y oÁ„N˛o Ã§N˛y oÁ„N˛o “{ EÁ{∫ LN˛ N˛y",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": "ozTm [ N t uN uom2020-21"
+  },
+  {
+   "p": 33,
+   "title": "N˛™„\\Áz∫y Ã§N˛y N˛™„\\Áz∫y “{@ ¢Ï˛b§Á}¬ ÃYÁF| N˛Á Qz¬ “{@ Æ“ üz™ N˛Á Qz¬ “{@ FÃ™ı \\Áz ƒ{∫-ßÁƒ ∫Qz, ƒ“",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": "ozTm [ N t uN uom2020-21"
+  },
+  {
+   "p": 33,
+   "title": "uQ¬Á‰gy å“Î@ tÁz úq “¯, LN˛ \\yozTÁ EÁ{∫ tÓÃ∫Á “Á∫zTÁ@ FÃ™ı åÁ∫Á„\\Ty ÆÁ",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": "ozTm [ N t uN uom2020-21"
+  },
+  {
+   "p": 33,
+   "title": "ƒ{∫-ßÁƒ N˛y MÆÁ §Áo? FÃ §Á∫ “Á∫ÁzTz oÁz ET¬y §Á∫ \\yoÁzTz@ \\yoåz N˛y",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": "ozTm [ N t uN uom2020-21"
+  },
+  {
+   "p": 33,
+   "title": "N˛Ázu∆∆ N˛∫Áz@ uƒúqy ET∫ \\yooÁ “{ oÁz GÃNz˛ Qz¬ N˛Áz Ã™^Áz EÁ{∫ GÃN˛y",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": "ozTm [ N t uN uom2020-21"
+  },
+  {
+   "p": 33,
+   "title": "Ã∫Á“åÁ N˛∫Áz@ Eúåy “Á∫ Ãz ßy ÃyQÁz EÁ{∫ Eúåy \\yo Ãz ßy ÃyQÁz@ EÁ\\ oN˛ ™¯åz uN˛Ãy §‰gy",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": "ozTm [ N t uN uom2020-21"
+  },
+  {
+   "p": 33,
+   "title": "by™ ™ı å“Î Qz¬Á, ú∫ LN˛",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": "ozTm [ N t uN uom2020-21"
+  },
+  {
+   "p": 33,
+   "title": "utå ™¯ Eúåz “y tz∆ N˛y",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": "ozTm [ N t uN uom2020-21"
+  },
+  {
+   "p": 33,
+   "title": "uN˛Ãy §‰gy by™ ™ı „\\ø∫",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": "ozTm [ N t uN uom2020-21"
+  },
+  {
+   "p": 33,
+   "title": "Qz¬ÓÂTÁ@ Æ“Î å“Î, ™¯ §Á“∫",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": "ozTm [ N t uN uom2020-21"
+  },
+  {
+   "p": 33,
+   "title": "ßy Qz¬åÁ YÁ“oÁ “ÓÂ@ EÁ\\",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": "ozTm [ N t uN uom2020-21"
+  },
+  {
+   "p": 33,
+   "title": "å“Î oÁz N˛¬ ™z∫y FXZÁ",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": "ozTm [ N t uN uom2020-21"
+  },
+  {
+   "p": 33,
+   "title": "„\\ø∫ úÓ∫y “ÁzTy@",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": "ozTm [ N t uN uom2020-21"
+  },
+  {
+   "p": 37,
+   "title": "å{åy \\z¬, 26EMoÓ§∫, 1930.",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": "ozTm [ N t uN uom2020-21"
+  },
+  {
+   "p": 37,
+   "title": "uüÆ FÊut∫Á, \\ã™utå ú∫ oÏ©“ı N˛F| Gú“Á∫ u™¬oz ∫“z “¯@ ∆ÏßN˛Á™åÁLÂ ßy ty \\Áoy ∫“y “¯@ ú∫ ™¯ FÃ \\z¬ ™ı §{eÁ oÏ©“ı MÆÁ Gú“Á∫ ßz\\ ÃN˛oÁ “ÓÂ@ “ÁÂ, ™z∫y ∆ÏßN˛Á™åÁLÂ ÃtÁ oÏ©“Á∫z ÃÁs ∫“ıTy@ MÆÁ oÏ©“ı ÆÁt “{ uN˛ <\\Ázå EÁ}¢˛ EÁN|˛> N˛y N˛“Áåy oÏ©“ı uN˛oåy EXZy ¬Ty sy? oÏ™ ÀƒÆÊ ßy oÁz GÃy N˛y o∫“ §ååÁ YÁ“oy sy@ ú∫ ÃÁáÁ∫m úÏª osÁ uÀﬁÆÁÂ Foåz ÃÁ“Ãy å“Î “Ázoz@ ƒz oÁz Eúåz üuoutå Nz˛ N˛Á™Áı, §Á¬-§XYÁı osÁ V∫ N˛y uYÊoÁEÁzÊ ™ı “y ¢Â˛Ãz ∫“oz “¯@ ú∫ÊoÏ LN Ã™Æ LzÃÁ EÁ \\ÁoÁ “{ uN˛ uN˛Ãy ™“Áå GtΩtz≈Æ N˛y úÓuo| Nz˛ u¬L Ãßy ¬ÁzTÁı ™ı EÃy™ GnÃÁ“ ß∫ \\ÁoÁ “{@ ÃÁáÁ∫m úÏª ƒy∫ §å \\Áoz “¯ EÁ{∫ uÀﬁÆÁÂ ƒy∫ÁÊTåÁLÂ@ EÁ\\N˛¬ “™Á∫z ßÁ∫o Nz˛ Fuo“ÁÃ N˛Á uå™Á|m “Áz ∫“Á “{@ §ÁúÓ åz ßÁ∫oƒÁuÃÆÁı Nz˛ tÏQÁı N˛Áz tÓ∫ N˛∫åz Nz˛ u¬L EÁÊtÁz¬å Zz‰gÁ “{@ ™¯ EÁ{∫ oÏ™ §“Ïo “y ßÁSÆ∆Á¬y “{Ê uN˛ Æ“ EÁÊtÁz¬å “™Á∫y EÁÂQÁı Nz˛ ÃÁ™åz “Áz ∫“Á “{ EÁ{∫ “™ ßy FÃ™ı NÏ˛Z ßÁT ¬z ∫“z “¯@ LN˛ ™“Áå GtΩtz≈Æ “™Á∫z ÃÁ™åz “{ EÁ{∫ FÃN˛y úÓuo| Nz˛ u¬L §“Ïo NÏ˛Z N˛∫åÁ “{@",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": "ozTm [ N t uN uom2020-21"
+  },
+  {
+   "p": 38,
+   "title": "E§ ÃÁzYåÁ Æ“ “{ uN˛ FÃ ™“Áå EÁÊtÁz¬å ™ı “™Á∫Á N˛o|√Æ MÆÁ “{ FÃ™ı “™ uN˛Ã o∫“ ßÁT ¬ı ú∫ÊoÏ \\Áz NÏ˛Z ßy “™ N˛∫ı, “™ı FoåÁ Eƒ≈Æ À™∫m ∫QåÁ YÁu“L uN˛ GÃÃz “™Á∫z tz∆ N˛Áz “Áuå å ú“ÏÂYzÊ@ N˛F| §Á∫ “™ ÃÊtz“ ™ı ßy ú‰g \\Áoz “¯ uN˛ “™ MÆÁ N˛∫ı, MÆÁ å N˛∫ı@ Æ“ uå≈YÆ N˛∫åÁ N˛ÁzF| Ã∫¬ N˛ÁÆ| å“Î “{@ \\§ ßy oÏ©“ı LzÃÁ ÃÊtz“ “Áz oÁz eyN˛ §Áo N˛Á uå≈YÆ N˛∫åz Nz˛ u¬L ™¯ oÏ©“ı LN˛ ZÁzbÁ-ÃÁ GúÁÆ §oÁoÁ “ÓÂ@ oÏ™ LzÃÁ N˛ÁzF| N˛Á™ å N˛∫åÁ, u\\Ãz tÓÃ∫Áı Ãz uZúÁåz N˛y FXZÁ oÏ©“Á∫z ™å ™ı Gez@ uN˛Ãy §Áo N˛Áz uZúÁåz N˛y FXZÁ oßy “Ázoy “{, \\§ oÏ™ N˛ÁzF| „T¬o N˛Á™ N˛∫oy “Áz@ §“ÁtÏ∫ §åÁz EÁ{∫ Ã§ NÏ˛Z ÀƒÆÊ “y eyN˛ “Áz \\ÁLTÁ@ Æut oÏ™ §“ÁtÏ∫ §åÁzTy oÁz oÏ™ LzÃy N˛ÁzF| §Áo å“Î N˛∫ÁzTy, u\\ÃÃz oÏ©“ı g∫åÁ ú‰gÊz ÆÁ u\\Ãz N˛∫åz ™ı oÏ©“ı ¬u[\\o “ÁzåÁ ú‰gzÊ@ oÏ©“ı Æ“ oÁz ™Á¬Ó™ “y “{ uN˛ §ÁúÓ \\y Nz˛ åzownƒ ™ı ÀƒoÊﬁoÁ N˛Á \\Áz EÁÊtÁz¬å Y¬ÁÆÁ \\Á ∫“Á “{ GÃ™ı uZúÁ ∫Qåz \\{Ãy N˛ÁzF| §Áo å“Î “{@ “™ oÁz Ãßy N˛Á™ utå Nz˛ G\\Á¬z ™ı N˛∫oz “¯@ EXZÁ §zby@ E§ uƒtÁ@ ßÁ∫o N˛y ÃzƒÁ Nz˛ u¬L oÏ™ §“ÁtÏ∫ uÃúÁ“y §åÁz, Æ“y ™z∫y ∆ÏßN˛Á™åÁ “{@ oÏ©“Á∫Á uúoÁ, \\ƒÁ“∫ ¬Á¬@",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": "\\z E} EN| (1412 - - - - - 1431): z  Ny yT s@ FN \\ y|  Nz LN uN u  E s@ z Y z y y s@   | Ny E  y Fz twj uY N u s uN z Ey owu  Nz"
+  },
+  {
+   "p": 43,
+   "title": "üÁs|åÁ N˛∫åz ƒÁ¬z “ÁıeÁı Ãz Ã“ÁÆoÁ N˛∫åz ƒÁ¬z “Ás N˛“Î EXZz “¯@",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": "2.ENz \\ z N N{ To {? 3.t ozz Nz \\y z M zm uoy {? Nuo Nz uo uY Qoz L N w\\ N  N@  Ny   Q, Qy \\y oyo Nz Ny zm @ 1.e N uY tzuQL@ uY Nz E  N Nyu\\L uN e  M o T zT?"
+  },
+  {
+   "p": 43,
+   "title": "™t∫ oz∫zÃÁ",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": "2.ENz \\ z N N{ To {? 3.t ozz Nz \\y z M zm uoy {? Nuo Nz uo uY Qoz L N w\\ N  N@  Ny   Q, Qy \\y oyo Nz Ny zm @ 1.e N uY tzuQL@ uY Nz E  N Nyu\\L uN e  M o T zT?"
+  },
+  {
+   "p": 44,
+   "title": "N˛uƒ úu∫YÆ",
+   "kind": "heading",
+   "size": 25.0,
+   "snippet": "Ny Y{ uty un \\To  uz s Qoy @ FN \\  1904  E@ FNy Q tz N YL N E{ u  os oy Ny T- uQz zoy, Guty E{ yz-tz uY @ FNy YEz  b~yo  tzuMoN"
+  },
+  {
+   "p": 44,
+   "title": "™¯ åz “ÂÃåÁ ÃyQÁ “{, ™{Ê å“yÊ \\Áåoy ∫ÁzåÁ@ §∫ÃÁ N˛∫oÁ ú¬-ú¬ ú∫, ™z∫z \\yƒå ™ı ÃÁzåÁ@ ™¯ E§ oN˛ \\Áå å úÁF|, N{˛Ãy “Ázoy “{ úy‰gÁ@ “ÂÃ-“ÂÃ \\yƒå ™ı N{˛Ãz, N˛∫oy “¯ uYÊoÁ N¿˛y‰gÁ@",
+   "kind": "heading",
+   "size": 25.0,
+   "snippet": ""
+  },
+  {
+   "p": 44,
+   "title": "\\T “{ EÃÁ∫ ÃÏåoy “ÓÂ ™Ï^N˛Áz ÃÏQ-ÃÁ∫ utQÁoÁ@ ™z∫y EÁÂQÁı Nz˛ EÁTz ÃÏQ N˛Á ÃÁT∫ ¬“∫ÁoÁ@ GnÃÁ“ G™ÊT uå∫Êo∫ ∫“oz ™z∫z \\yƒå ™ı@ G¡¬ÁÃ uƒ\\Æ N˛Á “ÂÃoÁ ™z∫z ™oƒÁ¬z ™å Ãz@",
+   "kind": "heading",
+   "size": 25.0,
+   "snippet": ""
+  },
+  {
+   "p": 44,
+   "title": "EÁ∆Á EÁ¬ÁzuN˛o N˛∫oy ™z∫z \\yƒå N˛Áz üuoqm@ “{Àƒm|ÃÓﬁ Ãz ƒ¬uÆo ™z∫y EÃ¢˛¬oÁ Nz˛ áå@ ÃÏQ ß∫z ÃÏå“∫z §Át¬ ∫“oz “¯ ™Ï^N˛Áz Vz∫z@ uƒ≈ƒÁÃ, üz™, ÃÁ“Ã “¯ \\yƒå Nz˛ ÃÁsy ™z∫z@",
+   "kind": "heading",
+   "size": 25.0,
+   "snippet": ""
+  },
+  {
+   "p": 48,
+   "title": "Æ“ VbåÁ ™“ÁßÁ∫o N˛Á¬ N˛y “{@ GÃ Ã™Æ úÁÊgƒ ¸Á{úty Ãu“o §Á∫“ ƒ | Nz˛ ƒåƒÁÃ ú∫ sz@ LN˛ utå EYÁåN˛ LN˛ §¿Á“Ω™m úÁÊgƒÁı Nz˛ úÁÃ EÁÆÁ@ ƒ“ Eúåy √ÆsÁ ÃÏåÁoz “ÏL N˛“åz ¬TÁ, <<LN˛ u“∫m ™z∫y E∫my N˛y ¬N˛‰gy ¬zN˛∫ ßÁT TÆÁ@ E§ ™z∫z úÁÃ Ær N˛y EuSå ú{tÁ N˛∫åz Nz˛ u¬L tÓÃ∫y ¬N˛‰gy å“Î “{@ Nw˛úÆÁ ™z∫y ¬N˛‰gy ƒÁúÃ ut¬Á tÁz@>> úÁÊgƒ §¿Á“Ω™m N˛y √ÆsÁ Ãz üßÁuƒo “ÏL@ FÃu¬L ƒz u“∫m N˛y QÁz\\ ™ı uåN˛¬ ú‰gz@ sÁz‰gy tÓ∫ \\Áåz ú∫ Gã“ı u“∫m utQÁÆy utÆÁ@ GÃz úN˛‰gåz Nz˛ u¬L ƒz EÁTz §‰jz ú∫ÊoÏ u“∫m GåN˛y EÁÂQÁı Ãz úÏå: „TÁÆ§ “Áz TÆÁ@ u“∫m N˛y QÁz\\ ™ı ßbN˛oz “ÏL ƒz sN˛ TÆz EÁ{∫ uƒ»Á™ Nz˛ u¬L LN˛ ƒwq Nz˛ åyYz §{e TÆz@ õÆÁÃ Nz˛ ™Á∫z Ãßy Nz˛ NÊ˛e ÃÓQ ∫“z sz@ ÆÏuáu…e∫ åz åNÏ˛¬ N˛Áz úÁåy N˛y o¬Á∆ ™ı ßz\\Á@ åNÏ˛¬ úÁåy N˛y QÁz\\ ™ı uåN˛¬Á EÁ{∫ Y¬oz-Y¬oz LN˛ Ã∫Ázƒ∫ Nz˛ úÁÃ ú“ÏÂYÁ@ Ã∫Ázƒ∫ tzQN˛∫ GÃN˛Á ™å ü¢Ï˛u¡¬o “Áz GeÁ@ ƒ“ ÃÁzYåz ¬TÁ uN˛ MÆÁı å ™¯ ú“¬z Eúåy õÆÁÃ §Ï^Á ¬ÓÂ@ ƒ“ úÁåy úyåz Nz˛ u¬L GtΩÆo “y “ÏEÁ sÁ uN˛ Ã“ÃÁ LN˛ EÁƒÁ„\\ TÓÂ\\ Gey, <<Lz åNÏ˛¬, úÁåy úyåz N˛Á tÏÀÃÁ“Ã å N˛∫Êz@ ÃÁƒáÁå! ú“¬z ™z∫z ü≈åÁı Nz˛ G\b∫ tÁz@>> åNÏ˛¬ YzoÁƒåy N˛y ú∫ƒÁ“ å N˛∫Nz˛ úÁåy úyåz ¬TÁ@ úÁåy úyoz “y ƒ“ ßÓu™ ú∫ uT∫ ú‰gÁ@ §“Ïo tz∫ oN˛ åNÏ˛¬ Nz˛ å ¬Á{båz ú∫ ÆÏuáu…e∫ N˛Áz uYÊoÁ ÃoÁåz ¬Ty@ Gã“Áıåz GÃN˛y QÁz\\ ™ı §Á∫y-§Á∫y Ãz Ã“tzƒ, E\\Ï|å EÁ{∫ ßy™ N˛Áz ßz\\Á@ Æq N˛y YzoÁƒåy N˛y GúzqÁ N˛∫oz “ÏL Ãßy åz Ã∫Ázƒ∫ ob ú∫ õÆÁÃ §Ï^Áåz N˛Á üÆÁÃ uN˛ÆÁ EÁ{∫ åNÏ˛¬ N˛y ßÁÂuo á∫Á ú∫ uT∫ TÆz@ \\§ N˛ÁzF| ßy ¬Á{bN˛∫ å EÁÆÁ oÁz ÆÏuáu…e∫ ÀƒÆÊ uYÊuoo EƒÀsÁ ™ı GåN˛y QÁz\\ ™ı uåN˛¬ ú‰gz@ ow Á Ãz √ÆÁNÏ˛¬ ÆÏuáu…e∫ ú“¬z Eúåy õÆÁÃ ∆ÁÊo N˛∫åz Nz˛ u¬L Ã∫Ázƒ∫ N˛y EÁz∫ TÆz@ ƒ“Î ÆÏuáu…e∫ N˛Áz Eúåz ßÁF| á∫Á ú∫ ú‰gz utQÁÆy utÆz@ \\{Ãz “y ƒz EÁTz §‰jz oÁz Gã“ı ßy ƒ“y EÁƒÁ„\\ ÃÏåÁÆy ty@ ÃÁƒáÁå! oÏ©“Á∫z ßÁFÆÁı åz ™z∫y YzoÁƒåy N˛y EÁz∫ ÜÆÁå å“Î utÆÁ@ FÃu¬L GåN˛y Æ“ t∆Á “ÏF|@ Æut oÏ™ úÁåy úyåÁ YÁ“oz “Áz oÁz ú“¬z ™z∫z ü≈åÁı Nz˛ G\b∫",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": ""
+  },
+  {
+   "p": 49,
+   "title": "tÁz, u¢˛∫ Eúåy õÆÁÃ §Ï^ÁåÁ@ ÆÏuáu…e∫ åz N˛“Á »y™Áå! EÁú ü≈å N˛yu\\L, ™¯ G\b∫ tzåz Nz˛ u¬L o{ÆÁ∫ “ÓÂ@ ™åÏ…Æ N˛Á ÃÁs N˛Á{å tzoÁ “{? ÆÏuáu…e∫",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": "ozTm [ N t uN uom2020-21"
+  },
+  {
+   "p": 49,
+   "title": "á{Æ| “y ™åÏ…Æ N˛Á ÃÁs tzoÁ “{@ ƒ“ N˛Á{å-ÃÁ ∆ÁÀﬁ “{, u\\ÃN˛Á EÜÆÆå N˛∫Nz˛ ™åÏ…Æ §ÏtΩuá™Áå §åoÁ “{? ÆÏuáu…e∫",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": "ozTm [ N t uN uom2020-21"
+  },
+  {
+   "p": 49,
+   "title": "N˛ÁzF| ßy ∆ÁÀﬁ LzÃÁ å“Î “{@ ™“Áå ¬ÁzTÁı N˛y ÃÊTuo Ãz “y ™åÏ…Æ §ÏtΩuá™Áå §åoÁ “{@ ßÓu™ Ãz ßÁ∫y Yy„\\ MÆÁ “{? ÆÏuáu…e∫",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": "ozTm [ N t uN uom2020-21"
+  },
+  {
+   "p": 49,
+   "title": "ÃÊoÁå N˛Áz N˛ÁzQ ™ı áÁ∫m N˛∫åzƒÁ¬y ™ÁoÁ ßÓu™ Ãz ßy ßÁ∫y “Ázoy “{@ EÁN˛Á∆ Ãz ßy HÂYÁ N˛Á{å “{? ÆÏuáu…e∫",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": "ozTm [ N t uN uom2020-21"
+  },
+  {
+   "p": 49,
+   "title": "uúoÁ@ “ƒÁ Ãz ßy oz„\\ Y¬åzƒÁ¬Á N˛Á{å “{? ÆÏuáu…e∫ uƒtz∆ \\ÁåzƒÁ¬z N˛Á ÃÁsy N˛Á{å “ÁzoÁ “{? ÆÏuáu…e∫",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": "ozTm [ N t uN uom2020-21"
+  },
+  {
+   "p": 49,
+   "title": "uƒtΩÆÁ@ ™∫mÁÃãå ƒwtΩá N˛Á u™ﬁ N˛Á{å “ÁzoÁ “{? ÆÏuáu…e∫",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": "ozTm [ N t uN uom2020-21"
+  },
+  {
+   "p": 49,
+   "title": "tÁå, MÆÁıuN˛ ƒ“y ™wnÆÏ Nz˛ §Át ENz˛¬z Y¬åz ƒÁ¬z \\yƒ Nz˛ ÃÁs-ÃÁs Y¬oÁ “{@ ÃÏQ MÆÁ “{? ÆÏuáu…e∫",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": "ozTm [ N t uN uom2020-21"
+  },
+  {
+   "p": 49,
+   "title": "\\Áz ∆y¬ EÁ{∫ ÃXYu∫ﬁ ú∫ uÀso “{@ Ã§Ãz oÏXZ MÆÁ “{? ÆÏuáu…e∫",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": "ozTm [ N t uN uom2020-21"
+  },
+  {
+   "p": 49,
+   "title": "uYÊoÁ uN˛ÃNz˛ ZÓb \\Áåz ú∫ ™åÏ…Æ Ãƒ|uüÆ §åoÁ “{? ÆÏuáu…e∫",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": "ozTm [ N t uN uom2020-21"
+  },
+  {
+   "p": 49,
+   "title": "E“ÊßÁƒ Nz˛ ZÓb \\Áåz ú∫@",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": "ozTm [ N t uN uom2020-21"
+  },
+  {
+   "p": 50,
+   "title": "FÃy üN˛Á∫ Æq åz N˛F| EãÆ ü≈å ßy uN˛Æz EÁ{∫ ÆÏuáu…e∫ åz Gå Ã§Nz˛ eyN˛-eyN˛ G\b∫ utÆz@ EÊo ™ı Æq §Áz¬Á- <<∫Á\\åΩ! ™¯ oÏ©“Á∫z ™wo ßÁFÆÁı ™ı Ãz LN˛ N˛Áz \\yuƒo N˛∫ ÃN˛oÁ “ÓÂ@ oÏ™ u\\Ã uN˛Ãy N˛Áz ßy YÁ“Áz, ƒ“ \\yuƒo “Áz \\ÁLTÁ@>> ÆÏuáu…e∫ åz ú¬ß∫ ÃÁzYÁ uN˛ uN˛Ãz \\yuƒo N˛∫ÁHÂ? sÁz‰gy tz∫ ªN˛N˛∫ §Áz¬z- <<™z∫Á ZÁzbÁ ßÁF| åNÏ˛¬ \\y Geı@>> ÆÏuáu…e∫ Nz˛ FÃ üN˛Á∫ §Áz¬oz “y Gã“Áıåz úÓZÁ - <<ÆÏuáu…e∫! tÃ “„\\Á∫ “ÁusÆÁı Nz˛ §¬ƒÁ¬z ßy™Ãzå N˛Áz ZÁz‰gN˛∫ oÏ™åz åNÏ˛¬ N˛Áz \\yuƒo N˛∫ƒÁåÁ MÆÁı eyN˛ Ã™^Á?>> ÆÏuáu…e∫ åz N˛“Á- <<Æq∫Á\\! ™¯åz \\Áz åNÏ˛¬ N˛Áz \\yuƒo N˛∫ƒÁåÁ YÁ“Á, ƒ“ uÃ„¢˛| FÃy N˛Á∫m uN˛ ™ÁoÁ NÏ˛Êoy N˛Á §YÁ “ÏEÁ LN˛ úÏﬁ ™¯ “ÓÂ, ™¯ YÁ“oÁ “ÓÂ uN˛ ™ÁoÁ ™Á¸y N˛Á ßy LN˛ úÏﬁ \\yuƒo “Áz Gez@ Eo: EÁú Nw˛úÁ N˛∫Nz˛ åNÏ˛¬ N˛Áz \\yuƒo N˛∫ tı@>> ÆÏuáu…e∫ Nz˛ á™| ÀƒßÁƒ Ãz Æq EnÆÊo ÃÊoÏ…b “ÏL EÁ{∫ Gã“Áıåz <ƒ∫> tzoz “ÏL Æ“ N˛“Á, <<úqúÁo ∫u“o ™z∫z õÆÁ∫z úÏﬁ! oÏ©“Á∫z YÁ∫Áı “y ßÁF| \\yuƒo “Áı@>>",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": ""
+  },
+  {
+   "p": 55,
+   "title": "ßÁ∫o üÁYyå EÁ{∫ uƒ∆Á¬ tz∆ “{@ Æ“ÁÂ EåzN˛ á™Áz˙ ƒ \\ÁuoÆÁı Nz˛ ¬ÁzT ∫“oz “¯@ Ãßy á™Áz˙ Nz˛ ¬ÁzT uƒuƒá üN˛Á∫ Ãz GnÃƒ ƒ nÆÁ{“Á∫ ™åÁoz “¯@ Æz nÆÁ{“Á∫ Ã™Á\\ ™ı QÏ∆y EÁ{∫ Ã\\ToÁ ¬Áoz “¯@ Æz ßÁ∫oyÆ ÃÊÀNw˛uo N˛y ∆ÁzßÁ ™ı YÁ∫ YÁÂt ¬TÁoz “¯@ LzÃz “y ™“nƒúÓm| nÆÁ{“Á∫Áı ™ız <F|t-G¬-u„¢˛o∫> ßy LN˛ “{@ FÃz ∫™„\\Áå ßy N˛“oz “¯@ ∫™„\\Áå FÀ¬Á™ á™| N˛Á ü™ÏQ nÆÁ{“Á∫ “{@ ƒÁÀoƒ ™ı ∫™„\\Áå FÀ¬Á™ á™| Nz˛ åÁ{ƒı ™“yåz N˛Á åÁ™ “{@ FÀ¬Á™ á™| Nz˛ úÁÂY §ÏuåÆÁty uÃtΩáÁÊo “¯ 1. oÁ{“yt",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": "ozTm [ N t uN uom2020-21"
+  },
+  {
+   "p": 55,
+   "title": "2. å™Á„\\ 3. ∫Áz„\\Á 4. „\\N˛Áo 5. “\\@ Få™ı oyÃ∫Á uÃtΩáÁÊo <∫Áz„\\Á> “{@ FÃz",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": "ozTm [ N t uN uom2020-21"
+  },
+  {
+   "p": 55,
+   "title": "∫™„\\Áå Nz˛ ™“yåz ™ı EtÁ uN˛ÆÁ \\ÁoÁ “{@ Æ“ F§ÁtoÁı (üÁs|åÁEÁzÊ) ƒ §∫N˛oÁı N˛Á ™“yåÁ “{@ Æ“ ™ÁåÁ \\ÁoÁ “{ uN˛ FÃy ™“yåz ™ı úuƒﬁ T¿Ês <„NÏ˛∫Áå-L-∆∫y„¢˛> åÁu„\\¬ “ÏEÁ “{@ FÀ¬Á™y ™“yåÁ YÁÂt Nz˛ uåN˛¬åz Ãz ∆Ïø “ÁzoÁ “{@ ∫™„\\Áå N˛Á YÁÂt uåN˛¬åz ú∫ FÃN˛y ÃÓYåÁ uƒuƒá üN˛Á∫ Ãz ty \\Áoy “{@ ∫™„\\Áå ™ÁÃ N˛y ÃÓYåÁ u™¬oz “y ™ÏÃ¬™Áå ßÁF| ∫Áz„\\Áı N˛y o{ÆÁu∫ÆÁı ™ı ¬T \\Áoz “¯ EÁ{∫ ∫™„\\Áå Nz˛ ™“yåz ß∫ ∫Áz„\\z ∫Qoz “¯@ ∫Áz„\\Á ÆÁuå GúƒÁÃ “{@ ∫Áz„\\Á ∫Qåz Nz˛ u¬L ÃÓÆÁz|tÆ Ãz ¬TßT gz‰j VÊbÁ ú“¬z EÁ“Á∫ u¬ÆÁ \\ÁoÁ “{@ FÃz <Ã“∫y> N˛“oz “¯@ Ã“∫y Nz˛ §Át Ãz GúƒÁÃ EÁ∫Êß “ÁzoÁ “{@ GúƒÁÃ ™ı úÁåy oN˛ úyåÁ ™åÁ “{@ FÃ o∫“ ∫Áz„\\Á ∫QN˛∫ t{uåN˛ N˛ÁÆ| N˛∫oz “ÏL ™å N˛Áz E¡¬Á“ N˛y F§Áto ™ı ¬TÁåÁ ∫™„\\Áå N˛Á ™ÏPÆ GtΩtz≈Æ “{@ ∫Áz„\\Á ∫Qåz Ãz ™åÏ…Æ ÀƒÀs ƒ YÏÀo §åÁ ∫“oÁ “{ EÁ{∫ GÃ™ı EÁn™ÃÊÆ™, EÁn™uåÆÊﬁm, EÁn™uƒ≈ƒÁÃ, EÁn™ÁåÏ∆ÁÃå EÁut TÏm uƒN˛uÃo “Ázoz “¯@u\\ÃÃz ™ÁåƒoÁ ƒ ÃÁ™Áu\\N˛oÁ N˛y ßÁƒåÁLÂ §‰joy “¯@ Eúåz N˛\u0006|√ÆÁı N˛Á §Ázá “ÁzoÁ “{@ T∫y§Áı Nz˛ tÏQ-ttÁz˙ N˛Á EåÏßƒ uN˛ÆÁ \\ÁoÁ “{ EÁ{∫ GåN˛y Ã“ÁÆoÁ N˛y \\Áoy “{@ ∫Áz„\\Á ÃÓÆÁ|Ào Nz˛ ÃÁs “y Q\\Ó∫, ¢˛¬, ™zƒÁ, úÁåy EÁut Ãz QÁz¬Á \\ÁoÁ “{@ FÃz F„¢˛oÁ∫ N˛“oz “¯@ N˛F| ÀsÁåÁı ú∫ F„¢˛oÁ∫ N˛y tÁƒo ßy ∫Qy \\Áoy “{ u\\ÃÃz ßÁF|YÁ∫z N˛Á uƒN˛ÁÃ “ÁzoÁ “{@ ∫™„\\Áå ™ı úÁÂY „¢˛„\\| å™Á„\\Áı Nz˛ ÃÁs-ÃÁs uƒ∆z",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": "ozTm [ N t uN uom2020-21"
+  },
+  {
+   "p": 56,
+   "title": "å™Á„\\ <o∫Áƒy“> “Ázoy “{@ FÃ™ı ™ÏPÆ øú Ãz „NÏ˛∫Áå-L-∆∫y„¢˛ N˛Á ÃÊúÓm| úÁe úeå uN˛ÆÁ \\ÁoÁ “{@ EuáN˛o∫ ¬ÁzT FÃy ™“yåz ™ı <„\\N˛Áo> tzoz “¯@ ƒz Eúåy ÃÊúu\u0006, ÃÁzåÁ, YÁÂty, áå, ƒÁu |N˛ EÁÆ EÁut ú∫ jÁF| üuo∆o áå uåN˛Á¬N˛∫ T∫y§Áı ÆÁ „\\ø∫o™ÊtÁı ™ı §ÁÂboz “¯@ FÃ o∫“ uN˛ÆÁ \\Áåz ƒÁ¬Á tÁå “y „<\\N˛Áo> N˛“¬ÁoÁ “{@ FÃNz˛ ÃÁs-ÃÁs F|t N˛y å™Á„\\ Ãz ú“¬z <u„¢˛o∫Á> (tÁå) ßy tzåÁ „\\ø∫y “{@ FÃu¬L ßy FÃz F|t-G¬-u„¢˛o∫ N˛“Á \\ÁoÁ “{@ FÃ o∫“ ∫™„\\Áå Nz˛ ™“yåz ™ı YÁ∫Áı EÁz∫ ú∫ÁzúN˛Á∫ N˛y ßÁƒåÁ ZÁ \\Áoy “{@ u\\ÃÃz Ã§N˛Áz ™Áåƒ ÃzƒÁ Nz˛ ús ú∫ §‰jåz N˛y üz∫mÁ u™¬oy “{@ FÃy ™“yåz ™ı <∆§-L-„N˛t∫> \\ÁTåz N˛y ∫Áo “Ázoy “{@ Æ“ LN˛ ™“nƒúÓm| F§ÁtoÁı N˛y ∫Áo “{@ FÃu¬L §XYz-§XYz ßy §‰gÁı Nz˛ ÃÁs ∫Áo ß∫ \\ÁToz “ÏL F§ÁtoÁı ™ı ¬yå “Ázoz “¯@ ∫™„\\Áå N˛y uƒ∆z oÁEÁzÊ ™ı <LozN˛Á„¢˛> ßy LN˛ “{@ ™Ãu\\t ™ı “y ∫“N˛∫ E¡¬Á“ N˛y F§Áto ™ı ¬yå “ÁzåÁ <LozN˛Á„¢˛> “{@ FÃ ™“yåz ™ı uƒ∆z øú Ãz tÏEÁLÂ ™ÁÂTy \\Áoy “¯, u\\å™ı uƒ≈ƒN˛¡ÆÁm N˛y ßÁƒåÁ “Ázoy “{@ ∫™„\\Áå Nz˛ ∫Áz„\\z úÓ∫z “Ázoz “y ET¬z utå F|t-G¬-u„¢˛o∫ ™åÁoz “¯@ Æ“ ∆√ƒÁ¬ Nz˛ ™“yåz N˛Á ú“¬Á utå “ÁzoÁ “{@ F|t Nz˛ utå Ã§ åÆz N˛ú‰gz ú“åoz “¯, F|o∫ ¬TÁoz “¯@ uƒ∆z øú Ãz u∆∫„QÏ™Á| (ÃzƒFÆÁÂ) §åÁoz “¯@ F|t N˛y å™Á„\\ F|tTÁ“ ™ı ú‰joz “¯@ å™Á„\\ ™ı ZÁzbz-§‰gz, E™y∫-„T∫y§, Ã§ LN˛ ÃÁs u™¬N˛∫ úÊuMoÆÁı ™ı Q‰gz “Ázoz “¯@ Æ“ tw≈Æ tzQåz ¬ÁÆ„N˛ “ÁzoÁ “{@ å™Á„\\ “Ázåz Nz˛ §Át T¬z u™¬oz “ÏL F|t ™Ï§Á∫N˛ N˛“oz “¯@ FÃ QÏ∆y ™ı uƒuƒá á™Áz˙ Nz˛ ¬ÁzT ßy ßÁT ¬zoz “¯ EÁ{∫ F|t N˛y ∆ÏßN˛Á™åÁLÂ tzoz “¯@ FÃ o∫“ áÁu™|N˛ ÃtΩßÁƒåÁ Ãz ƒ“ÁÂ Nz˛ ƒÁoÁƒ∫m N˛y ∆ÁzßÁ EÁ{∫ ßy §‰j \\Áoy “{@ ∫™„\\Áå úƒ| N˛Á ÃÁ™Áu\\N˛ twu…b Ãz ßy ™“nƒ “{@ √ÆÁúÁ∫ ™ı ßy ƒwtΩuá “Ázoy “{@ N˛F| √ÆƒÃÁÆ ƒÁ¬Áı N˛Áz \\yuƒN˛Á u™¬oy “{@ Æ“ nÆÁ{“Á∫ ∆ÁÊuo, Eu“ÊÃÁ, nÆÁT, ú∫ÁzúN˛Á∫, ãÆÁÆ, á™| EÁut TÏmÁı N˛Á uƒN˛ÁÃ N˛∫oÁ “{ EÁ{∫ “™ı ™ÁåƒoÁ Nz˛ ús ú∫ §‰jåz N˛y üz∫mÁ tzoÁ “{@ GúƒÁÃÁı N˛Á Æ“ úÁƒå úƒ| “™ı ÃtΩßÁƒåÁ Nz˛ ÃÓﬁ ™ı §ÁÊáN˛∫ ™Áåƒ N˛¡ÆÁm N˛Á ÃÊtz∆ tzoÁ “{@",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": ""
+  },
+  {
+   "p": 62,
+   "title": "∫u“™å áÁTÁ üz™ N˛Á, ™o oÁz‰gÁz ^bN˛ÁÆ@ bÓbz Ãz u¢˛∫ åÁ \\Ï∫{, \\Ï∫{ TÁÂe úu∫ \\ÁÆ@",
+   "kind": "heading",
+   "size": 25.0,
+   "snippet": "1.uY  M utQy tz  {? 2. s z M uN \\  {? 3.\\y  tzoy N M n {? yuo tz N N  e N {uoN Ez z \\y  N 1.e N uY tzuQL@ uY Nz E  N Nyu\\L uN e  M o T zT?"
+  },
+  {
+   "p": 63,
+   "title": "N˛uƒ úu∫YÆ",
+   "kind": "heading",
+   "size": 25.0,
+   "snippet": "ozTm [ N t uN uom2020-21"
+  },
+  {
+   "p": 63,
+   "title": "tÏ:Q ™zÊ ÃÏu™∫å Ã§ N˛∫z, ÃÏQ ™ı N˛∫z å N˛ÁzÆ@ \\Áz ÃÏQ ™ı ÃÏu™∫å N˛∫z, tÏ:Q N˛Á“z N˛Áz “ÁzÆ@@ áy∫z-áy∫z ∫z ™åÁ, áy∫z Ã§ NÏ˛Z “ÁzÆ@ ™Á¬y ÃÎY{ ÃÁ{ V‰gÁ, J oÏ EÁÆz ¢˛¬ “ÁzÆ@@ ÃÁF| FoåÁ tyu\\L, \\Á™z NÏ˛bÏÊ§ Ã™ÁÆ@ ™¯ ßy ßÓQÁ åÁ ∫“ÓÂ, ÃÁáÏ å ßÓQÁ \\ÁÆ@",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": "ozTm [ N t uN uom2020-21"
+  },
+  {
+   "p": 63,
+   "title": "N˛uƒ úu∫YÆ",
+   "kind": "heading",
+   "size": 25.0,
+   "snippet": "ozTm [ N t uN uom2020-21"
+  },
+  {
+   "p": 63,
+   "title": "G\u0006™ \\å Nz˛ ÃÊT ™ı, Ã“\\z “y ÃÏQßÁuÃ@ \\{Ãz åwú ¬Áƒ{ Fo∫, ¬zo ÃßÁ \\åƒÁuÃ@@ N˛∫{ §Ï∫ÁF| ÃÏQ Y“{, N{˛Ãz úÁƒ{ N˛ÁzÆ@ ∫Ázú{ u§∫ƒÁ EÁN˛ N˛Áz, EÁ™ N˛“ÁÂ oı “ÁzÆ@@ N˛∫o-N˛∫o E•ÆÁÃ oz, \\‰g™uo “Ázo ÃÏ\\Áå@ ∫Ã∫y EÁƒo \\Áo oı, uÃ¬ ú∫ ú∫o uåÃÁå@",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": "ozTm [ N t uN uom2020-21"
+  },
+  {
+   "p": 66,
+   "title": "ÃÏåyoÁ <EÊo∫Á|…b~yÆ EÊou∫q Nı˛¸> ú∫ „N˛t™ ∫Qåz ƒÁ¬y ú“¬y ßÁ∫oyÆ ™u“¬Á “{@ ÃÏåyoÁ åz uN˛Ãy ßy ™u“¬Á tΩƒÁ∫Á EÊou∫q ™ı Ã§Ãz [ÆÁtÁ ¬Ê§Á Ã™Æ u§oÁåz (195 utå) ƒ EÊou∫q ™ı Y¬åz N˛Á u∫N˛Á}g| ßy §åÁÆÁ “{@ FÃNz˛ ÃÁs-ÃÁs EÊou∫q üÆÁzT∆Á¬Á ™ı LzÃz N˛F| ú∫yqm ßy uN˛L, \\Áz ßÁƒy EÊou∫q ÆÁuﬁÆÁı Nz˛ u¬L ¬ÁßtÁÆN˛ uÃtΩá “ÁıTz@ ÃÏåyoÁ åz FÃ ÃÁ“Ãy EußÆÁå ™ı ªuY utQÁ N˛∫ Æ“ ü™Áumo N˛∫ utÆÁ uN˛ ™u“¬ÁLÂ ßy úÏª Áı Ãz uN˛Ãy ßy o∫“ N˛™ å“Î, ƒz §‰gz Ãz §‰gz ¬ﬂÆ N˛Áz ÃÁN˛Á∫ N˛∫åz N˛Á ÃÁ“Ã ∫Qoy “{Ê@ EÁFL, ÃÏåyoÁ uƒu¬Æ©Ã Ãz “y úÓZoz “¯ uN˛ Gã“Áıåz Æz N˛Á∫åÁ™z N{˛Ãz N˛∫ utQÁL ü≈å- tÏuåÆÁ ™ız ¬ÁQÁzÊ úÁÆ¬b EÁ{∫ ƒ{rÁuåN˛ “¯@ uN˛ÊoÏ E™zu∫N˛Á ™ı §‰gy ™Ïu≈N˛¬ Ãz 100 EÊou∫q ÆÁﬁy “¯@ ƒ“ N˛Á{å-Ãy Yy„\\ sy u\\Ãåz EÁúN˛Áz EÊou∫q N˛y tÏuåÆÁ ™ı „N˛t™ ∫Qåz Nz˛ u¬L üzu∫o N˛y? G\u0006∫- §u‰jÆÁ ü≈å “{@ \\§ ™¯ úÁÂY ƒ | N˛y sy oÁz ™¯åz åy¬ EÁ™|Àb~ÁÊT N˛Áz YÊ¸™Á ú∫ ú“¬Á „N˛t™ ∫Qoz EÁ{∫ Y¬oz “ÏL tzQÁ sÁ@ ™¯ FÃ tw≈Æ Ãz §“Ïo üzu∫o “ÏF| EÁ{∫ ™¯åz GÃy utå Æ“ §Áo eÁå ¬y uN˛ ™Ï^z EÊou∫q ÆÁﬁy §ååÁ “{@ uN˛ÊoÏ Æ“ FoåÁ EÁÃÁå N˛Á™ å“Î sÁ@ ™zu∫¬¯g uÀso bzÀb úÁÆ¬b ÀNÓ˛¬ \\Áåz oN˛ EÊou∫q ÆÁﬁy §ååz N˛Á ™z∫Á Æ“ ÃúåÁ, ÃúåÁ “y ∫“Á@ ™{Êåz \\“Á„\\ EÁ{∫ “z¬yN˛Á}õb∫ Nz˛ úÁÆ¬b Nz˛ øú ™ı EúåÁ úz∆Á EÁ∫Êß uN˛ÆÁ@ FÃy tÁ{∫Áå ™¯ LN˛ utå \\Á}åÃå EÊou∫q Nı˛¸ ú“ÏÂYy@ Æ“Î ú∫ ™z∫y ™Ï¬ÁN˛Áo \\Á}å ÆÊT Ãz “ÏF|@ Gã“Áıåz “zu¬N˛Á}õb∫ EÁ{∫ EÊou∫q ÆÁå N˛y oÏ¬åÁ N˛y@ Æ“ oÏ¬åÁ N˛Á„¢˛y üz∫mÁn™N˛ sy@ ™{Êåz ∆Ázá N˛∫ Æ“ úoÁ ¬TÁÆÁ uN˛ EÊou∫q ÆÁﬁy §ååz Nz˛ u¬L MÆÁ N˛∫åÁ YÁu“L@ ™¯åz FÃ qzﬁ ™ı u∆qÁ üÁõo N˛y",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": ""
+  },
+  {
+   "p": 67,
+   "title": "EÁ{∫ EÊou∫q N˛y G‰gÁå Nz˛ u¬L ™Ï^z §Ï¬ÁƒÁ ßy u™¬Á@ ™¯ Eúåz EÁúN˛Áz §‰gy ÃÁ{ßÁSÆ∆Á¬y ™Áåoy “ÓÂ uN˛ ™Ï^z Æ“ ÃÏå“∫Á EƒÃ∫ u™¬Á@ ü≈å- EÁ\\ EÁú LN˛ Ã¢˛¬ EÊou∫q ÆÁﬁy “¯@ \\§ EÁú Eúåz EÁúN˛Áz tzQoy “¯ oÁz EÁúNz˛ \\yƒå ™ı ™ÃÁYÏÃzbΩÃ ∆“∫ N˛Á MÆÁ ™“nƒ “{? Æ“ÁÂ Nz˛ ¬ÁzTÁı åz uN˛Ã o∫“ EÁúN˛y Ã“ÁÆoÁ N˛y? G\u0006∫- “ÁÂ! oÁz \\{ÃÁ uN˛ ™¯åz EÁúN˛Áz §oÁÆÁ uN˛ ™z∫Á úÁ¬å-úÁz m §Á}Àbå Nz˛ Ã™yú “ÏEÁ@ ™¯ \\“ÁÂ o{∫åz \\Áoy sy ƒ“ üÁÊo “Áƒ|g| ™ı ú‰goÁ sÁ@ Æ“ üÁÊo N¯˛u§¿\\ qzﬁ ™ı “{@ FÃu¬L ™¯åz EúåÁ §“Ïo ÃÁ∫Á Ã™Æ Æ“yÊ u§oÁÆÁ@ ™z∫z uúoÁ gÁ}Mb∫ “¯@ ƒz “Áƒ|g| ™zugN˛¬ ÀNÓ˛¬ osÁ §Á}Àbå uƒ≈ƒuƒtΩÆÁ¬Æ ™ı ú‰jÁoz sz@ Æ“ qzﬁ u∆qÁ N˛Á T‰j ™ÁåÁ \\ÁoÁ “{@ Æ“ÁÂ §“Ïo ÃÁ∫z u∆qÁ Nı˛¸ “Ázåz Nz˛ N˛Á∫m ™z∫y ªuY N˛Áz EÃ¬y ú“YÁå u™¬y@ Æ“y N˛Á∫m “{ uN˛ EÁ\\ \\Áz ™{Ê EÁúNz˛ ÃÁ™åz utQÁÆy tz ∫“y “ÓÂ, GÃ™ı Æ“ÁÂ Nz˛ ¬ÁzTÁı N˛y üz∫mÁ ßy ∆Áu™¬ “{@ ü≈å- Eúåy ú‰jÁF| Nz˛ §Á∫z ™ı §oÁFL@ G\u0006∫- ™¯ ú‰jÁF| ™ı »z…e å“Î sy@ EÁ{Ão sy@ ÀåÁoN˛ N˛y ú‰jÁF| Nz˛ §Át ßÁF| N˛Áz åzƒy ™ı ßoy| “Ázoz “ÏL tzQÁ@ ™Ï^z ßy üz∫mÁ u™¬y@ ™Ï^z Eúåz ¬Ê§z-¬Ê§z §Á¬Áı N˛y §‰gy uYÊoÁ sy@ EÁ\\ ßy ™z∫z §Á¬ ƒ{Ãz “y “¯@ ™¯ Eúåz §Á¬Áı N˛Áz N˛bÁN˛∫ åzƒy ™ı ßoy| “ÁzåÁ å“Î YÁ“oy sy@ ™z∫Á åzƒy ™ı YÆå “Áz TÆÁ@ ™z∫y twu…b ÃbyN˛ “Ázåz Nz˛ N˛Á∫m ™Ï^z úÁÆ¬b N˛y åÁ{N˛∫y u™¬ TÆy@ ™¯z \\zb úÁÆ¬b §ååÁ YÁ“oy sy, uN˛ÊoÏ ™z∫y Æ“ FXZÁ úÓ∫y å“Î “ÏF|@ ™Ï^z “z¬yN˛Á}õb∫ úÁÆ¬b Ãz “y ÃÊoÁz N˛∫åÁ ú‰gÁ@ Æ“ÁÂ ú∫ ™¯åz §“Ïo NÏ˛Z ÃyQÁ@ N˛F| §Á∫ uƒ¢˛¬ ßy “ÏF|@ FÃÃz ™¯ uå∫Á∆ å“Î “ÏF| §u¡N˛ ™Ï^z EÁ{∫",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": "ozTm [ N t uN uom2020-21"
+  },
+  {
+   "p": 68,
+   "title": "üz∫mÁ u™¬y@ GÃy utå ™Ï^z ¬TÁ uN˛ “∫ \\yo Nz˛ úyZz “Á∫ N˛y üz∫mÁ “Ázoy “{@ ü≈å- EÁú “z¬yN˛Á}õb∫ úÁÆ¬b Ãz EÊou∫q ÆÁﬁy N{˛Ã{ §åÎ? G\u0006∫- \\§ ™Ï^z uN˛Ãy N˛Á∫mƒ∆ bzÀb ÀNÓ˛¬ \\ÁåÁ ú‰gÁ oÁz ƒ“ÁÂ ™z∫y ™Ï¬ÁN˛Áo \\Á}å ÆÊT Ãz “ÏF|@ Gã“Áıåz “y ™Ï^z üzu∫o uN˛ÆÁ@ LN˛ ÃÁ™ÁãÆ “z¬yN˛Áõb∫ úÁÆ¬b Ãz EÊou∫q ÆÁﬁy §ååz Nz˛ Ã„¢˛∫ ™ı GåN˛Á ÆÁzTtÁå “™z∆Á ÆÁt ∫Qåz ¬ÁÆ„N˛ “{@ ü≈å- EÊou∫q ÆÁﬁy N˛y G‰gÁå Qo∫Áı Ãz ß∫y “Ázoy “{@ Foåz Qo∫Áı ™ı ßy EÁúN˛Áz G‰gÁå ß∫åz N˛y üz∫mÁ N{˛Ãz u™¬oy “{? G\u0006∫- \\{Ãz uN˛ ™¯zåz EÁúN˛Áz ú“¬z “y §oÁÆÁ “{ uN˛ EÊou∫q ÆÁﬁy §ååÁ EÁÃÁå N˛Á™ å“Î “{@ ÀƒÁßÁuƒN˛ “{ uN˛ Æ“ qzﬁ Qo∫Áı Ãz ß∫Á ú‰gÁ “{@ uNÊ˛oÏ \\§ N˛ßy N˛ÁzF| EÊou∫q ÆÁﬁy G‰gÁå Nz˛ u¬L o{ÆÁ∫ “ÁzoÁ “{z, oÁz ÃÁ∫y tÏuåÆÁ GÃy N˛y EÁz∫ tzQoy “{@ ™z∫z uúoÁ ßÁ∫o Ãz “¯@ ™¯ ßÁ∫o ÃÊouo N˛y EÊou∫q ÆÁﬁy “ÓÂ@ “∫ ßÁ∫oyÆ Eúåy üÁs|åÁEÁzÊ ™ı ™z∫y Ã„¢˛¬oÁ N˛y N˛Á™åÁ N˛∫ ∫“Á “{@ Æ“y ƒz üÁs|åÁLÂ “¯, \\Áz √ÆuMo Nz˛ ÃÁ“Ã N˛Áz tÏTÏåÁ N˛∫ tzoy “{Ê@ ü≈å- ßÁ∫o Nz˛ ßÁƒy åÁTu∫N˛Áı Nz˛ u¬L EÁúN˛Á ÃÊtz∆ MÆÁ “{? G\u0006∫- ßÁ∫o üuoßÁƒÁåÁı N˛Á tz∆ “{@ Æ“ÁÂ Nz˛ TÁÂƒ-TÁÂƒ ™ı ßy üuoßÁ∆Á¬y §XYz “¯@ Æ“ÁÂ N˛y ¬‰guN˛ÆÁÂ ßy uƒ∆z üuoßÁ ∫Qoy “¯@ Ã§ ÃÏu∆uqo “ÁzN˛∫ EÁTz §‰jz EÁ{∫ tz∆ N˛Á åÁ™ “™z∆Á HÂYÁ ∫Qı@",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": "yYz utz Tz  Nz G zYN oFL@ 1.NZ Eouq u Nz  oFL@ 2.y L  tz LN  tu E{ N zoz @ yo uu FN Gtm @ yo uu Nz \\y z  M zm uoy {?"
+  },
+  {
+   "p": 72,
+   "title": "ÃÁu“oy: tÁtÁ\\y! tÁtÁ\\y! EÁ\\ E„Q§Á∫ Nz˛ ÃÁs Æ“ úy¬Á N˛ÁT„\\ MÆÁı EÁÆÁ “{? tÁtÁ\\y: Æ“ oÁz GúßÁzMoÁEÁzÊ Nz˛ u¬L ÃÊtz∆ “{@ EÁ\\ 15™ÁY|",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": ""
+  },
+  {
+   "p": 72,
+   "title": "“{, GúßÁzMoÁ utƒÃ “{@ u\\¬Á ü∆ÁÃå åz Æz ú∫Yz ZúƒÁN˛∫ §ÁÂbz “¯@ FåÃz GúßÁzMoÁEÁzÊ N˛Áz ÃYzo uN˛ÆÁ TÆÁ “{ uN˛ ƒz ÃÁ™Áå Q∫ytoz Ã™Æ ÃÁƒáÁåy ∫Qı@ ÃÁu“oy: tÁtÁ\\y, Æz GúßÁzMoÁ N˛Á{å “¯? tÁtÁ\\y: E∫z ƒÁ“! oÏ™åz §“Ïo EXZÁ ü≈å uN˛ÆÁ “{@ §{eÁz, ™¯ Ã™^ÁoÁ “ÓÂ@ uN˛Ãy ƒÀoÏ ÆÁ ÃzƒÁEÁzÊ N˛Á GúßÁzT N˛∫åz ƒÁ¬Á GúßÁzMoÁ N˛“¬ÁoÁ “{, \\{Ãz- uƒtΩÆÏo uƒßÁT Ãz u§\\¬y, \\¬ uƒßÁT Ãz \\¬ ƒ tÓ∫ÃÊYÁ∫ Ãz bz¬y¢˛Ázå N˛y ÃÏuƒáÁLÂ üÁõo N˛∫oz “¯@ Få ÃÏuƒáÁEÁzÊ Nz˛ u¬L “™ u§¬ N˛y ∫Áu∆ \\™Á N˛∫Áoz “¯@ FÃu¬L “™ Få uƒßÁTÁı Nz˛ GúßÁzMoÁ N˛“¬Áoz “¯@ §Á„\\Á∫ Ãz ÃÁ™Áå ¬Áoz “¯, GÃN˛Á GúßÁzT N˛∫oz “¯ oÁz “™ GÃ ÃÁ™Áå Nz˛ GúßÁzMoÁ “ÏL@ ÃÁu“oy : EXZÁ-EXZÁ, E§ Ã™^z@ oÁz u¢˛∫ u\\¬Á ü∆ÁÃå “™ı ÃÁƒáÁå MÆÁı N˛∫ ∫“Á “{? tÁtÁ\\y: MÆÁıuN˛ ÃÁ™Áå §zYåz ƒÁ¬z N˛F| §Á∫ Q∫Á§ ÃÁ™Áå tz tzoz “¯@ TÁ{o™: oßy ™ÁÂ N˛“oy “Ê{, ÃÁ™Áå tzQN˛∫ ¬ÁÆÁ N˛∫Áz, \\Áz ™ÊTƒÁLÂ, ƒ“y ¬ÁÆÁ N˛∫Áz@ N˛F| §Á∫ å„N˛¬y ÃÁ™Áå ßy EÁ \\ÁoÁ “{@ tÁtÁ\\y: “ÁÂ §zbÁ, NÏ˛Z ¬ÁzT EuáN˛ áå N˛™Áåz Nz˛ ¬Á¬Y ™ı ÃÁ™Áå ™ı u™¬Áƒb N˛∫oz “¯@ å„N˛¬y ÃÁ™Áå §åÁN˛∫ §zYoz “¯@ NÏ˛Z tÏN˛ÁåtÁ∫ ƒÀoÏ ú∫ Zúy „N˛y™o Ãz „[ÆÁtÁ ™Ó¡Æ ¬z ¬zoz “¯@ N˛™ oÁz¬oz “¯@ Æz EXZy §Áoı å“Î “¯@ FÃÃz GúßÁzMoÁEÁzÊ N˛Áz “Áuå “Ázoy “{@ TÁ{o™: LzÃÁ N˛∫åz ƒÁ¬Áı Nz˛ ÃÁs MÆÁ N˛∫åÁ YÁu“L? tÁtÁ\\y : u„\\¬Á ü∆ÁÃå åz \\Áz Æ“ ú∫Yz §ÁÂbz “¯, Gå™ı u¬QÁ “{ uN˛ Æut uN˛Ãy √ÆÁúÁ∫y åz N˛™ oÁz¬Á “{, ÃÁ™Áå N˛y „N˛y™o EuáN˛ ¬z ¬y “{ ÆÁ å„N˛¬y ÃÁ™Áå utÆÁ “{ oÁz “™ı <GúßÁzMoÁ ™ÊY> ™ı u∆N˛ÁÆo N˛∫åy YÁu“L@ ÃÁu“oy: tÁtÁ\\y, u∆N˛ÁÆo N˛∫åz Ãz MÆÁ “ÁzoÁ “{?",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": ""
+  },
+  {
+   "p": 73,
+   "title": "tÁtÁ\\y : “ÁzoÁ MÆÁı å“Î “{? Ã∫N˛Á∫ uƒN¿˛zoÁ Ãz GúßÁzMoÁ N˛Áz “ÏF| “Áuå úÓ∫y N˛∫ƒÁoy “{@ FÃ™ı ÃÁ™Áå §t¬Á ßy \\Á ÃN˛oÁ “{ osÁ ∫Áu∆™Æ £ÆÁ„\\ ¬Á{bÁÆy \\Á ÃN˛oy “{@ TÁ{o™: u∆N˛ÁÆo t\\| N˛∫Áåz Nz˛ u¬L MÆÁ N˛∫åÁ “ÁzoÁ “{? tÁtÁ\\y : N˛∫åÁ MÆÁ “{? ú“¬z ÃÊ§Êuáo uƒßÁT, \\{Ãz- T¿Á™ úÊYÁÆo, åT∫úÁu¬N˛Á, ™Áú-oÁz¬ uƒßÁT, ÀƒÁÀ·Æ uƒßÁT, sÁåÁ ÆÁ úÏu¬Ã YÁ{N˛y ™ı u∆N˛ÁÆo N˛∫åy YÁu“L@ GÃNz˛ §Át GúßÁzMoÁ ÀƒÆÊ ÆÁ N˛ÁzF| EãÆ √ÆuMo GúuÀso “ÁzN˛∫ u∆N˛ÁÆo u¬QƒÁÆı ÆÁ gÁN˛ Ãz u∆N˛ÁÆo-úﬁ ßz\\ tı@ “ÁÂ, LN˛ §Áo N˛Á ÜÆÁå ∫Qı, GÃ u∆N˛ÁÆo Nz ÃÁs GÃ ƒÀoÏ N˛Á u§¬ EsƒÁ ü™Ám ¬TÁåÁ „\\ø∫y",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": "ozTm [ N t uN uom2020-21"
+  },
+  {
+   "p": 73,
+   "title": "ÃÁu“oy : MÆÁı tÁtÁ\\y, u§åÁ ü™Ám Nz˛ u∆N˛ÁÆo t\\| å“Î “ÁzTy? tÁtÁ\\y: “ÁÂ §zby, oÏ™åz Ã“y N˛“Á@ \\ÁTøN˛ GúßÁzMoÁ ƒ“ “{ \\Áz ÃÁ™Áå Q∫ytoz ÆÁ ÃzƒÁ üÁõo N˛∫oz Ã™Æ ∫Ãyt ÆÁ u§¬ ¬Êz@ ƒÀoÏEÁzÊ Nz˛ ú{Nz˛b ú∫ u¬Qz uƒƒ∫m ÜÆÁå Ãz ú‰jı@ “™ı Æ“ ßy ÜÆÁå ∫QåÁ YÁu“L uN˛ EÁF|. LÃ. EÁF|. (ISI)ÆÁ LT",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": "ozTm [ N t uN uom2020-21"
+  },
+  {
+   "p": 73,
+   "title": "™ÁN|˛ EÊuN˛o ƒÀoÏEÁzÊ N˛Á YÏåÁƒ N˛∫ı@ Æz ™ÁN|˛ Ã∫N˛Á∫ tΩƒÁ∫Á üÁ™Áumo “Ázoz “¯@ Æz uY“Ωå Ã∫N˛Á∫ tΩƒÁ∫Á \\ÁÂYy ú∫Qy ƒÀoÏEÁzÊ ú∫ “y ¬TÁoz “¯@ ÃÁu“oy : EÁúåz §“Ïo EXZy \\ÁåN˛Á∫y ty tÁtÁ\\y@ tÁtÁ\\y: oÏ™ Æ“ ßy \\Áå ¬Áz uN˛ ÃÏ∫qÁ, ÃÓYåÁ, ƒÀoÏ N˛Á YÏåÁƒ, ÃÏuƒáÁ å u™¬åz ú∫ ÃÏåƒÁF|, quo-úÓuo| osÁ EuáN˛Á∫Áı Nz˛ u¬L \\ÁTøN˛ u∆uqo “ÁzåÁ “∫ GúßÁzMoÁ N˛Á N˛\u0007|√Æ LƒÊ EuáN˛Á∫ “{@ TÁ{o™: “ÁÂ tÁtÁ\\y, FÃ úy¬z N˛ÁT„\\ ú∫ ßy oÁz GúßÁzMoÁ Nz˛ EuáN˛Á∫ Zúz “¯@ tÁtÁ\\y : tzQÁz, ú‰jÁz, MÆÁ u¬QÁ “{? EXZy ƒÀoÏ GuYo tÁ™, GúßÁzMoÁ ÃÊ∫qm N˛Á ú{„TÁ™@",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": "ozTm [ N t uN uom2020-21"
+  },
+  {
+   "p": 82,
+   "title": "√ÆuMoTo ∆Á∫yu∫N˛ ÃÏ∫qÁ uåÆ™",
+   "kind": "heading",
+   "size": 30.0,
+   "snippet": "u\\y ET (Fzb b|) Nz t Nz z  Ez  Nz  jNoz@ uN  y o   t Nz z Ez u\\y ET Nz  Zo/Zoy   gz zT z u\\y ET Nz z  o No/Noy @ F ET z uo"
+  }
+ ]
+}

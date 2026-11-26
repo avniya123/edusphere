@@ -1,0 +1,259 @@
+# EduSphere fully offline local-AI stack (one NVIDIA GPU, e.g. RTX 3060 12 GB).
+#
+#   cp .env.example .env                                  # then REPLACE the placeholder secrets (see below)
+#   mkdir -p data/rag-index data/rag-source                # before the first run (Linux: owned by UID 1000)
+#   docker compose run --rm model-pull                     # one-time: pull TUTOR_MODEL into Ollama
+#   docker compose run --rm embedder-pull                  # one-time: cache BAAI/bge-m3 (skip if you build the index)
+#   docker compose --profile index run --rm index-builder  # one-time: curriculum export + FAISS index
+#   docker compose up -d                                   # ollama + ai + web  ->  http://localhost:3000
+#
+# Only `web` publishes a port. `ai` and `ollama` are reachable only on the compose network.
+# The web container refuses to start when EDUSPHERE_SESSION_SECRET is unset, shorter than 32 chars or
+# still the placeholder from .env.example (check in frontend/Dockerfile). Demo quick-login is OFF in
+# the image unless EDUSPHERE_DOCKER_DEMO_LOGIN=true (the .env.example NEXT_PUBLIC_ value is ignored).
+# `index-builder` and `curriculum-export` run as UID 1000 and write into ./data/rag-index and
+# ./data/rag-source; create those folders first so Docker does not create them root-owned.
+# Requires Docker Compose v2.24+ (env_file `required: false`) and the NVIDIA Container Toolkit
+# (Linux) or Docker Desktop with the WSL 2 GPU backend (Windows).
+# Architecture and every variable: docs/LOCAL_AI_ARCHITECTURE.md
+
+name: edusphere
+
+x-gpu: &gpu
+  deploy:
+    resources:
+      reservations:
+        devices:
+          - driver: nvidia
+            count: all
+            capabilities: [gpu]
+
+x-ai-build: &ai-build
+  image: edusphere-ai:local
+  build:
+    context: ./backend
+    dockerfile: Dockerfile
+    args:
+      INSTALL_OCR: ${INSTALL_OCR:-0}
+
+services:
+  # ---------------------------------------------------------------- local LLM server
+  ollama:
+    image: ollama/ollama:0.40.13
+    <<: *gpu
+    restart: unless-stopped
+    environment:
+      # Default residency for models loaded without a per-request keep_alive. The Python tutor
+      # sends its own keep_alive (TUTOR_KEEP_ALIVE) on every /api/chat call.
+      OLLAMA_KEEP_ALIVE: ${OLLAMA_KEEP_ALIVE:-30m}
+      # 12 GB budget: one model, one request slot (each extra slot adds a full KV cache).
+      OLLAMA_MAX_LOADED_MODELS: ${OLLAMA_MAX_LOADED_MODELS:-1}
+      OLLAMA_NUM_PARALLEL: ${OLLAMA_NUM_PARALLEL:-1}
+      # Optional VRAM saver (left at Ollama's own defaults here): add
+      #   OLLAMA_FLASH_ATTENTION: "1"
+      #   OLLAMA_KV_CACHE_TYPE: q8_0
+      # to roughly halve the KV cache if you raise TUTOR_NUM_CTX.
+    volumes:
+      - ollama-models:/root/.ollama
+    # The image ships no curl/wget; `ollama list` queries the running server's /api/tags.
+    healthcheck:
+      test: ["CMD", "ollama", "list"]
+      interval: 15s
+      timeout: 5s
+      retries: 10
+      start_period: 20s
+
+  # ---------------------------------------------------------------- Python RAG + tutor (FastAPI)
+  ai:
+    <<: [*gpu, *ai-build]
+    restart: unless-stopped
+    depends_on:
+      ollama:
+        condition: service_healthy
+    environment:
+      EDUSPHERE_AI_HOST: 0.0.0.0
+      EDUSPHERE_AI_PORT: "8000"
+      EDUSPHERE_AI_TOKEN: ${EDUSPHERE_AI_TOKEN:-}
+      EDUSPHERE_CORS_ORIGINS: ${EDUSPHERE_CORS_ORIGINS:-http://localhost:3000,http://127.0.0.1:3000}
+      OLLAMA_URL: http://ollama:11434
+      LLM_API_STYLE: ${LLM_API_STYLE:-ollama}
+      TUTOR_MODEL: ${TUTOR_MODEL:-gemma3:12b}
+      TUTOR_MODEL_EN: ${TUTOR_MODEL_EN:-}
+      TUTOR_MODEL_HI: ${TUTOR_MODEL_HI:-}
+      TUTOR_MODEL_TE: ${TUTOR_MODEL_TE:-}
+      TUTOR_NUM_CTX: ${TUTOR_NUM_CTX:-6144}
+      TUTOR_KEEP_ALIVE: ${TUTOR_KEEP_ALIVE:-30m}
+      TUTOR_LLM_TIMEOUT_SEC: ${TUTOR_LLM_TIMEOUT_SEC:-60}
+      EDUSPHERE_RAG_INDEX_DIR: /app/data/rag-index
+      EDUSPHERE_EMBED_MODEL: ${EDUSPHERE_EMBED_MODEL:-BAAI/bge-m3}
+      EDUSPHERE_EMBED_DEVICE: ${EDUSPHERE_EMBED_DEVICE:-auto}
+      # Empty = the default tuned for bge-m3 in backend/edusphere_ai/config.py.
+      EDUSPHERE_RAG_MIN_SCORE: ${EDUSPHERE_RAG_MIN_SCORE:-}
+      EDUSPHERE_RAG_TOP_K: ${EDUSPHERE_RAG_TOP_K:-}
+      # Set to 1 once the embedder is cached (embedder-pull or index-builder) for an air-gapped box.
+      HF_HUB_OFFLINE: ${HF_HUB_OFFLINE:-0}
+    volumes:
+      - ./data/rag-index:/app/data/rag-index:ro
+      - hf-cache:/home/app/.cache/huggingface
+    # python:slim has no curl; use the interpreter that is already there.
+    healthcheck:
+      test:
+        - CMD
+        - python
+        - -c
+        - "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/health', timeout=5)"
+      interval: 20s
+      timeout: 10s
+      retries: 6
+      start_period: 60s
+
+  # ---------------------------------------------------------------- Next.js web app
+  web:
+    image: edusphere-web:local
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+      args:
+        # NEXT_PUBLIC_* values are inlined at build time. Deliberately NOT read from
+        # NEXT_PUBLIC_ENABLE_DEMO_QUICK_LOGIN, which .env.example sets to "true" for local dev.
+        NEXT_PUBLIC_ENABLE_DEMO_QUICK_LOGIN: ${EDUSPHERE_DOCKER_DEMO_LOGIN:-false}
+    restart: unless-stopped
+    # tini as PID 1, so `docker compose stop` delivers SIGTERM to `next start`.
+    init: true
+    depends_on:
+      # started, not healthy: the web app degrades to its own curriculum pipeline when `ai` is down.
+      ai:
+        condition: service_started
+    env_file:
+      - path: .env
+        required: false
+    environment:
+      # Values below override anything in .env that only makes sense on the host.
+      # Own SQLite file in the `web-data` volume: never the native dev DB in ./data (WAL locks do not
+      # work across the Docker Desktop file-sharing layer, and that DB carries dev seed accounts).
+      EDUSPHERE_DB_PATH: /app/data/edusphere.db
+      # `:?` only catches unset/empty; the image's entrypoint also rejects < 32 chars and the
+      # published .env.example / README placeholders.
+      EDUSPHERE_SESSION_SECRET: ${EDUSPHERE_SESSION_SECRET:?set EDUSPHERE_SESSION_SECRET (32+ random chars) in .env}
+      NEXT_PUBLIC_ENABLE_DEMO_QUICK_LOGIN: ${EDUSPHERE_DOCKER_DEMO_LOGIN:-false}
+      EDUSPHERE_OFFLINE_SECRET: ${EDUSPHERE_OFFLINE_SECRET:-}
+      GPU_SERVICE_URL: http://ai:8000
+      EDUSPHERE_AI_TOKEN: ${EDUSPHERE_AI_TOKEN:-}
+      LOCAL_TUTOR_TIMEOUT_MS: ${LOCAL_TUTOR_TIMEOUT_MS:-45000}
+      # Next.js' own fallback LLM path (/v1/chat/completions) uses the SAME model as the tutor,
+      # so only one model is ever resident in the 12 GB of VRAM.
+      LOCAL_LLM_URL: http://ollama:11434
+      LOCAL_LLM_MODEL: ${TUTOR_MODEL:-gemma3:12b}
+      # Picture lessons (frontend/src/lib/server/scene-author.ts) are authored by the web service through Ollama and
+      # cached in data/scene-scripts (inside the web-data volume). Same model + context size as the tutor,
+      # so Ollama never reloads the model between a doubt and a lesson.
+      OLLAMA_URL: http://ollama:11434
+      TUTOR_MODEL: ${TUTOR_MODEL:-gemma3:12b}
+      TUTOR_NUM_CTX: ${TUTOR_NUM_CTX:-6144}
+    ports:
+      - "${EDUSPHERE_WEB_PORT:-3000}:3000"
+    volumes:
+      # Named volume (initialised from the image's node-owned /app/data). Back up with
+      #   docker compose cp web:/app/data/edusphere.db ./edusphere-backup.db
+      - web-data:/app/data
+      # 567 MB of scanned SCERT pages, kept out of the image and mounted read-only.
+      - ./frontend/public/textbooks:/app/public/textbooks:ro
+    healthcheck:
+      test:
+        - CMD
+        - node
+        - -e
+        - "fetch('http://127.0.0.1:3000/api/health').then(r=>r.json()).then(j=>process.exit(j.status==='ok'?0:1)).catch(()=>process.exit(1))"
+      interval: 30s
+      timeout: 10s
+      retries: 5
+      start_period: 40s
+
+  # ================================================================ one-shot setup jobs (profiles)
+  model-pull:
+    image: ollama/ollama:0.40.13
+    profiles: ["models"]
+    depends_on:
+      ollama:
+        condition: service_healthy
+    environment:
+      OLLAMA_HOST: http://ollama:11434
+    command: ["pull", "${TUTOR_MODEL:-gemma3:12b}"]
+    restart: "no"
+
+  embedder-pull:
+    <<: *ai-build
+    profiles: ["models"]
+    environment:
+      HF_HUB_OFFLINE: "0"
+      EDUSPHERE_EMBED_MODEL: ${EDUSPHERE_EMBED_MODEL:-BAAI/bge-m3}
+    command:
+      - python
+      - -c
+      - "import os; from sentence_transformers import SentenceTransformer; SentenceTransformer(os.environ['EDUSPHERE_EMBED_MODEL'], device='cpu'); print('cached', os.environ['EDUSPHERE_EMBED_MODEL'])"
+    volumes:
+      - hf-cache:/home/app/.cache/huggingface
+    restart: "no"
+
+  curriculum-export:
+    image: edusphere-web-source:local
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+      target: source
+    profiles: ["index"]
+    # Same UID as `node` / `app`, so the host gets no root-owned files. jiti's on-disk transpile
+    # cache is off because node_modules in this stage is root-owned.
+    user: "1000:1000"
+    environment:
+      JITI_FS_CACHE: "false"
+    command: ["node", "scripts/export-curriculum.mjs", "data/rag-source/curriculum.json"]
+    volumes:
+      - ./data/rag-source:/app/data/rag-source
+    restart: "no"
+
+  index-builder:
+    <<: [*gpu, *ai-build]
+    profiles: ["index"]
+    depends_on:
+      curriculum-export:
+        condition: service_completed_successfully
+    environment:
+      HF_HUB_OFFLINE: ${HF_HUB_OFFLINE:-0}
+      EDUSPHERE_EMBED_MODEL: ${EDUSPHERE_EMBED_MODEL:-BAAI/bge-m3}
+      EDUSPHERE_EMBED_DEVICE: ${EDUSPHERE_EMBED_DEVICE:-auto}
+      EDUSPHERE_EMBED_BATCH: ${EDUSPHERE_EMBED_BATCH:-}
+      EDUSPHERE_CHUNK_CHARS: ${EDUSPHERE_CHUNK_CHARS:-}
+      EDUSPHERE_CHUNK_OVERLAP: ${EDUSPHERE_CHUNK_OVERLAP:-}
+    command:
+      - python
+      - backend/build_rag_index.py
+      - --pdf-dir
+      - /app/data/state-syllabus
+      - --curriculum
+      - /app/data/rag-source/curriculum.json
+      - --out
+      - /app/data/rag-index
+    volumes:
+      - type: bind
+        source: ./data/state-syllabus
+        target: /app/data/state-syllabus
+        read_only: true
+      - type: bind
+        source: ./data/rag-source
+        target: /app/data/rag-source
+        read_only: true
+        bind:
+          create_host_path: true
+      - type: bind
+        source: ./data/rag-index
+        target: /app/data/rag-index
+        bind:
+          create_host_path: true
+      - hf-cache:/home/app/.cache/huggingface
+    restart: "no"
+
+volumes:
+  ollama-models:
+  hf-cache:
+  web-data:

@@ -1,0 +1,1456 @@
+{
+ "pages": 114,
+ "bodySize": 17.1,
+ "scriptOk": true,
+ "headings": [
+  {
+   "p": 2,
+   "title": "About me...",
+   "kind": "heading",
+   "size": 30.0,
+   "snippet": ""
+  },
+  {
+   "p": 5,
+   "title": "Preface",
+   "kind": "heading",
+   "size": 20.0,
+   "snippet": "The State Council of Educational Research and Training has developed State Curriculum Framework - 2011 and Position Papers in tune with the National Curriculum Framework - 2005 and the Right to Education Act - 2009. Accordingly a new set of"
+  },
+  {
+   "p": 6,
+   "title": "Textbook Development Committee",
+   "kind": "heading",
+   "size": 20.0,
+   "snippet": "Smt K. Mohanambal,SGT, MPPS, Kuppam , Chittoor. Smt V. Rajitha, SGT, MPPS, Bakka Thanda, Bikanoor, Nizamabad Dt. Sri Patan. F. Khan, S.A., ZPHS, Gundlapally, Nalgonda Dt. Sri C.M.V. Chandra Kumar, SA, ZPHS, Chinna Cherukuru, Nellore Dt."
+  },
+  {
+   "p": 8,
+   "title": "OUR NATIONAL ANTHEM",
+   "kind": "heading",
+   "size": 20.0,
+   "snippet": "Jana-gana-mana-adhinayaka, jaya he Punjab-Sindh-Gujarat-Maratha Vindhya-Himachala-Yamuna-Ganga Uchchala-Jaladhi-taranga. Jana-gana-mangala-dayaka jaya he Jaya he, jaya he, jaya he, Pydimarri Venkata Subba Rao India is my country. All Indian"
+  },
+  {
+   "p": 8,
+   "title": "PLEDGE",
+   "kind": "heading",
+   "size": 20.0,
+   "snippet": "Pydimarri Venkata Subba Rao India is my country. All Indians are my brothers and sisters. I love my country, and I am proud of its rich and varied heritage. I shall always strive to be worthy of it. I shall give my parents, teachers and all"
+  },
+  {
+   "p": 9,
+   "title": "AT THE ZOO",
+   "kind": "heading",
+   "size": 22.8,
+   "snippet": "Why are the children looking happy? What animals do you see in the picture?"
+  },
+  {
+   "p": 9,
+   "title": "I.Look at the picture and answer the questions given below.",
+   "kind": "heading",
+   "size": 19.0,
+   "snippet": "Why are the children looking happy? What animals do you see in the picture?"
+  },
+  {
+   "p": 10,
+   "title": "II.A. Look at the picture and answer the questions given below.",
+   "kind": "heading",
+   "size": 19.0,
+   "snippet": "Where are the children going? What is the boy saying? Will he What is he taking with him? (Note : Listening text is in Appendix-1) 1. Why did Abhi get up early? 3. Why did Abhi not take Sweety with him?"
+  },
+  {
+   "p": 10,
+   "title": "B.Your teacher will tell you about the boy. Listen carefully and answer the following questions.",
+   "kind": "heading",
+   "size": 20.0,
+   "snippet": "(Note : Listening text is in Appendix-1) 1. Why did Abhi get up early? 3. Why did Abhi not take Sweety with him?"
+  },
+  {
+   "p": 11,
+   "title": "III. Read the following.",
+   "kind": "heading",
+   "size": 19.0,
+   "snippet": "Stop! Stop! Saleem uncle, please stop! shouted Abhi. Stop! Stop! Abhi is coming, shouted the children. Saleem, the van driver, stopped the van. Lo! The van was going to the zoo."
+  },
+  {
+   "p": 11,
+   "title": "Abhi goes to Zoo",
+   "kind": "heading",
+   "size": 20.9,
+   "snippet": "Stop! Stop! Saleem uncle, please stop! shouted Abhi. Stop! Stop! Abhi is coming, shouted the children. Saleem, the van driver, stopped the van. Lo! The van was going to the zoo."
+  },
+  {
+   "p": 12,
+   "title": "Look at the picture and read the words.",
+   "kind": "heading",
+   "size": 20.9,
+   "snippet": "Abhi and his classmates are now at the zoo."
+  },
+  {
+   "p": 14,
+   "title": "IV.Do the following.",
+   "kind": "heading",
+   "size": 19.0,
+   "snippet": "A. Identify and circle the following in the picture of the 'ZOO'. B. Look at the picture of the 'ZOO' and write the names of animals, birds and things in the table given below. Some are done for you."
+  },
+  {
+   "p": 15,
+   "title": "Dancing time",
+   "kind": "heading",
+   "size": 20.9,
+   "snippet": ""
+  },
+  {
+   "p": 20,
+   "title": "Sing , dance and add lines.",
+   "kind": "heading",
+   "size": 19.0,
+   "snippet": "Just like this, just like this. Just like this, just like this. The elephants are stamping Just like this, just like this. Add more lines to the song. The frogs are _______________ (hopping) _________________, _________________"
+  },
+  {
+   "p": 20,
+   "title": "Just like this...",
+   "kind": "heading",
+   "size": 19.0,
+   "snippet": "Just like this, just like this. Just like this, just like this. The elephants are stamping Just like this, just like this. Add more lines to the song. The frogs are _______________ (hopping) _________________, _________________"
+  },
+  {
+   "p": 21,
+   "title": "Story time.",
+   "kind": "heading",
+   "size": 19.0,
+   "snippet": "Look at the picture story. Tell the story to your friends in the group and present it before the class."
+  },
+  {
+   "p": 21,
+   "title": "A mouse and a snake",
+   "kind": "heading",
+   "size": 19.0,
+   "snippet": "Look at the picture story. Tell the story to your friends in the group and present it before the class."
+  },
+  {
+   "p": 22,
+   "title": "WHERE ARE YOU, SWEETY?",
+   "kind": "heading",
+   "size": 22.8,
+   "snippet": "What do you see in the picture? Why is the kitten running? Why are the boy and the girl running after"
+  },
+  {
+   "p": 22,
+   "title": "I. Look at the picture and answer the questions given below.",
+   "kind": "heading",
+   "size": 19.0,
+   "snippet": "What do you see in the picture? Why is the kitten running? Why are the boy and the girl running after"
+  },
+  {
+   "p": 23,
+   "title": "II.A. Look at the picture and answer the questions given below.",
+   "kind": "heading",
+   "size": 19.0,
+   "snippet": "What is Abhi asking his grandfather? What is his grandfather saying? What is Meena asking her mother? What is her mother saying? (Note : Listening text is in Appendix-1) What will Abhi and Meena do now?"
+  },
+  {
+   "p": 23,
+   "title": "B. Your teacher will tell you about ‘Sweety’. Listen carefully and answer the following questions.",
+   "kind": "heading",
+   "size": 19.0,
+   "snippet": "(Note : Listening text is in Appendix-1) What will Abhi and Meena do now?"
+  },
+  {
+   "p": 24,
+   "title": "III. Read the following.",
+   "kind": "heading",
+   "size": 19.0,
+   "snippet": "Abhi and Meena are looking for the kitten, Sweety. Meena is looking on the cupboard. Abhi is looking under the cot."
+  },
+  {
+   "p": 24,
+   "title": "Where are you, Sweety?",
+   "kind": "heading",
+   "size": 19.0,
+   "snippet": "Abhi and Meena are looking for the kitten, Sweety. Meena is looking on the cupboard. Abhi is looking under the cot."
+  },
+  {
+   "p": 26,
+   "title": "IV. Do the following.",
+   "kind": "heading",
+   "size": 19.0,
+   "snippet": "A.Tick (9) the correct answer in 1.What is the name of the boy in the story? in the chair ( )under the table ( ) B.Tick (9) the boxes where Abhi and Meena looked for C.Answer the following questions. 1.What is the name of Abhis pet?"
+  },
+  {
+   "p": 32,
+   "title": "V. Sing, dance and add lines.",
+   "kind": "heading",
+   "size": 19.0,
+   "snippet": "Jumping here, jumping there"
+  },
+  {
+   "p": 33,
+   "title": "A VISIT TO UNCLE’S HOUSE",
+   "kind": "heading",
+   "size": 22.8,
+   "snippet": "What do you see in the picture? Where are the boy and his father going? How can we keep ourselves safe in crowded places?"
+  },
+  {
+   "p": 33,
+   "title": "I.Look at the picture and answer the questions given below.",
+   "kind": "heading",
+   "size": 19.0,
+   "snippet": "What do you see in the picture? Where are the boy and his father going? How can we keep ourselves safe in crowded places?"
+  },
+  {
+   "p": 34,
+   "title": "II.A.Look at the picture and answer the question given below.",
+   "kind": "heading",
+   "size": 19.0,
+   "snippet": "Why will Siddu not come to school? following questions. (Note : Listening text is in Appendix-1) 1. Why is Siddu going to Hyderabad? 2. Should Siddu tell his teacher that he is not coming to school? Why?"
+  },
+  {
+   "p": 34,
+   "title": "Your teacher will tell you about the boy and his visit to his uncle’s house. Listen carefully and answer the",
+   "kind": "heading",
+   "size": 18.0,
+   "snippet": "following questions. (Note : Listening text is in Appendix-1) 1. Why is Siddu going to Hyderabad? 2. Should Siddu tell his teacher that he is not coming to school? Why?"
+  },
+  {
+   "p": 35,
+   "title": "III. Read the following.",
+   "kind": "heading",
+   "size": 19.0,
+   "snippet": "He is going to his uncle's house They are going to the bus stand in Why do you think Siddu is excited?"
+  },
+  {
+   "p": 35,
+   "title": "A visit to uncle’s house",
+   "kind": "heading",
+   "size": 19.0,
+   "snippet": "He is going to his uncle's house They are going to the bus stand in Why do you think Siddu is excited?"
+  },
+  {
+   "p": 36,
+   "title": "...sh!",
+   "kind": "heading",
+   "size": 28.5,
+   "snippet": "Suddenly, the tyre bursts. What sound did the tyre produce? What will Siddu and his father do now? People come out of the bus. How shall we go to Hyderabad, Nanna? Siddus father:Wait and see. They see a jeep coming. It stops in front of the"
+  },
+  {
+   "p": 38,
+   "title": "IV. Do the following.",
+   "kind": "heading",
+   "size": 19.0,
+   "snippet": "A. Answer the following questions. 1. How did Siddu and his father reach the bus stop? 2. Why did the bus stop suddenly? 3. Was Siddu happy at his uncles house? Why? 4. What feelings did Siddu have during his journery? 5. Name some feelings"
+  },
+  {
+   "p": 42,
+   "title": "Sing , dance and add lines.",
+   "kind": "heading",
+   "size": 19.0,
+   "snippet": "The wheels on the bus go round and round, Round and round, the wheels on the bus. The wheels on the bus go round and round, Round and round all day long. The engine on the train goes chuk, chuk, chuk, Chuk, chuk, chuk, the engine on the tra"
+  },
+  {
+   "p": 42,
+   "title": "All day long...",
+   "kind": "heading",
+   "size": 19.0,
+   "snippet": "The wheels on the bus go round and round, Round and round, the wheels on the bus. The wheels on the bus go round and round, Round and round all day long. The engine on the train goes chuk, chuk, chuk, Chuk, chuk, chuk, the engine on the tra"
+  },
+  {
+   "p": 44,
+   "title": "VI. Story time.",
+   "kind": "heading",
+   "size": 19.0,
+   "snippet": ""
+  },
+  {
+   "p": 44,
+   "title": "Talk about the pictures",
+   "kind": "heading",
+   "size": 19.0,
+   "snippet": ""
+  },
+  {
+   "p": 45,
+   "title": "SNOOPY COMES TO SCHOOL",
+   "kind": "heading",
+   "size": 22.8,
+   "snippet": "1.Where is the boy going? 2.Why is the puppy following him?"
+  },
+  {
+   "p": 45,
+   "title": "I.Look at the picture and answer the questions given below.",
+   "kind": "heading",
+   "size": 19.0,
+   "snippet": "1.Where is the boy going? 2.Why is the puppy following him?"
+  },
+  {
+   "p": 46,
+   "title": "II.A.Look at the picture and answer the questions given below.",
+   "kind": "heading",
+   "size": 19.0,
+   "snippet": "1. Whereis the boy going? 2. What is he saying to his mother? 3. Why is the puppy barking? (Note : Listening text is in Appendix-1) 1. Why did Siddus mother tie Snoopy? 2. Was Snoopy happy? Why did he bark? 3. Where was Snoopy going?"
+  },
+  {
+   "p": 46,
+   "title": "B. Your teacher will tell you about Snoopy and Siddu. Listen carefully and answer the following.",
+   "kind": "heading",
+   "size": 19.0,
+   "snippet": "(Note : Listening text is in Appendix-1) 1. Why did Siddus mother tie Snoopy? 2. Was Snoopy happy? Why did he bark? 3. Where was Snoopy going?"
+  },
+  {
+   "p": 47,
+   "title": "III. Read the following.",
+   "kind": "heading",
+   "size": 19.0,
+   "snippet": "Snoopy comes to school. He wants to see Siddu. headmasters room. Siddu is Snoopy goes to class-V. Siddu Snoopy goes to class-IV. Siddu is"
+  },
+  {
+   "p": 47,
+   "title": "Snoopy comes to school",
+   "kind": "heading",
+   "size": 19.0,
+   "snippet": "Snoopy comes to school. He wants to see Siddu. headmasters room. Siddu is Snoopy goes to class-V. Siddu Snoopy goes to class-IV. Siddu is"
+  },
+  {
+   "p": 49,
+   "title": "IV. Do the following.",
+   "kind": "heading",
+   "size": 19.0,
+   "snippet": "Answer the following questions. Which room does Snoopy go first? Was Siddu happy to see Snoopy at What will you do if your pet Imagine what happened later in the Choose the correct answer from the box. One has been Why do the children in si"
+  },
+  {
+   "p": 56,
+   "title": "V. Sing , dance and add lines.",
+   "kind": "heading",
+   "size": 19.0,
+   "snippet": "Come little children, come to me; I will make you jump with joy. This is the place to talk and clap; This is the place to sing and dance. Come, little children, ________________ ; _________________________________ . ________________ ;(paint"
+  },
+  {
+   "p": 56,
+   "title": "Come, little children...",
+   "kind": "heading",
+   "size": 19.0,
+   "snippet": "Come little children, come to me; I will make you jump with joy. This is the place to talk and clap; This is the place to sing and dance. Come, little children, ________________ ; _________________________________ . ________________ ;(paint"
+  },
+  {
+   "p": 57,
+   "title": "VI. Story time.",
+   "kind": "heading",
+   "size": 19.0,
+   "snippet": "Rahim got ready to go to school. His sister Razia was not ready. Didi, why arent you ready yet? Its already 8-30 a.m. Razia laughed. Rahim said Why are you laughing, Didi? Mother, father, grandmother \"Why are you all laughing\"?"
+  },
+  {
+   "p": 57,
+   "title": "A mistake",
+   "kind": "heading",
+   "size": 19.0,
+   "snippet": "Rahim got ready to go to school. His sister Razia was not ready. Didi, why arent you ready yet? Its already 8-30 a.m. Razia laughed. Rahim said Why are you laughing, Didi? Mother, father, grandmother \"Why are you all laughing\"?"
+  },
+  {
+   "p": 58,
+   "title": "RAIN... RAIN...",
+   "kind": "heading",
+   "size": 23.8,
+   "snippet": "What do you see in the picture?"
+  },
+  {
+   "p": 58,
+   "title": "Look at the picture and answer the question given below.",
+   "kind": "heading",
+   "size": 19.0,
+   "snippet": "What do you see in the picture?"
+  },
+  {
+   "p": 59,
+   "title": "II.A. Look at the picture and answer the questions given below.",
+   "kind": "heading",
+   "size": 19.0,
+   "snippet": "1. What do you see in the picture? 2.What will the boy do now? (Note : Listening text is in Appendix-1) 1. Why did Abhi jump from the bed ? 2. What did Abhis mother say? 3. What do you like to do when it rains?"
+  },
+  {
+   "p": 59,
+   "title": "B.Your teacher will tell you what happened on a rainy day. Listen carefully and answer the following.",
+   "kind": "heading",
+   "size": 19.0,
+   "snippet": "(Note : Listening text is in Appendix-1) 1. Why did Abhi jump from the bed ? 2. What did Abhis mother say? 3. What do you like to do when it rains?"
+  },
+  {
+   "p": 60,
+   "title": "III. Read the following.",
+   "kind": "heading",
+   "size": 19.0,
+   "snippet": "It is raining on the houses, roads and hills. There is rain on the flowers, fruits and leaves. It is raining on the green grass. 2. Its raining and you want to go out. How will you go? There are water droplets on the green grass and"
+  },
+  {
+   "p": 60,
+   "title": "Rain... Rain...",
+   "kind": "heading",
+   "size": 19.0,
+   "snippet": "It is raining on the houses, roads and hills. There is rain on the flowers, fruits and leaves. It is raining on the green grass. 2. Its raining and you want to go out. How will you go? There are water droplets on the green grass and"
+  },
+  {
+   "p": 63,
+   "title": "IV. Do the following.",
+   "kind": "heading",
+   "size": 19.0,
+   "snippet": "A.Fill in the blanks. Choose the right word from the The road is full of _________ (water/vehicles). There are water droplets on _________ (grass/fruits). Meena is in the _________ (verandah/kitchen). Children are _________ (happy/sad)."
+  },
+  {
+   "p": 66,
+   "title": "Words",
+   "kind": "heading",
+   "size": 22.8,
+   "snippet": ""
+  },
+  {
+   "p": 68,
+   "title": "V. Sing , dance and add lines",
+   "kind": "heading",
+   "size": 19.0,
+   "snippet": "Rain on ________________________________"
+  },
+  {
+   "p": 68,
+   "title": "Rain on the green grass...",
+   "kind": "heading",
+   "size": 19.0,
+   "snippet": "Rain on ________________________________"
+  },
+  {
+   "p": 69,
+   "title": "HERE IS YOUR COIN!",
+   "kind": "heading",
+   "size": 23.8,
+   "snippet": "1. Where are the children playing? 2. What are they playing? 3. Who will catch the ball?"
+  },
+  {
+   "p": 69,
+   "title": "Look at the picture and answer the questions given below.",
+   "kind": "heading",
+   "size": 19.0,
+   "snippet": "1. Where are the children playing? 2. What are they playing? 3. Who will catch the ball?"
+  },
+  {
+   "p": 70,
+   "title": "II.A. Look at the picture and answer the questions given below.",
+   "kind": "heading",
+   "size": 19.0,
+   "snippet": "1. What are the children doing? 2. What games are they playing? (Note : Listening text is in Appendix-1) 1. What games do you play with your friends? 2. Do you like to play inside the house or"
+  },
+  {
+   "p": 70,
+   "title": "B. Your teacher will sing a song, “Here we play…” Listen to it and answer the questions.",
+   "kind": "heading",
+   "size": 19.0,
+   "snippet": "1. What games do you play with your friends? 2. Do you like to play inside the house or"
+  },
+  {
+   "p": 71,
+   "title": "III. Read the following.",
+   "kind": "heading",
+   "size": 20.9,
+   "snippet": "Abhi, Meena and Siddu are playing cricket with their friends. Abhi and Rahim are batting. Meena, David and Teja are fielding. Manu, Mary, Sweety and Snoopy are watching them. Siddu bowled to Abhi. Tup!!!! Who do you think will try to catch/"
+  },
+  {
+   "p": 71,
+   "title": "Here is your coin!",
+   "kind": "heading",
+   "size": 19.0,
+   "snippet": "Abhi, Meena and Siddu are playing cricket with their friends. Abhi and Rahim are batting. Meena, David and Teja are fielding. Manu, Mary, Sweety and Snoopy are watching them. Siddu bowled to Abhi. Tup!!!! Who do you think will try to catch/"
+  },
+  {
+   "p": 74,
+   "title": "IV. Do the following.",
+   "kind": "heading",
+   "size": 19.0,
+   "snippet": "A.1. Choose the correct answer. Who shouted at Teja to throw the ball quickly? A.2. Answer the following questions. Ans. ______________________. Why did Manu thank his friends? Ans. ______________________. Do you play cricket? Are you a bat"
+  },
+  {
+   "p": 79,
+   "title": "Project work.",
+   "kind": "activity",
+   "size": 17.1,
+   "snippet": "Abhis favourite cricketer is Sachin. He collected Sachins picture and wrote about him. Collect and paste the picture of your favourite player here and ________________________________ _________________________________ ______________________"
+  },
+  {
+   "p": 80,
+   "title": "Sing , dance and add lines.",
+   "kind": "heading",
+   "size": 19.0,
+   "snippet": "Here we play with all the friends, With all the boys, with all the girls. Here we play with all the friends, Every day evening, every day evening. Here we jump with all the friends, With all the boys, with all the girls. Here we jump with a"
+  },
+  {
+   "p": 80,
+   "title": "Here we play…",
+   "kind": "heading",
+   "size": 19.0,
+   "snippet": "Here we play with all the friends, With all the boys, with all the girls. Here we play with all the friends, Every day evening, every day evening. Here we jump with all the friends, With all the boys, with all the girls. Here we jump with a"
+  },
+  {
+   "p": 81,
+   "title": "WHAT’S MY NAME?",
+   "kind": "heading",
+   "size": 22.8,
+   "snippet": "1. What do you see in the picture? 2. Do you have gardens in your place? 3. Name any five flowers you know."
+  },
+  {
+   "p": 81,
+   "title": "Look at the picture and answer the questions given below.",
+   "kind": "heading",
+   "size": 19.0,
+   "snippet": "1. What do you see in the picture? 2. Do you have gardens in your place? 3. Name any five flowers you know."
+  },
+  {
+   "p": 82,
+   "title": "Look at the following picture and answer the questions given below.",
+   "kind": "heading",
+   "size": 19.0,
+   "snippet": "1.Have you ever seen a sunflower? 2.What are the sunflower and the fly talking about? (Note : Listening text is in Appendix-1) 1. What will the fly do to know its name? 2. Why does the fly want to know its name?"
+  },
+  {
+   "p": 82,
+   "title": "Your teacher will tell you about the fly. Listen carefully and answer the following questions.",
+   "kind": "heading",
+   "size": 19.0,
+   "snippet": "(Note : Listening text is in Appendix-1) 1. What will the fly do to know its name? 2. Why does the fly want to know its name?"
+  },
+  {
+   "p": 83,
+   "title": "III.Read the following.",
+   "kind": "heading",
+   "size": 19.0,
+   "snippet": "help you, said the woman. Potter potter, please tell the barber, said the potter."
+  },
+  {
+   "p": 83,
+   "title": "What’s my name?",
+   "kind": "heading",
+   "size": 19.0,
+   "snippet": "help you, said the woman. Potter potter, please tell the barber, said the potter."
+  },
+  {
+   "p": 86,
+   "title": "Do the following.",
+   "kind": "heading",
+   "size": 19.0,
+   "snippet": "A.1. Choose the correct answer. 1. Whom did the fly meet first? 2. What was the barber doing? 1) trimming2) making shoes 3. Whom did the fly call uncle? 2. Answer the following questions. 1. How did the fly know her name? 3. You are lost in"
+  },
+  {
+   "p": 90,
+   "title": "V. Sing and dance.",
+   "kind": "heading",
+   "size": 19.0,
+   "snippet": "There is a cobbler down the street, Mending shoes for little feet. With a bang, and a bang and a bang, bang, bang. And a bang and a bang and a bang, bang, bang Mending shoes the whole day long. Mending shoes to make them strong."
+  },
+  {
+   "p": 90,
+   "title": "Bang and a bang!",
+   "kind": "heading",
+   "size": 19.0,
+   "snippet": "There is a cobbler down the street, Mending shoes for little feet. With a bang, and a bang and a bang, bang, bang. And a bang and a bang and a bang, bang, bang Mending shoes the whole day long. Mending shoes to make them strong."
+  },
+  {
+   "p": 91,
+   "title": "VI. Story time.",
+   "kind": "heading",
+   "size": 19.0,
+   "snippet": "Three little kittens were The kittens also jumped in. All the kittens turned white. The frog went into a drain"
+  },
+  {
+   "p": 91,
+   "title": "VI.Story time",
+   "kind": "heading",
+   "size": 20.9,
+   "snippet": "Three little kittens were The kittens also jumped in. All the kittens turned white. The frog went into a drain"
+  },
+  {
+   "p": 92,
+   "title": "Do you know what the babies of these animals are called?",
+   "kind": "activity",
+   "size": 17.1,
+   "snippet": ""
+  },
+  {
+   "p": 93,
+   "title": "UNIT - 8",
+   "kind": "heading",
+   "size": 18.0,
+   "snippet": "1.How many boys and girls are there in the picture? 2.What are the children carrying? 3.What do you think, they will do with the carrot?"
+  },
+  {
+   "p": 93,
+   "title": "TOGETHER WE PULL",
+   "kind": "heading",
+   "size": 24.0,
+   "snippet": "1.How many boys and girls are there in the picture? 2.What are the children carrying? 3.What do you think, they will do with the carrot?"
+  },
+  {
+   "p": 93,
+   "title": "Look at the picture and answer the questions given below.",
+   "kind": "heading",
+   "size": 20.0,
+   "snippet": "1.How many boys and girls are there in the picture? 2.What are the children carrying? 3.What do you think, they will do with the carrot?"
+  },
+  {
+   "p": 94,
+   "title": "B.Your teacher will tell you about the boy. Listen carefully and answer the following questions.",
+   "kind": "heading",
+   "size": 20.0,
+   "snippet": "(Note : Listening text is in Appendix-1) 1.Have you ever tasted halwa? What is it made of? 2.If you want to cook carrot halwa, whatitems do"
+  },
+  {
+   "p": 95,
+   "title": "III.Read the following.",
+   "kind": "heading",
+   "size": 20.0,
+   "snippet": ""
+  },
+  {
+   "p": 95,
+   "title": "Together we pull",
+   "kind": "heading",
+   "size": 20.0,
+   "snippet": ""
+  },
+  {
+   "p": 98,
+   "title": "Do the following.",
+   "kind": "heading",
+   "size": 20.0,
+   "snippet": ""
+  },
+  {
+   "p": 98,
+   "title": "Answer the following questions.",
+   "kind": "heading",
+   "size": 18.0,
+   "snippet": ""
+  },
+  {
+   "p": 99,
+   "title": "Write true or false.",
+   "kind": "heading",
+   "size": 18.0,
+   "snippet": ""
+  },
+  {
+   "p": 99,
+   "title": "2. Work in groups.",
+   "kind": "heading",
+   "size": 18.0,
+   "snippet": ""
+  },
+  {
+   "p": 100,
+   "title": "B. Abhi is in the vegetable market. He buys the following.",
+   "kind": "heading",
+   "size": 18.0,
+   "snippet": ""
+  },
+  {
+   "p": 101,
+   "title": "C.Work in groups.",
+   "kind": "heading",
+   "size": 18.0,
+   "snippet": ""
+  },
+  {
+   "p": 102,
+   "title": "Pick out",
+   "kind": "heading",
+   "size": 18.0,
+   "snippet": ""
+  },
+  {
+   "p": 103,
+   "title": "E.Draw and name any two vegetables that you like. Colour your pictures and write about them.",
+   "kind": "heading",
+   "size": 18.0,
+   "snippet": ""
+  },
+  {
+   "p": 104,
+   "title": "F. Project work",
+   "kind": "heading",
+   "size": 18.0,
+   "snippet": ""
+  },
+  {
+   "p": 105,
+   "title": "Sing and enjoy.",
+   "kind": "heading",
+   "size": 18.0,
+   "snippet": ""
+  },
+  {
+   "p": 105,
+   "title": "V. Sing , dance and add lines.",
+   "kind": "heading",
+   "size": 20.0,
+   "snippet": ""
+  },
+  {
+   "p": 106,
+   "title": "Texts for Listening",
+   "kind": "heading",
+   "size": 20.0,
+   "snippet": "Abhi got up early. He is getting ready for a picnic to the zoo. Amma! Where is my yellow shirt? Abhi asked his mother. Its there in the almirah, mother said. Amma, where is my water bottle, asked Abhi. Its there on the dining table, said th"
+  },
+  {
+   "p": 110,
+   "title": "wwwww",
+   "kind": "heading",
+   "size": 30.0,
+   "snippet": ""
+  },
+  {
+   "p": 112,
+   "title": "Calendar Words",
+   "kind": "heading",
+   "size": 20.0,
+   "snippet": ""
+  },
+  {
+   "p": 112,
+   "title": "Days of a",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": ""
+  },
+  {
+   "p": 112,
+   "title": "Months of a Week",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": ""
+  },
+  {
+   "p": 112,
+   "title": "Year Sunday",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": ""
+  },
+  {
+   "p": 112,
+   "title": "January Monday",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": ""
+  },
+  {
+   "p": 112,
+   "title": "February Tuesday",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": ""
+  },
+  {
+   "p": 112,
+   "title": "March Wednesday",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": ""
+  },
+  {
+   "p": 112,
+   "title": "April Thursday Friday",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": ""
+  },
+  {
+   "p": 112,
+   "title": "June",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": ""
+  },
+  {
+   "p": 112,
+   "title": "Saturday",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": ""
+  },
+  {
+   "p": 112,
+   "title": "July",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": ""
+  },
+  {
+   "p": 112,
+   "title": "Seasons",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": ""
+  },
+  {
+   "p": 112,
+   "title": "August",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": ""
+  },
+  {
+   "p": 112,
+   "title": "Summer September",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": ""
+  },
+  {
+   "p": 112,
+   "title": "Rainy October",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": ""
+  },
+  {
+   "p": 112,
+   "title": "Winter November",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": ""
+  },
+  {
+   "p": 112,
+   "title": "Autumn December",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": ""
+  },
+  {
+   "p": 112,
+   "title": "Spring",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": ""
+  },
+  {
+   "p": 113,
+   "title": "List of Some Common Action Words",
+   "kind": "heading",
+   "size": 20.0,
+   "snippet": ""
+  },
+  {
+   "p": 113,
+   "title": "carry",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": ""
+  },
+  {
+   "p": 113,
+   "title": "come",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": ""
+  },
+  {
+   "p": 113,
+   "title": "give",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": ""
+  },
+  {
+   "p": 113,
+   "title": "grow",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": ""
+  },
+  {
+   "p": 113,
+   "title": "talk",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": ""
+  },
+  {
+   "p": 113,
+   "title": "make",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": ""
+  },
+  {
+   "p": 113,
+   "title": "mend",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": ""
+  },
+  {
+   "p": 113,
+   "title": "stop",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": ""
+  },
+  {
+   "p": 113,
+   "title": "start",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": ""
+  },
+  {
+   "p": 113,
+   "title": "pull",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": ""
+  },
+  {
+   "p": 113,
+   "title": "drive",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": ""
+  },
+  {
+   "p": 113,
+   "title": "travel",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": ""
+  },
+  {
+   "p": 113,
+   "title": "learn",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": ""
+  },
+  {
+   "p": 113,
+   "title": "reach",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": ""
+  },
+  {
+   "p": 113,
+   "title": "forget",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": ""
+  },
+  {
+   "p": 113,
+   "title": "find",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": ""
+  },
+  {
+   "p": 113,
+   "title": "shout",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": ""
+  },
+  {
+   "p": 113,
+   "title": "trim",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": ""
+  },
+  {
+   "p": 113,
+   "title": "share",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": ""
+  },
+  {
+   "p": 113,
+   "title": "move",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": ""
+  },
+  {
+   "p": 113,
+   "title": "stitch",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": ""
+  },
+  {
+   "p": 113,
+   "title": "climb",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": ""
+  },
+  {
+   "p": 113,
+   "title": "inform",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": ""
+  },
+  {
+   "p": 113,
+   "title": "choose",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": ""
+  },
+  {
+   "p": 113,
+   "title": "look",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": ""
+  },
+  {
+   "p": 113,
+   "title": "sing",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": ""
+  },
+  {
+   "p": 113,
+   "title": "meet",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": ""
+  },
+  {
+   "p": 113,
+   "title": "dance",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": ""
+  },
+  {
+   "p": 113,
+   "title": "splash",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": ""
+  },
+  {
+   "p": 113,
+   "title": "think",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": ""
+  },
+  {
+   "p": 113,
+   "title": "laugh",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": ""
+  },
+  {
+   "p": 113,
+   "title": "shine",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": ""
+  },
+  {
+   "p": 113,
+   "title": "pick",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": ""
+  },
+  {
+   "p": 113,
+   "title": "smile",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": ""
+  },
+  {
+   "p": 113,
+   "title": "watch",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": ""
+  },
+  {
+   "p": 113,
+   "title": "need",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": ""
+  },
+  {
+   "p": 113,
+   "title": "drink",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": ""
+  },
+  {
+   "p": 113,
+   "title": "collect",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": ""
+  },
+  {
+   "p": 113,
+   "title": "help",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": ""
+  },
+  {
+   "p": 113,
+   "title": "clap",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": ""
+  },
+  {
+   "p": 113,
+   "title": "List of Some Common Opposite Words",
+   "kind": "heading",
+   "size": 20.0,
+   "snippet": ""
+  },
+  {
+   "p": 113,
+   "title": "short",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": ""
+  },
+  {
+   "p": 113,
+   "title": "xtall/long",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": ""
+  },
+  {
+   "p": 113,
+   "title": "careful",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": ""
+  },
+  {
+   "p": 113,
+   "title": "xcareless xthin",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": ""
+  },
+  {
+   "p": 113,
+   "title": "correct",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": ""
+  },
+  {
+   "p": 113,
+   "title": "xincorrect happy",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": ""
+  },
+  {
+   "p": 113,
+   "title": "xsad/unhappy",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": ""
+  },
+  {
+   "p": 113,
+   "title": "xdry xyoung/new",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": ""
+  },
+  {
+   "p": 113,
+   "title": "xout before",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": ""
+  },
+  {
+   "p": 113,
+   "title": "xafter",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": ""
+  },
+  {
+   "p": 113,
+   "title": "right",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": ""
+  },
+  {
+   "p": 113,
+   "title": "xwrong/left under",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": ""
+  },
+  {
+   "p": 113,
+   "title": "xabove",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": ""
+  },
+  {
+   "p": 113,
+   "title": "sweet",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": ""
+  },
+  {
+   "p": 113,
+   "title": "xsour/bitter like",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": ""
+  },
+  {
+   "p": 113,
+   "title": "xdislike/unlike",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": ""
+  },
+  {
+   "p": 113,
+   "title": "catch",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": ""
+  },
+  {
+   "p": 113,
+   "title": "xthrow question",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": ""
+  },
+  {
+   "p": 113,
+   "title": "xanswer",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": ""
+  },
+  {
+   "p": 114,
+   "title": "List of Some Common Occupations/Professions",
+   "kind": "heading",
+   "size": 20.0,
+   "snippet": ""
+  },
+  {
+   "p": 114,
+   "title": "teacher",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": ""
+  },
+  {
+   "p": 114,
+   "title": "doctor",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": ""
+  },
+  {
+   "p": 114,
+   "title": "police engineer",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": ""
+  },
+  {
+   "p": 114,
+   "title": "barber",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": ""
+  },
+  {
+   "p": 114,
+   "title": "cobbler potter",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": ""
+  },
+  {
+   "p": 114,
+   "title": "tailor",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": ""
+  },
+  {
+   "p": 114,
+   "title": "carpenter mechanic",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": ""
+  },
+  {
+   "p": 114,
+   "title": "weaver",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": ""
+  },
+  {
+   "p": 114,
+   "title": "shopkeeper farmer",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": ""
+  },
+  {
+   "p": 114,
+   "title": "goldsmith",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": ""
+  },
+  {
+   "p": 114,
+   "title": "electrician photographer",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": ""
+  },
+  {
+   "p": 114,
+   "title": "nurse",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": ""
+  },
+  {
+   "p": 114,
+   "title": "baker actor",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": ""
+  },
+  {
+   "p": 114,
+   "title": "singer",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": ""
+  },
+  {
+   "p": 114,
+   "title": "writer dancer",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": ""
+  },
+  {
+   "p": 114,
+   "title": "plumber",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": ""
+  },
+  {
+   "p": 114,
+   "title": "driver watchman",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": ""
+  },
+  {
+   "p": 114,
+   "title": "shepherd",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": ""
+  },
+  {
+   "p": 114,
+   "title": "salesman gardener",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": ""
+  },
+  {
+   "p": 114,
+   "title": "fisherman",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": ""
+  },
+  {
+   "p": 114,
+   "title": "blacksmith",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": ""
+  },
+  {
+   "p": 114,
+   "title": "Learn to Say",
+   "kind": "heading",
+   "size": 30.0,
+   "snippet": ""
+  },
+  {
+   "p": 114,
+   "title": "Good morning",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": ""
+  },
+  {
+   "p": 114,
+   "title": "Please Good afternoon",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": ""
+  },
+  {
+   "p": 114,
+   "title": "Thank you Good evening",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": ""
+  },
+  {
+   "p": 114,
+   "title": "Sorry Good night",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": ""
+  },
+  {
+   "p": 114,
+   "title": "Congratulations",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": ""
+  }
+ ]
+}

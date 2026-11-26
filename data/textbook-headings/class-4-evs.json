@@ -1,0 +1,1288 @@
+{
+ "pages": 162,
+ "bodySize": 14.0,
+ "scriptOk": true,
+ "headings": [
+  {
+   "p": 2,
+   "title": "Children! use this book in the following way",
+   "kind": "heading",
+   "size": 20.0,
+   "snippet": "This Book is written for you. Read all the lessons on your own. Follow your teacher's instructions. You have to work together with your friends to understand the concepts. For this, you have to discuss and work in groups."
+  },
+  {
+   "p": 3,
+   "title": "ENVIRONMENTAL STUDIES",
+   "kind": "heading",
+   "size": 28.0,
+   "snippet": "Dr. Nannuru Upender Reddy,Prof. & Head, Curriculum & Textbook Department, S.C.E.R.T., Hyderabad. Sri S.Vijaya Kumar,Prof. & Head, Science Department, S.C.E.R.T., Hyderabad. Sri B.R.Jagadiswar Goud,Principal, D.I.E.T., Adilabad."
+  },
+  {
+   "p": 3,
+   "title": "CLASS - IV",
+   "kind": "heading",
+   "size": 26.0,
+   "snippet": "Dr. Nannuru Upender Reddy,Prof. & Head, Curriculum & Textbook Department, S.C.E.R.T., Hyderabad. Sri S.Vijaya Kumar,Prof. & Head, Science Department, S.C.E.R.T., Hyderabad. Sri B.R.Jagadiswar Goud,Principal, D.I.E.T., Adilabad."
+  },
+  {
+   "p": 3,
+   "title": "EDITORS",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Dr. Nannuru Upender Reddy,Prof. & Head, Curriculum & Textbook Department, S.C.E.R.T., Hyderabad. Sri S.Vijaya Kumar,Prof. & Head, Science Department, S.C.E.R.T., Hyderabad. Sri B.R.Jagadiswar Goud,Principal, D.I.E.T., Adilabad."
+  },
+  {
+   "p": 3,
+   "title": "SUBJECT EXPERTS",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Smt. Jyotsna Vijaya Purkar Co-ordinator, Curriculum & Text Books Homi Bhabha Science Centre, Dept., S.C.E.R.T., Hyderabad. School Assistant, Z.P.H.S., Polkampalli, Addakal Mdl., Sri A.Satya Narayana Reddy Dr. Nannuru Upender Reddy"
+  },
+  {
+   "p": 3,
+   "title": "CO-ORDINATORS",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "School Assistant, Z.P.H.S., Polkampalli, Addakal Mdl., Sri A.Satya Narayana Reddy Dr. Nannuru Upender Reddy Prof.& Head, C&T Department,"
+  },
+  {
+   "p": 3,
+   "title": "TEXT BOOK DEVELOPMENT & PUBLISHING COMMITTEE",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Sri A.Satya Narayana Reddy Dr. Nannuru Upender Reddy Prof.& Head, C&T Department,"
+  },
+  {
+   "p": 6,
+   "title": "OUR NATIONAL ANTHEM",
+   "kind": "heading",
+   "size": 18.0,
+   "snippet": "Jana gana mana adhinayaka Jaya he Punjab Sindh Gujaratha Maratha Vindhya Himachala Jamuna Ganga Uchchala Jaladhi taranga, Jana gana mangala-dayaka jaya he, Bharatha bhagya vidhatha, Jaya he, jaya he, jaya he, Pydimarri Venkata Subba Rao"
+  },
+  {
+   "p": 6,
+   "title": "PLEDGE",
+   "kind": "heading",
+   "size": 18.0,
+   "snippet": "Pydimarri Venkata Subba Rao India is my country; all Indians are my brothers and sisters. I love my country, and I am proud of its rich and varied heritage. I shall always strive to be worthy of it. I shall give my parents, teachers and all"
+  },
+  {
+   "p": 8,
+   "title": "AUTHORS",
+   "kind": "heading",
+   "size": 20.0,
+   "snippet": "Sri B.Rama Krishna,S.A., G.G.H.S., Sri E.D.Madhusudan Reddy,S.A., Co-ordinator, S.C.E.R.T., Hyderabad Z.P.H.S., Kosgi, Mahaboobnagar District. Sri K.V.Satya Narayana,S.A., Z.P.H.S., Sri P. Rathangapani Reddy,S.A., Velidanda, Garidepalli Man"
+  },
+  {
+   "p": 8,
+   "title": "TRANSLATORS",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Sri N.C.Jagannath, S.G..T., G.H.S., Kulsumpura, Hyderabad. Smt. V.Neeraja, S.G.T., GPS, CPL, Amberpet, Hyderabad. Smt. K.Sandhya Devi, S.G.T., GPS, CPL, Amberpet, Hyderabad. Smt. L.Indira, S.G.T., GPS, CPL, Amberpet, Hyderabad."
+  },
+  {
+   "p": 8,
+   "title": "ARTIST",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "H.M., U.P.S., Utkoor, Nidmanur Mandal, Nalgonda District. Smt. Prathima Paturi,Hyderabad. Sri Md. Ayyub Ahmed,S.A., Z.P.H.S. U/M, Atmakur, Mahbubnagar."
+  },
+  {
+   "p": 9,
+   "title": "INDEX",
+   "kind": "heading",
+   "size": 20.0,
+   "snippet": ""
+  },
+  {
+   "p": 10,
+   "title": "Academic Standards that have to be achieved by the",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "1. Conceptual Understanding Children understand the reasons for the changes in the Family system, pros and cons of Domestic Appliances, Rules of their usage and their Necessity, Sportsman Spirit, Life styles of Animals - Their Classificatio"
+  },
+  {
+   "p": 10,
+   "title": "children through this text book",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "1. Conceptual Understanding Children understand the reasons for the changes in the Family system, pros and cons of Domestic Appliances, Rules of their usage and their Necessity, Sportsman Spirit, Life styles of Animals - Their Classificatio"
+  },
+  {
+   "p": 11,
+   "title": "CHANGING FAMILY",
+   "kind": "heading",
+   "size": 26.0,
+   "snippet": "Generally Indian families comprise of parents, grandparents and children. Some families called joint families comprise of uncles, aunts and their children besides parents, grandparents and children. But, now-a-days, the structure of such fa"
+  },
+  {
+   "p": 11,
+   "title": "STRUCTURE",
+   "kind": "heading",
+   "size": 26.0,
+   "snippet": "Generally Indian families comprise of parents, grandparents and children. Some families called joint families comprise of uncles, aunts and their children besides parents, grandparents and children. But, now-a-days, the structure of such fa"
+  },
+  {
+   "p": 11,
+   "title": "1.1.A new arrival into family",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Vandana's mother gave birth to a baby girl. Vandana is very happy."
+  },
+  {
+   "p": 12,
+   "title": "Observe the picture and",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Vandana's family before the arrival of her baby sister? Well! A new born baby has Discuss with your friends and write in your note book the changes that might have How will Vandana spend her free time now? What kind of works her mother was"
+  },
+  {
+   "p": 12,
+   "title": "1.2.Marriage - changes in the family",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Have you ever attended a marriage? Say, what have you seen there? Rani's brother Srinivas is getting married. The house is decorated beautifully. Relatives have arrived. Every one is happy and busy in the house."
+  },
+  {
+   "p": 13,
+   "title": "1.3.Moving to new place",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Aditya's family lives in Medak. Aditya's father received a letter from his office. The letter said that he was transferred to Nizamabad on promotion. Aditya lives in a joint family, where his sister, parents, grandparents, uncle"
+  },
+  {
+   "p": 15,
+   "title": "Do this ...",
+   "kind": "activity",
+   "size": 16.0,
+   "snippet": "Form groups of three. Each group should visit any three old persons nearby or your grand parents, and talk to them. Collect and note down the following details in Information to be collected family been staying here? Where did your family l"
+  },
+  {
+   "p": 16,
+   "title": "1.4.Families - yesterday, today, tomorrow",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Compared to the past, there are many changes in the families. Is there any change in your family too ? Most of the families in the past were joint families. In joint families, different members like grandparents, aunts, uncles, their childr"
+  },
+  {
+   "p": 17,
+   "title": "1.5.Family Life - Use of Home Appliances",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "With changes in the families, the method of work also changed. Earlier people did all the work by themselves. But now, some families employ people for house hold work. Similarly, the use of electrical appliances in the house-hold work has"
+  },
+  {
+   "p": 18,
+   "title": "Collect",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Go and talk to your grand parents. Ask them whether they saw these appliances in their childhood? Did they use them? How did they work, when these appliances were not there? What do they feel about the appliances that are used today? Ask an"
+  },
+  {
+   "p": 18,
+   "title": "Key words",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Are all families similar? Why? b)Write reasons for the changes in families. Name the appliances used in your home. What are they used for? d)\"Changes occur in families due to marriages\", Explain why? A new family has come to your village. W"
+  },
+  {
+   "p": 19,
+   "title": "I can do this",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "I can explain the changes in a family and reasons for those changes. I can ask questions to know about the changes in a family I can collect, tabulate and explain the information on the usage of homeYes/No I can draw the pictures of members"
+  },
+  {
+   "p": 20,
+   "title": "DIFFERENT GAMES AND RULES",
+   "kind": "heading",
+   "size": 24.0,
+   "snippet": "We all love to play. We play inside and outside our houses or wherever we like. People have been playing different games for centuries. But, changes have occured in the way games are played. There are many new games these days. We also play"
+  },
+  {
+   "p": 21,
+   "title": "2.1.Rules of the Games",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "You play different games. Don't you? Before the game begins, the players divide themselves into groups and discuss the method of playing. They also bring the required material and make all necessary preparations. Do you know Kabaddi? Let us"
+  },
+  {
+   "p": 22,
+   "title": "Rules of the game 'Kabaddi'",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "The player who shouts the cants (kootha) - Kabaddi Kabaddi, should touch the 'bark line' before he/she comes back, otherwise he/she would The cant should start and stop at the middle line. The cant must continue in a single breath. If the c"
+  },
+  {
+   "p": 22,
+   "title": "2.2.Rules of other games",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "You have read how to play Kabaddi. Every game has certain rules. We play the games by following these rules. Do you play games by following rules? Write down the names of the games you play. Write the rules of each game and discuss"
+  },
+  {
+   "p": 23,
+   "title": "Why rules?",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "You have understood the rules of the games. Rules help us to play games properly. Rules help to control the games. Just like in games, certain rules and regulations are to be followed at home, school and For example, traffic rules are to be"
+  },
+  {
+   "p": 24,
+   "title": "2.4.Can everybody play games?",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Everybody likes games. But, do all people play games? In Rangapuram, girls play games like ashta chemma, thokkudu billa, tennikoit, vamana gunta etc. Boys play games like cricket, volley ball, football etc."
+  },
+  {
+   "p": 25,
+   "title": "Saina Nehwal",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Observe the people in the pictures given above. Do you know who they are? What games do they play? What is special about them? These sportspersons made our country proud with their achievements. How did they achieve them? Had they not playe"
+  },
+  {
+   "p": 25,
+   "title": "Mithali Raj",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Observe the people in the pictures given above. Do you know who they are? What games do they play? What is special about them? These sportspersons made our country proud with their achievements. How did they achieve them? Had they not playe"
+  },
+  {
+   "p": 25,
+   "title": "Mary Kom",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Observe the people in the pictures given above. Do you know who they are? What games do they play? What is special about them? These sportspersons made our country proud with their achievements. How did they achieve them? Had they not playe"
+  },
+  {
+   "p": 25,
+   "title": "Malleswari",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Observe the people in the pictures given above. Do you know who they are? What games do they play? What is special about them? These sportspersons made our country proud with their achievements. How did they achieve them? Had they not playe"
+  },
+  {
+   "p": 25,
+   "title": "Karanam",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Observe the people in the pictures given above. Do you know who they are? What games do they play? What is special about them? These sportspersons made our country proud with their achievements. How did they achieve them? Had they not playe"
+  },
+  {
+   "p": 25,
+   "title": "Koneru Hampi",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Observe the people in the pictures given above. Do you know who they are? What games do they play? What is special about them? These sportspersons made our country proud with their achievements. How did they achieve them? Had they not playe"
+  },
+  {
+   "p": 25,
+   "title": "Gagan Narang",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Observe the people in the pictures given above. Do you know who they are? What games do they play? What is special about them? These sportspersons made our country proud with their achievements. How did they achieve them? Had they not playe"
+  },
+  {
+   "p": 25,
+   "title": "Saniya Mirza",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Observe the people in the pictures given above. Do you know who they are? What games do they play? What is special about them? These sportspersons made our country proud with their achievements. How did they achieve them? Had they not playe"
+  },
+  {
+   "p": 25,
+   "title": "2.5.Games - Victory and Defeat in games",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Winning and losing is quite natural in games. In any game only one team or one person can win. The person/team that wins is called ' winner'. Some people are worried when they lose the game. Winning and losing are not important. Importance"
+  },
+  {
+   "p": 26,
+   "title": "Playing games is children's right",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "All children, boys and girls should play every day. This is children's right. Evening 4 - 6 p.m is children's play time. One should not go to tuitions or do the home work during this time. When we play games we become active and our"
+  },
+  {
+   "p": 26,
+   "title": "Games - Results",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Have you ever seen people who play regularly? They are healthy and active. When we play games, we become healthy and active. People co-operate with each other while playing. It inculcates the value of team spirit. We are recognised by all w"
+  },
+  {
+   "p": 27,
+   "title": "Key words",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Why should we play games? What happens if we play games without rules? b)For what do we have rules? Why should we follow rules? Playing is children's right. Give reasons. d)Write 5 important rules of Kabaddi. Who explains them?"
+  },
+  {
+   "p": 28,
+   "title": "I can do this",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "I can explain the rules of various games and need for the rules. I can ask questions on how sportspersons won the medals. I can observe a game and write down the sequential order of I can collect and tabulate the information about sportsper"
+  },
+  {
+   "p": 29,
+   "title": "VARIOUS TYPES OF ANIMALS",
+   "kind": "heading",
+   "size": 26.0,
+   "snippet": "Many kinds of animals live around us. Some live in forests and others live in and around our houses. Are all animals alike? Some animals are bigger than us and some others are smaller. Many differences are seen in the structure of their eye"
+  },
+  {
+   "p": 29,
+   "title": "3.1.Who has got whose ears?",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "We can identify the animals by looking at the parts of their body. Observe the picture given below Aren't the animals in the above picture funny? The animals have exchanged their ears with other animals in the picture. Look carefully and id"
+  },
+  {
+   "p": 30,
+   "title": "3.2.Animals with external ears",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Ears of some animals can be seen (visible). But, ears of some animals cannot be seen. Observe the pictures given below. Discuss with your friends and write Do all animals have ears? Can we see the ears of all animals? Name animals with exte"
+  },
+  {
+   "p": 31,
+   "title": "3.3.Animals without external ears",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Some animals have ears, but are not visible. Do you think that animals whose ears we cannot see, really do not have ears? Think...... Observe the pictures given below. Discuss with your friends in groups Name the animals in the picture"
+  },
+  {
+   "p": 32,
+   "title": "Whose skin is this?",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "You have learnt that different animals have different kinds of ears. We can recognise animals by looking at their ears. Similarly, can you recognise animals by their skin? Observe the picture.Here are different kinds of animals and their sk"
+  },
+  {
+   "p": 33,
+   "title": "3.5.Classification of animals on the basis of ears and skin",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Observe the animals in the picture given below. Name them."
+  },
+  {
+   "p": 35,
+   "title": "Collect the information",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Observe your pet animals and that of your friend. Go near the animal and observe whether it has hair on its body. Visit a zoo, observe the animals from a distance to find out whether they have hair on their body. Also observe the ears of th"
+  },
+  {
+   "p": 35,
+   "title": "3.6.Uses of animals",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "The hair and skin of animals protect them from cold and heat. We also use the hair and skin of animals. Look at the picture given. How do you feel looking at it? Why? The skin of animals is also useful to us. Animal skin is used to make foo"
+  },
+  {
+   "p": 36,
+   "title": "Collect the information",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Do you have a pet? Does any one you know have a pet? Visit their houses and collect the following de What is the name of the pet? Does it give birth to young ones? What does it eat? Who feeds it? Does it have hair or feathers?"
+  },
+  {
+   "p": 37,
+   "title": "Do you know ?",
+   "kind": "activity",
+   "size": 16.0,
+   "snippet": "declared deer as the state animal. Deers are found in plenty in the Nallamala forests of our state. Deer is an innocent, active, attractive animal with big eyes and beautiful horns. They make children and elders happy. Look at the animal in"
+  },
+  {
+   "p": 37,
+   "title": "3.7.Shall we make our own bird?",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "We all like birds and animals. Shall we make their models? Take some papers or pieces of card-board. Make different shapes as shown in the picture. We can make different birds with them. Make them in groups with your friends and exhibit"
+  },
+  {
+   "p": 38,
+   "title": "Key words",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "animals which give birth to youngones Give ten examples of animals with external ears. b)Write two similarities and differences between oviparous and viviparous Some animals lay eggs. But do not possess feathers. Write their names."
+  },
+  {
+   "p": 39,
+   "title": "I can do this",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "I can write the similarities and differences between animals. I can ask questions about animals. I can collect and tabulate the information about animals. I can draw and colour the pictures of animals and explain I can explain the uses of a"
+  },
+  {
+   "p": 40,
+   "title": "THE LIFE STYLES OF ANIMALS BIO DIVERSITY",
+   "kind": "heading",
+   "size": 19.0,
+   "snippet": "Human beings live in families. Therefore, they are called social animals. For our various needs, we are dependent on each other. We gather food to eat, clothes to wear, houses to live in and vehicles to travel. What about the animals? How d"
+  },
+  {
+   "p": 40,
+   "title": "How do animals live",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Elephants in the forest live in herds. There may be 10-12 elephants in each herd along with their babies. Female elephants are more in number. Male elephants leave"
+  },
+  {
+   "p": 43,
+   "title": "Birds - their nests",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "All creatures require shelter to live in. In class 3, you might have learnt that they need shelters to protect themselves from hot sun, cold and rain. We see various birds around us. Where do these birds live? Look at the pictures below and"
+  },
+  {
+   "p": 45,
+   "title": "Indian Roller / Blue Jay (Palapitta)",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "ture. Our elders believe that seeing it is auspicious and it brings them goodluck. It is our responsibility to protect birds. The number of birds is reducing with the cutting down of trees, spraying fertilizers on the crops etc. The recent"
+  },
+  {
+   "p": 45,
+   "title": "4.3.Insects and their colonies",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Vijaya has observed a mound of mud on her verandah. Just then, she heard, a \"buz.....z.....z.....z....\" It was an insect and it flew into that mound. After a few minutes it came out of it and flew away. Vijaya was curious to look at what wa"
+  },
+  {
+   "p": 47,
+   "title": "Do yo know?",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "An ant can lift a weight 50 times more than its weight. All insects including ants have six legs. Ants have two antenna-like feelers on the head. These are useful in finding the sources of food and passing the information to one another."
+  },
+  {
+   "p": 48,
+   "title": "4.4.Compassion towards birds and animals",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "What do you observe in the above pictures? Have you ever fed birds and animals? How do you feel when you do so? Did you ever get any animal medically treated? (cat, dog, ox, cow etc) How not tie them. We should feed birds and animals.We sho"
+  },
+  {
+   "p": 49,
+   "title": "4.5.Biodiversity",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Various types of animals, birds, insects, plants and trees existing in one place is called biodiversity. Nothing is useless or harmful in nature. Biodiversity is more in forests. Every organism is related to other organisms. Every"
+  },
+  {
+   "p": 51,
+   "title": "4.5.1. Endangered Species",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Do you know about dinosaurs? They are not there on the earth now. Similarly, many other plants, birds, animals and insects are not seen now. Long back, the Indian forests had thousands of tigers and lions. Cutting down of forests has endang"
+  },
+  {
+   "p": 52,
+   "title": "Key Words",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "5. protection from enemies Write about the life style of any two animals. b)Differentiate between a spider's web and a bird's nest. List the materials used by birds for building nest. d)Why do birds build nests? Write the similarities and t"
+  },
+  {
+   "p": 53,
+   "title": "I can do this",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "I can explain about lifestyle of birds and animals. I can explain about biodiversity. I can draw the shelters of animals and prepare models of birds' nests and exhibit them. I can prepare a scrap book of photos of birds' nests and display i"
+  },
+  {
+   "p": 54,
+   "title": "PLANTS AROUND US",
+   "kind": "heading",
+   "size": 26.0,
+   "snippet": "We see many plants and trees around us. They are a pleasant sight. Just like animals and human beings exist on earth, so do plants and trees. Some plants are small and some are big. Few others are very big. There are different types of plan"
+  },
+  {
+   "p": 55,
+   "title": "5.1.Climbers / Creepers, Shrubs and Trees",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Which plants / trees are there in the pictures? Are they all alike? What are the differences? Which plants creep? Which plants grow as bushes? Which plants grow tall? Do you know what are they called? The plants like ridge gourd, bitter gou"
+  },
+  {
+   "p": 55,
+   "title": "5.2.Parts of a plant",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "We have climbers / creepers, shrubs and trees around us. Some of them give us flowers, some give wood and some others give us fruits etc. Do you know the parts of a plant?"
+  },
+  {
+   "p": 57,
+   "title": "Do like this",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Observe the plants in your surroundings. How are their stems? Record your observations in the given table. Put a 3 in the appropriate column. Nature of the stem Appearance of the stem Type of Plant S. PlantSoft HardThin ThickWithWithStem Cr"
+  },
+  {
+   "p": 58,
+   "title": "5.2.3. Leaves, flowers and fruits.",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "You know that apart from roots and stems, a plant has leaves, flowers and fruits also. Do all leaves have same shape, colour and size? Think how are they Visit your surroundings. Collect leaves from four or five types of plants."
+  },
+  {
+   "p": 58,
+   "title": "Collect",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Visit your surroundings. Collect leaves from four or five types of plants. Draw their pictures and observe whether all the leaves are similar. Tell the Leaves are green in colour due to the presence of a substance called chlorophyll. Food i"
+  },
+  {
+   "p": 61,
+   "title": "5.3.Flowers - livelihood",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "flowers to earn their livelihood and some do business. Flowering plants are not found in all the houses. Such people buy flowers. You too might have bought them. Where are the flowers sold? Where do they get flowers from? Ask a florist to k"
+  },
+  {
+   "p": 61,
+   "title": "Collect",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Uncle, may I know your name? How long have you been in this business? What are the different types of flowers you sell ? Who buy flowers and when? Why do they buy them? Are all the flowers sold by you available locally or do you bring them"
+  },
+  {
+   "p": 61,
+   "title": "Do you know? These are also flowers!",
+   "kind": "activity",
+   "size": 16.0,
+   "snippet": ""
+  },
+  {
+   "p": 62,
+   "title": "5.4.From Flowers to Fruits",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Flowers change (transform) into fruits. Have you ever noticed this transforma tion? See the transformation of a flower into a fruit in the pictures given below. Tell them in a sequential order. (serial order). You have noticed the transform"
+  },
+  {
+   "p": 63,
+   "title": "5.5.Fruits - Seeds",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Seeds germinate into new plants. Do you know where do these seeds come from? Do you know, how do seeds germinate? Look at the pictures given below. Discuss with your friends in groups. Which fruits that we eat have seeds in them?"
+  },
+  {
+   "p": 64,
+   "title": "5.6.Do all the seeds look alike?",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Are all the seeds alike? Is there any relation between the size of the seed and the plant? Are the seeds of big trees big in size? Do all plants grow only from seeds? Do some plants grow without seeds? Do you know? Think. Irrespective of th"
+  },
+  {
+   "p": 64,
+   "title": "5.7.Germination of the seed",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "We have learnt about seeds. How do seeds germinate? Do you know about this? Have you ever sown a seed in the soil? What happens to it? How many days does it take to germinate? Do all the sown seeds germinate ? In order to know more"
+  },
+  {
+   "p": 65,
+   "title": "Collect",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "What do we do to make paddy seeds germinate? How many days do they take to germinate? What is done after the seeds have germinated? One day Raheem sowed some tamarind seeds and some coriander seeds in the backyard. The seed coat of tamarind"
+  },
+  {
+   "p": 65,
+   "title": "5.8.Do all the seeds germinate?",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "One day Raheem sowed some tamarind seeds and some coriander seeds in the backyard. The seed coat of tamarind is very hard, whereas coriander's seed coat is soft. He watered them every day. He was carefully observing the seeds"
+  },
+  {
+   "p": 66,
+   "title": "5.9.Dispersal of seeds",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Once a plant is planted it remains stationary. But its seeds reach far off places. Do you know how this happens? Have you observed any seed flying in the air? Does any of the seeds collected by you fly in air. Some times new plants arise in"
+  },
+  {
+   "p": 67,
+   "title": "5.10. Nurseries",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "flowering plants or fruit bearing plants in your house, from? Look at the picture nurseries. A nursery is a place where a wide variety of plants are grown. Plants are grown in a nursery and supplied. The officials of the Forest Department a"
+  },
+  {
+   "p": 68,
+   "title": "5.11. Plantation of saplings in the school, houses and surroundings",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Children! In clean and green programme you have grown plants in your school. In this context discuss the following points in groups. Have you heard the slogan Pachani Chetlu - Pragathiki Metlu? What do you Did you ever grow plants in the pr"
+  },
+  {
+   "p": 68,
+   "title": "Key words",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Write the similarities and differences between climbers / creepers, shrubs and trees. Give examples. b)Which parts of a plant are useful to us? Give two examples for each. How can you say that flowers are a means of livelihood?"
+  },
+  {
+   "p": 69,
+   "title": "I can do this",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "I can give examples of climbers / creepers, shrubs and trees.Yes / No I can say similarities and differences. I can explain about the different parts of a plant and their uses.Yes / No I can explain the germination of seeds with experiment."
+  },
+  {
+   "p": 70,
+   "title": "FIND THE WAY / DIRECTIONS",
+   "kind": "heading",
+   "size": 26.0,
+   "snippet": "You have already learnt about your village in the previous class. When father, mother and other adults live together in one place, it is called a family. Many families, living together in one place form a village. Look at the picture below."
+  },
+  {
+   "p": 71,
+   "title": "6.1.Can we find the directions?",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Kasturi wants to go to her friend Kamala's house. She asked Ramya to guide her. Ramya said it is to the south of the post office. \"The south! What's that?\" asked Kasturi. Ramya stood facing the sun, stretched her hands on either sides"
+  },
+  {
+   "p": 73,
+   "title": "6.2. Directions, corners",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "You have learnt about directions. Observe the following picture. What else do you see other than the four directions? The place between two directions is called a corner. Observe the corners in your house and classroom. What are there in"
+  },
+  {
+   "p": 74,
+   "title": "6.3. How to draw a map?",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "One day teacher showed some maps in the class. On seeing them Kasturi asked, \"How are the maps drawn madam? How is it possible to show vast places on a small paper?\" \"To know that, let's draw the map of our class room. Bring"
+  },
+  {
+   "p": 74,
+   "title": "6.3.1. Measurements of the classroom",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Teacher asked them to measure the length and the breadth of the room. Kasturi and her friends measured the wall on the north. Its length Scale: 1 meter = 1 match stick To show the northern wall, the teacher asked them to take one match stic"
+  },
+  {
+   "p": 75,
+   "title": "6.4.Village",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Now you know about directions and corners. Similarly, we can identify what are there in different directions/ corners of a village/ an area. Thus, its location can be identified. Places that limit the village in different directions are cal"
+  },
+  {
+   "p": 76,
+   "title": "6.5.Mandal",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "A group of villages constitute a mandal. Population of a mandal is around a few thousands. In every mandal there are offices of Mandal Praja Parishad, Tahasildar office, Department of Agriculture & Electricity, and also a Primary Health Cen"
+  },
+  {
+   "p": 78,
+   "title": "6.6.District",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Many villages make a mandal, many mandals make a district. In every district headquarter, there is a Collectorate Office, Zilla Parishad Office, district hospital and many such public institutions. People from the villages of all the mandal"
+  },
+  {
+   "p": 79,
+   "title": "6.7.Our state",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Telangana is our state. Some villages together form a mandal, mandals together form a district and some districts together form a state. There are 31 districts in Telangana. Hyderabad is the capital city. People here celebrate"
+  },
+  {
+   "p": 81,
+   "title": "Key words",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "What do you see to the four directions of your house? b)What do you have around your school? What are the places around Chandu in different directions? What are boundaries? Name the boundaries of your village. b)Write the differences betwee"
+  },
+  {
+   "p": 81,
+   "title": "What have we learnt?",
+   "kind": "heading",
+   "size": 15.0,
+   "snippet": "What do you see to the four directions of your house? b)What do you have around your school? What are the places around Chandu in different directions? What are boundaries? Name the boundaries of your village. b)Write the differences betwee"
+  },
+  {
+   "p": 83,
+   "title": "I can do this",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "I can speak about the directions and the things and their directions with respect to my house, school and village. After seeing the state map, I can ask questions to know about the Yes / No I can prepare a model of the school with card boar"
+  },
+  {
+   "p": 84,
+   "title": "PUBLIC INSTITUTIONS",
+   "kind": "heading",
+   "size": 26.0,
+   "snippet": "Rangapur is a small village surrounded by hills. A river flows nearby the village. Due to heavy rains, there was a flood in the river. Water entered Rangapuram village, the streets were flooded with water. After the flood decreased, the str"
+  },
+  {
+   "p": 84,
+   "title": "7.1.Public Institutions - Gram Panchayat",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Mohan wanted to apply for a ration card so that he can get household items from the ration shop (Fair price shop). He went to meet the Village Revenue Secretary along with his daughter Aruna."
+  },
+  {
+   "p": 85,
+   "title": "Collect",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "incharge for the above duties in the table with help of your parents / teachers. Write them in your note book. Was a review meeting held by village panchayat on village development in your village? What were the issues discussed?"
+  },
+  {
+   "p": 88,
+   "title": "7.2.Public Institutions - Mandal Headquarters",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "You have learnt that there is a Tahsildar office in every mandal, headed by Tahsildar. This is also called Mandal Revenue Office. It discharges various functions like distribution of Ration Cards to the families under its perview and collec"
+  },
+  {
+   "p": 93,
+   "title": "7.3.Public Institutions - District Level - Collectorate",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Mohan and Kiran are neighbours. Mohan is frequently falling ill. One day, Kiran fell down and his wife Jyothi started crying. Mohan called '108' immediately."
+  },
+  {
+   "p": 94,
+   "title": "Collect",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Apart from collectorate, what other offices function at the district level? Collect the information with the help of your teacher and prepare a table."
+  },
+  {
+   "p": 95,
+   "title": "7.4.Public Institutions - Public Property",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "needed to run these institutions. Money is required to maintain the offices, to pay the salaries to the employees etc. the form of different taxes and fee. The same money is used to meet the needs of the people. It's our property and we are"
+  },
+  {
+   "p": 96,
+   "title": "7.5.Right to information",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Well! Ravi, Why are you playing infront of the house without going to Oh! There is foul smell due to the overflow of drainage in the ground. That is why we couldn't go to play ground. Then, let's complain about it in the Panchayat Office. W"
+  },
+  {
+   "p": 96,
+   "title": "Right to Information Act - 2005",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "The Right to Information Act is the right to get the required information from Public Institutions (Govt. Offices). We have a right to know the details of the we have to submit the required application to the officer concerned. We can colle"
+  },
+  {
+   "p": 97,
+   "title": "Application for Information",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Public Relations Officer (Village Secretary), With reference to the Right to Information Act-2005, section 6(1), I request you to kindly give every page of the following information in Telugu / Hindi / English under section 4(4). Please giv"
+  },
+  {
+   "p": 99,
+   "title": "Key words",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "8. Collector's Office/Collectorate13.public property 10. Mandal Parishad President What are public institutions? Give some examples. What are the functions of Gram Panchayat? What are the problems of your village? Does the Gram Panchayat so"
+  },
+  {
+   "p": 100,
+   "title": "I can do this",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "I can speak about the different institutions functioning from village to district level. I can explain how they are beneficial to us. I can locate / identify the offices on map of a mandal or a district.Yes / No I can ask questions to get i"
+  },
+  {
+   "p": 101,
+   "title": "HOUSES - CONSTRUCTION SANITATION",
+   "kind": "heading",
+   "size": 22.0,
+   "snippet": "We need houses to live in. Villages and towns have different kinds of houses. Observe the houses in the picture given below. What are the different kinds of houses in the picture? What are the different kinds of houses in your village/city?"
+  },
+  {
+   "p": 101,
+   "title": "8.1.Houses - Past and Present",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Present day houses have been subjected to many changes when compared to the houses in the past. Do you know where did the people live in the past and what kind of houses they lived in? Yadagiri is a mason. He has been constructing houses fo"
+  },
+  {
+   "p": 102,
+   "title": "8.2.Mud roofs",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "I became a mason at the age of 18. I used to construct mud houses in the beginning. I constructed walls with mud. Do you know, we constructed the roofs also with mud. We used to mix sand and lime in mortar and then used this mixture"
+  },
+  {
+   "p": 103,
+   "title": "Think..",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Observe the plan of Chakrapani's house. Say what are there on the"
+  },
+  {
+   "p": 104,
+   "title": "8.3.Let us know 'how a house is constructed!'",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Visit any house that is being constructed in your area. Collect the following What type of house is being constructed? How many people are working there? What are the various types of works and who are involved in doing them?"
+  },
+  {
+   "p": 104,
+   "title": "Collect the information",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "What type of house is being constructed? How many people are working there? What are the various types of works and who are involved in doing them? What are their daily wages? (Ask any three) What are the different types of materials and to"
+  },
+  {
+   "p": 105,
+   "title": "8.4.Method of making bricks",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Bricks made of mud are used widely in construction. Bricks which are light, strong and red in colour have more demand. Do you know how the bricks are made? Let us know the different stages in making bricks. Adding water to the mixture and m"
+  },
+  {
+   "p": 105,
+   "title": "Bricks are made in the following stages",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Adding water to the mixture and making into a smooth paste by making cattle walk / tramp on it. Filling the moulds with mud lumps. Drying the bricks for two days under the sun. Arranging the dried bricks in a kiln in layers and blocking"
+  },
+  {
+   "p": 107,
+   "title": "8.5.Construction of House - Other materials",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Besides bricks, materials used in construction of house like foundation stones are available in different colours in our state in Tandur and Khammam. Gravel stones are required to prepare concrete. For this, crushers are used. Huge rocks"
+  },
+  {
+   "p": 108,
+   "title": "8.6.Construction of Apartments.",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "The price of land in towns and cities is very high. So, apartments with many houses are constructed on smaller sites. Apartments are constructed to accommodate 25 to 30 families. The residence of each family is called a flat. Now"
+  },
+  {
+   "p": 109,
+   "title": "8.7.Houses - Different Regions",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Houses are constructed keeping in mind, the temperature, the rainfall and the materials available locally. Let us learn about the different types of houses in the various regions of our country. north-eastern regions such as"
+  },
+  {
+   "p": 110,
+   "title": "8.8.Houses - Problems",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "We all need houses to live in. But most of the people do not have their own houses. These people live in rented or temporary houses. Many poor people in our Do you all have own houses? What type of house is yours? Why does not everybody own"
+  },
+  {
+   "p": 111,
+   "title": "8.9.Excretion in open places",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Many rural villages don't have toilet facilities. Some people, though have toilets, go to open places for excretion. This is an unhealthy habit. Many problems arise due to this. House flies that sit on the stools, spread harmful"
+  },
+  {
+   "p": 112,
+   "title": "8.10. Complete sanitation to be provided",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "economic help to all weaker sections to build toilets. How many families are using this facility in your village / slum in your city? Anitabai demanded toilet to stay at her husband's house :` The woman in the photo is Anitabai. She belongs"
+  },
+  {
+   "p": 113,
+   "title": "8.11. Sanitation - a Compulsory Requirement",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "diseases spread because of unhygienic conditions. Dirty surroundings is the main enemy of health. Observe the picture given. What is happening in the picture. What could be the Is it right to throw / dispose garbage like the picture"
+  },
+  {
+   "p": 113,
+   "title": "8.12. How is garbage collected at our houses?",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Observe garbage collected at your house. What does it comprise of? There is left over food, leaves, peel of fruits, wet garbage, covers, papers etc., Wet trash decays quickly and mixes with mud. We should throw this into compost pit. We"
+  },
+  {
+   "p": 114,
+   "title": "8.13. How a clean house should be?",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "How is the house in the picture. A house with sufficient light, free air, plants and trees in its surroundings is pleasant. What are the characteristics of a good house?"
+  },
+  {
+   "p": 115,
+   "title": "Key words",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "What type of houses are there in your region. b)List the materials used for construction that are available locally and those brought from out side in a tabular form. Who all participate in constructing a house? What are they called?"
+  },
+  {
+   "p": 116,
+   "title": "I can do this",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "I can explain about the construction of a house, materials required and types of houses. I can ask a mason questions about the construction of houses. I can collect, tabulate and explain the information on houses. I can draw and explain the"
+  },
+  {
+   "p": 117,
+   "title": "OUR VILLAGE OUR TANKS",
+   "kind": "heading",
+   "size": 25.0,
+   "snippet": "\"My name is Varalakshmi. Ours is an agricultural family. We have been practicing agriculture since the time of our ancestors. Nagulacheruvu, a tank is the main source of water for our agriculture. Nagulacheruvu was not full for the past two"
+  },
+  {
+   "p": 118,
+   "title": "Collect",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Name some tanks near your area. What are the advantages"
+  },
+  {
+   "p": 119,
+   "title": "9.1.History of Nagulacheruvu",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "\"My name is Narahari. We have some land near Nagulacheruvu. We practice agriculture, but our main occupation is to narrate the history of our village. This is being practiced since the time of our ancestors. I know very well about"
+  },
+  {
+   "p": 119,
+   "title": "9.2.Construction of a tank",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Construction of the tank had started. Everybody in the village was involved. People of the village put collective efforts in the construction of the tank. First, they identified the source of the flood water. They dug canals from the region"
+  },
+  {
+   "p": 120,
+   "title": "Collect",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Visit the tanks in your surroundings. What is the area of"
+  },
+  {
+   "p": 121,
+   "title": "9.3.Big tanks of our state",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Like Nagulacheruvu, we have many tanks in the state. Let us know about the Ramappa tank is located near the Ramappa temple in Jayashankar district. It is a man made tank built during the 13th century, with an area of 24sq.km."
+  },
+  {
+   "p": 123,
+   "title": "9.4.Relation between the farmers and the tanks",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "We know that tanks are useful to us in many ways. Chennaiah had a close attachment with Nagulacheruvu. Let us see what he says! \"My name is Chennaiah. I had a great attachment with Nagulacheruvu. My father taught me how to swim in this tank"
+  },
+  {
+   "p": 123,
+   "title": "9.5.Advantages of Tanks",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Our field is near the tank - every day I go to Nagulacheruvu and open the outlet to release water to the fields. This was an important task of my daily routine. Every person in our village has a special attachment with Nagulacheruvu. Everyo"
+  },
+  {
+   "p": 124,
+   "title": "9.6.Tanks-Pollution",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "You have learnt about the advantages of tanks. Observe the following picture."
+  },
+  {
+   "p": 126,
+   "title": "9.7.We and Our Tanks",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "I sleep on tank bund at nights during harvest season. Having lunch under the shade of trees on the bund, has become a habit. When the tank is full, people celebrate the 'Maisamma' festival and let the water out to fields. For this celebrati"
+  },
+  {
+   "p": 127,
+   "title": "9.8.Maintenance of tanks",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Observe the picture given. This is the picture of a tank. You can see eichhornia plants, and algae in this tank. Why are the useful tanks getting polluted turing to wastes? Who should take care of tanks? What happens if care is not"
+  },
+  {
+   "p": 128,
+   "title": "Collect",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Collect the details of Agricultural Water Management Societies Udaipur - in Rajasthan is called the City of Lakes. Udaipur has many lakes, hence the name. In the ancient period, these lakes were constructed to use the water for drinking and"
+  },
+  {
+   "p": 128,
+   "title": "Udaipur - The city of lakes",
+   "kind": "heading",
+   "size": 18.0,
+   "snippet": "Udaipur - in Rajasthan is called the City of Lakes. Udaipur has many lakes, hence the name. In the ancient period, these lakes were constructed to use the water for drinking and agricultural purposes. Among all the lakes in Udaipur, the"
+  },
+  {
+   "p": 128,
+   "title": "Key words",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "embankment of the tanks14.breach in the embankment"
+  },
+  {
+   "p": 130,
+   "title": "I can do this",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "I can explain the stages of constructing a tank and I can ask questions to know details about tanks. I can identify important tanks in our state map. I can exhibit the history of tanks. I can write slogans for protectoin of tanks."
+  },
+  {
+   "p": 131,
+   "title": "OUR FOOD OUR HEALTH",
+   "kind": "heading",
+   "size": 26.0,
+   "snippet": "We need food to live. Do all of us eat the same kind of food? Do all of us eat food at the same time? How are food habits different? Think. We get food from plants and animals. Let us know more about our food in this lesson. Look at the"
+  },
+  {
+   "p": 131,
+   "title": "10.1. Picnic (Vana Bhojanam)",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Naveed, Vipin, Neeli and Deepthi are studying in fifth class. One day their families went out for picnic. They opted for an open space with trees on the banks of their village tank, as the picnic spot. The children and the elders enjoyed th"
+  },
+  {
+   "p": 132,
+   "title": "10.2. Mid Day Meals",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": ""
+  },
+  {
+   "p": 133,
+   "title": "Collect",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "List out the food items served for mid-day meal in your school in the last week. Which items do you think would be better if served as a part of the mid-day meals? Tabulate them."
+  },
+  {
+   "p": 134,
+   "title": "10.3. What kind of food should we eat",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "How is wasting of food disadvantageous? What happens if we eat stale food?"
+  },
+  {
+   "p": 135,
+   "title": "Do you follow these?",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Do you always eat fresh food? Do you wash your hands with soap before you eat? Do you wash your plates clean after eating? Do you cover food items with a lid? Do you prefer eating food made at home to road side food? Do you eat fresh and ch"
+  },
+  {
+   "p": 137,
+   "title": "10.4. Preservation of Food",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Are all food items available to us throughout the year? Name them. How can they be preserved for a long period without spoiling? Pickles, chutneys, jams, vadiyalu, etc., are preserved for many days. Using extra salt and drying them before s"
+  },
+  {
+   "p": 137,
+   "title": "Information skills - project work",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Papads and vadiyalu are preserved year long. How are they prepared? Write the process of their preparation. How are pickles made at home? Write the steps involved in List out the food items used in your home, perserved for a"
+  },
+  {
+   "p": 137,
+   "title": "10.5. Let us prepare the Janata Fridge",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Take two earthen or cement pots. See that one pot fits into the another. Care must be taken to have space of three to four centimeters between them. Fill the large earthen pot with a thick layer of sand for about two to three centimeters. F"
+  },
+  {
+   "p": 139,
+   "title": "10.6. Wastage of Food",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "As shown in the picture a lot of food is wasted on occasions like weddings, parties and functions. Read the questions given below and discuss with your friends. What are the various special dishes prepared and served during weddings and fun"
+  },
+  {
+   "p": 141,
+   "title": "10.7. Wastage of Food at Home",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "You have seen how food is wasted in functions. Is food wasted at home too? If food is cooked in excess then it goes waste. Left-over food is thrown as waste. Some people spill food while eating and some waste food without eating"
+  },
+  {
+   "p": 143,
+   "title": "Key words",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "8.agricultural implements Name some occasions where people eat food together. b)Why should we not use plastic plates and glasses? What are good eating habits? Write them. d)Write about your healthy habits. What occasions do food gets wasted"
+  },
+  {
+   "p": 144,
+   "title": "I can do this",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "I can explain about the wastage of food, measures to be taken for preventing wastage of food and good food habits. I can ask my Prinicipal about mid-day meal served. I can explain the process of preservation of fruits and vegetablesYes / No"
+  },
+  {
+   "p": 145,
+   "title": "FROM VILLAGE TO DELHI",
+   "kind": "heading",
+   "size": 26.0,
+   "snippet": "Ravi Prakash was very happy. His drawing titled \"Villagers travelling on a Bullock Cart\" won a prize. He was going to Delhi with his uncle Venugopal to receive the prize in a programme to be held on Children's Day. He has to leave his"
+  },
+  {
+   "p": 145,
+   "title": "11.1. Travelling by Bus",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "It was Ravi Prakash's first visit to Hyderabad. A bus leaving for Hyderabad was at the bus stand. \"Shall we go in that bus uncle\"? asked Ravi Prakash. Venugopal said, \"this is an ordinary bus.' It is also called Palle Velugu.' We will go in"
+  },
+  {
+   "p": 146,
+   "title": "11.1.1. Problem of change",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "The bus stopped at a station. Many people alighted (got down) and some people boarded the bus one of the passangers gave Rs.500 to the conductor for the ticket. The conductor asked for change, he said that he didn't have any change."
+  },
+  {
+   "p": 147,
+   "title": "11.1.2. Traffic signals",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "The bus stopped at the Hyderabad bus station. Ravi Prakash and Venu Gopal took an auto to Secunderabad railway station. Ravi Prakash observed that the auto stopped at red light, started at yellow light and moved forward at green light.He"
+  },
+  {
+   "p": 148,
+   "title": "11.2. Train Journey",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "tion to go to Delhi. For the first time Ravi Prakash was travelling by train so, he ob served the surroundings of the railway station curiously. ment after half an hour of reaching the railway station that the train to Delhi was"
+  },
+  {
+   "p": 150,
+   "title": "11.2.1. Types of Clothes - Languages",
+   "kind": "heading",
+   "size": 14.0,
+   "snippet": "Ravi Prakash observed his co-passengers. They wore different types of dresses. He had never seen some of those dresses before. They were speaking various languages. People in the train were more different in terms of their dressing and"
+  },
+  {
+   "p": 150,
+   "title": "11.2.2. Food in the train",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "The food came when the train had Raviprakash couldn't understand where the food had come into the train from. When he asked his uncle, he said that the food was prepared in one of the bogies of the train. He also said that the food is suppl"
+  },
+  {
+   "p": 151,
+   "title": "11.2.3. Cleanliness in Trains",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "The train was moving, some people in the train were eating groundnuts and some others were eating bananas and sweet limes. They were throwing the peels of the fruits in the train. Ravi did not like it. He thought why don't they put the peel"
+  },
+  {
+   "p": 151,
+   "title": "11.2.4. Railway signals",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Next morning, Venu Gopal introduced Ravi to the girl sitting next to them. Her name was Anita. She said that she too was going to the same programme in Delhi. The train stopped at a place for a long time. \"Why has train stopped?\" asked Ravi"
+  },
+  {
+   "p": 151,
+   "title": "Think..",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "\"When a train passes through a level crossing the gates are closed on both sides\" said Anita. Anitha also told that the gates would be opened and the vehicles would be allowed after the train had left. Green light was on and the train moved"
+  },
+  {
+   "p": 152,
+   "title": "Key words",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": ""
+  },
+  {
+   "p": 154,
+   "title": "I can do this",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "I can explain the details of train and bus journey and precautions to be taken while on I can ask questions to know the details of a journey. I can observe and write down the details of the facilities in a I can make a table with the detail"
+  },
+  {
+   "p": 155,
+   "title": "INDIAN HISTORY AND CULTURE",
+   "kind": "heading",
+   "size": 26.0,
+   "snippet": "We have learnt about family history in class III. How do we know about the grandfather and the great grandfather in a family? We can know about our family history from elders of our family. Family history includes the members of the"
+  },
+  {
+   "p": 155,
+   "title": "12.1. Ancient History",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Ancient history tells how modern man evolved from primitive man (changed gradually). Observe the picture showing human evolution. How do you feel looking at the picture? What are the differences between the primitive man and the modern"
+  },
+  {
+   "p": 156,
+   "title": "12.2. Indian History",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Just like a family and a village, India too has its own history. History lets us know many events that happened in the past and the changes that occurred in the lifestyle of people. Then, how to know about history? The Department of Archaeo"
+  },
+  {
+   "p": 157,
+   "title": "12.3. Culture",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "The clothes we wear, the language we speak, the festivals we celebrate, the crops we grow, the food we eat, the games we play, the songs we sing reveals our culture. They are the symbols of culture. When visit a new place, we observe that"
+  },
+  {
+   "p": 157,
+   "title": "12.4. Monuments that reflect Indian History.",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "There are many ancient inscriptions, temples, monuments, stupas, forts which reflect our country's history and culture. We can understand history better by visiting and collecting the details about them. Let us have a look at some such"
+  },
+  {
+   "p": 159,
+   "title": "Discuss in gropus",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "What can we learn from the important monuments? Read and collect more details about them from books and Ashoka was the grandson of Chandragupta Maurya, the founder of the Mauryan Empire. He was one of the greatest rulers. Distressed with th"
+  },
+  {
+   "p": 159,
+   "title": "12.5. Some Important Personalities in Indian History",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "Ashoka was the grandson of Chandragupta Maurya, the founder of the Mauryan Empire. He was one of the greatest rulers. Distressed with the Kalinga war, he adopted Buddhism. He worked for the spread of Buddhism by preaching non-violence. 'Dha"
+  },
+  {
+   "p": 161,
+   "title": "Disuss in groups",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "You have learnt about some of the important people of our country. What is their greatness? What should we learn from them? What are the similarities and differences between the lifestyles of primitive b)What are the sources to know more ab"
+  },
+  {
+   "p": 161,
+   "title": "Key words",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "What are the similarities and differences between the lifestyles of primitive b)What are the sources to know more about the Indian History? We should protect our country's monuments. Why? d)Tell about some of the important people of our cou"
+  },
+  {
+   "p": 162,
+   "title": "Can I do this",
+   "kind": "heading",
+   "size": 16.0,
+   "snippet": "I can explain about our country's history and culture. I can ask necessary questions to know more about our country's history. I can collect the details about the history of a village. I can write the details of important persons in the for"
+  }
+ ]
+}
